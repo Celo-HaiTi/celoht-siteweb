@@ -1,11 +1,5 @@
 import Link from "next/link";
-import {
-  BookOpen,
-  Github,
-  Instagram,
-  Linkedin,
-  Music2,
-} from "lucide-react";
+import { BookOpen, Github, Instagram, Linkedin, Music2 } from "lucide-react";
 import {
   GITHUB_ORG_URL,
   INSTAGRAM_URL,
