@@ -8,8 +8,9 @@ npm run test
 
 Covers pure logic and small component rendering: `src/lib/utils.ts`,
 `src/lib/nav.ts`'s data integrity (no duplicate routes, every nav item
-resolves to a real page), `src/lib/constants.ts`'s URL validity, and
-rendering of `PillarCard` / `StatGrid`. **These run in CI on every Pull
+resolves to a real page), `src/lib/i18n.ts`'s localized route behavior,
+`src/lib/constants.ts`'s URL validity, and rendering of `PillarCard` /
+`StatGrid`. **These run in CI on every Pull
 Request and are fully verified as part of this repository's quality
 gates** - see `.github/workflows/ci.yml`.
 
@@ -45,12 +46,13 @@ continuously instead.
 
 ## What "fully verified" means in this repository, honestly
 
-| Check                                            | Verified how                                                                                                                |
-| ------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------- |
-| `npm install` succeeds                           | Run directly, including a clean-room reinstall from the packaged release                                                    |
-| `npm run typecheck` - zero errors                | Run directly                                                                                                                |
-| `npm run lint` - zero errors                     | Run directly                                                                                                                |
-| `npm run build` - succeeds, all routes generated | Run directly                                                                                                                |
-| `npm run test` - unit tests pass                 | Run directly                                                                                                                |
-| `npm run test:e2e`                               | Config and specs are correct; execution requires a browser environment with internet access to download Playwright binaries |
-| Lighthouse scores                                | Workflow configured; actual scores depend on the deployed environment                                                       |
+| Check                                                    | Verified how                                                                                                                |
+| -------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------- |
+| `npm install` succeeds                                   | Run directly, including a clean-room reinstall from the packaged release                                                    |
+| `npm run typecheck` - zero errors                        | Run directly                                                                                                                |
+| `npm run lint` - zero errors                             | Run directly                                                                                                                |
+| `npm run build` - succeeds, all routes generated         | Run directly                                                                                                                |
+| Localized route parity across `en`, `fr`, `ht`, and `es` | Checked during `npm run build` by `validate:localized-routes`                                                               |
+| `npm run test` - unit tests pass                         | Run directly                                                                                                                |
+| `npm run test:e2e`                                       | Config and specs are correct; execution requires a browser environment with internet access to download Playwright binaries |
+| Lighthouse scores                                        | Workflow configured; actual scores depend on the deployed environment                                                       |

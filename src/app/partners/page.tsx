@@ -1,6 +1,7 @@
+import { LocalizedLink } from "@/components/LocalizedLink";
 import type { Metadata } from "next";
 import Image from "next/image";
-import Link from "next/link";
+
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { PageHero } from "@/components/PageHero";
 import { Section } from "@/components/Section";
@@ -108,14 +109,14 @@ export default function PartnersPage() {
                   </span>
                 ))}
               </div>
-              <Link
+              <LocalizedLink
                 href="https://freclean.com/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="mt-6 inline-flex min-h-12 items-center rounded-md bg-gold-500 px-5 py-3 text-sm font-bold text-navy-950 transition-all duration-200 hover:-translate-y-0.5 hover:bg-gold-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-500"
               >
                 Visit FreClean
-              </Link>
+              </LocalizedLink>
             </div>
           </div>
         </article>

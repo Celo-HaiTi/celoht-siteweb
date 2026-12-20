@@ -1,5 +1,6 @@
+import { LocalizedLink } from "@/components/LocalizedLink";
 import type { Metadata } from "next";
-import Link from "next/link";
+
 import { DocumentationArticle } from "@/components/DocumentationArticle";
 
 export const metadata: Metadata = {
@@ -36,12 +37,12 @@ export default function FundingPage() {
             <p className="max-w-3xl text-ink-soft">
               CeloHT does not raise funds by selling a native project token,
               running an ICO or IDO, or offering an investment product. The{" "}
-              <Link
+              <LocalizedLink
                 href="/no-token-policy"
                 className="font-semibold text-gold-300 hover:text-gold-500"
               >
                 No-Token Policy
-              </Link>{" "}
+              </LocalizedLink>{" "}
               is the dedicated public statement.
             </p>
           ),
@@ -64,19 +65,19 @@ export default function FundingPage() {
             <p className="max-w-3xl text-ink-soft">
               Financial transparency is connected to governance and public
               reporting. See{" "}
-              <Link
+              <LocalizedLink
                 href="/transparency/financial"
                 className="font-semibold text-gold-300 hover:text-gold-500"
               >
                 Financial Transparency
-              </Link>{" "}
+              </LocalizedLink>{" "}
               for the public reporting model and{" "}
-              <Link
+              <LocalizedLink
                 href="/governance"
                 className="font-semibold text-gold-300 hover:text-gold-500"
               >
                 Governance
-              </Link>{" "}
+              </LocalizedLink>{" "}
               for decision responsibilities.
             </p>
           ),

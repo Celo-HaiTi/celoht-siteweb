@@ -1,4 +1,5 @@
-import Link from "next/link";
+import { LocalizedLink } from "@/components/LocalizedLink";
+
 import type { ReactNode } from "react";
 
 type Props = {
@@ -25,7 +26,7 @@ export function PillarCard({
   icon,
 }: Props) {
   return (
-    <Link
+    <LocalizedLink
       href={href}
       className={`group flex flex-col rounded-lg border bg-white p-6 shadow-[0_12px_30px_rgba(8,18,37,0.06)] transition-all hover:-translate-y-1 hover:shadow-[0_18px_36px_rgba(8,18,37,0.12)] ${accentClasses[accent]}`}
     >
@@ -43,6 +44,6 @@ export function PillarCard({
         Learn more
         <span aria-hidden="true">→</span>
       </span>
-    </Link>
+    </LocalizedLink>
   );
 }

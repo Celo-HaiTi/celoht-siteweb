@@ -1,5 +1,6 @@
+import { LocalizedLink } from "@/components/LocalizedLink";
 import type { Metadata } from "next";
-import Link from "next/link";
+
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { PageHero } from "@/components/PageHero";
 import { Section } from "@/components/Section";
@@ -73,14 +74,20 @@ export default function SecurityPage() {
       <Section eyebrow="User protection" title="Simple, verifiable rules">
         <p className="max-w-2xl text-sm leading-6 text-ink-soft dark:text-parchment-100/70">
           CeloHT never asks for a recovery phrase, private key, or password. The{" "}
-          <Link href="/support" className="underline underline-offset-2">
+          <LocalizedLink
+            href="/support"
+            className="underline underline-offset-2"
+          >
             Support
-          </Link>{" "}
+          </LocalizedLink>{" "}
           and
-          <Link href="/contact" className="underline underline-offset-2">
+          <LocalizedLink
+            href="/contact"
+            className="underline underline-offset-2"
+          >
             {" "}
             Contact
-          </Link>{" "}
+          </LocalizedLink>{" "}
           show the right channels for each request.
         </p>
       </Section>

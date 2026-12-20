@@ -1,5 +1,6 @@
+import { LocalizedLink } from "@/components/LocalizedLink";
 import type { Metadata } from "next";
-import Link from "next/link";
+
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { PageHero } from "@/components/PageHero";
 import { Section } from "@/components/Section";
@@ -94,13 +95,16 @@ export default function ContactPage() {
       <Section eyebrow="Need more information?" title="">
         <p className="max-w-2xl text-sm text-ink-soft dark:text-parchment-100/70">
           Check the{" "}
-          <Link href="/faq" className="underline underline-offset-2">
+          <LocalizedLink href="/faq" className="underline underline-offset-2">
             FAQ
-          </Link>{" "}
+          </LocalizedLink>{" "}
           or{" "}
-          <Link href="/support" className="underline underline-offset-2">
+          <LocalizedLink
+            href="/support"
+            className="underline underline-offset-2"
+          >
             Support
-          </Link>{" "}
+          </LocalizedLink>{" "}
           before writing to us. These pages collect the available answers and
           paths.
         </p>

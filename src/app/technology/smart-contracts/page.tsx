@@ -1,3 +1,4 @@
+import { LocalizedLink } from "@/components/LocalizedLink";
 import type { LucideIcon } from "lucide-react";
 import {
   ArrowDown,
@@ -17,7 +18,7 @@ import {
   WalletCards,
 } from "lucide-react";
 import type { Metadata } from "next";
-import Link from "next/link";
+
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { PageHero } from "@/components/PageHero";
 import { Section } from "@/components/Section";
@@ -580,12 +581,12 @@ export default function SmartContractsPage() {
             implementation.
           </p>
           <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
-            <Link
+            <LocalizedLink
               href="/dapp"
               className="inline-flex min-h-12 items-center rounded-md bg-gold-500 px-6 py-3 text-sm font-bold text-navy-950 transition-colors hover:bg-gold-300 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold-300"
             >
               Explore the DApp
-            </Link>
+            </LocalizedLink>
             <a
               href={GITHUB_CONTRACTS_URL}
               target="_blank"

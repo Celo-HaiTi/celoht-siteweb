@@ -1,5 +1,6 @@
+import { LocalizedLink } from "@/components/LocalizedLink";
 import type { Metadata } from "next";
-import Link from "next/link";
+
 import { DocumentationArticle } from "@/components/DocumentationArticle";
 
 export const metadata: Metadata = {
@@ -69,19 +70,19 @@ export default function RisksAndProtectionsPage() {
           children: (
             <p className="max-w-3xl text-ink-soft">
               Read the{" "}
-              <Link
+              <LocalizedLink
                 href="/security"
                 className="font-semibold text-gold-300 hover:text-gold-500"
               >
                 Security Policy
-              </Link>{" "}
+              </LocalizedLink>{" "}
               for reporting instructions and the{" "}
-              <Link
+              <LocalizedLink
                 href="/no-token-policy"
                 className="font-semibold text-gold-300 hover:text-gold-500"
               >
                 No-Token Policy
-              </Link>{" "}
+              </LocalizedLink>{" "}
               for project boundaries.
             </p>
           ),

@@ -1,5 +1,6 @@
+import { LocalizedLink } from "@/components/LocalizedLink";
 import type { Metadata } from "next";
-import Link from "next/link";
+
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { PageHero } from "@/components/PageHero";
 import { Section } from "@/components/Section";
@@ -107,12 +108,12 @@ export default function GovernancePage() {
           token-weighted voting. Governance is community-driven and based on the
           published proposal and review process rather than ownership or token
           holdings. See our{" "}
-          <Link
+          <LocalizedLink
             href="/no-token-policy"
             className="underline underline-offset-2"
           >
             no-token policy
-          </Link>{" "}
+          </LocalizedLink>{" "}
           for the public statement.
         </p>
       </Section>

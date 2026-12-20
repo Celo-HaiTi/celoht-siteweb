@@ -26,15 +26,19 @@ export function getLocaleFromPathname(pathname: string): Locale {
 }
 
 export function localizedHref(href: string, locale: Locale): string {
-  if (
-    !href.startsWith("/") ||
-    href.startsWith("//") ||
-    href === "/" ||
-    /^\/(en|fr|ht|es)(\/|$)/.test(href)
-  ) {
-    if (href === "/") return locale === "en" ? "/" : `/${locale}/`;
-    return href;
+  if (!href.startsWith("/") || href.startsWith("//")) return href;
+  if (href === "/") return locale === "en" ? "/" : `/${locale}/`;
+
+  const localePrefix = href.match(/^\/(en|fr|ht|es)(?=\/|$)/);
+  if (localePrefix) {
+    const path = href.slice(localePrefix[0].length) || "/";
+    if (locale === localePrefix[1]) return href;
+    if (locale === "en") {
+      return localePrefix[1] === "en" ? href : path;
+    }
+    return `/${locale}${path}`;
   }
+
   return locale === "en" ? href : `/${locale}${href}`;
 }
 

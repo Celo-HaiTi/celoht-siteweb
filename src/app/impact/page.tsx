@@ -1,5 +1,6 @@
+import { LocalizedLink } from "@/components/LocalizedLink";
 import type { Metadata } from "next";
-import Link from "next/link";
+
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { PageHero } from "@/components/PageHero";
 import { Section } from "@/components/Section";
@@ -63,13 +64,19 @@ export default function ImpactPage() {
           CeloHT commits to an annual transparency and impact report covering
           all three pillars, in addition to recurring monthly community updates.
           See{" "}
-          <Link href="/transparency" className="underline underline-offset-2">
+          <LocalizedLink
+            href="/transparency"
+            className="underline underline-offset-2"
+          >
             Transparency
-          </Link>{" "}
+          </LocalizedLink>{" "}
           for how we report, and{" "}
-          <Link href="/roadmap" className="underline underline-offset-2">
+          <LocalizedLink
+            href="/roadmap"
+            className="underline underline-offset-2"
+          >
             Roadmap
-          </Link>{" "}
+          </LocalizedLink>{" "}
           for the timeline.
         </p>
       </Section>

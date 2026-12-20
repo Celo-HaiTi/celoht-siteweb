@@ -1,4 +1,5 @@
-import Link from "next/link";
+import { LocalizedLink } from "@/components/LocalizedLink";
+
 import { GrowthRings } from "@/components/GrowthRings";
 
 export default function NotFound() {
@@ -16,18 +17,18 @@ export default function NotFound() {
         the homepage, or search for what you need.
       </p>
       <div className="mt-8 flex flex-wrap justify-center gap-4">
-        <Link
+        <LocalizedLink
           href="/"
           className="rounded-full bg-navy-950 px-6 py-3 text-sm font-semibold text-parchment-50 hover:bg-navy-800 dark:bg-gold-500 dark:text-navy-950 dark:hover:bg-gold-600"
         >
           Back to home
-        </Link>
-        <Link
+        </LocalizedLink>
+        <LocalizedLink
           href="/docs"
           className="rounded-full border border-navy-700/20 px-6 py-3 text-sm font-semibold hover:bg-navy-700/10 dark:border-parchment-100/20 dark:hover:bg-parchment-100/10"
         >
           Browse documentation
-        </Link>
+        </LocalizedLink>
       </div>
     </div>
   );

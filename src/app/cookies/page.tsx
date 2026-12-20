@@ -1,5 +1,6 @@
+import { LocalizedLink } from "@/components/LocalizedLink";
 import type { Metadata } from "next";
-import Link from "next/link";
+
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { PageHero } from "@/components/PageHero";
 import { Section } from "@/components/Section";
@@ -35,12 +36,12 @@ export default function CookiesPage() {
             </strong>{" "}
             - a small set of static assets (logo, icons) cached locally for
             offline resilience, per our{" "}
-            <Link
+            <LocalizedLink
               href="/accessibility"
               className="underline underline-offset-2"
             >
               Progressive Web App support
-            </Link>
+            </LocalizedLink>
             .
           </p>
         </div>

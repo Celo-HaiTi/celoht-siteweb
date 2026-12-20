@@ -1,5 +1,6 @@
+import { LocalizedLink } from "@/components/LocalizedLink";
 import type { ReactNode } from "react";
-import Link from "next/link";
+
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { PageHero } from "@/components/PageHero";
 import { Section } from "@/components/Section";
@@ -49,24 +50,24 @@ export function DocumentationArticle({
         aria-label="Documentation navigation"
         className="mx-auto flex max-w-6xl flex-col gap-4 border-t border-parchment-100/10 px-4 py-10 sm:flex-row sm:items-center sm:justify-between sm:px-6"
       >
-        <Link
+        <LocalizedLink
           href={previous?.href ?? "/documentation"}
           className="text-sm font-semibold text-gold-300 hover:text-gold-500"
         >
           ← {previous?.label ?? "Documentation"}
-        </Link>
-        <Link
+        </LocalizedLink>
+        <LocalizedLink
           href="/"
           className="text-sm text-parchment-100/70 hover:text-parchment-50"
         >
           Home
-        </Link>
-        <Link
+        </LocalizedLink>
+        <LocalizedLink
           href={next?.href ?? "/documentation"}
           className="text-sm font-semibold text-gold-300 hover:text-gold-500"
         >
           {next?.label ?? "Documentation"} →
-        </Link>
+        </LocalizedLink>
       </nav>
     </>
   );

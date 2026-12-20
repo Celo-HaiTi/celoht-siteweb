@@ -4,8 +4,9 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build && npm run validate:brand-assets",
+    "build": "next build && npm run validate:brand-assets && npm run validate:localized-routes",
     "validate:brand-assets": "node scripts/validate-brand-assets.mjs",
+    "validate:localized-routes": "node scripts/validate-localized-routes.mjs",
     "start": "next start",
     "lint": "eslint",
     "typecheck": "tsc --noEmit",

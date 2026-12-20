@@ -1,5 +1,6 @@
+import { LocalizedLink } from "@/components/LocalizedLink";
 import type { Metadata } from "next";
-import Link from "next/link";
+
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { PageHero } from "@/components/PageHero";
 import { Section } from "@/components/Section";
@@ -99,12 +100,12 @@ export default function ReforestationPage() {
             correctly, water it, protect it, and monitor it through
             establishment.
           </p>
-          <Link
+          <LocalizedLink
             href="/en/reforestation/plant-a-tree"
             className="inline-flex w-fit items-center gap-2 rounded-full bg-gold-500 px-5 py-3 text-sm font-semibold text-navy-950 transition-colors hover:bg-gold-600"
           >
             Learn how to plant a tree <span aria-hidden="true">→</span>
-          </Link>
+          </LocalizedLink>
         </div>
       </Section>
 

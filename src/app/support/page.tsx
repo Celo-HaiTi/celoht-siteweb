@@ -1,5 +1,6 @@
+import { LocalizedLink } from "@/components/LocalizedLink";
 import type { Metadata } from "next";
-import Link from "next/link";
+
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { PageHero } from "@/components/PageHero";
 import { Section } from "@/components/Section";
@@ -49,9 +50,9 @@ export default function SupportPage() {
           </li>
           <li>
             Documentation or governance question: consult the{" "}
-            <Link href="/faq" className="underline underline-offset-2">
+            <LocalizedLink href="/faq" className="underline underline-offset-2">
               FAQ
-            </Link>{" "}
+            </LocalizedLink>{" "}
             or email hello@celoht.com.
           </li>
         </ul>
@@ -98,9 +99,12 @@ export default function SupportPage() {
         <p className="max-w-2xl text-sm text-ink-soft dark:text-parchment-100/70">
           We aim for 3–5 business days on general questions and 48 hours on
           security reports. See{" "}
-          <Link href="/security" className="underline underline-offset-2">
+          <LocalizedLink
+            href="/security"
+            className="underline underline-offset-2"
+          >
             Security
-          </Link>{" "}
+          </LocalizedLink>{" "}
           for the full vulnerability disclosure policy.
         </p>
       </Section>

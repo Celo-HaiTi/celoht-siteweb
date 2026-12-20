@@ -1,7 +1,8 @@
 "use client";
 
+import { LocalizedLink } from "@/components/LocalizedLink";
 import { FormEvent, useState } from "react";
-import Link from "next/link";
+
 import { ArrowRight, CheckCircle2 } from "lucide-react";
 
 const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/i;
@@ -109,12 +110,12 @@ export function NewsletterForm() {
         <label htmlFor="newsletter-consent">
           I agree to receive updates from CeloHT and understand I can
           unsubscribe at any time. See the{" "}
-          <Link
+          <LocalizedLink
             href="/privacy"
             className="text-gold-300 underline-offset-2 hover:underline"
           >
             Privacy Policy
-          </Link>
+          </LocalizedLink>
           .
         </label>
       </div>

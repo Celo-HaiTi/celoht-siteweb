@@ -1,5 +1,6 @@
+import { LocalizedLink } from "@/components/LocalizedLink";
 import type { Metadata } from "next";
-import Link from "next/link";
+
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { CTASection } from "@/components/CTASection";
 import { PageHero } from "@/components/PageHero";
@@ -75,12 +76,12 @@ export default function DocumentationHubPage() {
               <ul className="mt-5 space-y-3">
                 {group.items.map((item) => (
                   <li key={item.title}>
-                    <Link
+                    <LocalizedLink
                       href={item.href}
                       className="text-sm text-ink-soft underline-offset-2 hover:text-ink hover:underline"
                     >
                       {item.title}
-                    </Link>
+                    </LocalizedLink>
                   </li>
                 ))}
               </ul>

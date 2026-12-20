@@ -1,5 +1,6 @@
+import { LocalizedLink } from "@/components/LocalizedLink";
 import type { Metadata } from "next";
-import Link from "next/link";
+
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { PageHero } from "@/components/PageHero";
 import { Section } from "@/components/Section";
@@ -25,9 +26,12 @@ export default function PrivacyPage() {
         <p className="max-w-3xl text-ink-soft dark:text-parchment-100/75">
           This website does not use tracking cookies or third-party analytics -
           see our{" "}
-          <Link href="/cookies" className="underline underline-offset-2">
+          <LocalizedLink
+            href="/cookies"
+            className="underline underline-offset-2"
+          >
             Cookie Policy
-          </Link>{" "}
+          </LocalizedLink>{" "}
           except for a local theme preference. Information shared with external
           services is subject to their own privacy policies.
         </p>

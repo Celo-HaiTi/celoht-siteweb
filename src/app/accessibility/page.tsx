@@ -1,5 +1,6 @@
+import { LocalizedLink } from "@/components/LocalizedLink";
 import type { Metadata } from "next";
-import Link from "next/link";
+
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { PageHero } from "@/components/PageHero";
 import { Section } from "@/components/Section";
@@ -59,9 +60,12 @@ export default function AccessibilityPage() {
       <Section title="Reporting an issue">
         <p className="max-w-2xl text-sm text-ink-soft dark:text-parchment-100/70">
           Have you encountered an accessibility barrier? Contact us through the{" "}
-          <Link href="/support" className="underline underline-offset-2">
+          <LocalizedLink
+            href="/support"
+            className="underline underline-offset-2"
+          >
             Support
-          </Link>{" "}
+          </LocalizedLink>{" "}
           page.
         </p>
       </Section>

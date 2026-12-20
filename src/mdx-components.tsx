@@ -1,4 +1,5 @@
 import type { MDXComponents } from "mdx/types";
+import { LocalizedLink } from "@/components/LocalizedLink";
 
 /**
  * Required by Next.js App Router MDX support  -  provides the mapping from
@@ -34,7 +35,16 @@ export function useMDXComponents(components: MDXComponents): MDXComponents {
         {...props}
       />
     ),
-    a: (props) => <a className="underline underline-offset-2" {...props} />,
+    a: ({ href, ...props }) =>
+      href?.startsWith("/") ? (
+        <LocalizedLink
+          href={href}
+          className="underline underline-offset-2"
+          {...props}
+        />
+      ) : (
+        <a href={href} className="underline underline-offset-2" {...props} />
+      ),
     strong: (props) => (
       <strong
         className="font-semibold text-ink dark:text-parchment-100"

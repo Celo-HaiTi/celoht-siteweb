@@ -1,5 +1,6 @@
+import { LocalizedLink } from "@/components/LocalizedLink";
 import type { Metadata } from "next";
-import Link from "next/link";
+
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { PageHero } from "@/components/PageHero";
 import { Section } from "@/components/Section";
@@ -112,13 +113,19 @@ export default function AboutPage() {
       <Section eyebrow="Keep reading" title="">
         <p className="text-sm text-ink-soft dark:text-parchment-100/60">
           For the legal detail behind these claims, see{" "}
-          <Link href="/governance" className="underline underline-offset-2">
+          <LocalizedLink
+            href="/governance"
+            className="underline underline-offset-2"
+          >
             Governance
-          </Link>{" "}
+          </LocalizedLink>{" "}
           and our{" "}
-          <Link href="/transparency" className="underline underline-offset-2">
+          <LocalizedLink
+            href="/transparency"
+            className="underline underline-offset-2"
+          >
             transparency pages
-          </Link>
+          </LocalizedLink>
           .
         </p>
       </Section>

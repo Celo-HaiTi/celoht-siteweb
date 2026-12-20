@@ -1,5 +1,6 @@
+import { LocalizedLink } from "@/components/LocalizedLink";
 import type { Metadata } from "next";
-import Link from "next/link";
+
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { PageHero } from "@/components/PageHero";
 import { Section } from "@/components/Section";
@@ -25,7 +26,7 @@ export default function BlogIndexPage() {
       <Section>
         <div className="space-y-6">
           {blogPosts.map((post) => (
-            <Link
+            <LocalizedLink
               key={post.slug}
               href={`/blog/${post.slug}`}
               className="block rounded-2xl border border-navy-700/15 p-6 transition-colors hover:border-gold-500/50 dark:border-parchment-100/10"
@@ -46,7 +47,7 @@ export default function BlogIndexPage() {
               <p className="mt-3 text-sm font-medium text-gold-800 dark:text-gold-300">
                 Read more →
               </p>
-            </Link>
+            </LocalizedLink>
           ))}
         </div>
       </Section>

@@ -12,7 +12,7 @@ import {
   searchLanguageLabels,
   type SearchLanguage,
 } from "@/lib/nav";
-import { getLocaleFromPathname } from "@/lib/i18n";
+import { getLocaleFromPathname, localizedHref } from "@/lib/i18n";
 
 const searchUi: Record<
   SearchLanguage,
@@ -191,26 +191,31 @@ export function SearchDialog() {
               {ui.noResults} &ldquo;{query}&rdquo;.
             </li>
           )}
-          {results.map((item) => (
-            <li key={item.href}>
-              <Link
-                href={item.href}
-                onClick={(event) => {
-                  event.preventDefault();
-                  close();
-                  router.push(item.href);
-                }}
-                className="block rounded-lg px-3 py-2 hover:bg-gold-500/10 focus:bg-gold-500/10"
-              >
-                <span className="block text-sm font-medium">{item.label}</span>
-                {item.description && (
-                  <span className="block text-xs text-ink-soft">
-                    {item.description}
+          {results.map((item) => {
+            const href = localizedHref(item.href, routeLanguage);
+            return (
+              <li key={item.href}>
+                <Link
+                  href={href}
+                  onClick={(event) => {
+                    event.preventDefault();
+                    close();
+                    router.push(href);
+                  }}
+                  className="block rounded-lg px-3 py-2 hover:bg-gold-500/10 focus:bg-gold-500/10"
+                >
+                  <span className="block text-sm font-medium">
+                    {item.label}
                   </span>
-                )}
-              </Link>
-            </li>
-          ))}
+                  {item.description && (
+                    <span className="block text-xs text-ink-soft">
+                      {item.description}
+                    </span>
+                  )}
+                </Link>
+              </li>
+            );
+          })}
         </ul>
       </dialog>
     </>

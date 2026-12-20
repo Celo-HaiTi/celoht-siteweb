@@ -1,6 +1,7 @@
+import { LocalizedLink } from "@/components/LocalizedLink";
 import type { Metadata } from "next";
 import type { LucideIcon } from "lucide-react";
-import Link from "next/link";
+
 import {
   BookOpen,
   Check,
@@ -73,18 +74,18 @@ export default function OpenSourcePage() {
       />
 
       <section className="mx-auto flex max-w-6xl flex-wrap gap-4 px-4 pb-10 sm:px-6">
-        <Link
+        <LocalizedLink
           href="#public-resources"
           className="inline-flex min-h-12 items-center gap-2 rounded-md bg-gold-500 px-6 py-3 text-sm font-bold text-navy-950 transition-colors hover:bg-gold-300"
         >
           Explore Public Resources →
-        </Link>
-        <Link
+        </LocalizedLink>
+        <LocalizedLink
           href="/docs"
           className="inline-flex min-h-12 items-center gap-2 rounded-md border border-parchment-100/30 px-6 py-3 text-sm font-semibold text-parchment-50 transition-colors hover:border-gold-300 hover:text-gold-300"
         >
           Read the Documentation
-        </Link>
+        </LocalizedLink>
       </section>
 
       {/* PRINCIPLES */}
@@ -129,7 +130,7 @@ export default function OpenSourcePage() {
               };
               const Icon = icons[resource.icon] || Code2;
               return (
-                <Link
+                <LocalizedLink
                   key={resource.title}
                   href={resource.internalLink}
                   className="group bg-navy-950 p-6 transition-colors hover:bg-navy-800"
@@ -145,7 +146,7 @@ export default function OpenSourcePage() {
                   <p className="mt-3 text-sm leading-6 text-parchment-100/65">
                     {resource.description}
                   </p>
-                </Link>
+                </LocalizedLink>
               );
             })}
           </div>
@@ -253,7 +254,7 @@ export default function OpenSourcePage() {
           </p>
           <div className="space-y-3">
             {governanceInfo.map((item) => (
-              <Link
+              <LocalizedLink
                 key={item.title}
                 href={item.link || "#"}
                 className="rounded-xl border border-navy-700/15 p-4 transition-colors hover:border-gold-500/60 dark:border-parchment-100/10"
@@ -271,7 +272,7 @@ export default function OpenSourcePage() {
                     </span>
                   )}
                 </div>
-              </Link>
+              </LocalizedLink>
             ))}
           </div>
         </div>
@@ -290,7 +291,7 @@ export default function OpenSourcePage() {
           </p>
           <div className="grid gap-4 sm:grid-cols-2">
             {transparencyAreas.map((area) => (
-              <Link
+              <LocalizedLink
                 key={area.title}
                 href={area.link || "#"}
                 className="rounded-xl border border-parchment-100/20 bg-forest-600 p-5 transition-colors hover:bg-forest-500"
@@ -304,7 +305,7 @@ export default function OpenSourcePage() {
                     {area.status}
                   </p>
                 )}
-              </Link>
+              </LocalizedLink>
             ))}
           </div>
         </Section>
@@ -323,7 +324,7 @@ export default function OpenSourcePage() {
           </p>
           <div className="space-y-3">
             {securityItems.map((item) => (
-              <Link
+              <LocalizedLink
                 key={item.title}
                 href={item.link || "#"}
                 className="rounded-xl border border-navy-700/15 p-4 transition-colors hover:border-gold-500/60 dark:border-parchment-100/10"
@@ -332,7 +333,7 @@ export default function OpenSourcePage() {
                 <p className="mt-1 text-sm text-ink-soft dark:text-parchment-100/70">
                   {item.description}
                 </p>
-              </Link>
+              </LocalizedLink>
             ))}
           </div>
         </div>
@@ -348,12 +349,12 @@ export default function OpenSourcePage() {
           evidence-based analysis. Research is organized and made accessible
           through public repositories and documentation.
         </p>
-        <Link
+        <LocalizedLink
           href="/research"
           className="inline-flex items-center gap-2 rounded-xl border border-navy-700/15 p-4 text-sm font-semibold transition-colors hover:border-gold-500/60 dark:border-parchment-100/10"
         >
           Explore Research Repository →
-        </Link>
+        </LocalizedLink>
       </Section>
 
       {/* POLICIES */}
@@ -371,7 +372,7 @@ export default function OpenSourcePage() {
           </p>
           <div className="grid gap-3 sm:grid-cols-2">
             {policies.map((policy) => (
-              <Link
+              <LocalizedLink
                 key={policy.title}
                 href={policy.link}
                 className="rounded-xl border border-navy-700/15 p-4 transition-colors hover:border-gold-500/60 dark:border-parchment-100/10"
@@ -380,7 +381,7 @@ export default function OpenSourcePage() {
                 <p className="mt-1 text-sm text-ink-soft dark:text-parchment-100/70">
                   {policy.description}
                 </p>
-              </Link>
+              </LocalizedLink>
             ))}
           </div>
         </Section>
@@ -455,7 +456,7 @@ export default function OpenSourcePage() {
         </p>
         <div className="grid gap-4 sm:grid-cols-2">
           {brandResources.map((resource) => (
-            <Link
+            <LocalizedLink
               key={resource.title}
               href={resource.link}
               className="rounded-xl border border-navy-700/15 p-4 transition-colors hover:border-gold-500/60 dark:border-parchment-100/10"
@@ -464,7 +465,7 @@ export default function OpenSourcePage() {
               <p className="mt-1 text-sm text-ink-soft dark:text-parchment-100/70">
                 {resource.description}
               </p>
-            </Link>
+            </LocalizedLink>
           ))}
         </div>
       </Section>
@@ -508,12 +509,12 @@ export default function OpenSourcePage() {
                   <ul className="mt-4 space-y-2">
                     {category.items.map((item) => (
                       <li key={item.label}>
-                        <Link
+                        <LocalizedLink
                           href={item.href}
                           className="text-sm text-gold-300 hover:text-gold-100 underline-offset-4 hover:underline"
                         >
                           {item.label}
-                        </Link>
+                        </LocalizedLink>
                       </li>
                     ))}
                   </ul>

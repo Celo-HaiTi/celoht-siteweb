@@ -10,6 +10,28 @@ test.describe("Header navigation", () => {
     await expect(page).toHaveURL(/\/ht\/?$/);
   });
 
+  test("keeps internal navigation and search results in the selected language", async ({
+    page,
+  }) => {
+    await page.goto("/fr/about/");
+    await page.getByRole("link", { name: "Governance" }).click();
+    await expect(page).toHaveURL(/\/fr\/governance\/?$/);
+
+    await page
+      .getByRole("banner")
+      .getByRole("button", { name: /rechercher sur le site/i })
+      .first()
+      .click();
+    await page
+      .getByRole("textbox", { name: /rechercher des pages/i })
+      .fill("mission");
+    await page
+      .getByRole("dialog")
+      .getByRole("link", { name: "Mission" })
+      .click();
+    await expect(page).toHaveURL(/\/fr\/mission\/?$/);
+  });
+
   test("opens search and navigates to a result", async ({ page }) => {
     await page.goto("/");
     await expect(

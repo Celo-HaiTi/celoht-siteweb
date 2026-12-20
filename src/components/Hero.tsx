@@ -1,4 +1,5 @@
-import Link from "next/link";
+import { LocalizedLink } from "@/components/LocalizedLink";
+
 import Image from "next/image";
 import {
   ArrowRight,
@@ -75,7 +76,7 @@ export function Hero() {
             </p>
 
             <div className="celoht-hero-reveal celoht-hero-reveal-4 mt-8 flex flex-wrap gap-3">
-              <Link
+              <LocalizedLink
                 href={DAPP_URL}
                 target="_blank"
                 rel="noreferrer"
@@ -87,13 +88,13 @@ export function Hero() {
                   aria-hidden="true"
                   className="transition-transform group-hover:translate-x-0.5"
                 />
-              </Link>
-              <Link
+              </LocalizedLink>
+              <LocalizedLink
                 href="/technology"
                 className="group inline-flex min-h-12 items-center gap-2 rounded-full border border-parchment-100/30 bg-white/3 px-6 py-3 text-sm font-semibold text-parchment-50 transition-all duration-300 hover:-translate-y-0.5 hover:border-gold-300 hover:text-gold-300"
               >
                 <LocalizedText>Explore the infrastructure</LocalizedText>
-              </Link>
+              </LocalizedLink>
             </div>
             <div className="celoht-hero-reveal celoht-hero-reveal-5 mt-8 flex flex-wrap items-center gap-x-5 gap-y-2 text-xs text-parchment-100/65">
               <span className="inline-flex items-center gap-2 rounded-full border border-forest-500/25 bg-forest-500/8 px-2.5 py-1">
@@ -104,13 +105,13 @@ export function Hero() {
                 <span className="h-1.5 w-1.5 rounded-full bg-gold-400" />{" "}
                 <LocalizedText>Built in public</LocalizedText>
               </span>
-              <Link
+              <LocalizedLink
                 href="/documentation"
                 className="inline-flex items-center gap-1.5 underline-offset-4 hover:underline"
               >
                 <BookOpen size={14} aria-hidden="true" />{" "}
                 <LocalizedText>Documentation</LocalizedText>
-              </Link>
+              </LocalizedLink>
             </div>
           </div>
 
@@ -185,7 +186,7 @@ export function Hero() {
                 </div>
               </div>
 
-              <Link
+              <LocalizedLink
                 href={DAPP_URL}
                 target="_blank"
                 rel="noreferrer"
@@ -194,7 +195,7 @@ export function Hero() {
               >
                 <WalletCards size={12} aria-hidden="true" />
                 Wallet access
-              </Link>
+              </LocalizedLink>
             </div>
           </div>
         </div>

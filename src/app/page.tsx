@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+
 import {
   ArrowRight,
   ArrowDownToLine,
@@ -276,13 +276,13 @@ export default function HomePage() {
                 </div>
               </div>
 
-              <Link
+              <LocalizedLink
                 href="/dapp"
                 className="mt-8 inline-flex items-center gap-2 font-semibold text-ink underline-offset-4 hover:underline"
               >
                 Learn more about the platform
                 <ArrowRight size={16} aria-hidden="true" />
-              </Link>
+              </LocalizedLink>
             </div>
 
             <div className="celoht-phone-stage flex justify-center lg:justify-end">
@@ -525,7 +525,7 @@ export default function HomePage() {
                         },
                       ].map(({ icon: NavIcon, label, href }, index) => {
                         return (
-                          <Link
+                          <LocalizedLink
                             key={label}
                             href={href}
                             aria-current={index === 0 ? "page" : undefined}
@@ -537,7 +537,7 @@ export default function HomePage() {
                           >
                             <NavIcon size={15} aria-hidden="true" />
                             {label}
-                          </Link>
+                          </LocalizedLink>
                         );
                       })}
                     </nav>
@@ -625,12 +625,12 @@ export default function HomePage() {
             <span>Education</span>
             <span>Agent network</span>
             <span>Reforestation</span>
-            <Link
+            <LocalizedLink
               href="/impact"
               className="font-semibold underline-offset-4 hover:underline"
             >
               See the impact framework →
-            </Link>
+            </LocalizedLink>
           </div>
         </Section>
       </section>
@@ -718,13 +718,13 @@ export default function HomePage() {
                 );
               }
               return (
-                <Link
+                <LocalizedLink
                   key={item.title}
                   href={item.href}
                   className="celoht-pillar-card group bg-navy-950 p-6 transition-colors hover:bg-navy-800"
                 >
                   {content}
-                </Link>
+                </LocalizedLink>
               );
             })}
           </div>

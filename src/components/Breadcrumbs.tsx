@@ -1,5 +1,5 @@
-import Link from "next/link";
 import { LocalizedText } from "@/components/LocalizedText";
+import { LocalizedLink } from "@/components/LocalizedLink";
 
 type Crumb = { label: string; href?: string };
 
@@ -17,17 +17,17 @@ export function Breadcrumbs({
     >
       <ol className="flex flex-wrap items-center gap-1 text-muted">
         <li>
-          <Link href="/" className="hover:text-navy-900">
+          <LocalizedLink href="/" className="hover:text-navy-900">
             <LocalizedText>{homeLabel}</LocalizedText>
-          </Link>
+          </LocalizedLink>
         </li>
         {items.map((item, index) => (
           <li key={item.label} className="flex items-center gap-1">
             <span aria-hidden="true">/</span>
             {item.href && index < items.length - 1 ? (
-              <Link href={item.href} className="hover:text-navy-900">
+              <LocalizedLink href={item.href} className="hover:text-navy-900">
                 {item.label}
-              </Link>
+              </LocalizedLink>
             ) : (
               <span aria-current="page" className="text-navy-900">
                 {item.label}

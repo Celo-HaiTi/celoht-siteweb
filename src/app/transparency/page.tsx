@@ -1,5 +1,6 @@
+import { LocalizedLink } from "@/components/LocalizedLink";
 import type { Metadata } from "next";
-import Link from "next/link";
+
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { PageHero } from "@/components/PageHero";
 import { Section } from "@/components/Section";
@@ -46,12 +47,12 @@ export default function TransparencyPage() {
           data, deployment evidence, and credentials remain separate concerns.
         </p>
         <div className="mt-6 flex flex-wrap gap-4">
-          <Link
+          <LocalizedLink
             href="/projects"
             className="font-semibold text-ink underline-offset-4 hover:text-gold-800 hover:underline dark:text-parchment-50 dark:hover:text-gold-300"
           >
             View Projects &amp; Public Infrastructure
-          </Link>
+          </LocalizedLink>
           <a
             href={GITHUB_ORG_URL}
             target="_blank"
@@ -94,9 +95,12 @@ export default function TransparencyPage() {
           or promising returns, and it has never created a token. Funding comes
           from ecosystem grants, partnerships, and voluntary community
           contributions - see our{" "}
-          <Link href="/documentation" className="underline underline-offset-2">
+          <LocalizedLink
+            href="/documentation"
+            className="underline underline-offset-2"
+          >
             public documentation
-          </Link>{" "}
+          </LocalizedLink>{" "}
           for the funding model documented alongside the codebase.
         </p>
       </Section>

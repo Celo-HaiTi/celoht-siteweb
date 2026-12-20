@@ -1,4 +1,5 @@
-import Link from "next/link";
+import { LocalizedLink } from "@/components/LocalizedLink";
+
 import type { LucideIcon } from "lucide-react";
 import {
   ClipboardCheck,
@@ -192,12 +193,12 @@ export function TreePlantingGuide() {
               {content.calloutBody}
             </p>
           </div>
-          <Link
+          <LocalizedLink
             href={content.pillarHref}
             className="inline-flex w-fit items-center gap-2 rounded-full bg-gold-500 px-5 py-3 text-sm font-semibold text-navy-950 transition-colors hover:bg-gold-300"
           >
             {content.backLink} <span aria-hidden="true">→</span>
-          </Link>
+          </LocalizedLink>
         </div>
       </section>
     </>
