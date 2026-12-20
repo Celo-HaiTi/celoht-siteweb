@@ -14,7 +14,10 @@ test.describe("Header navigation", () => {
     page,
   }) => {
     await page.goto("/fr/a-propos/");
-    await page.getByRole("link", { name: "Gouvernance" }).click();
+    await page
+      .getByRole("banner")
+      .getByRole("link", { name: "Gouvernance" })
+      .click();
     await expect(page).toHaveURL(/\/fr\/gouvernance\/?$/);
 
     await page
