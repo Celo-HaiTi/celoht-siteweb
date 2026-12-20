@@ -13,9 +13,9 @@ test.describe("Header navigation", () => {
   test("keeps internal navigation and search results in the selected language", async ({
     page,
   }) => {
-    await page.goto("/fr/about/");
-    await page.getByRole("link", { name: "Governance" }).click();
-    await expect(page).toHaveURL(/\/fr\/governance\/?$/);
+    await page.goto("/fr/a-propos/");
+    await page.getByRole("link", { name: "Gouvernance" }).click();
+    await expect(page).toHaveURL(/\/fr\/gouvernance\/?$/);
 
     await page
       .getByRole("banner")

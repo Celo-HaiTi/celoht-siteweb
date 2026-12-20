@@ -1,6 +1,26 @@
+import localizedRoutes from "@/lib/localized-routes.json";
+
 export type Locale = "en" | "fr" | "ht" | "es";
 
 export const locales: Locale[] = ["en", "fr", "ht", "es"];
+
+export const routeSlugs: Record<
+  string,
+  Record<Locale, string>
+> = localizedRoutes;
+
+const routeKeysByLocale: Record<Locale, Record<string, string>> = {
+  en: {},
+  fr: {},
+  ht: {},
+  es: {},
+};
+
+for (const [routeKey, slugs] of Object.entries(routeSlugs)) {
+  for (const locale of locales) {
+    routeKeysByLocale[locale][slugs[locale]] = routeKey;
+  }
+}
 
 export const localeNames: Record<Locale, string> = {
   en: "English",
@@ -25,28 +45,63 @@ export function getLocaleFromPathname(pathname: string): Locale {
   return firstSegment && isLocale(firstSegment) ? firstSegment : "en";
 }
 
+export function getLocalizedRouteKey(
+  slug: string,
+  locale: Locale,
+): string | undefined {
+  return (
+    routeKeysByLocale[locale][slug] ?? (slug in routeSlugs ? slug : undefined)
+  );
+}
+
 export function localizedHref(href: string, locale: Locale): string {
   if (!href.startsWith("/") || href.startsWith("//")) return href;
-  if (href === "/") return locale === "en" ? "/" : `/${locale}/`;
 
-  const localePrefix = href.match(/^\/(en|fr|ht|es)(?=\/|$)/);
-  if (localePrefix) {
-    const path = href.slice(localePrefix[0].length) || "/";
-    if (locale === localePrefix[1]) return href;
+  const suffixIndex = href.search(/[?#]/);
+  const path = suffixIndex < 0 ? href : href.slice(0, suffixIndex);
+  const suffix = suffixIndex < 0 ? "" : href.slice(suffixIndex);
+  const localePrefix = path.match(/^\/(en|fr|ht|es)(?=\/|$)/);
+  const sourceLocale = localePrefix?.[1] as Locale | undefined;
+  const unprefixedPath = localePrefix
+    ? path.slice(localePrefix[0].length)
+    : path;
+  const routeSlug = unprefixedPath.replace(/^\/|\/$/g, "");
+  const routeKey = getLocalizedRouteKey(routeSlug, sourceLocale ?? "en");
+
+  if (routeKey !== undefined) {
+    const localizedSlug = routeSlugs[routeKey][locale];
     if (locale === "en") {
-      return localePrefix[1] === "en" ? href : path;
+      const englishPath =
+        routeKey === "reforestation/plant-a-tree"
+          ? `/en/${localizedSlug}`
+          : localizedSlug
+            ? `/${localizedSlug}`
+            : "/";
+      return `${englishPath}${suffix}`;
     }
-    return `/${locale}${path}`;
+
+    const localizedPath = localizedSlug
+      ? `/${locale}/${localizedSlug}`
+      : `/${locale}/`;
+    return `${localizedPath}${suffix}`;
   }
 
-  return locale === "en" ? href : `/${locale}${href}`;
+  if (sourceLocale === locale) return href;
+  const fallbackPath = routeSlug ? `/${routeSlug}` : "";
+  const localizedPath =
+    locale === "en"
+      ? fallbackPath || "/"
+      : `${fallbackPath ? `/${locale}${fallbackPath}` : `/${locale}/`}`;
+  return `${localizedPath}${suffix}`;
 }
 
 export function switchLocalePath(pathname: string, locale: Locale): string {
-  const segments = pathname.split("/").filter(Boolean);
-  if (segments[0] && isLocale(segments[0])) segments.shift();
-  const target = segments.length ? `/${segments.join("/")}/` : "/";
-  return locale === "en" ? target : `/${locale}${target}`;
+  const localizedPath = localizedHref(pathname, locale);
+  const suffixIndex = localizedPath.search(/[?#]/);
+  const path =
+    suffixIndex < 0 ? localizedPath : localizedPath.slice(0, suffixIndex);
+  const suffix = suffixIndex < 0 ? "" : localizedPath.slice(suffixIndex);
+  return `${path.endsWith("/") ? path : `${path}/`}${suffix}`;
 }
 
 const translations: Record<Locale, Record<string, string>> = {

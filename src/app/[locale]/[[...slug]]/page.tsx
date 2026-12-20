@@ -1,6 +1,11 @@
 import { notFound } from "next/navigation";
 import type { ComponentType } from "react";
-import { isLocale, locales } from "@/lib/i18n";
+import {
+  getLocalizedRouteKey,
+  isLocale,
+  locales,
+  routeSlugs,
+} from "@/lib/i18n";
 
 import HomePage from "@/app/page";
 import AboutPage from "@/app/about/page";
@@ -109,12 +114,16 @@ const pages: Record<string, ComponentType> = {
 };
 
 export function generateStaticParams() {
-  return locales.flatMap((locale) => [
-    { locale, slug: [] },
-    ...Object.keys(pages)
-      .filter(Boolean)
-      .map((slug) => ({ locale, slug: slug.split("/") })),
-  ]);
+  return locales.flatMap((locale) =>
+    Object.entries(routeSlugs).flatMap(([routeKey, slugs]) => {
+      const localizedSlug = slugs[locale];
+      const routeAliases = new Set([localizedSlug, routeKey]);
+      return [...routeAliases].map((slug) => ({
+        locale,
+        slug: slug ? slug.split("/") : [],
+      }));
+    }),
+  );
 }
 
 export default async function LocalizedPage({
@@ -126,7 +135,8 @@ export default async function LocalizedPage({
   if (!isLocale(locale)) notFound();
 
   const key = slug?.join("/") ?? "";
-  const Page = pages[key];
+  const routeKey = getLocalizedRouteKey(key, locale);
+  const Page = routeKey !== undefined ? pages[routeKey] : undefined;
   if (!Page) notFound();
 
   return <Page />;

@@ -46,13 +46,13 @@ continuously instead.
 
 ## What "fully verified" means in this repository, honestly
 
-| Check                                                    | Verified how                                                                                                                |
-| -------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------- |
-| `npm install` succeeds                                   | Run directly, including a clean-room reinstall from the packaged release                                                    |
-| `npm run typecheck` - zero errors                        | Run directly                                                                                                                |
-| `npm run lint` - zero errors                             | Run directly                                                                                                                |
-| `npm run build` - succeeds, all routes generated         | Run directly                                                                                                                |
-| Localized route parity across `en`, `fr`, `ht`, and `es` | Checked during `npm run build` by `validate:localized-routes`                                                               |
-| `npm run test` - unit tests pass                         | Run directly                                                                                                                |
-| `npm run test:e2e`                                       | Config and specs are correct; execution requires a browser environment with internet access to download Playwright binaries |
-| Lighthouse scores                                        | Workflow configured; actual scores depend on the deployed environment                                                       |
+| Check                                                                 | Verified how                                                                                                                |
+| --------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------- |
+| `npm install` succeeds                                                | Run directly, including a clean-room reinstall from the packaged release                                                    |
+| `npm run typecheck` - zero errors                                     | Run directly                                                                                                                |
+| `npm run lint` - zero errors                                          | Run directly                                                                                                                |
+| `npm run build` - succeeds, all routes generated                      | Run directly                                                                                                                |
+| Localized routes and legacy aliases across `en`, `fr`, `ht`, and `es` | Checked during `npm run build` by `validate:localized-routes`; translated slugs are checked for coverage and duplicates     |
+| `npm run test` - unit tests pass                                      | Run directly                                                                                                                |
+| `npm run test:e2e`                                                    | Config and specs are correct; execution requires a browser environment with internet access to download Playwright binaries |
+| Lighthouse scores                                                     | Workflow configured; actual scores depend on the deployed environment                                                       |

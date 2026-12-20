@@ -1,10 +1,13 @@
-import { readdirSync, statSync } from "node:fs";
+import { readFileSync, readdirSync, statSync } from "node:fs";
 import { join, relative, resolve } from "node:path";
 
 const root = process.cwd();
 const outputRoot = resolve(root, "out");
 const sourceRoot = resolve(root, "src/app");
 const locales = ["en", "fr", "ht", "es"];
+const localizedRoutes = JSON.parse(
+  readFileSync(resolve(root, "src/lib/localized-routes.json"), "utf8"),
+);
 
 function assert(condition, message) {
   if (!condition) throw new Error(`[localized-routes] ${message}`);
@@ -31,30 +34,57 @@ function routePaths(directory, current = directory) {
 }
 
 const expectedPageCount = pageFiles(sourceRoot).length;
-const routesByLocale = Object.fromEntries(
-  locales.map((locale) => {
-    const directory = join(outputRoot, locale);
-    assert(
-      statSync(directory, { throwIfNoEntry: false })?.isDirectory(),
-      `missing output for ${locale}`,
-    );
-    const routes = routePaths(directory).sort();
-    assert(
-      routes.length === expectedPageCount,
-      `${locale} has ${routes.length} pages; expected ${expectedPageCount}`,
-    );
-    return [locale, routes];
-  }),
+assert(
+  Object.keys(localizedRoutes).length === expectedPageCount,
+  `route translations cover ${Object.keys(localizedRoutes).length} pages; expected ${expectedPageCount}`,
 );
 
-const canonicalRoutes = routesByLocale.en;
-for (const locale of locales.slice(1)) {
-  const missing = canonicalRoutes.filter(
-    (route) => !routesByLocale[locale].includes(route),
+for (const locale of locales) {
+  const directory = join(outputRoot, locale);
+  assert(
+    statSync(directory, { throwIfNoEntry: false })?.isDirectory(),
+    `missing output for ${locale}`,
   );
-  const extra = routesByLocale[locale].filter(
-    (route) => !canonicalRoutes.includes(route),
+  const routes = routePaths(directory).sort();
+  const translatedRoutes = Object.entries(localizedRoutes).map(
+    ([source, translations]) => {
+      assert(
+        locales.every((supportedLocale) => supportedLocale in translations),
+        `${source || "home"} is missing a locale translation`,
+      );
+      assert(
+        translations.en === source,
+        `${source || "home"} must keep its English route as the canonical route`,
+      );
+      return translations[locale] || ".";
+    },
   );
+  const uniqueTranslatedRoutes = new Set(translatedRoutes);
+  assert(
+    uniqueTranslatedRoutes.size === translatedRoutes.length,
+    `${locale} has duplicate localized route slugs`,
+  );
+  const expectedRouteOwners = new Map();
+  for (const [source, translations] of Object.entries(localizedRoutes)) {
+    for (const route of new Set([translations[locale], source])) {
+      const outputPath = route || ".";
+      const owner = expectedRouteOwners.get(outputPath);
+      assert(
+        owner === undefined || owner === source,
+        `${locale} route ${outputPath} collides between ${owner} and ${source}`,
+      );
+      expectedRouteOwners.set(outputPath, source);
+    }
+  }
+  const expectedRoutes = new Set(expectedRouteOwners.keys());
+  assert(
+    routes.length === expectedRoutes.size,
+    `${locale} has ${routes.length} pages; expected ${expectedRoutes.size} localized and legacy routes`,
+  );
+  const missing = [...expectedRoutes].filter(
+    (route) => !routes.includes(route),
+  );
+  const extra = routes.filter((route) => !expectedRoutes.has(route));
   assert(
     missing.length === 0 && extra.length === 0,
     `${locale} route mismatch; missing: ${missing.join(", ") || "none"}; extra: ${extra.join(", ") || "none"}`,
@@ -62,5 +92,5 @@ for (const locale of locales.slice(1)) {
 }
 
 console.log(
-  `[localized-routes] verified ${expectedPageCount} routes in ${locales.join(", ")}`,
+  `[localized-routes] verified ${expectedPageCount} translated routes and legacy aliases in ${locales.join(", ")}`,
 );

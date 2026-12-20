@@ -1,0 +1,308 @@
+{
+  "": {
+    "en": "",
+    "fr": "",
+    "ht": "",
+    "es": ""
+  },
+  "about": {
+    "en": "about",
+    "fr": "a-propos",
+    "ht": "sou-nou",
+    "es": "acerca-de"
+  },
+  "accessibility": {
+    "en": "accessibility",
+    "fr": "accessibilite",
+    "ht": "aksesibilite",
+    "es": "accesibilidad"
+  },
+  "agent-network": {
+    "en": "agent-network",
+    "fr": "reseau-d-agents",
+    "ht": "rezo-d-ajan",
+    "es": "red-de-agentes"
+  },
+  "agents": {
+    "en": "agents",
+    "fr": "agents",
+    "ht": "ajan",
+    "es": "agentes"
+  },
+  "blog": {
+    "en": "blog",
+    "fr": "blog",
+    "ht": "blog",
+    "es": "blog"
+  },
+  "blog/choosing-celo": {
+    "en": "blog/choosing-celo",
+    "fr": "blog/choisir-celo",
+    "ht": "blog/chwazi-celo",
+    "es": "blog/elegir-celo"
+  },
+  "blog/reforestation-as-infrastructure": {
+    "en": "blog/reforestation-as-infrastructure",
+    "fr": "blog/reboisement-comme-infrastructure",
+    "ht": "blog/rebwazman-kom-enfrastrikti",
+    "es": "blog/reforestacion-como-infraestructura"
+  },
+  "blog/why-education-comes-first": {
+    "en": "blog/why-education-comes-first",
+    "fr": "blog/pourquoi-education-d-abord",
+    "ht": "blog/poukisa-edikasyon-an-vini-an-premye",
+    "es": "blog/por-que-la-educacion-va-primero"
+  },
+  "brand-identity": {
+    "en": "brand-identity",
+    "fr": "identite-de-marque",
+    "ht": "idantite-mak",
+    "es": "identidad-de-marca"
+  },
+  "code-of-conduct": {
+    "en": "code-of-conduct",
+    "fr": "code-de-conduite",
+    "ht": "kod-konduit",
+    "es": "codigo-de-conducta"
+  },
+  "community": {
+    "en": "community",
+    "fr": "communaute",
+    "ht": "kominote",
+    "es": "comunidad"
+  },
+  "contact": {
+    "en": "contact",
+    "fr": "contact",
+    "ht": "kontak",
+    "es": "contacto"
+  },
+  "cookies": {
+    "en": "cookies",
+    "fr": "cookies",
+    "ht": "kuki",
+    "es": "cookies"
+  },
+  "dapp/deployment": {
+    "en": "dapp/deployment",
+    "fr": "application-decentralisee/deploiement",
+    "ht": "aplikasyon-desantralize/deplwaman",
+    "es": "aplicacion-descentralizada/despliegue"
+  },
+  "dapp": {
+    "en": "dapp",
+    "fr": "application-decentralisee",
+    "ht": "aplikasyon-desantralize",
+    "es": "aplicacion-descentralizada"
+  },
+  "dapp/services": {
+    "en": "dapp/services",
+    "fr": "application-decentralisee/services",
+    "ht": "aplikasyon-desantralize/sevis",
+    "es": "aplicacion-descentralizada/servicios"
+  },
+  "docs": {
+    "en": "docs",
+    "fr": "ressources",
+    "ht": "dokiman",
+    "es": "recursos"
+  },
+  "documentation": {
+    "en": "documentation",
+    "fr": "documentation",
+    "ht": "dokimantasyon",
+    "es": "documentacion"
+  },
+  "donate": {
+    "en": "donate",
+    "fr": "faire-un-don",
+    "ht": "fe-yon-don",
+    "es": "donar"
+  },
+  "education": {
+    "en": "education",
+    "fr": "education",
+    "ht": "edikasyon",
+    "es": "educacion"
+  },
+  "reforestation/plant-a-tree": {
+    "en": "reforestation/plant-a-tree",
+    "fr": "reboisement/planter-un-arbre",
+    "ht": "rebwazman/plante-yon-pye",
+    "es": "reforestacion/plantar-un-arbol"
+  },
+  "faq": {
+    "en": "faq",
+    "fr": "questions-frequentes",
+    "ht": "kesyon-yo-poze-souvan",
+    "es": "preguntas-frecuentes"
+  },
+  "funding": {
+    "en": "funding",
+    "fr": "financement",
+    "ht": "finansman",
+    "es": "financiamiento"
+  },
+  "governance": {
+    "en": "governance",
+    "fr": "gouvernance",
+    "ht": "gouvenans",
+    "es": "gobernanza"
+  },
+  "history": {
+    "en": "history",
+    "fr": "histoire",
+    "ht": "istwa",
+    "es": "historia"
+  },
+  "impact": {
+    "en": "impact",
+    "fr": "impact",
+    "ht": "enpak",
+    "es": "impacto"
+  },
+  "media-kit": {
+    "en": "media-kit",
+    "fr": "kit-media",
+    "ht": "dosye-medya",
+    "es": "kit-de-prensa"
+  },
+  "mission": {
+    "en": "mission",
+    "fr": "mission",
+    "ht": "misyon",
+    "es": "mision"
+  },
+  "news": {
+    "en": "news",
+    "fr": "actualites",
+    "ht": "nouvel",
+    "es": "noticias"
+  },
+  "no-token-policy": {
+    "en": "no-token-policy",
+    "fr": "politique-sans-jeton",
+    "ht": "politik-pa-gen-jeton",
+    "es": "politica-sin-token"
+  },
+  "open-source": {
+    "en": "open-source",
+    "fr": "code-ouvert",
+    "ht": "sous-louvri",
+    "es": "codigo-abierto"
+  },
+  "partners": {
+    "en": "partners",
+    "fr": "partenaires",
+    "ht": "patne",
+    "es": "socios"
+  },
+  "privacy": {
+    "en": "privacy",
+    "fr": "confidentialite",
+    "ht": "konfidansyalite",
+    "es": "privacidad"
+  },
+  "project-vision": {
+    "en": "project-vision",
+    "fr": "vision-du-projet",
+    "ht": "vizyon-pwoje",
+    "es": "vision-del-proyecto"
+  },
+  "projects": {
+    "en": "projects",
+    "fr": "projets",
+    "ht": "pwoje",
+    "es": "proyectos"
+  },
+  "reforestation": {
+    "en": "reforestation",
+    "fr": "reboisement",
+    "ht": "rebwazman",
+    "es": "reforestacion"
+  },
+  "research": {
+    "en": "research",
+    "fr": "recherche",
+    "ht": "rechech",
+    "es": "investigacion"
+  },
+  "roadmap": {
+    "en": "roadmap",
+    "fr": "feuille-de-route",
+    "ht": "fey-wout",
+    "es": "hoja-de-ruta"
+  },
+  "security": {
+    "en": "security",
+    "fr": "securite",
+    "ht": "sekirite",
+    "es": "seguridad"
+  },
+  "security/risks": {
+    "en": "security/risks",
+    "fr": "securite/risques",
+    "ht": "sekirite/risk-ak-pwoteksyon",
+    "es": "seguridad/riesgos-y-protecciones"
+  },
+  "support": {
+    "en": "support",
+    "fr": "aide",
+    "ht": "ed",
+    "es": "ayuda"
+  },
+  "technology/architecture": {
+    "en": "technology/architecture",
+    "fr": "technologie/architecture",
+    "ht": "teknoloji/achitekti",
+    "es": "tecnologia/arquitectura"
+  },
+  "technology": {
+    "en": "technology",
+    "fr": "technologie",
+    "ht": "teknoloji",
+    "es": "tecnologia"
+  },
+  "technology/smart-contracts": {
+    "en": "technology/smart-contracts",
+    "fr": "technologie/contrats-intelligents",
+    "ht": "teknoloji/kontra-entelijan",
+    "es": "tecnologia/contratos-inteligentes"
+  },
+  "terms": {
+    "en": "terms",
+    "fr": "conditions",
+    "ht": "kondisyon",
+    "es": "terminos"
+  },
+  "transparency/financial": {
+    "en": "transparency/financial",
+    "fr": "transparence/financiere",
+    "ht": "transparans/finansye",
+    "es": "transparencia/financiera"
+  },
+  "transparency/on-chain": {
+    "en": "transparency/on-chain",
+    "fr": "transparence/sur-chaine",
+    "ht": "transparans/sou-chen",
+    "es": "transparencia/en-cadena"
+  },
+  "transparency": {
+    "en": "transparency",
+    "fr": "transparence",
+    "ht": "transparans",
+    "es": "transparencia"
+  },
+  "values": {
+    "en": "values",
+    "fr": "valeurs",
+    "ht": "vale",
+    "es": "valores"
+  },
+  "vision": {
+    "en": "vision",
+    "fr": "vision",
+    "ht": "vizyon",
+    "es": "vision"
+  }
+}
