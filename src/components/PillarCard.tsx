@@ -29,21 +29,26 @@ export function PillarCard({
   return (
     <LocalizedLink
       href={href}
-      className={`group flex flex-col rounded-lg border bg-white p-6 shadow-[0_12px_30px_rgba(8,18,37,0.06)] transition-all hover:-translate-y-1 hover:shadow-[0_18px_36px_rgba(8,18,37,0.12)] ${accentClasses[accent]}`}
+      className={`celoht-surface group flex min-h-72 flex-col rounded-2xl border p-6 text-parchment-50 transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_28px_60px_rgba(1,8,18,0.3)] ${accentClasses[accent]}`}
     >
       <div className="flex items-center justify-between">
-        <span aria-hidden="true" className="text-2xl">
+        <span
+          aria-hidden="true"
+          className="flex h-12 w-12 items-center justify-center rounded-2xl border border-gold-300/15 bg-gold-500/10 text-2xl"
+        >
           {icon}
         </span>
-        <span className="font-mono text-xs text-muted">{number}</span>
+        <span className="font-mono text-xs tracking-[0.16em] text-parchment-100/45">
+          {number}
+        </span>
       </div>
-      <h3 className="mt-4 font-display text-2xl font-semibold">
+      <h3 className="mt-8 font-display text-2xl font-semibold tracking-tight">
         <LocalizedText>{title}</LocalizedText>
       </h3>
-      <p className="mt-2 flex-1 text-sm leading-6 text-ink-soft">
+      <p className="mt-3 flex-1 text-sm leading-7 text-parchment-100/70">
         <LocalizedText>{description}</LocalizedText>
       </p>
-      <span className="mt-5 inline-flex items-center gap-1 text-sm font-bold text-navy-900 group-hover:gap-2">
+      <span className="mt-7 inline-flex items-center gap-2 text-sm font-bold text-gold-300 transition-all group-hover:gap-3">
         <LocalizedText>Learn more</LocalizedText>
         <span aria-hidden="true">→</span>
       </span>

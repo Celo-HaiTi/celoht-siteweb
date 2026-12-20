@@ -12,9 +12,10 @@
 
   --color-bg: #071525;
   --color-surface: #0d2137;
-  --color-surface-soft: rgba(255, 255, 255, 0.04);
-  --color-border: rgba(199, 218, 232, 0.13);
-  --color-border-strong: rgba(199, 218, 232, 0.22);
+  --color-surface-raised: #15304b;
+  --color-surface-soft: rgba(255, 255, 255, 0.055);
+  --color-border: rgba(199, 218, 232, 0.15);
+  --color-border-strong: rgba(199, 218, 232, 0.25);
   --color-text: #f8fafb;
   --color-text-muted: #a5b5c2;
   --color-primary: #f8d34f;
@@ -49,9 +50,10 @@
   color-scheme: dark;
   --color-bg: #071525;
   --color-surface: #0d2137;
-  --color-surface-soft: rgba(255, 255, 255, 0.04);
-  --color-border: rgba(199, 218, 232, 0.13);
-  --color-border-strong: rgba(199, 218, 232, 0.22);
+  --color-surface-raised: #15304b;
+  --color-surface-soft: rgba(255, 255, 255, 0.055);
+  --color-border: rgba(199, 218, 232, 0.15);
+  --color-border-strong: rgba(199, 218, 232, 0.25);
   --color-text: #f8fafb;
   --color-text-muted: #a5b5c2;
   --color-primary: #f8d34f;
@@ -71,18 +73,19 @@ body {
   background:
     linear-gradient(115deg, rgba(255, 255, 255, 0.025), transparent 34%),
     radial-gradient(
-      circle at 88% 0%,
-      rgba(111, 196, 155, 0.08),
-      transparent 24rem
+      circle at 92% 2%,
+      rgba(111, 196, 155, 0.1),
+      transparent 30rem
     ),
     radial-gradient(
-      circle at 8% 16%,
-      rgba(248, 211, 79, 0.05),
-      transparent 28rem
+      circle at 4% 12%,
+      rgba(248, 211, 79, 0.065),
+      transparent 32rem
     ),
     var(--color-bg);
   color: var(--color-text);
   letter-spacing: 0;
+  line-height: 1.65;
 }
 
 h1,
@@ -111,11 +114,12 @@ button {
 .celoht-surface {
   background: linear-gradient(
     145deg,
-    rgba(21, 48, 75, 0.72),
-    rgba(7, 21, 37, 0.94)
+    rgba(21, 48, 75, 0.78),
+    rgba(7, 21, 37, 0.96)
   );
-  border: 1px solid var(--color-border);
-  box-shadow: 0 18px 50px rgba(1, 8, 18, 0.2);
+  box-shadow:
+    0 24px 60px rgba(1, 8, 18, 0.22),
+    inset 0 1px 0 rgba(255, 255, 255, 0.035);
 }
 
 .celoht-grid {
@@ -693,19 +697,22 @@ header {
 .bg-parchment,
 .bg-parchment-50,
 .bg-parchment-50\/80,
-.bg-parchment-50\/85,
+.bg-parchment-50\/85 {
+  background-color: var(--color-surface) !important;
+}
+
 .bg-navy-950 {
   background-color: var(--color-bg) !important;
 }
 
 .bg-navy-900 {
-  background-color: var(--color-surface) !important;
+  background-color: var(--color-surface-raised) !important;
 }
 
 .bg-navy-900\/60,
 .bg-navy-900\/80,
 .bg-parchment-100\/70 {
-  background-color: var(--color-surface) !important;
+  background-color: var(--color-surface-raised) !important;
 }
 
 .bg-navy-800 {
@@ -765,7 +772,6 @@ header {
 .rounded-2xl.border,
 .rounded-3xl.border {
   background-color: var(--color-surface-soft);
-  border-color: var(--color-border);
 }
 
 button,

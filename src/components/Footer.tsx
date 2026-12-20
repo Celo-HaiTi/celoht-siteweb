@@ -1,9 +1,11 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { BookOpen, Github, Instagram, Linkedin, Music2 } from "lucide-react";
 import {
+  assetPath,
   GITHUB_ORG_URL,
   INSTAGRAM_URL,
   LINKEDIN_URL,
@@ -144,9 +146,27 @@ export function Footer() {
   const pathname = usePathname();
   const locale = getLocaleFromPathname(pathname);
   return (
-    <footer className="mt-24 border-t border-navy-700/10 bg-navy-950 text-parchment-100">
-      <div className="mx-auto max-w-7xl px-4 pb-12 pt-16 sm:px-6 lg:px-8">
-        <div className="rounded-[28px] border border-parchment-100/10 bg-[radial-gradient(circle_at_top_left,_rgba(251,191,36,0.12),_transparent_35%),linear-gradient(180deg,rgba(12,19,33,0.96),rgba(8,16,28,0.98))] p-6 sm:p-8 lg:p-10">
+    <footer className="relative mt-28 border-t border-parchment-100/10 bg-navy-950 text-parchment-100">
+      <div className="mx-auto max-w-7xl px-4 pb-12 pt-20 sm:px-6 lg:px-8">
+        <div className="rounded-[2rem] border border-parchment-100/10 bg-[radial-gradient(circle_at_top_left,_rgba(251,191,36,0.12),_transparent_35%),linear-gradient(180deg,rgba(12,27,44,0.98),rgba(7,21,37,0.98))] p-6 shadow-[0_30px_90px_rgba(1,8,18,0.28)] sm:p-8 lg:p-10">
+          <div className="mb-10 border-b border-parchment-100/10 pb-8">
+            <Link
+              href={localizedHref("/", locale)}
+              className="group inline-flex items-center gap-3 rounded-xl"
+            >
+              <Image
+                src={assetPath("/celoht-logo.png")}
+                alt="CeloHT"
+                width={44}
+                height={44}
+                sizes="44px"
+                className="rounded-2xl ring-1 ring-gold-300/25 transition-transform duration-300 group-hover:scale-105"
+              />
+              <span className="font-display text-xl font-bold tracking-tight text-parchment-50 transition-colors group-hover:text-gold-300 sm:text-2xl">
+                CeloHT
+              </span>
+            </Link>
+          </div>
           <div className="grid gap-10 lg:grid-cols-1 lg:items-start">
             <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-5">
               {footerNav.map((group) => (
@@ -159,7 +179,7 @@ export function Footer() {
                       <li key={item.href}>
                         <Link
                           href={localizedHref(item.href, locale)}
-                          className="text-sm text-parchment-100/70 transition-colors duration-200 hover:text-parchment-100"
+                          className="text-sm text-parchment-100/70 transition-colors duration-200 hover:text-gold-300"
                         >
                           {navItemLabels[locale][item.label] ?? item.label}
                         </Link>
