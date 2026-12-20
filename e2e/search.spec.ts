@@ -89,12 +89,17 @@ test.describe("Header navigation", () => {
 
   test("opens search and navigates to a result", async ({ page }) => {
     await page.goto("/");
-    await expect(
-      page.getByRole("banner").getByRole("link", { name: /open celoht dapp/i }),
-    ).toBeVisible();
-    await expect(
-      page.getByRole("banner").getByRole("button", { name: /search/i }),
-    ).toBeVisible();
+    const header = page.getByRole("banner");
+    const menuButton = header.locator('button[aria-controls="mobile-nav"]');
+    const dappLink = header.getByRole("link", { name: /open celoht dapp/i });
+    if (await menuButton.isVisible()) {
+      await menuButton.click();
+      await expect(dappLink).toBeVisible();
+      await menuButton.click();
+    } else {
+      await expect(dappLink).toBeVisible();
+    }
+    await expect(header.getByRole("button", { name: /search/i })).toBeVisible();
     await page
       .getByRole("banner")
       .getByRole("button", { name: /search the site/i })
