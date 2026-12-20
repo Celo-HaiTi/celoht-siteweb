@@ -45,9 +45,7 @@ export function LocaleSwitcher({ fullLabel = false }: { fullLabel?: boolean }) {
           </option>
         ))}
       </select>
-      {!fullLabel && (
-        <span className="hidden sm:inline">{localeNames[current]}</span>
-      )}
+      {!fullLabel && <span>{current.toUpperCase()}</span>}
       <ChevronDown
         size={14}
         aria-hidden="true"

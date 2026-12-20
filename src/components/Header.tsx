@@ -68,10 +68,10 @@ export function Header() {
           : "border-transparent bg-navy-950/65"
       }`}
     >
-      <div className="mx-auto flex w-full max-w-7xl items-center justify-between gap-3 px-4 py-3 sm:gap-4 sm:px-6 lg:py-4">
+      <div className="mx-auto flex w-full max-w-[90rem] items-center justify-between gap-2 px-3 py-3 sm:gap-4 sm:px-6 lg:py-4">
         <Link
           href={localizedHref("/", locale)}
-          className="group flex min-w-0 shrink items-center gap-3 rounded-md"
+          className="group flex shrink-0 items-center gap-2 rounded-md sm:gap-3"
         >
           <Image
             src={assetPath("/celoht-logo.png")}
@@ -82,14 +82,14 @@ export function Header() {
             sizes="38px"
             className="h-auto w-[clamp(2rem,8vw,2.375rem)] max-w-full shrink-0 rounded-xl object-contain ring-1 ring-gold-300/20 transition-transform duration-300 group-hover:scale-105"
           />
-          <span className="min-w-0 truncate font-display text-xl font-semibold tracking-tight text-parchment-50 transition-colors group-hover:text-gold-300">
+          <span className="whitespace-nowrap font-display text-xl font-semibold tracking-tight text-parchment-50 transition-colors group-hover:text-gold-300">
             CeloHT
           </span>
         </Link>
 
         <nav
           aria-label={translateText("Primary navigation", locale)}
-          className="hidden lg:block"
+          className="hidden xl:block"
         >
           <ul className="flex items-center gap-1 rounded-full border border-parchment-100/10 bg-white/[0.03] p-1">
             {primaryNav.map((item) => {
@@ -101,7 +101,7 @@ export function Header() {
                   <Link
                     href={href}
                     aria-current={active ? "page" : undefined}
-                    className={`relative rounded-full px-3.5 py-2 text-sm transition-colors ${
+                    className={`relative whitespace-nowrap rounded-full px-3.5 py-2 text-sm transition-colors ${
                       active
                         ? "bg-gold-500 font-semibold text-navy-950 shadow-[0_5px_18px_rgba(248,211,79,0.18)]"
                         : "text-parchment-100/75 hover:bg-navy-800 hover:text-parchment-50"
@@ -115,7 +115,7 @@ export function Header() {
           </ul>
         </nav>
 
-        <div className="flex shrink-0 items-center gap-2">
+        <div className="flex shrink-0 items-center gap-1.5 sm:gap-2">
           <LocaleSwitcher />
           <SearchDialog />
           <a
@@ -123,11 +123,13 @@ export function Header() {
             target="_blank"
             rel="noreferrer"
             aria-label={translateText("Open CeloHT dApp", locale)}
-            className="celoht-header-cta group relative inline-flex items-center gap-1.5 overflow-hidden rounded-full border border-parchment-100/25 bg-white/4 px-2.5 py-1.5 font-mono text-[0.58rem] font-semibold uppercase tracking-[0.16em] text-parchment-50 shadow-[0_0_0_1px_rgba(255,255,255,0.08),0_10px_24px_rgba(8,18,37,0.18)] transition-all duration-300 hover:-translate-y-0.5 hover:border-gold-300 hover:text-gold-300 hover:shadow-[0_0_0_1px_rgba(247,208,70,0.25),0_18px_36px_rgba(247,208,70,0.22)] sm:px-3 sm:py-2 sm:text-[0.65rem]"
+            className="celoht-header-cta group relative hidden h-10 w-10 items-center justify-center gap-1.5 overflow-hidden rounded-full border border-parchment-100/25 bg-white/4 p-0 font-mono text-[0.65rem] font-semibold uppercase tracking-[0.16em] text-parchment-50 shadow-[0_0_0_1px_rgba(255,255,255,0.08),0_10px_24px_rgba(8,18,37,0.18)] transition-all duration-300 hover:-translate-y-0.5 hover:border-gold-300 hover:text-gold-300 hover:shadow-[0_0_0_1px_rgba(247,208,70,0.25),0_18px_36px_rgba(247,208,70,0.22)] xl:inline-flex 2xl:h-auto 2xl:w-auto 2xl:px-3 2xl:py-2"
           >
             <span className="celoht-header-cta-shine" aria-hidden="true" />
             <span className="relative z-10 inline-flex items-center gap-1.5">
-              {translateText("Open CeloHT dApp", locale)}
+              <span className="hidden 2xl:inline">
+                {translateText("Open CeloHT dApp", locale)}
+              </span>
               <ArrowUpRight
                 size={14}
                 aria-hidden="true"
@@ -140,7 +142,7 @@ export function Header() {
             aria-expanded={menuOpen}
             aria-controls="mobile-nav"
             onClick={() => setMenuOpen((v) => !v)}
-            className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-parchment-100/25 text-parchment-50 transition-colors hover:border-gold-500 hover:text-gold-300 lg:hidden"
+            className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-parchment-100/25 text-parchment-50 transition-colors hover:border-gold-500 hover:text-gold-300 xl:hidden"
           >
             <span className="sr-only">
               {menuOpen
@@ -160,7 +162,7 @@ export function Header() {
         <nav
           id="mobile-nav"
           aria-label={translateText("Mobile navigation", locale)}
-          className="border-t border-parchment-100/15 bg-navy-950/95 px-4 pb-4 backdrop-blur-xl lg:hidden"
+          className="border-t border-parchment-100/15 bg-navy-950/95 px-4 pb-4 backdrop-blur-xl xl:hidden"
         >
           <ul className="flex flex-col gap-1 pt-2">
             <li className="px-3 py-2">
@@ -187,6 +189,17 @@ export function Header() {
                 })()}
               </li>
             ))}
+            <li>
+              <a
+                href={DAPP_URL}
+                target="_blank"
+                rel="noreferrer"
+                className="flex items-center justify-between rounded-md px-3 py-3 text-sm text-parchment-100/75 hover:bg-navy-800 hover:text-parchment-50"
+              >
+                {translateText("Open CeloHT dApp", locale)}
+                <ArrowUpRight size={16} aria-hidden="true" />
+              </a>
+            </li>
           </ul>
         </nav>
       )}
