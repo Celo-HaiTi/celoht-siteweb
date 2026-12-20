@@ -26,7 +26,7 @@ export default function MediaKitPage() {
       <Section eyebrow={<LocalizedText>Logo</LocalizedText>} title="">
         <div className="flex items-center gap-6 rounded-2xl border border-navy-700/15 p-6 dark:border-parchment-100/10">
           <Image
-            src={assetPath("/celoht-logo.png")}
+            src={assetPath("/celoht-logo.webp")}
             alt="CeloHT"
             width={96}
             height={96}

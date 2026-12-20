@@ -74,7 +74,7 @@ export function Header() {
           className="group flex shrink-0 items-center gap-2 rounded-md sm:gap-3"
         >
           <Image
-            src={assetPath("/celoht-logo.png")}
+            src={assetPath("/celoht-logo.webp")}
             alt="CeloHT"
             width={38}
             height={38}

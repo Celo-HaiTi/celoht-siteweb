@@ -155,7 +155,7 @@ export function Footer() {
               className="group inline-flex items-center gap-3 rounded-xl"
             >
               <Image
-                src={assetPath("/celoht-logo.png")}
+                src={assetPath("/celoht-logo.webp")}
                 alt="CeloHT"
                 width={44}
                 height={44}

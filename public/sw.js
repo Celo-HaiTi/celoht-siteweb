@@ -1,13 +1,14 @@
 // CeloHT service worker  -  minimal, safe offline support.
 // Strategy: cache-first for static assets (logo, icons, fonts we ship),
-// network-first (falling back to cache) for HTML pages, so content never
-// goes stale silently. This is intentionally conservative: it does not
+// stale-while-revalidate for HTML pages, so repeat visits render immediately
+// without leaving content stale silently. This is intentionally conservative: it does not
 // pre-cache every route, and it never intercepts POST/API-style requests.
-const CACHE_NAME = "celoht-static-v6";
+const CACHE_NAME = "celoht-static-v7";
 const BASE_PATH = new URL("./", self.registration.scope).pathname;
 const OFFLINE_PAGE = `${BASE_PATH}404.html`;
 const BRAND_ASSETS = [
   "celoht-logo.png",
+  "celoht-logo.webp",
   "freclean-logo.jpg",
   "favicon.ico",
   "favicon-16x16.png",
@@ -53,6 +54,33 @@ self.addEventListener("fetch", (event) => {
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
 
+  if (
+    url.pathname.includes("/_next/static/") ||
+    url.pathname.endsWith(".webp") ||
+    url.pathname.endsWith(".jpg") ||
+    url.pathname.endsWith(".jpeg") ||
+    url.pathname.endsWith(".png") ||
+    url.pathname.endsWith(".svg") ||
+    url.pathname.endsWith(".ico")
+  ) {
+    event.respondWith(
+      caches.match(request).then(
+        (cached) =>
+          cached ??
+          fetch(request).then((response) => {
+            if (response.ok) {
+              const copy = response.clone();
+              void caches
+                .open(CACHE_NAME)
+                .then((cache) => cache.put(request, copy));
+            }
+            return response;
+          }),
+      ),
+    );
+    return;
+  }
+
   if (BRAND_ASSETS.includes(url.pathname)) {
     event.respondWith(
       caches.match(request).then((cached) => {
@@ -83,21 +111,21 @@ self.addEventListener("fetch", (event) => {
 
   if (request.mode === "navigate") {
     event.respondWith(
-      fetch(request)
-        .then((response) => {
-          if (response.ok) {
-            const copy = response.clone();
-            void caches
-              .open(CACHE_NAME)
-              .then((cache) => cache.put(request, copy));
-          }
-          return response;
-        })
-        .catch(() =>
-          caches
-            .match(request)
-            .then((cached) => cached ?? caches.match(OFFLINE_PAGE)),
-        ),
+      caches.match(request).then((cached) => {
+        const network = fetch(request)
+          .then((response) => {
+            if (response.ok) {
+              const copy = response.clone();
+              void caches
+                .open(CACHE_NAME)
+                .then((cache) => cache.put(request, copy));
+            }
+            return response;
+          })
+          .catch(() => cached ?? caches.match(OFFLINE_PAGE));
+
+        return cached ?? network;
+      }),
     );
   }
 });

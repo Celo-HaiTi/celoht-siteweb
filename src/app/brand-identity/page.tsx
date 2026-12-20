@@ -32,7 +32,7 @@ export default function BrandIdentityPage() {
       <Section title={<LocalizedText>The mark</LocalizedText>}>
         <div className="flex flex-col gap-6 sm:flex-row sm:items-center">
           <Image
-            src={assetPath("/celoht-logo.png")}
+            src={assetPath("/celoht-logo.webp")}
             alt="CeloHT"
             width={96}
             height={96}

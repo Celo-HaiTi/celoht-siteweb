@@ -167,7 +167,7 @@ export function Hero() {
                     aria-hidden="true"
                   />
                   <Image
-                    src={assetPath("/celoht-logo.png")}
+                    src={assetPath("/celoht-logo.webp")}
                     alt={translateText("CeloHT logo", locale)}
                     width={128}
                     height={128}
