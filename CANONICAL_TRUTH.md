@@ -1,4 +1,3 @@
-
 # CeloHT Canonical Truth
 
 **Status:** Canonical  
