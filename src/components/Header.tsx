@@ -8,11 +8,45 @@ import { ArrowUpRight, Menu, X } from "lucide-react";
 import { primaryNav } from "@/lib/nav";
 import { DAPP_URL, assetPath } from "@/lib/constants";
 import { SearchDialog } from "@/components/SearchDialog";
+import { LocaleSwitcher } from "@/components/LocaleSwitcher";
+import { getLocaleFromPathname, localizedHref, type Locale } from "@/lib/i18n";
+
+const navLabels: Record<Locale, Record<string, string>> = {
+  en: {},
+  fr: {
+    About: "À propos",
+    Technology: "Technologie",
+    Projects: "Projets",
+    Impact: "Impact",
+    Transparency: "Transparence",
+    Resources: "Ressources",
+    Community: "Communauté",
+  },
+  ht: {
+    About: "Sou CeloHT",
+    Technology: "Teknoloji",
+    Projects: "Pwojè",
+    Impact: "Enpak",
+    Transparency: "Transparans",
+    Resources: "Resous",
+    Community: "Kominote",
+  },
+  es: {
+    About: "Acerca de",
+    Technology: "Tecnología",
+    Projects: "Proyectos",
+    Impact: "Impacto",
+    Transparency: "Transparencia",
+    Resources: "Recursos",
+    Community: "Comunidad",
+  },
+};
 
 export function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [hasScrolled, setHasScrolled] = useState(false);
   const pathname = usePathname();
+  const locale = getLocaleFromPathname(pathname);
 
   useEffect(() => {
     const handleScroll = () => setHasScrolled(window.scrollY > 12);
@@ -31,7 +65,7 @@ export function Header() {
     >
       <div className="mx-auto flex w-full max-w-7xl items-center justify-between gap-3 px-4 py-3 sm:gap-4 sm:px-6 lg:py-4">
         <Link
-          href="/"
+          href={localizedHref("/", locale)}
           className="group flex min-w-0 shrink items-center gap-3 rounded-md"
         >
           <Image
@@ -51,12 +85,13 @@ export function Header() {
         <nav aria-label="Primary" className="hidden lg:block">
           <ul className="flex items-center gap-1 rounded-full border border-parchment-100/10 bg-white/[0.03] p-1">
             {primaryNav.map((item) => {
+              const href = localizedHref(item.href, locale);
               const active =
-                pathname === item.href || pathname.startsWith(`${item.href}/`);
+                pathname === href || pathname.startsWith(`${href}/`);
               return (
-                <li key={item.href}>
+                <li key={href}>
                   <Link
-                    href={item.href}
+                    href={href}
                     aria-current={active ? "page" : undefined}
                     className={`relative rounded-full px-3.5 py-2 text-sm transition-colors ${
                       active
@@ -64,7 +99,7 @@ export function Header() {
                         : "text-parchment-100/75 hover:bg-navy-800 hover:text-parchment-50"
                     }`}
                   >
-                    {item.label}
+                    {navLabels[locale][item.label] ?? item.label}
                   </Link>
                 </li>
               );
@@ -73,6 +108,7 @@ export function Header() {
         </nav>
 
         <div className="flex shrink-0 items-center gap-2">
+          <LocaleSwitcher />
           <SearchDialog />
           <a
             href={DAPP_URL}
@@ -119,19 +155,23 @@ export function Header() {
           <ul className="flex flex-col gap-1 pt-2">
             {primaryNav.map((item) => (
               <li key={item.href}>
-                <Link
-                  href={item.href}
-                  aria-current={
-                    pathname === item.href ||
-                    pathname.startsWith(`${item.href}/`)
-                      ? "page"
-                      : undefined
-                  }
-                  onClick={() => setMenuOpen(false)}
-                  className="block rounded-md px-3 py-3 text-sm text-parchment-100/75 hover:bg-navy-800 hover:text-parchment-50"
-                >
-                  {item.label}
-                </Link>
+                {(() => {
+                  const href = localizedHref(item.href, locale);
+                  return (
+                    <Link
+                      href={href}
+                      aria-current={
+                        pathname === href || pathname.startsWith(`${href}/`)
+                          ? "page"
+                          : undefined
+                      }
+                      onClick={() => setMenuOpen(false)}
+                      className="block rounded-md px-3 py-3 text-sm text-parchment-100/75 hover:bg-navy-800 hover:text-parchment-50"
+                    >
+                      {navLabels[locale][item.label] ?? item.label}
+                    </Link>
+                  );
+                })()}
               </li>
             ))}
           </ul>

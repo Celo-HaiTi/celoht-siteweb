@@ -1,8 +1,8 @@
 import type { ReactNode } from "react";
 
 type Props = {
-  title?: string;
-  eyebrow?: string;
+  title?: ReactNode;
+  eyebrow?: ReactNode;
   children: ReactNode;
   className?: string;
   id?: string;

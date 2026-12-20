@@ -37,8 +37,8 @@ function htmlFiles(directory) {
   });
 }
 
-const partnerPages = htmlFiles(outputRoot).filter((path) =>
-  path.endsWith("/partners/index.html"),
+const partnerPages = htmlFiles(outputRoot).filter(
+  (path) => resolve(path) === join(outputRoot, "partners", "index.html"),
 );
 assert(partnerPages.length === 1, "partners page was not generated");
 const partnerHtml = readFileSync(partnerPages[0], "utf8");

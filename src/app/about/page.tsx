@@ -4,6 +4,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { PageHero } from "@/components/PageHero";
 import { Section } from "@/components/Section";
 import { CTASection } from "@/components/CTASection";
+import { LocalizedText } from "@/components/LocalizedText";
 
 export const metadata: Metadata = {
   title: "About",
@@ -22,7 +23,11 @@ export default function AboutPage() {
         lead="CeloHT started in Léogâne, Haiti, out of a simple observation: a lot of people in rural and semi-rural communities don't have easy access to a traditional bank, but more and more of them carry a smartphone. That gap is where CeloHT lives."
       />
 
-      <Section title="A community initiative, not a company">
+      <Section
+        title={
+          <LocalizedText>A community initiative, not a company</LocalizedText>
+        }
+      >
         <div className="max-w-3xl space-y-4 text-ink-soft dark:text-parchment-100/75">
           <p>
             CeloHT is a community-driven, open-source initiative built on top of
@@ -43,7 +48,10 @@ export default function AboutPage() {
         </div>
       </Section>
 
-      <Section eyebrow="Clarity first" title="What CeloHT is not">
+      <Section
+        eyebrow={<LocalizedText>Clarity first</LocalizedText>}
+        title={<LocalizedText>What CeloHT is not</LocalizedText>}
+      >
         <div className="grid gap-3 sm:grid-cols-2">
           {[
             "A blockchain or a Layer 1 network",
@@ -73,7 +81,10 @@ export default function AboutPage() {
         </div>
       </Section>
 
-      <Section eyebrow="Origin" title="From Léogâne outward">
+      <Section
+        eyebrow={<LocalizedText>Origin</LocalizedText>}
+        title={<LocalizedText>From Léogâne outward</LocalizedText>}
+      >
         <div className="max-w-3xl space-y-4 text-ink-soft dark:text-parchment-100/75">
           <p>
             Johnny Dubic — Founder — identified Celo as a suitable technical

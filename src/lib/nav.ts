@@ -1,4 +1,215 @@
-export type NavItem = { label: string; href: string; description?: string };
+export type SearchLanguage = "en" | "fr" | "ht" | "es";
+
+export type NavItem = {
+  label: string;
+  href: string;
+  description?: string;
+  keywords?: string[];
+};
+
+export const searchLanguageLabels: Record<SearchLanguage, string> = {
+  en: "English",
+  fr: "Français",
+  ht: "Kreyòl Ayisyen",
+  es: "Español",
+};
+
+const searchAliases: Record<string, string[]> = {
+  "/": ["Home", "Accueil", "Akèy", "Inicio", "Ayiti", "Haiti", "Haiti"],
+  "/about": ["About", "À propos", "Sou", "Konsènan", "Acerca de"],
+  "/mission": ["Mission", "Misyon", "Misyon", "Misión", "Values", "Vizyon"],
+  "/vision": ["Vision", "Vizyon", "Visión", "Future", "2030"],
+  "/values": ["Values", "Valeurs", "Valè", "Valores", "Principles"],
+  "/history": ["History", "Historique", "Istwa", "Historia", "Origin"],
+  "/project-vision": [
+    "Project Vision",
+    "Vision du projet",
+    "Vizyon pwojè",
+    "Visión del proyecto",
+  ],
+  "/education": [
+    "Education",
+    "Éducation",
+    "Edukasyon",
+    "Educación",
+    "Literacy",
+    "Financial literacy",
+    "Alfabetizasyon",
+  ],
+  "/agent-network": [
+    "Agent Network",
+    "Réseau d'agents",
+    "Rezo ajan",
+    "Red de agentes",
+    "Community agent",
+  ],
+  "/reforestation": [
+    "Reforestation",
+    "Reboisement",
+    "Rebwa",
+    "Reforestación",
+    "Trees",
+    "Pyebwa",
+    "Árboles",
+  ],
+  "/en/reforestation/plant-a-tree": [
+    "Plant a Tree",
+    "Planter un arbre",
+    "Plante yon pyebwa",
+    "Plantar un árbol",
+  ],
+  "/technology": [
+    "Technology",
+    "Technologie",
+    "Teknoloji",
+    "Tecnología",
+    "Celo",
+    "Blockchain",
+    "Web3",
+  ],
+  "/technology/architecture": ["Architecture", "Arsitekti", "Arquitectura"],
+  "/technology/smart-contracts": [
+    "Smart Contracts",
+    "Contrats intelligents",
+    "Kontra entèlijan",
+    "Contratos inteligentes",
+  ],
+  "/dapp": ["DApp", "Application", "Aplikasyon", "Aplicación"],
+  "/agents": ["Agents", "Agents", "Ajan", "Agentes"],
+  "/impact": [
+    "Impact",
+    "Rezilta",
+    "Efectos",
+    "Evidence",
+    "Evidans",
+    "Evidencia",
+  ],
+  "/community": [
+    "Community",
+    "Communauté",
+    "Kominote",
+    "Comunidad",
+    "Participate",
+  ],
+  "/partners": ["Partners", "Partenaires", "Patnè", "Socios", "Partners"],
+  "/roadmap": [
+    "Roadmap",
+    "Feuille de route",
+    "Fèy wout",
+    "Hoja de ruta",
+    "2028",
+  ],
+  "/governance": ["Governance", "Gouvernance", "Gouvènans", "Gobernanza"],
+  "/no-token-policy": [
+    "No Token",
+    "Pas de jeton",
+    "Pa gen jeton",
+    "Sin token",
+    "Policy",
+  ],
+  "/brand-identity": ["Brand", "Identité", "Imaj", "Marca", "Identity", "Logo"],
+  "/transparency": [
+    "Transparency",
+    "Transparence",
+    "Transparans",
+    "Transparencia",
+    "Accountability",
+  ],
+  "/transparency/on-chain": [
+    "On-chain",
+    "Chaîne",
+    "Sou chèn",
+    "Cadena",
+    "Blockchain",
+  ],
+  "/transparency/financial": [
+    "Financial",
+    "Financier",
+    "Finans",
+    "Financiera",
+    "Funding",
+    "Financing",
+  ],
+  "/dapp/services": ["Services", "Services", "Sèvis", "Servicios"],
+  "/dapp/deployment": ["Deployment", "Déploiement", "Deplwaman", "Despliegue"],
+  "/open-source": [
+    "Open Source",
+    "Code ouvert",
+    "Sous louvri",
+    "Código abierto",
+    "Repositories",
+    "Dépôts",
+  ],
+  "/projects": ["Projects", "Projets", "Pwojè", "Proyectos"],
+  "/docs": [
+    "Documentation",
+    "Documents",
+    "Dokiman",
+    "Documentos",
+    "Resources",
+    "Ressources",
+    "Resous",
+  ],
+  "/documentation": ["Documentation", "Dokimantasyon", "Documentación"],
+  "/research": ["Research", "Recherche", "Rechèch", "Investigación", "RFC"],
+  "/media-kit": [
+    "Media Kit",
+    "Kit média",
+    "Dosye medya",
+    "Kit de prensa",
+    "Press",
+  ],
+  "/blog": ["Blog", "Jounal", "Articles", "Posts"],
+  "/news": ["News", "Actualités", "Nouvèl", "Noticias", "Updates"],
+  "/faq": ["FAQ", "Questions", "Kesyon", "Preguntas", "Answers", "Réponses"],
+  "/support": ["Support", "Aide", "Èd", "Ayuda", "Help"],
+  "/donate": ["Donate", "Dons", "Donation", "Fè don", "Bay don", "Donar"],
+  "/contact": ["Contact", "Kontak", "Contacto", "Reach", "Email"],
+  "/privacy": ["Privacy", "Confidentialité", "Konfidansyalite", "Privacidad"],
+  "/terms": ["Terms", "Conditions", "Tèm", "Términos"],
+  "/cookies": ["Cookies", "Kuki", "Cookies"],
+  "/security": [
+    "Security",
+    "Sécurité",
+    "Sekirite",
+    "Seguridad",
+    "Vulnerability",
+  ],
+  "/security/risks": ["Risks", "Risques", "Risk", "Riesgos", "Protections"],
+  "/funding": ["Funding", "Financement", "Finansman", "Financiamiento"],
+  "/accessibility": [
+    "Accessibility",
+    "Accessibilité",
+    "Aksesibilite",
+    "Accesibilidad",
+  ],
+  "/code-of-conduct": [
+    "Code of Conduct",
+    "Code de conduite",
+    "Kòd konpòtman",
+    "Código de conducta",
+  ],
+};
+
+export function normalizeSearchText(value: string): string {
+  return value
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase();
+}
+
+export function getSearchableText(item: NavItem): string {
+  return normalizeSearchText(
+    [
+      item.label,
+      item.description ?? "",
+      ...(item.keywords ?? []),
+      ...(searchAliases[item.href] ?? []),
+    ]
+      .filter(Boolean)
+      .join(" "),
+  );
+}
 
 export const primaryNav: NavItem[] = [
   {

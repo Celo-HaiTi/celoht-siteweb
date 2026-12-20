@@ -11,6 +11,7 @@ import {
 } from "lucide-react";
 import { DAPP_URL, assetPath } from "@/lib/constants";
 import { LiveInfoBar } from "@/components/LiveInfoBar";
+import { LocalizedText } from "@/components/LocalizedText";
 
 const orbitItems = [
   {
@@ -58,15 +59,19 @@ export function Hero() {
               id="hero-title"
               className="celoht-hero-reveal celoht-hero-reveal-2 mt-5 max-w-3xl font-display text-5xl font-bold leading-[0.96] tracking-[-0.05em] text-parchment-50 sm:text-6xl lg:text-7xl"
             >
-              Web3 infrastructure built in Haiti, designed for real-world access
-              everywhere.
+              <LocalizedText>
+                Web3 infrastructure built in Haiti, designed for real-world
+                access everywhere.
+              </LocalizedText>
             </h1>
 
             <p className="celoht-hero-reveal celoht-hero-reveal-3 mt-6 max-w-2xl text-lg leading-8 text-parchment-100/75">
-              CeloHT is an open-source Web3 initiative rooted in Haiti. It
-              connects education, wallet access, community agents, digital
-              payments, and reforestation through practical infrastructure that
-              can evolve beyond a single geography.
+              <LocalizedText>
+                CeloHT is an open-source Web3 initiative rooted in Haiti. It
+                connects education, wallet access, community agents, digital
+                payments, and reforestation through practical infrastructure
+                that can evolve beyond a single geography.
+              </LocalizedText>
             </p>
 
             <div className="celoht-hero-reveal celoht-hero-reveal-4 mt-8 flex flex-wrap gap-3">
@@ -76,7 +81,7 @@ export function Hero() {
                 rel="noreferrer"
                 className="group inline-flex min-h-12 items-center gap-2 rounded-full border border-parchment-100/25 bg-white/5 px-6 py-3 text-sm font-semibold text-white shadow-[0_12px_30px_rgba(255,212,59,0.12)] transition-all duration-300 hover:-translate-y-0.5 hover:border-gold-300 hover:text-gold-300"
               >
-                Open CeloHT dApp
+                <LocalizedText>Open CeloHT dApp</LocalizedText>
                 <ArrowRight
                   size={16}
                   aria-hidden="true"
@@ -87,23 +92,24 @@ export function Hero() {
                 href="/technology"
                 className="group inline-flex min-h-12 items-center gap-2 rounded-full border border-parchment-100/30 bg-white/3 px-6 py-3 text-sm font-semibold text-parchment-50 transition-all duration-300 hover:-translate-y-0.5 hover:border-gold-300 hover:text-gold-300"
               >
-                Explore the infrastructure
+                <LocalizedText>Explore the infrastructure</LocalizedText>
               </Link>
             </div>
             <div className="celoht-hero-reveal celoht-hero-reveal-5 mt-8 flex flex-wrap items-center gap-x-5 gap-y-2 text-xs text-parchment-100/65">
               <span className="inline-flex items-center gap-2 rounded-full border border-forest-500/25 bg-forest-500/8 px-2.5 py-1">
                 <span className="h-1.5 w-1.5 rounded-full bg-forest-400" />{" "}
-                Haitian-led
+                <LocalizedText>Haitian-led</LocalizedText>
               </span>
               <span className="inline-flex items-center gap-2 rounded-full border border-gold-500/25 bg-gold-500/8 px-2.5 py-1">
-                <span className="h-1.5 w-1.5 rounded-full bg-gold-400" /> Built
-                in public
+                <span className="h-1.5 w-1.5 rounded-full bg-gold-400" />{" "}
+                <LocalizedText>Built in public</LocalizedText>
               </span>
               <Link
                 href="/documentation"
                 className="inline-flex items-center gap-1.5 underline-offset-4 hover:underline"
               >
-                <BookOpen size={14} aria-hidden="true" /> Documentation
+                <BookOpen size={14} aria-hidden="true" />{" "}
+                <LocalizedText>Documentation</LocalizedText>
               </Link>
             </div>
           </div>

@@ -4,6 +4,7 @@ import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { SkipLink } from "@/components/SkipLink";
 import { ServiceWorkerRegistration } from "@/components/ServiceWorkerRegistration";
+import { LocaleDocument } from "@/components/LocaleDocument";
 import { SITE_URL } from "@/lib/constants";
 
 const iconVersion = "20261107";
@@ -94,6 +95,7 @@ export default function RootLayout({
   return (
     <html lang="en" data-scroll-behavior="smooth">
       <body className="bg-navy-950 font-body text-parchment-100 antialiased">
+        <LocaleDocument />
         <SkipLink />
         <Header />
         <main id="main-content">{children}</main>

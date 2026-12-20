@@ -1,4 +1,5 @@
-import Link from "next/link";
+import { LocalizedLink } from "@/components/LocalizedLink";
+import { LocalizedText } from "@/components/LocalizedText";
 
 type Props = {
   title: string;
@@ -24,10 +25,10 @@ export function CTASection({
         />
         <div className="relative">
           <h2 className="font-display text-4xl font-semibold tracking-[-0.03em] sm:text-5xl">
-            {title}
+            <LocalizedText>{title}</LocalizedText>
           </h2>
           <p className="mx-auto mt-4 max-w-xl text-parchment-100/75">
-            {description}
+            <LocalizedText>{description}</LocalizedText>
           </p>
           <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
             {external ? (
@@ -40,20 +41,20 @@ export function CTASection({
                 {primary.label}
               </a>
             ) : (
-              <Link
+              <LocalizedLink
                 href={primary.href}
                 className="inline-flex min-h-12 items-center rounded-md bg-gold-500 px-6 py-3 text-sm font-bold text-navy-950 transition-colors hover:bg-gold-300"
               >
-                {primary.label}
-              </Link>
+                <LocalizedText>{primary.label}</LocalizedText>
+              </LocalizedLink>
             )}
             {secondary && (
-              <Link
+              <LocalizedLink
                 href={secondary.href}
                 className="inline-flex min-h-12 items-center rounded-md border border-parchment-100/30 px-6 py-3 text-sm font-semibold text-parchment-50 transition-colors hover:border-gold-300 hover:text-gold-300"
               >
-                {secondary.label}
-              </Link>
+                <LocalizedText>{secondary.label}</LocalizedText>
+              </LocalizedLink>
             )}
           </div>
         </div>

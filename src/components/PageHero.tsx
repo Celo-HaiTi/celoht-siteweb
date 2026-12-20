@@ -1,3 +1,5 @@
+import { LocalizedText } from "@/components/LocalizedText";
+
 type Props = {
   eyebrow: string;
   title: string;
@@ -26,13 +28,13 @@ export function PageHero({ eyebrow, title, lead, tone = "navy" }: Props) {
         <p
           className={`font-mono text-xs uppercase tracking-[0.2em] ${toneClasses[tone]}`}
         >
-          {eyebrow}
+          <LocalizedText>{eyebrow}</LocalizedText>
         </p>
         <h1 className="mt-5 max-w-4xl font-display text-5xl font-semibold leading-[0.98] tracking-[-0.045em] sm:text-6xl lg:text-7xl">
-          {title}
+          <LocalizedText>{title}</LocalizedText>
         </h1>
         <p className="mt-7 max-w-2xl text-lg leading-8 text-parchment-100/75 sm:text-xl">
-          {lead}
+          <LocalizedText>{lead}</LocalizedText>
         </p>
       </div>
     </div>

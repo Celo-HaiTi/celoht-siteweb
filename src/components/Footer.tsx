@@ -1,4 +1,7 @@
+"use client";
+
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { BookOpen, Github, Instagram, Linkedin, Music2 } from "lucide-react";
 import {
   GITHUB_ORG_URL,
@@ -8,6 +11,120 @@ import {
   TIKTOK_URL,
 } from "@/lib/constants";
 import { footerNav } from "@/lib/nav";
+import { getLocaleFromPathname, localizedHref, type Locale } from "@/lib/i18n";
+
+const footerLabels: Record<Locale, Record<string, string>> = {
+  en: {},
+  fr: {
+    Organization: "Organisation",
+    Projects: "Projets",
+    Community: "Communauté",
+    Support: "Aide",
+    Legal: "Informations légales",
+    "Connect With Us": "Nous contacter",
+    "All rights reserved.": "Tous droits réservés.",
+  },
+  ht: {
+    Organization: "Òganizasyon",
+    Projects: "Pwojè",
+    Community: "Kominote",
+    Support: "Sipò",
+    Legal: "Legal",
+    "Connect With Us": "Kontakte nou",
+    "All rights reserved.": "Tout dwa rezève.",
+  },
+  es: {
+    Organization: "Organización",
+    Projects: "Proyectos",
+    Community: "Comunidad",
+    Support: "Apoyo",
+    Legal: "Legal",
+    "Connect With Us": "Conecta con nosotros",
+    "All rights reserved.": "Todos los derechos reservados.",
+  },
+};
+
+const navItemLabels: Record<Locale, Record<string, string>> = {
+  en: {},
+  fr: {
+    About: "À propos",
+    Mission: "Mission",
+    Vision: "Vision",
+    Governance: "Gouvernance",
+    Transparency: "Transparence",
+    Roadmap: "Feuille de route",
+    Education: "Éducation",
+    "Agent Network": "Réseau d'agents",
+    Reforestation: "Reboisement",
+    Community: "Communauté",
+    Partners: "Partenaires",
+    Documentation: "Documentation",
+    Blog: "Blog",
+    News: "Actualités",
+    FAQ: "FAQ",
+    Support: "Aide",
+    Contact: "Contact",
+    Donate: "Faire un don",
+    "Media Kit": "Kit média",
+    "Privacy Policy": "Politique de confidentialité",
+    Terms: "Conditions d'utilisation",
+    Cookies: "Cookies",
+    Security: "Sécurité",
+    "Code of Conduct": "Code de conduite",
+  },
+  ht: {
+    About: "Sou CeloHT",
+    Mission: "Misyon",
+    Vision: "Vizyon",
+    Governance: "Gouvènans",
+    Transparency: "Transparans",
+    Roadmap: "Fèy wout",
+    Education: "Edukasyon",
+    "Agent Network": "Rezo ajan",
+    Reforestation: "Rebwa",
+    Community: "Kominote",
+    Partners: "Patnè",
+    Documentation: "Dokimantasyon",
+    Blog: "Blog",
+    News: "Nouvèl",
+    FAQ: "Kesyon yo",
+    Support: "Sipò",
+    Contact: "Kontak",
+    Donate: "Fè don",
+    "Media Kit": "Dosye medya",
+    "Privacy Policy": "Konfidansyalite",
+    Terms: "Tèm itilizasyon",
+    Cookies: "Kuki",
+    Security: "Sekirite",
+    "Code of Conduct": "Kòd konpòtman",
+  },
+  es: {
+    About: "Acerca de",
+    Mission: "Misión",
+    Vision: "Visión",
+    Governance: "Gobernanza",
+    Transparency: "Transparencia",
+    Roadmap: "Hoja de ruta",
+    Education: "Educación",
+    "Agent Network": "Red de agentes",
+    Reforestation: "Reforestación",
+    Community: "Comunidad",
+    Partners: "Socios",
+    Documentation: "Documentación",
+    Blog: "Blog",
+    News: "Noticias",
+    FAQ: "Preguntas frecuentes",
+    Support: "Ayuda",
+    Contact: "Contacto",
+    Donate: "Donar",
+    "Media Kit": "Kit de prensa",
+    "Privacy Policy": "Privacidad",
+    Terms: "Términos",
+    Cookies: "Cookies",
+    Security: "Seguridad",
+    "Code of Conduct": "Código de conducta",
+  },
+};
 
 const socialLinks = [
   { label: "GitHub", href: GITHUB_ORG_URL, icon: Github },
@@ -18,6 +135,8 @@ const socialLinks = [
 ];
 
 export function Footer() {
+  const pathname = usePathname();
+  const locale = getLocaleFromPathname(pathname);
   return (
     <footer className="mt-24 border-t border-navy-700/10 bg-navy-950 text-parchment-100">
       <div className="mx-auto max-w-7xl px-4 pb-12 pt-16 sm:px-6 lg:px-8">
@@ -27,16 +146,16 @@ export function Footer() {
               {footerNav.map((group) => (
                 <div key={group.heading}>
                   <h3 className="text-xs font-semibold uppercase tracking-[0.22em] text-gold-300">
-                    {group.heading}
+                    {footerLabels[locale][group.heading] ?? group.heading}
                   </h3>
                   <ul className="mt-4 space-y-3">
                     {group.items.map((item) => (
                       <li key={item.href}>
                         <Link
-                          href={item.href}
+                          href={localizedHref(item.href, locale)}
                           className="text-sm text-parchment-100/70 transition-colors duration-200 hover:text-parchment-100"
                         >
-                          {item.label}
+                          {navItemLabels[locale][item.label] ?? item.label}
                         </Link>
                       </li>
                     ))}
@@ -46,7 +165,7 @@ export function Footer() {
 
               <div className="sm:col-span-2 lg:col-span-1">
                 <h3 className="text-xs font-semibold uppercase tracking-[0.22em] text-gold-300">
-                  Connect With Us
+                  {footerLabels[locale]["Connect With Us"]}
                 </h3>
                 <div className="mt-4 flex flex-wrap gap-2.5">
                   {socialLinks.map(({ label, href, icon: Icon }) => (
@@ -69,7 +188,14 @@ export function Footer() {
 
         <div className="mt-10 border-t border-parchment-100/10 pt-6 text-sm text-parchment-100/60">
           <p className="text-center sm:text-left">
-            © 2026 CeloHT. All rights reserved.
+            © 2026 CeloHT.{" "}
+            {locale === "fr"
+              ? "Tous droits réservés."
+              : locale === "ht"
+                ? "Tout dwa rezève."
+                : locale === "es"
+                  ? "Todos los derechos reservados."
+                  : "All rights reserved."}
           </p>
         </div>
       </div>

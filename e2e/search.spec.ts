@@ -21,4 +21,20 @@ test.describe("Header navigation", () => {
     await page.getByRole("dialog").getByRole("link", { name: "About" }).click();
     await expect(page).toHaveURL(/\/about\/?$/);
   });
+
+  test("searches page aliases in Haitian Creole", async ({ page }) => {
+    await page.goto("/");
+    await page
+      .getByRole("banner")
+      .getByRole("button", { name: /search the site/i })
+      .first()
+      .click();
+    await page.getByRole("dialog").getByRole("combobox").selectOption("ht");
+    await page
+      .getByRole("textbox", { name: /chèche paj yo/i })
+      .fill("edukasyon");
+    await expect(
+      page.getByRole("dialog").getByRole("link", { name: "Education" }),
+    ).toBeVisible();
+  });
 });

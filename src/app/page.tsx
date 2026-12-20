@@ -26,6 +26,8 @@ import {
   DAPP_URL,
 } from "@/lib/constants";
 import { publicProjects } from "@/lib/open-source-professional";
+import { LocalizedText } from "@/components/LocalizedText";
+import { LocalizedLink } from "@/components/LocalizedLink";
 
 export const metadata: Metadata = {
   title: "CeloHT | Open-source Haitian Web3 infrastructure",
@@ -84,12 +86,18 @@ export default function HomePage() {
 
       <section className="bg-white">
         <Section
-          eyebrow="Why CeloHT"
-          title="Digital tools only work when people can actually enter them."
+          eyebrow={<LocalizedText>Why CeloHT</LocalizedText>}
+          title={
+            <LocalizedText>
+              Digital tools only work when people can actually enter them.
+            </LocalizedText>
+          }
         >
           <div className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
             <p className="font-display text-3xl leading-tight text-ink dark:text-parchment-50 sm:text-4xl">
-              A Haitian approach to practical digital infrastructure.
+              <LocalizedText>
+                A Haitian approach to practical digital infrastructure.
+              </LocalizedText>
             </p>
             <div className="max-w-2xl space-y-5 text-base leading-7 text-ink-soft dark:text-parchment-100/70">
               <p>
@@ -105,17 +113,17 @@ export default function HomePage() {
                 impact. The goal is not a single feature. It is a working
                 ecosystem people can participate in with clarity.
               </p>
-              <Link
+              <LocalizedLink
                 href="/about"
                 className="group inline-flex items-center gap-2 font-semibold text-ink underline-offset-4 hover:underline dark:text-parchment-50"
               >
-                Read the CeloHT story
+                <LocalizedText>Read the CeloHT story</LocalizedText>
                 <ArrowRight
                   size={16}
                   aria-hidden="true"
                   className="transition-transform group-hover:translate-x-1"
                 />
-              </Link>
+              </LocalizedLink>
             </div>
           </div>
         </Section>
@@ -123,8 +131,13 @@ export default function HomePage() {
 
       <section className="bg-white">
         <Section
-          eyebrow="Open-source ecosystem"
-          title="Public infrastructure that can be inspected, discussed, and improved."
+          eyebrow={<LocalizedText>Open-source ecosystem</LocalizedText>}
+          title={
+            <LocalizedText>
+              Public infrastructure that can be inspected, discussed, and
+              improved.
+            </LocalizedText>
+          }
         >
           <div className="grid gap-6 lg:grid-cols-[1fr_1.4fr] lg:items-end">
             <p className="max-w-xl text-base leading-7 text-ink-soft dark:text-parchment-100/70">
@@ -146,13 +159,15 @@ export default function HomePage() {
               ))}
             </div>
           </div>
-          <Link
+          <LocalizedLink
             href="/projects"
             className="mt-8 inline-flex items-center gap-2 font-semibold text-ink underline-offset-4 hover:underline dark:text-parchment-50"
           >
-            Explore Projects &amp; Public Infrastructure
+            <LocalizedText>
+              Explore Projects &amp; Public Infrastructure
+            </LocalizedText>
             <ArrowRight size={16} aria-hidden="true" />
-          </Link>
+          </LocalizedLink>
         </Section>
       </section>
 
@@ -160,17 +175,19 @@ export default function HomePage() {
         <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-20">
           <div className="max-w-3xl">
             <p className="font-mono text-xs uppercase tracking-[0.2em] text-gold-300">
-              Three pillars. One mission.
+              <LocalizedText>Three pillars. One mission.</LocalizedText>
             </p>
             <h2 className="mt-3 font-display text-3xl font-semibold sm:text-5xl">
-              Education, local access, and long-term resilience.
+              <LocalizedText>
+                Education, local access, and long-term resilience.
+              </LocalizedText>
             </h2>
           </div>
           <div className="mt-12 grid gap-px overflow-hidden border border-parchment-100/15 bg-parchment-100/15 sm:grid-cols-2 lg:grid-cols-3">
             {ecosystemPaths.map((item) => {
               const Icon = item.icon;
               return (
-                <Link
+                <LocalizedLink
                   key={item.label}
                   href={item.href}
                   className="celoht-pillar-card group bg-navy-950 p-6 transition-colors hover:bg-navy-800 sm:p-7"
@@ -182,10 +199,10 @@ export default function HomePage() {
                     aria-hidden="true"
                   />
                   <p className="mt-12 font-mono text-[0.68rem] uppercase tracking-[0.18em] text-parchment-100/45">
-                    {item.label}
+                    <LocalizedText>{item.label}</LocalizedText>
                   </p>
                   <h3 className="mt-3 font-display text-2xl font-semibold">
-                    {item.title}
+                    <LocalizedText>{item.title}</LocalizedText>
                   </h3>
                   <p className="mt-3 text-sm leading-6 text-parchment-100/65">
                     {item.copy}
@@ -198,7 +215,7 @@ export default function HomePage() {
                       className="transition-transform group-hover:translate-x-1"
                     />
                   </span>
-                </Link>
+                </LocalizedLink>
               );
             })}
           </div>

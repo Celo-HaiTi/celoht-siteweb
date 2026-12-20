@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { LocalizedText } from "@/components/LocalizedText";
 
 type Crumb = { label: string; href?: string };
 
@@ -17,7 +18,7 @@ export function Breadcrumbs({
       <ol className="flex flex-wrap items-center gap-1 text-muted">
         <li>
           <Link href="/" className="hover:text-navy-900">
-            {homeLabel}
+            <LocalizedText>{homeLabel}</LocalizedText>
           </Link>
         </li>
         {items.map((item, index) => (
