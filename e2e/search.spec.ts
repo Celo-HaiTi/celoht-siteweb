@@ -1,6 +1,15 @@
 import { test, expect } from "@playwright/test";
 
 test.describe("Header navigation", () => {
+  test("switches the site language from the header", async ({ page }) => {
+    await page.goto("/");
+    await page
+      .getByRole("combobox", { name: "Change language" })
+      .first()
+      .selectOption("ht");
+    await expect(page).toHaveURL(/\/ht\/?$/);
+  });
+
   test("opens search and navigates to a result", async ({ page }) => {
     await page.goto("/");
     await expect(

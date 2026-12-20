@@ -153,6 +153,9 @@ export function Header() {
           className="border-t border-parchment-100/15 bg-navy-950/95 px-4 pb-4 backdrop-blur-xl lg:hidden"
         >
           <ul className="flex flex-col gap-1 pt-2">
+            <li className="px-3 py-2">
+              <LocaleSwitcher fullLabel />
+            </li>
             {primaryNav.map((item) => (
               <li key={item.href}>
                 {(() => {
