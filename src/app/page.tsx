@@ -28,6 +28,7 @@ import {
 import { publicProjects } from "@/lib/open-source-professional";
 import { LocalizedText } from "@/components/LocalizedText";
 import { LocalizedLink } from "@/components/LocalizedLink";
+import { LocalizedNav } from "@/components/LocalizedNav";
 
 export const metadata: Metadata = {
   title: "CeloHT | Open-source Haitian Web3 infrastructure",
@@ -101,17 +102,21 @@ export default function HomePage() {
             </p>
             <div className="max-w-2xl space-y-5 text-base leading-7 text-ink-soft dark:text-parchment-100/70">
               <p>
-                CeloHT exists because access is not only about software. It is
-                about literacy, trust, local support, and a path that makes
-                sense in everyday life. We build the conditions for people to
-                understand, use, and benefit from digital tools with more
-                confidence.
+                <LocalizedText>
+                  CeloHT exists because access is not only about software. It is
+                  about literacy, trust, local support, and a path that makes
+                  sense in everyday life. We build the conditions for people to
+                  understand, use, and benefit from digital tools with more
+                  confidence.
+                </LocalizedText>
               </p>
               <p>
-                That is why our work starts with education, grows through
-                community agents, and connects to reforestation and measurable
-                impact. The goal is not a single feature. It is a working
-                ecosystem people can participate in with clarity.
+                <LocalizedText>
+                  That is why our work starts with education, grows through
+                  community agents, and connects to reforestation and measurable
+                  impact. The goal is not a single feature. It is a working
+                  ecosystem people can participate in with clarity.
+                </LocalizedText>
               </p>
               <LocalizedLink
                 href="/about"
@@ -141,9 +146,11 @@ export default function HomePage() {
         >
           <div className="grid gap-6 lg:grid-cols-[1fr_1.4fr] lg:items-end">
             <p className="max-w-xl text-base leading-7 text-ink-soft dark:text-parchment-100/70">
-              CeloHT is not only a public website or an application. Its
-              documentation, backend, indexer, data layer, governance tools,
-              research, and community resources are developed in public.
+              <LocalizedText>
+                CeloHT is not only a public website or an application. Its
+                documentation, backend, indexer, data layer, governance tools,
+                research, and community resources are developed in public.
+              </LocalizedText>
             </p>
             <div className="grid gap-px overflow-hidden border border-navy-700/15 bg-navy-700/15 sm:grid-cols-3 dark:border-parchment-100/10 dark:bg-parchment-100/10">
               {publicProjects.slice(0, 3).map((project) => (
@@ -153,7 +160,7 @@ export default function HomePage() {
                 >
                   <p className="font-display font-semibold">{project.name}</p>
                   <p className="mt-2 text-xs leading-5 text-ink-soft dark:text-parchment-100/65">
-                    {project.role}
+                    <LocalizedText>{project.role}</LocalizedText>
                   </p>
                 </div>
               ))}
@@ -205,10 +212,10 @@ export default function HomePage() {
                     <LocalizedText>{item.title}</LocalizedText>
                   </h3>
                   <p className="mt-3 text-sm leading-6 text-parchment-100/65">
-                    {item.copy}
+                    <LocalizedText>{item.copy}</LocalizedText>
                   </p>
                   <span className="mt-7 inline-flex items-center gap-2 text-sm font-semibold text-gold-300">
-                    Explore{" "}
+                    <LocalizedText>Explore</LocalizedText>{" "}
                     <ArrowRight
                       size={15}
                       aria-hidden="true"
@@ -226,18 +233,20 @@ export default function HomePage() {
         <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6 lg:py-20">
           <div className="mb-8 max-w-3xl">
             <p className="font-mono text-xs uppercase tracking-[0.2em] text-gold-800">
-              The CeloHT product layer
+              <LocalizedText>The CeloHT product layer</LocalizedText>
             </p>
             <h2 className="mt-3 font-display text-3xl font-semibold sm:text-5xl">
-              A usable platform for learning, wallets, payments, and community
-              participation.
+              <LocalizedText>
+                A usable platform for learning, wallets, payments, and community
+                participation.
+              </LocalizedText>
             </h2>
           </div>
 
           <div className="grid items-center gap-10 lg:grid-cols-[0.78fr_1.22fr] lg:gap-16">
             <div className="rounded-[1.75rem] border border-navy-700/15 bg-white p-6 shadow-[0_24px_80px_rgba(2,12,24,0.08)] sm:p-8">
               <p className="font-mono text-[0.62rem] uppercase tracking-[0.2em] text-gold-800">
-                Product foundations
+                <LocalizedText>Product foundations</LocalizedText>
               </p>
               <ul className="mt-6 space-y-4">
                 {[
@@ -254,7 +263,9 @@ export default function HomePage() {
                       className="mt-1 inline-flex h-2.5 w-2.5 shrink-0 rounded-full bg-gold-500"
                       aria-hidden="true"
                     />
-                    <span>{point}</span>
+                    <span>
+                      <LocalizedText>{point}</LocalizedText>
+                    </span>
                   </li>
                 ))}
               </ul>
@@ -263,15 +274,17 @@ export default function HomePage() {
                 <div className="flex items-center justify-between gap-3">
                   <div>
                     <p className="font-mono text-[0.56rem] uppercase tracking-[0.16em] text-gold-300">
-                      CeloHT · Finance
+                      <LocalizedText>CeloHT · Finance</LocalizedText>
                     </p>
                     <p className="mt-2 text-sm leading-6 text-parchment-100/80">
-                      A premium access layer for learning, wallets, and
-                      real-world participation.
+                      <LocalizedText>
+                        A premium access layer for learning, wallets, and
+                        real-world participation.
+                      </LocalizedText>
                     </p>
                   </div>
                   <span className="celoht-demo-badge rounded-full border border-gold-300/30 bg-gold-500/10 px-2.5 py-1.5 font-mono text-[0.5rem] uppercase tracking-[0.12em] text-gold-300">
-                    Live preview
+                    <LocalizedText>Live preview</LocalizedText>
                   </span>
                 </div>
               </div>
@@ -280,7 +293,7 @@ export default function HomePage() {
                 href="/dapp"
                 className="mt-8 inline-flex items-center gap-2 font-semibold text-ink underline-offset-4 hover:underline"
               >
-                Learn more about the platform
+                <LocalizedText>Learn more about the platform</LocalizedText>
                 <ArrowRight size={16} aria-hidden="true" />
               </LocalizedLink>
             </div>
@@ -305,8 +318,8 @@ export default function HomePage() {
                     <div className="flex items-center justify-between text-[0.52rem] font-medium text-parchment-100/60">
                       <span className="font-mono tracking-[0.2em]">09:41</span>
                       <span className="inline-flex items-center gap-1 rounded-full border border-forest-400/20 bg-forest-400/10 px-1.25 py-0.5 text-[0.42rem] font-medium uppercase tracking-[0.12em] text-forest-300">
-                        <LockKeyhole size={9} aria-hidden="true" /> Wallet
-                        connected
+                        <LockKeyhole size={9} aria-hidden="true" />{" "}
+                        <LocalizedText>Wallet connected</LocalizedText>
                       </span>
                     </div>
 
@@ -320,7 +333,7 @@ export default function HomePage() {
                             CeloHT
                           </p>
                           <p className="mt-1 font-mono text-[0.48rem] uppercase tracking-[0.16em] text-parchment-100/60">
-                            Finance
+                            <LocalizedText>Finance</LocalizedText>
                           </p>
                         </div>
                       </div>
@@ -329,7 +342,7 @@ export default function HomePage() {
                         type="button"
                         className="rounded-full border border-parchment-100/15 bg-parchment-100/5 px-2.5 py-1.5 text-[0.5rem] font-medium uppercase tracking-[0.12em] text-parchment-100/75 transition-colors hover:border-gold-300/40 hover:text-gold-300"
                       >
-                        Apps
+                        <LocalizedText>Apps</LocalizedText>
                       </button>
                     </div>
 
@@ -337,14 +350,14 @@ export default function HomePage() {
                       <div className="flex items-center justify-between gap-2">
                         <div>
                           <p className="font-mono text-[0.52rem] uppercase tracking-[0.16em] text-parchment-100/55">
-                            Connected wallet
+                            <LocalizedText>Connected wallet</LocalizedText>
                           </p>
                           <p className="mt-1 font-mono text-[0.52rem] text-parchment-50/90">
                             0xAC4F2AE7…9c94Bb66
                           </p>
                         </div>
                         <span className="rounded-full border border-gold-300/20 bg-gold-500/10 px-1.75 py-0.75 text-[0.42rem] font-medium uppercase tracking-[0.12em] text-gold-300">
-                          Connected
+                          <LocalizedText>Connected</LocalizedText>
                         </span>
                       </div>
                     </div>
@@ -361,12 +374,12 @@ export default function HomePage() {
                           </p>
                         </div>
                         <span className="rounded-full border border-gold-300/20 bg-gold-500/10 px-1.5 py-0.5 font-mono text-[0.46rem] uppercase tracking-[0.12em] text-gold-300">
-                          Live
+                          <LocalizedText>Live</LocalizedText>
                         </span>
                       </div>
 
                       <p className="mt-3 font-mono text-[0.5rem] uppercase tracking-[0.16em] text-parchment-100/55">
-                        Portfolio balance
+                        <LocalizedText>Portfolio balance</LocalizedText>
                       </p>
                       <div className="mt-2 flex items-end justify-between gap-3">
                         <p className="font-display text-[2.05rem] font-semibold leading-none text-parchment-50">
@@ -377,8 +390,10 @@ export default function HomePage() {
                         </p>
                       </div>
                       <p className="mt-2 text-[0.56rem] leading-4 text-parchment-100/60">
-                        ≈ Local currency estimate unavailable until a price feed
-                        is configured.
+                        <LocalizedText>
+                          ≈ Local currency estimate unavailable until a price
+                          feed is configured.
+                        </LocalizedText>
                       </p>
                     </div>
 
@@ -403,7 +418,7 @@ export default function HomePage() {
                           0.00
                         </p>
                         <p className="mt-1 text-[0.42rem] uppercase tracking-[0.12em] text-parchment-100/55">
-                          Stable value
+                          <LocalizedText>Stable value</LocalizedText>
                         </p>
                       </div>
                     </div>
@@ -414,28 +429,28 @@ export default function HomePage() {
                         className="inline-flex items-center justify-center gap-1 rounded-xl border border-gold-300/25 bg-gold-500/12 px-2 py-2 text-[0.56rem] font-semibold text-gold-300 transition-all hover:border-gold-300 hover:bg-gold-500/18 active:scale-95"
                       >
                         <ArrowUpFromLine size={13} aria-hidden="true" />
-                        Send
+                        <LocalizedText>Send</LocalizedText>
                       </button>
                       <button
                         type="button"
                         className="inline-flex items-center justify-center gap-1 rounded-xl border border-parchment-100/15 bg-parchment-100/5 px-2 py-2 text-[0.56rem] font-semibold text-parchment-50 transition-all hover:border-gold-300/40 hover:text-gold-300 active:scale-95"
                       >
                         <ArrowDownToLine size={13} aria-hidden="true" />
-                        Receive
+                        <LocalizedText>Receive</LocalizedText>
                       </button>
                     </div>
 
                     <div className="mt-2.5 rounded-[1rem] border border-parchment-100/10 bg-navy-900/50 p-2 shadow-sm">
                       <div className="flex items-center justify-between gap-2">
                         <p className="font-mono text-[0.5rem] uppercase tracking-[0.14em] text-parchment-100/55">
-                          Timeline
+                          <LocalizedText>Timeline</LocalizedText>
                         </p>
                         <span className="inline-flex items-center gap-1.5 text-[0.46rem] uppercase tracking-[0.12em] text-parchment-100/60">
                           <span
                             className="h-1.5 w-1.5 rounded-full bg-forest-400"
                             aria-hidden="true"
                           />
-                          Live
+                          <LocalizedText>Live</LocalizedText>
                         </span>
                       </div>
 
@@ -463,10 +478,10 @@ export default function HomePage() {
                           >
                             <div>
                               <p className="font-mono text-[0.46rem] uppercase tracking-[0.12em] text-parchment-100/55">
-                                {item.label}
+                                <LocalizedText>{item.label}</LocalizedText>
                               </p>
                               <p className="mt-1 text-[0.54rem] text-parchment-100/70">
-                                {item.meta}
+                                <LocalizedText>{item.meta}</LocalizedText>
                               </p>
                             </div>
                             <p
@@ -500,14 +515,14 @@ export default function HomePage() {
                             {value}
                           </p>
                           <p className="mt-1 text-[0.38rem] leading-[1.15] text-parchment-100/60 sm:text-[0.47rem]">
-                            {label}
+                            <LocalizedText>{label}</LocalizedText>
                           </p>
                         </div>
                       ))}
                     </div>
 
-                    <nav
-                      aria-label="CeloHT preview navigation"
+                    <LocalizedNav
+                      label="CeloHT preview navigation"
                       className="sticky bottom-0 z-20 mt-auto grid grid-cols-4 gap-1.5 rounded-t-[1.15rem] border border-white/10 bg-[linear-gradient(180deg,rgba(7,21,37,0.92),rgba(10,27,43,0.98))] p-1.5 shadow-[inset_0_1px_0_rgba(255,255,255,0.06),0_-12px_28px_rgba(2,12,24,0.38)] backdrop-blur-sm"
                     >
                       {[
@@ -536,11 +551,11 @@ export default function HomePage() {
                             }`}
                           >
                             <NavIcon size={15} aria-hidden="true" />
-                            {label}
+                            <LocalizedText>{label}</LocalizedText>
                           </LocalizedLink>
                         );
                       })}
-                    </nav>
+                    </LocalizedNav>
                   </div>
                 </div>
               </div>
@@ -551,8 +566,12 @@ export default function HomePage() {
 
       <section className="bg-white">
         <Section
-          eyebrow="How it works"
-          title="Learn, access, participate, create impact."
+          eyebrow={<LocalizedText>How it works</LocalizedText>}
+          title={
+            <LocalizedText>
+              Learn, access, participate, create impact.
+            </LocalizedText>
+          }
         >
           <div className="grid gap-4 md:grid-cols-5">
             {[
@@ -590,10 +609,10 @@ export default function HomePage() {
                   {step.number}
                 </p>
                 <h3 className="mt-4 font-display text-2xl font-semibold text-ink">
-                  {step.label}
+                  <LocalizedText>{step.label}</LocalizedText>
                 </h3>
                 <p className="mt-2 text-sm leading-6 text-ink-soft">
-                  {step.text}
+                  <LocalizedText>{step.text}</LocalizedText>
                 </p>
               </div>
             ))}
@@ -603,14 +622,16 @@ export default function HomePage() {
 
       <section className="border-y border-parchment-100 bg-white">
         <Section
-          eyebrow="Impact, honestly reported"
-          title="Progress you can inspect"
+          eyebrow={<LocalizedText>Impact, honestly reported</LocalizedText>}
+          title={<LocalizedText>Progress you can inspect</LocalizedText>}
         >
           <div className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:items-end">
             <p className="max-w-md text-base leading-7 text-ink-soft dark:text-parchment-100/70">
-              CeloHT publishes what is known, distinguishes plans from results,
-              and keeps evidence tied to real milestones rather than inflated
-              claims.
+              <LocalizedText>
+                CeloHT publishes what is known, distinguishes plans from
+                results, and keeps evidence tied to real milestones rather than
+                inflated claims.
+              </LocalizedText>
             </p>
             <StatGrid
               stats={[
@@ -622,14 +643,20 @@ export default function HomePage() {
             />
           </div>
           <div className="mt-8 flex flex-wrap gap-x-6 gap-y-3 text-sm text-ink-soft dark:text-parchment-100/60">
-            <span>Education</span>
-            <span>Agent network</span>
-            <span>Reforestation</span>
+            <span>
+              <LocalizedText>Education</LocalizedText>
+            </span>
+            <span>
+              <LocalizedText>Agent network</LocalizedText>
+            </span>
+            <span>
+              <LocalizedText>Reforestation</LocalizedText>
+            </span>
             <LocalizedLink
               href="/impact"
               className="font-semibold underline-offset-4 hover:underline"
             >
-              See the impact framework →
+              <LocalizedText>See the impact framework →</LocalizedText>
             </LocalizedLink>
           </div>
         </Section>
@@ -639,15 +666,20 @@ export default function HomePage() {
         <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-20">
           <div className="max-w-3xl">
             <p className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-[0.2em] text-gold-300">
-              <Globe2 size={15} aria-hidden="true" /> Open and transparent
+              <Globe2 size={15} aria-hidden="true" />{" "}
+              <LocalizedText>Open and transparent</LocalizedText>
             </p>
             <h2 className="mt-4 font-display text-3xl font-semibold sm:text-5xl">
-              Public work, clear standards, accountable growth.
+              <LocalizedText>
+                Public work, clear standards, accountable growth.
+              </LocalizedText>
             </h2>
             <p className="mt-5 max-w-2xl text-base leading-7 text-parchment-100/70">
-              The project makes its mission, governance, security expectations,
-              and open-source work visible so people can evaluate the ecosystem
-              with context rather than hype.
+              <LocalizedText>
+                The project makes its mission, governance, security
+                expectations, and open-source work visible so people can
+                evaluate the ecosystem with context rather than hype.
+              </LocalizedText>
             </p>
           </div>
           <div className="mt-10 grid gap-px overflow-hidden border border-parchment-100/15 bg-parchment-100/15 sm:grid-cols-2 lg:grid-cols-5">
@@ -694,13 +726,14 @@ export default function HomePage() {
                     aria-hidden="true"
                   />
                   <h3 className="mt-8 font-display text-xl font-semibold">
-                    {item.title}
+                    <LocalizedText>{item.title}</LocalizedText>
                   </h3>
                   <p className="mt-3 text-sm leading-6 text-parchment-100/65">
-                    {item.copy}
+                    <LocalizedText>{item.copy}</LocalizedText>
                   </p>
                   <span className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-gold-300">
-                    Explore <ArrowRight size={15} aria-hidden="true" />
+                    <LocalizedText>Explore</LocalizedText>{" "}
+                    <ArrowRight size={15} aria-hidden="true" />
                   </span>
                 </>
               );

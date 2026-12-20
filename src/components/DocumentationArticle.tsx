@@ -1,4 +1,6 @@
 import { LocalizedLink } from "@/components/LocalizedLink";
+import { LocalizedText } from "@/components/LocalizedText";
+import { LocalizedNav } from "@/components/LocalizedNav";
 import type { ReactNode } from "react";
 
 import { Breadcrumbs } from "@/components/Breadcrumbs";
@@ -46,29 +48,29 @@ export function DocumentationArticle({
           {section.children}
         </Section>
       ))}
-      <nav
-        aria-label="Documentation navigation"
+      <LocalizedNav
+        label="Documentation navigation"
         className="mx-auto flex max-w-6xl flex-col gap-4 border-t border-parchment-100/10 px-4 py-10 sm:flex-row sm:items-center sm:justify-between sm:px-6"
       >
         <LocalizedLink
           href={previous?.href ?? "/documentation"}
           className="text-sm font-semibold text-gold-300 hover:text-gold-500"
         >
-          ← {previous?.label ?? "Documentation"}
+          ← <LocalizedText>{previous?.label ?? "Documentation"}</LocalizedText>
         </LocalizedLink>
         <LocalizedLink
           href="/"
           className="text-sm text-parchment-100/70 hover:text-parchment-50"
         >
-          Home
+          <LocalizedText>Home</LocalizedText>
         </LocalizedLink>
         <LocalizedLink
           href={next?.href ?? "/documentation"}
           className="text-sm font-semibold text-gold-300 hover:text-gold-500"
         >
-          {next?.label ?? "Documentation"} →
+          <LocalizedText>{next?.label ?? "Documentation"}</LocalizedText> →
         </LocalizedLink>
-      </nav>
+      </LocalizedNav>
     </>
   );
 }

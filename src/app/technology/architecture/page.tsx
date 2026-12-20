@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import { Fragment } from "react";
-import { Breadcrumbs } from "@/components/Breadcrumbs";
-import { CTASection } from "@/components/CTASection";
-import { PageHero } from "@/components/PageHero";
-import { Section } from "@/components/Section";
+import { TechnicalBreadcrumbs as Breadcrumbs } from "@/lib/translations-technical-pages";
+import { TechnicalPageText } from "@/lib/translations-technical-pages";
+import { TechnicalCTASection as CTASection } from "@/lib/translations-technical-pages";
+import { TechnicalPageHero as PageHero } from "@/lib/translations-technical-pages";
+import { TechnicalPageSection as Section } from "@/lib/translations-technical-pages";
 
 export const metadata: Metadata = {
   title: "Technology Architecture",
@@ -45,7 +46,7 @@ export default function ArchitecturePage() {
                   key={step}
                   className="min-w-[180px] rounded-2xl border border-navy-700/15 bg-parchment-50 px-4 py-3 text-center text-sm font-medium"
                 >
-                  {step}
+                  {<TechnicalPageText text={step} />}
                 </div>
                 {index < flow.length - 1 && (
                   <span
@@ -69,44 +70,50 @@ export default function ArchitecturePage() {
         <div className="grid gap-6 md:grid-cols-2">
           <div className="rounded-2xl border border-navy-700/15 p-6">
             <h2 className="font-display text-2xl font-semibold">
-              Application layer
+              <TechnicalPageText text={"Application layer"} />
             </h2>
             <p className="mt-3 text-sm text-ink-soft">
-              The public-facing website and the DApp provide access points for
-              information, onboarding, education, community coordination, and
-              product interactions. They are designed to communicate clearly
-              before code becomes the primary experience.
+              <TechnicalPageText
+                text={
+                  "The public-facing website and the DApp provide access points for information, onboarding, education, community coordination, and product interactions. They are designed to communicate clearly before code becomes the primary experience."
+                }
+              />
             </p>
           </div>
           <div className="rounded-2xl border border-navy-700/15 p-6">
             <h2 className="font-display text-2xl font-semibold">
-              Wallet and chain layer
+              <TechnicalPageText text={"Wallet and chain layer"} />
             </h2>
             <p className="mt-3 text-sm text-ink-soft">
-              Celo provides the underlying blockchain environment. Wallet
-              support and stablecoin use are part of the practical user
-              experience, while CeloHT focuses on education, access, and human
-              coordination rather than operating the chain itself.
+              <TechnicalPageText
+                text={
+                  "Celo provides the underlying blockchain environment. Wallet support and stablecoin use are part of the practical user experience, while CeloHT focuses on education, access, and human coordination rather than operating the chain itself."
+                }
+              />
             </p>
           </div>
           <div className="rounded-2xl border border-navy-700/15 p-6">
             <h2 className="font-display text-2xl font-semibold">
-              Community layer
+              <TechnicalPageText text={"Community layer"} />
             </h2>
             <p className="mt-3 text-sm text-ink-soft">
-              Agents and local participants turn technical access into practical
-              literacy and local trust. This is where the system becomes useful
-              in real communities.
+              <TechnicalPageText
+                text={
+                  "Agents and local participants turn technical access into practical literacy and local trust. This is where the system becomes useful in real communities."
+                }
+              />
             </p>
           </div>
           <div className="rounded-2xl border border-navy-700/15 p-6">
             <h2 className="font-display text-2xl font-semibold">
-              Impact and verification layer
+              <TechnicalPageText text={"Impact and verification layer"} />
             </h2>
             <p className="mt-3 text-sm text-ink-soft">
-              Public data, verifiable records, and a transparent reporting model
-              help distinguish action from aspiration. The architecture is
-              designed so evidence can be checked by participants and observers.
+              <TechnicalPageText
+                text={
+                  "Public data, verifiable records, and a transparent reporting model help distinguish action from aspiration. The architecture is designed so evidence can be checked by participants and observers."
+                }
+              />
             </p>
           </div>
         </div>

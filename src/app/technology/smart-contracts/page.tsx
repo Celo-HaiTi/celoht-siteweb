@@ -1,5 +1,6 @@
 import { LocalizedLink } from "@/components/LocalizedLink";
 import type { LucideIcon } from "lucide-react";
+import type { ReactNode } from "react";
 import {
   ArrowDown,
   Blocks,
@@ -19,9 +20,11 @@ import {
 } from "lucide-react";
 import type { Metadata } from "next";
 
-import { Breadcrumbs } from "@/components/Breadcrumbs";
-import { PageHero } from "@/components/PageHero";
-import { Section } from "@/components/Section";
+import { TechnicalBreadcrumbs as Breadcrumbs } from "@/lib/translations-technical-pages";
+import { TechnicalPageText } from "@/lib/translations-technical-pages";
+import { TechnicalPageLabeledDiv } from "@/lib/translations-technical-pages";
+import { TechnicalPageHero as PageHero } from "@/lib/translations-technical-pages";
+import { TechnicalPageSection as Section } from "@/lib/translations-technical-pages";
 import { GITHUB_CONTRACTS_URL } from "@/lib/constants";
 
 export const metadata: Metadata = {
@@ -117,7 +120,7 @@ function FlowStep({
   children,
   icon: Icon,
 }: {
-  children: string;
+  children: ReactNode;
   icon: LucideIcon;
 }) {
   return (
@@ -140,9 +143,9 @@ function DownArrow() {
 
 function ContractLayerVisual() {
   return (
-    <div
+    <TechnicalPageLabeledDiv
       className="relative overflow-hidden rounded-3xl border border-parchment-100/12 bg-[radial-gradient(circle_at_50%_45%,rgba(255,212,59,0.12),transparent_24%),linear-gradient(145deg,#102640,#061426)] p-5 shadow-[0_24px_80px_rgba(2,8,20,0.35)] sm:p-8"
-      aria-label="CeloHT smart contract layer connected to six protocol components"
+      label="CeloHT smart contract layer connected to six protocol components"
       role="img"
     >
       <div
@@ -167,7 +170,7 @@ function ContractLayerVisual() {
                   className="shrink-0 text-gold-300"
                   aria-hidden="true"
                 />
-                <span>{item.title}</span>
+                <span>{<TechnicalPageText text={item.title} />}</span>
               </div>
             );
           })}
@@ -180,10 +183,10 @@ function ContractLayerVisual() {
               aria-hidden="true"
             />
             <p className="font-mono text-[0.62rem] uppercase tracking-[0.16em] text-gold-300">
-              CeloHT
+              <TechnicalPageText text={"CeloHT"} />
             </p>
             <p className="mt-1 font-display text-lg font-semibold text-parchment-50">
-              Smart Contract Layer
+              <TechnicalPageText text={"Smart Contract Layer"} />
             </p>
           </div>
         </div>
@@ -200,13 +203,13 @@ function ContractLayerVisual() {
                   className="shrink-0 text-gold-300"
                   aria-hidden="true"
                 />
-                <span>{item.title}</span>
+                <span>{<TechnicalPageText text={item.title} />}</span>
               </div>
             );
           })}
         </div>
       </div>
-    </div>
+    </TechnicalPageLabeledDiv>
   );
 }
 
@@ -229,18 +232,18 @@ export default function SmartContractsPage() {
         <div className="grid gap-8 lg:grid-cols-[1fr_1.05fr] lg:items-center">
           <div>
             <p className="max-w-2xl text-lg leading-8 text-parchment-100/80">
-              CeloHT uses smart contracts as a programmable infrastructure layer
-              for coordinating digital payments, agent-based services, education
-              initiatives, donations, and impact-oriented activities. The
-              architecture is designed to provide transparent, verifiable, and
-              permission-aware interactions onchain.
+              <TechnicalPageText
+                text={
+                  "CeloHT uses smart contracts as a programmable infrastructure layer for coordinating digital payments, agent-based services, education initiatives, donations, and impact-oriented activities. The architecture is designed to provide transparent, verifiable, and permission-aware interactions onchain."
+                }
+              />
             </p>
             <div className="mt-7 flex flex-wrap gap-3 text-xs font-semibold uppercase tracking-[0.12em] text-gold-300">
               <span className="rounded-full border border-gold-500/25 bg-gold-500/8 px-3 py-2">
-                Modular by design
+                <TechnicalPageText text={"Modular by design"} />
               </span>
               <span className="rounded-full border border-parchment-100/15 px-3 py-2 text-parchment-100/70">
-                Permission-aware
+                <TechnicalPageText text={"Permission-aware"} />
               </span>
             </div>
           </div>
@@ -250,9 +253,11 @@ export default function SmartContractsPage() {
 
       <Section eyebrow="Core components" title="Smart Contract Architecture">
         <p className="max-w-3xl text-parchment-100/70">
-          The CeloHT smart-contract layer is organized around modular components
-          that support different parts of the ecosystem while maintaining clear
-          separation of responsibilities.
+          <TechnicalPageText
+            text={
+              "The CeloHT smart-contract layer is organized around modular components that support different parts of the ecosystem while maintaining clear separation of responsibilities."
+            }
+          />
         </p>
         <div className="mt-8 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
           {architectureItems.map((item) => {
@@ -266,10 +271,10 @@ export default function SmartContractsPage() {
                   <Icon size={21} aria-hidden="true" />
                 </div>
                 <h3 className="mt-5 font-display text-xl font-semibold text-parchment-50">
-                  {item.title}
+                  {<TechnicalPageText text={item.title} />}
                 </h3>
                 <p className="mt-3 text-sm leading-7 text-parchment-100/68">
-                  {item.description}
+                  {<TechnicalPageText text={item.description} />}
                 </p>
               </article>
             );
@@ -284,38 +289,51 @@ export default function SmartContractsPage() {
         <div className="grid gap-8 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
           <div className="rounded-2xl border border-gold-500/20 bg-gold-500/5 p-6 sm:p-8">
             <div className="grid gap-3">
-              <FlowStep icon={UsersRound}>User / Agent</FlowStep>
+              <FlowStep icon={UsersRound}>
+                <TechnicalPageText text={"User / Agent"} />
+              </FlowStep>
               <DownArrow />
-              <FlowStep icon={Blocks}>CeloHT Application</FlowStep>
+              <FlowStep icon={Blocks}>
+                <TechnicalPageText text={"CeloHT Application"} />
+              </FlowStep>
               <DownArrow />
-              <FlowStep icon={WalletCards}>Wallet</FlowStep>
+              <FlowStep icon={WalletCards}>
+                <TechnicalPageText text={"Wallet"} />
+              </FlowStep>
               <DownArrow />
-              <FlowStep icon={Network}>Celo Network</FlowStep>
+              <FlowStep icon={Network}>
+                <TechnicalPageText text={"Celo Network"} />
+              </FlowStep>
               <DownArrow />
-              <FlowStep icon={ShieldCheck}>CeloHT Smart Contracts</FlowStep>
+              <FlowStep icon={ShieldCheck}>
+                <TechnicalPageText text={"CeloHT Smart Contracts"} />
+              </FlowStep>
               <DownArrow />
-              <FlowStep icon={Eye}>Onchain Events & Records</FlowStep>
+              <FlowStep icon={Eye}>
+                <TechnicalPageText text={"Onchain Events & Records"} />
+              </FlowStep>
             </div>
             <div className="mt-5 flex flex-wrap justify-center gap-2 text-xs text-parchment-100/70">
               <span className="rounded-full border border-parchment-100/15 px-3 py-1.5">
-                Community
+                <TechnicalPageText text={"Community"} />
               </span>
               <span className="rounded-full border border-parchment-100/15 px-3 py-1.5">
-                Services
+                <TechnicalPageText text={"Services"} />
               </span>
               <span className="rounded-full border border-parchment-100/15 px-3 py-1.5">
-                Education
+                <TechnicalPageText text={"Education"} />
               </span>
               <span className="rounded-full border border-parchment-100/15 px-3 py-1.5">
-                Impact
+                <TechnicalPageText text={"Impact"} />
               </span>
             </div>
           </div>
           <p className="max-w-2xl text-lg leading-8 text-parchment-100/75">
-            CeloHT applications interact with the smart-contract layer through
-            wallet-based transactions and onchain calls. Contract events and
-            transaction records can provide a transparent foundation for
-            applications, analytics, and impact tracking.
+            <TechnicalPageText
+              text={
+                "CeloHT applications interact with the smart-contract layer through wallet-based transactions and onchain calls. Contract events and transaction records can provide a transparent foundation for applications, analytics, and impact tracking."
+              }
+            />
           </p>
         </div>
       </Section>
@@ -332,10 +350,11 @@ export default function SmartContractsPage() {
               aria-hidden="true"
             />
             <p className="mt-5 text-sm leading-7 text-parchment-100/75">
-              The CeloHT architecture emphasizes non-custodial interaction
-              patterns where appropriate, allowing users and agents to interact
-              through their own wallets while smart contracts provide
-              programmable coordination and verification.
+              <TechnicalPageText
+                text={
+                  "The CeloHT architecture emphasizes non-custodial interaction patterns where appropriate, allowing users and agents to interact through their own wallets while smart contracts provide programmable coordination and verification."
+                }
+              />
             </p>
           </div>
           <div className="rounded-2xl border border-parchment-100/12 bg-navy-900/55 p-6 sm:p-8">
@@ -345,10 +364,11 @@ export default function SmartContractsPage() {
               aria-hidden="true"
             />
             <p className="mt-5 text-sm leading-7 text-parchment-100/75">
-              This architecture-level description does not assume that every
-              component follows the same custody model. The appropriate
-              interaction pattern depends on the service and its documented
-              contract responsibilities.
+              <TechnicalPageText
+                text={
+                  "This architecture-level description does not assume that every component follows the same custody model. The appropriate interaction pattern depends on the service and its documented contract responsibilities."
+                }
+              />
             </p>
           </div>
         </div>
@@ -382,10 +402,10 @@ export default function SmartContractsPage() {
             >
               <Icon className="text-gold-300" size={23} aria-hidden="true" />
               <h3 className="mt-4 font-display text-xl font-semibold">
-                {title}
+                {<TechnicalPageText text={title} />}
               </h3>
               <p className="mt-3 text-sm leading-7 text-parchment-100/70">
-                {text}
+                {<TechnicalPageText text={text} />}
               </p>
             </div>
           ))}
@@ -412,17 +432,16 @@ export default function SmartContractsPage() {
                   className="mt-0.5 shrink-0 text-gold-300"
                   aria-hidden="true"
                 />
-                <span>{item}</span>
+                <span>{<TechnicalPageText text={item} />}</span>
               </div>
             ))}
           </div>
           <p className="text-sm leading-7 text-parchment-100/70">
-            Security is treated as a core architectural concern. The contract
-            layer uses explicit roles and bounded responsibilities, with
-            test-driven contract development supporting review of behavior and
-            invariants. Critical production contracts should be designed for
-            independent security review and audit; this architecture overview
-            does not claim that such a review has occurred.
+            <TechnicalPageText
+              text={
+                "Security is treated as a core architectural concern. The contract layer uses explicit roles and bounded responsibilities, with test-driven contract development supporting review of behavior and invariants. Critical production contracts should be designed for independent security review and audit; this architecture overview does not claim that such a review has occurred."
+              }
+            />
           </p>
         </div>
       </Section>
@@ -440,7 +459,7 @@ export default function SmartContractsPage() {
             ].map((item, index, stack) => (
               <div key={item} className="contents">
                 <div className="flex min-h-14 items-center justify-center rounded-xl border border-parchment-100/12 bg-navy-900/70 px-3 py-3 text-center text-sm font-semibold text-parchment-50">
-                  {item}
+                  {<TechnicalPageText text={item} />}
                 </div>
                 {index < stack.length - 1 && (
                   <ArrowDown
@@ -461,10 +480,11 @@ export default function SmartContractsPage() {
       >
         <div className="grid gap-8 lg:grid-cols-[0.85fr_1.15fr] lg:items-center">
           <p className="text-lg leading-8 text-parchment-100/75">
-            Blockchain transactions provide publicly verifiable records of
-            contract interactions. The architecture can support transparent
-            application and impact records without relying on private reporting
-            alone.
+            <TechnicalPageText
+              text={
+                "Blockchain transactions provide publicly verifiable records of contract interactions. The architecture can support transparent application and impact records without relying on private reporting alone."
+              }
+            />
           </p>
           <div className="grid gap-3 sm:grid-cols-2">
             {[
@@ -484,7 +504,7 @@ export default function SmartContractsPage() {
                   className="shrink-0 text-gold-300"
                   aria-hidden="true"
                 />
-                {item}
+                {<TechnicalPageText text={item} />}
               </div>
             ))}
           </div>
@@ -496,7 +516,8 @@ export default function SmartContractsPage() {
           <div className="rounded-2xl border border-gold-500/20 bg-gold-500/5 p-6 sm:p-8">
             <div className="flex items-center gap-3 font-display text-lg font-semibold text-parchment-50">
               <Network className="text-gold-300" size={21} aria-hidden="true" />
-              Agent Registry
+
+              <TechnicalPageText text={"Agent Registry"} />
             </div>
             <div className="ml-2 mt-4 grid gap-2 border-l border-gold-300/35 pl-5 text-sm text-parchment-100/75">
               {architectureItems.slice(1).map((item) => (
@@ -504,16 +525,17 @@ export default function SmartContractsPage() {
                   key={item.title}
                   className="relative py-1.5 before:absolute before:-left-[1.55rem] before:top-1/2 before:h-px before:w-5 before:bg-gold-300/35"
                 >
-                  {item.title}
+                  {<TechnicalPageText text={item.title} />}
                 </div>
               ))}
             </div>
           </div>
           <p className="max-w-2xl text-lg leading-8 text-parchment-100/75">
-            Separating components allows CeloHT to evolve individual services
-            without unnecessarily coupling every application feature to a single
-            contract. Each domain can retain a clear responsibility while
-            sharing a coherent access-control and payment model.
+            <TechnicalPageText
+              text={
+                "Separating components allows CeloHT to evolve individual services without unnecessarily coupling every application feature to a single contract. Each domain can retain a clear responsibility while sharing a coherent access-control and payment model."
+              }
+            />
           </p>
         </div>
       </Section>
@@ -532,10 +554,10 @@ export default function SmartContractsPage() {
               >
                 <Icon size={20} className="text-gold-300" aria-hidden="true" />
                 <h3 className="mt-4 font-display text-lg font-semibold">
-                  {principle.title}
+                  {<TechnicalPageText text={principle.title} />}
                 </h3>
                 <p className="mt-2 text-sm leading-6 text-parchment-100/68">
-                  {principle.description}
+                  {<TechnicalPageText text={principle.description} />}
                 </p>
               </article>
             );
@@ -547,26 +569,39 @@ export default function SmartContractsPage() {
         <div className="grid gap-8 lg:grid-cols-[1fr_0.9fr] lg:items-center">
           <div className="rounded-2xl border border-parchment-100/12 bg-[linear-gradient(145deg,rgba(16,38,64,0.9),rgba(6,20,38,0.9))] p-5 sm:p-8">
             <div className="grid gap-3">
-              <FlowStep icon={UsersRound}>CeloHT Users</FlowStep>
-              <DownArrow />
-              <FlowStep icon={WalletCards}>Wallets</FlowStep>
-              <DownArrow />
-              <FlowStep icon={Blocks}>CeloHT DApp / Applications</FlowStep>
-              <DownArrow />
-              <FlowStep icon={ShieldCheck}>
-                CeloHT Smart Contract Layer
+              <FlowStep icon={UsersRound}>
+                <TechnicalPageText text={"CeloHT Users"} />
               </FlowStep>
               <DownArrow />
-              <FlowStep icon={Network}>Celo Network</FlowStep>
+              <FlowStep icon={WalletCards}>
+                <TechnicalPageText text={"Wallets"} />
+              </FlowStep>
+              <DownArrow />
+              <FlowStep icon={Blocks}>
+                <TechnicalPageText text={"CeloHT DApp / Applications"} />
+              </FlowStep>
+              <DownArrow />
+              <FlowStep icon={ShieldCheck}>
+                <TechnicalPageText text={"CeloHT Smart Contract Layer"} />
+              </FlowStep>
+              <DownArrow />
+              <FlowStep icon={Network}>
+                <TechnicalPageText text={"Celo Network"} />
+              </FlowStep>
               <DownArrow />
               <FlowStep icon={CircleDollarSign}>
-                USDm / CELO ecosystem infrastructure
+                <TechnicalPageText
+                  text={"USDm / CELO ecosystem infrastructure"}
+                />
               </FlowStep>
             </div>
           </div>
           <p className="text-xl leading-9 text-parchment-100/80">
-            Designed to connect CeloHT&apos;s real-world initiatives with
-            programmable blockchain infrastructure.
+            <TechnicalPageText
+              text={
+                "Designed to connect CeloHT's real-world initiatives with programmable blockchain infrastructure."
+              }
+            />
           </p>
         </div>
       </Section>
@@ -574,18 +609,23 @@ export default function SmartContractsPage() {
       <section className="mx-auto max-w-6xl px-4 py-14 sm:px-6 lg:py-20">
         <div className="border border-navy-800 bg-navy-950 px-6 py-12 text-center text-parchment-50 shadow-[0_20px_50px_rgba(8,18,37,0.14)] sm:px-16 sm:py-14">
           <h2 className="font-display text-3xl font-semibold sm:text-4xl">
-            Explore the CeloHT Smart Contract Code
+            <TechnicalPageText
+              text={"Explore the CeloHT Smart Contract Code"}
+            />
           </h2>
           <p className="mx-auto mt-4 max-w-xl text-parchment-100/75">
-            Explore the open-source smart-contract architecture and
-            implementation.
+            <TechnicalPageText
+              text={
+                "Explore the open-source smart-contract architecture and implementation."
+              }
+            />
           </p>
           <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
             <LocalizedLink
               href="/dapp"
               className="inline-flex min-h-12 items-center rounded-md bg-gold-500 px-6 py-3 text-sm font-bold text-navy-950 transition-colors hover:bg-gold-300 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold-300"
             >
-              Explore the DApp
+              <TechnicalPageText text={"Explore the DApp"} />
             </LocalizedLink>
             <a
               href={GITHUB_CONTRACTS_URL}
@@ -593,7 +633,7 @@ export default function SmartContractsPage() {
               rel="noopener noreferrer"
               className="inline-flex min-h-12 items-center rounded-md border border-parchment-100/30 px-6 py-3 text-sm font-semibold text-parchment-50 transition-colors hover:border-gold-300 hover:text-gold-300 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold-300"
             >
-              View the Smart Contracts Repository
+              <TechnicalPageText text={"View the Smart Contracts Repository"} />
             </a>
           </div>
         </div>

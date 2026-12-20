@@ -5,6 +5,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { PageHero } from "@/components/PageHero";
 import { Section } from "@/components/Section";
 import { CTASection } from "@/components/CTASection";
+import { LocalizedText } from "@/components/LocalizedText";
 
 export const metadata: Metadata = {
   title: "Documentation",
@@ -67,7 +68,7 @@ export default function DocumentationPage() {
           {groups.map((group) => (
             <div key={group.heading}>
               <h2 className="font-display text-xl font-semibold">
-                {group.heading}
+                <LocalizedText>{group.heading}</LocalizedText>
               </h2>
               <ul className="mt-3 space-y-2">
                 {group.links.map((link) => (
@@ -76,7 +77,7 @@ export default function DocumentationPage() {
                       href={link.href}
                       className="text-sm text-ink-soft underline underline-offset-2 hover:text-ink dark:text-parchment-100/70 dark:hover:text-parchment-100"
                     >
-                      {link.label}
+                      <LocalizedText>{link.label}</LocalizedText>
                     </LocalizedLink>
                   </li>
                 ))}

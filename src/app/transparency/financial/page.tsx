@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
-import { Breadcrumbs } from "@/components/Breadcrumbs";
-import { CTASection } from "@/components/CTASection";
-import { PageHero } from "@/components/PageHero";
-import { Section } from "@/components/Section";
+import { TechnicalBreadcrumbs as Breadcrumbs } from "@/lib/translations-technical-pages";
+import { TechnicalPageText } from "@/lib/translations-technical-pages";
+import { TechnicalCTASection as CTASection } from "@/lib/translations-technical-pages";
+import { TechnicalPageHero as PageHero } from "@/lib/translations-technical-pages";
+import { TechnicalPageSection as Section } from "@/lib/translations-technical-pages";
 
 export const metadata: Metadata = {
   title: "Financial Transparency",
@@ -41,7 +42,7 @@ export default function FinancialTransparencyPage() {
               key={item}
               className="rounded-xl border border-navy-700/15 p-4 text-sm text-ink-soft"
             >
-              {item}
+              {<TechnicalPageText text={item} />}
             </div>
           ))}
         </div>
@@ -50,16 +51,18 @@ export default function FinancialTransparencyPage() {
       <Section eyebrow="Key principle" title="No hidden allocation">
         <div className="max-w-3xl space-y-4 text-ink-soft">
           <p>
-            Transparency is more important than perfect reporting in one moment.
-            The goal is to make the logic of funding and allocation
-            understandable to ordinary users, even when a project does not
-            publish every internal financial detail in public.
+            <TechnicalPageText
+              text={
+                "Transparency is more important than perfect reporting in one moment. The goal is to make the logic of funding and allocation understandable to ordinary users, even when a project does not publish every internal financial detail in public."
+              }
+            />
           </p>
           <p>
-            That means distinguishing between genuinely public information,
-            operationally sensitive information, and future reporting
-            priorities. CeloHT does not invent revenue, user growth, or treasury
-            figures it cannot verify.
+            <TechnicalPageText
+              text={
+                "That means distinguishing between genuinely public information, operationally sensitive information, and future reporting priorities. CeloHT does not invent revenue, user growth, or treasury figures it cannot verify."
+              }
+            />
           </p>
         </div>
       </Section>

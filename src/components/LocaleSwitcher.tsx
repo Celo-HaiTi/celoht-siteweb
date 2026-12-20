@@ -6,6 +6,7 @@ import {
   localeNames,
   locales,
   switchLocalePath,
+  translateText,
   type Locale,
 } from "@/lib/i18n";
 
@@ -25,7 +26,7 @@ export function LocaleSwitcher({ fullLabel = false }: { fullLabel?: boolean }) {
     >
       <Globe2 size={16} aria-hidden="true" className="shrink-0 text-gold-300" />
       {fullLabel ? (
-        <span className="mr-auto">Language</span>
+        <span className="mr-auto">{translateText("Language", current)}</span>
       ) : (
         <span className="sm:hidden">{current.toUpperCase()}</span>
       )}
@@ -36,7 +37,7 @@ export function LocaleSwitcher({ fullLabel = false }: { fullLabel?: boolean }) {
           window.location.assign(switchLocalePath(pathname, locale));
         }}
         className="absolute inset-0 h-full w-full cursor-pointer opacity-0"
-        aria-label="Change language"
+        aria-label={translateText("Change language", current)}
       >
         {locales.map((locale) => (
           <option key={locale} value={locale}>

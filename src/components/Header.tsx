@@ -9,7 +9,12 @@ import { primaryNav } from "@/lib/nav";
 import { DAPP_URL, assetPath } from "@/lib/constants";
 import { SearchDialog } from "@/components/SearchDialog";
 import { LocaleSwitcher } from "@/components/LocaleSwitcher";
-import { getLocaleFromPathname, localizedHref, type Locale } from "@/lib/i18n";
+import {
+  getLocaleFromPathname,
+  localizedHref,
+  translateText,
+  type Locale,
+} from "@/lib/i18n";
 
 const navLabels: Record<Locale, Record<string, string>> = {
   en: {},
@@ -82,7 +87,10 @@ export function Header() {
           </span>
         </Link>
 
-        <nav aria-label="Primary" className="hidden lg:block">
+        <nav
+          aria-label={translateText("Primary navigation", locale)}
+          className="hidden lg:block"
+        >
           <ul className="flex items-center gap-1 rounded-full border border-parchment-100/10 bg-white/[0.03] p-1">
             {primaryNav.map((item) => {
               const href = localizedHref(item.href, locale);
@@ -114,12 +122,12 @@ export function Header() {
             href={DAPP_URL}
             target="_blank"
             rel="noreferrer"
-            aria-label="Open CeloHT dApp"
+            aria-label={translateText("Open CeloHT dApp", locale)}
             className="celoht-header-cta group relative inline-flex items-center gap-1.5 overflow-hidden rounded-full border border-parchment-100/25 bg-white/4 px-2.5 py-1.5 font-mono text-[0.58rem] font-semibold uppercase tracking-[0.16em] text-parchment-50 shadow-[0_0_0_1px_rgba(255,255,255,0.08),0_10px_24px_rgba(8,18,37,0.18)] transition-all duration-300 hover:-translate-y-0.5 hover:border-gold-300 hover:text-gold-300 hover:shadow-[0_0_0_1px_rgba(247,208,70,0.25),0_18px_36px_rgba(247,208,70,0.22)] sm:px-3 sm:py-2 sm:text-[0.65rem]"
           >
             <span className="celoht-header-cta-shine" aria-hidden="true" />
             <span className="relative z-10 inline-flex items-center gap-1.5">
-              Open CeloHT dApp
+              {translateText("Open CeloHT dApp", locale)}
               <ArrowUpRight
                 size={14}
                 aria-hidden="true"
@@ -135,7 +143,9 @@ export function Header() {
             className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-parchment-100/25 text-parchment-50 transition-colors hover:border-gold-500 hover:text-gold-300 lg:hidden"
           >
             <span className="sr-only">
-              {menuOpen ? "Close menu" : "Open menu"}
+              {menuOpen
+                ? translateText("Close menu", locale)
+                : translateText("Open menu", locale)}
             </span>
             {menuOpen ? (
               <X size={20} aria-hidden="true" />
@@ -149,7 +159,7 @@ export function Header() {
       {menuOpen && (
         <nav
           id="mobile-nav"
-          aria-label="Mobile"
+          aria-label={translateText("Mobile navigation", locale)}
           className="border-t border-parchment-100/15 bg-navy-950/95 px-4 pb-4 backdrop-blur-xl lg:hidden"
         >
           <ul className="flex flex-col gap-1 pt-2">

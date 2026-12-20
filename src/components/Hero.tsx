@@ -1,3 +1,5 @@
+"use client";
+
 import { LocalizedLink } from "@/components/LocalizedLink";
 
 import Image from "next/image";
@@ -13,6 +15,8 @@ import {
 import { DAPP_URL, assetPath } from "@/lib/constants";
 import { LiveInfoBar } from "@/components/LiveInfoBar";
 import { LocalizedText } from "@/components/LocalizedText";
+import { usePathname } from "next/navigation";
+import { getLocaleFromPathname, translateText } from "@/lib/i18n";
 
 const orbitItems = [
   {
@@ -38,6 +42,8 @@ const orbitItems = [
 ];
 
 export function Hero() {
+  const pathname = usePathname();
+  const locale = getLocaleFromPathname(pathname);
   return (
     <>
       <LiveInfoBar />
@@ -117,13 +123,13 @@ export function Hero() {
 
           <div className="celoht-hero-visual relative flex min-h-[22rem] items-center justify-center overflow-hidden rounded-[1.75rem] border border-parchment-100/15 bg-[radial-gradient(circle_at_50%_35%,rgba(245,200,66,0.22),transparent_24%),linear-gradient(160deg,#0b1120_0%,#0f172a_36%,#111827_100%)] p-4 lg:min-h-[30rem]">
             <div className="absolute left-5 right-5 top-5 flex items-center justify-between border-b border-parchment-100/10 pb-3 font-mono text-[0.55rem] uppercase tracking-[0.18em] text-parchment-100/45 sm:left-7 sm:right-7 sm:top-7">
-              <span>Product preview</span>
+              <span>{translateText("Product preview", locale)}</span>
               <span className="inline-flex items-center gap-2 text-forest-400">
                 <span
                   className="h-1.5 w-1.5 rounded-full bg-forest-400"
                   aria-hidden="true"
                 />
-                Open ecosystem
+                {translateText("Open ecosystem", locale)}
               </span>
             </div>
             <div className="absolute inset-0 opacity-90">
@@ -145,7 +151,7 @@ export function Hero() {
                       aria-hidden="true"
                       className="text-gold-300"
                     />
-                    {label}
+                    {translateText(label, locale)}
                   </div>
                 );
               })}
@@ -162,7 +168,7 @@ export function Hero() {
                   />
                   <Image
                     src={assetPath("/celoht-logo.png")}
-                    alt="CeloHT logo"
+                    alt={translateText("CeloHT logo", locale)}
                     width={128}
                     height={128}
                     priority
@@ -190,11 +196,11 @@ export function Hero() {
                 href={DAPP_URL}
                 target="_blank"
                 rel="noreferrer"
-                aria-label="Open CeloHT wallet access"
+                aria-label={translateText("Open CeloHT wallet access", locale)}
                 className="celoht-wallet-orbit group absolute left-1/2 top-1/2 inline-flex items-center gap-2 rounded-full border border-forest-500/30 bg-forest-500/10 px-3 py-1.5 text-[0.56rem] font-semibold uppercase tracking-[0.14em] text-forest-300 shadow-[0_12px_24px_rgba(24,119,86,0.22)] transition-all duration-300 hover:-translate-y-0.5 hover:border-gold-300 hover:text-gold-300"
               >
                 <WalletCards size={12} aria-hidden="true" />
-                Wallet access
+                {translateText("Wallet access", locale)}
               </LocalizedLink>
             </div>
           </div>

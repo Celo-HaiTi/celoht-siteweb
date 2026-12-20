@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import { ArrowUpRight } from "lucide-react";
-import { Breadcrumbs } from "@/components/Breadcrumbs";
-import { CTASection } from "@/components/CTASection";
-import { PageHero } from "@/components/PageHero";
-import { Section } from "@/components/Section";
+import { TechnicalBreadcrumbs as Breadcrumbs } from "@/lib/translations-technical-pages";
+import { TechnicalPageText } from "@/lib/translations-technical-pages";
+import { TechnicalCTASection as CTASection } from "@/lib/translations-technical-pages";
+import { TechnicalPageHero as PageHero } from "@/lib/translations-technical-pages";
+import { TechnicalPageSection as Section } from "@/lib/translations-technical-pages";
 import { getStatusLabel, publicProjects } from "@/lib/open-source-professional";
 import { GITHUB_ORG_URL } from "@/lib/constants";
 
@@ -54,7 +55,7 @@ export default function ProjectsPage() {
                   id={`${category}-title`}
                   className="mb-4 font-display text-2xl font-semibold"
                 >
-                  {category}
+                  {<TechnicalPageText text={category} />}
                 </h3>
                 <div className="grid gap-4 md:grid-cols-2">
                   {projects.map((project) => (
@@ -64,32 +65,38 @@ export default function ProjectsPage() {
                     >
                       <div className="flex items-start justify-between gap-4">
                         <h4 className="font-display text-xl font-semibold">
-                          {project.name}
+                          {<TechnicalPageText text={project.name} />}
                         </h4>
                         <span className="shrink-0 rounded-full border border-navy-700/20 px-2.5 py-1 text-xs font-semibold text-ink-soft dark:border-parchment-100/15 dark:text-parchment-100/70">
-                          {statusLabel[project.status] ??
-                            getStatusLabel(project.status)}
+                          {
+                            <TechnicalPageText
+                              text={
+                                statusLabel[project.status] ??
+                                getStatusLabel(project.status)
+                              }
+                            />
+                          }
                         </span>
                       </div>
                       <p className="mt-3 text-sm leading-6 text-ink-soft dark:text-parchment-100/70">
-                        {project.purpose}
+                        {<TechnicalPageText text={project.purpose} />}
                       </p>
                       <dl className="mt-5 space-y-2 border-t border-navy-700/10 pt-4 text-sm dark:border-parchment-100/10">
                         <div>
                           <dt className="font-semibold text-gold-800 dark:text-gold-300">
-                            Role
+                            <TechnicalPageText text={"Role"} />
                           </dt>
                           <dd className="mt-1 text-ink-soft dark:text-parchment-100/70">
-                            {project.role}
+                            {<TechnicalPageText text={project.role} />}
                           </dd>
                         </div>
                         {project.technology && (
                           <div>
                             <dt className="font-semibold text-gold-800 dark:text-gold-300">
-                              Technology
+                              <TechnicalPageText text={"Technology"} />
                             </dt>
                             <dd className="mt-1 text-ink-soft dark:text-parchment-100/70">
-                              {project.technology}
+                              {<TechnicalPageText text={project.technology} />}
                             </dd>
                           </div>
                         )}
@@ -101,7 +108,7 @@ export default function ProjectsPage() {
                           rel="noopener noreferrer"
                           className="mt-6 inline-flex w-fit items-center gap-2 font-semibold text-ink underline-offset-4 hover:text-gold-800 hover:underline dark:text-parchment-50 dark:hover:text-gold-300"
                         >
-                          View repository
+                          <TechnicalPageText text={"View repository"} />
                           <ArrowUpRight size={16} aria-hidden="true" />
                         </a>
                       )}
@@ -119,11 +126,11 @@ export default function ProjectsPage() {
         title="Repository presence is not a production claim"
       >
         <p className="max-w-3xl text-base leading-7 text-ink-soft dark:text-parchment-100/70">
-          “Live” means the repository is an active public reference or operating
-          public layer. “In development” identifies infrastructure that is being
-          built or verified and should not be read as a promise of production
-          availability. Pilot and planned work are labeled separately as it
-          matures.
+          <TechnicalPageText
+            text={
+              "“Live” means the repository is an active public reference or operating public layer. “In development” identifies infrastructure that is being built or verified and should not be read as a promise of production availability. Pilot and planned work are labeled separately as it matures."
+            }
+          />
         </p>
       </Section>
 

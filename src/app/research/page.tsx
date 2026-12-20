@@ -3,6 +3,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { CTASection } from "@/components/CTASection";
 import { PageHero } from "@/components/PageHero";
 import { Section } from "@/components/Section";
+import { LocalizedText } from "@/components/LocalizedText";
 
 export const metadata: Metadata = {
   title: "Research",
@@ -45,8 +46,8 @@ export default function ResearchPage() {
       />
 
       <Section
-        eyebrow="What the research covers"
-        title="A public evidence base"
+        eyebrow={<LocalizedText>What the research covers</LocalizedText>}
+        title={<LocalizedText>A public evidence base</LocalizedText>}
       >
         <div className="grid gap-6 md:grid-cols-2">
           {studies.map((study) => (
@@ -55,36 +56,47 @@ export default function ResearchPage() {
               className="rounded-2xl border border-navy-700/15 p-6"
             >
               <h2 className="font-display text-2xl font-semibold">
-                {study.title}
+                <LocalizedText>{study.title}</LocalizedText>
               </h2>
-              <p className="mt-3 text-sm text-ink-soft">{study.summary}</p>
+              <p className="mt-3 text-sm text-ink-soft">
+                <LocalizedText>{study.summary}</LocalizedText>
+              </p>
             </article>
           ))}
         </div>
       </Section>
 
       <Section
-        eyebrow="How it is used"
-        title="Research as a tool for practical action"
+        eyebrow={<LocalizedText>How it is used</LocalizedText>}
+        title={
+          <LocalizedText>Research as a tool for practical action</LocalizedText>
+        }
       >
         <div className="max-w-3xl space-y-4 text-ink-soft">
           <p>
-            Research is used to shape program decisions, not just to document
-            them afterward. That means studying wallets, incentives, trust,
-            training flow, and environmental application in the social contexts
-            that matter.
+            <LocalizedText>
+              Research is used to shape program decisions, not just to document
+              them afterward. That means studying wallets, incentives, trust,
+              training flow, and environmental application in the social
+              contexts that matter.
+            </LocalizedText>
           </p>
           <p>
-            Where formal publications are not yet complete, CeloHT distinguishes
-            between published work, in-progress studies, and future research
-            priorities. This keeps the website honest and avoids claiming a
-            level of formalization the project has not yet reached.
+            <LocalizedText>
+              Where formal publications are not yet complete, CeloHT
+              distinguishes between published work, in-progress studies, and
+              future research priorities. This keeps the website honest and
+              avoids claiming a level of formalization the project has not yet
+              reached.
+            </LocalizedText>
           </p>
           <p>
-            In practice, the research layer complements the website’s public
-            documentation: the site explains the mission, the DApp and
-            architecture show the technical system, and the research layer
-            explains the evidence and assumptions behind the model.
+            <LocalizedText>
+              In practice, the research layer complements the website’s public
+              documentation: the site explains the mission, the DApp and
+              architecture show the technical system, and the research layer
+              explains the evidence and assumptions behind the model.
+            </LocalizedText>
           </p>
         </div>
       </Section>

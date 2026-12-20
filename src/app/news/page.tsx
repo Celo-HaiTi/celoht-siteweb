@@ -4,6 +4,7 @@ import { PageHero } from "@/components/PageHero";
 import { Section } from "@/components/Section";
 import { CTASection } from "@/components/CTASection";
 import { DISCORD_URL } from "@/lib/constants";
+import { LocalizedText } from "@/components/LocalizedText";
 
 export const metadata: Metadata = {
   title: "News",
@@ -56,10 +57,10 @@ export default function NewsPage() {
                 {post.date}
               </time>
               <h2 className="mt-1 font-display text-2xl font-semibold">
-                {post.title}
+                <LocalizedText>{post.title}</LocalizedText>
               </h2>
               <p className="mt-2 text-sm text-ink-soft dark:text-parchment-100/70">
-                {post.body}
+                <LocalizedText>{post.body}</LocalizedText>
               </p>
             </li>
           ))}

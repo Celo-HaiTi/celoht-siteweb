@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
-import { Breadcrumbs } from "@/components/Breadcrumbs";
-import { CTASection } from "@/components/CTASection";
-import { PageHero } from "@/components/PageHero";
-import { Section } from "@/components/Section";
+import { TechnicalBreadcrumbs as Breadcrumbs } from "@/lib/translations-technical-pages";
+import { TechnicalPageText } from "@/lib/translations-technical-pages";
+import { TechnicalCTASection as CTASection } from "@/lib/translations-technical-pages";
+import { TechnicalPageHero as PageHero } from "@/lib/translations-technical-pages";
+import { TechnicalPageSection as Section } from "@/lib/translations-technical-pages";
 
 export const metadata: Metadata = {
   title: "Agent Network",
@@ -51,7 +52,7 @@ export default function AgentsPage() {
               key={item}
               className="rounded-xl border border-navy-700/15 p-4 text-sm text-ink-soft"
             >
-              {item}
+              {<TechnicalPageText text={item} />}
             </div>
           ))}
         </div>
@@ -65,9 +66,11 @@ export default function AgentsPage() {
               className="rounded-2xl border border-navy-700/15 p-6"
             >
               <h2 className="font-display text-2xl font-semibold">
-                {item.title}
+                {<TechnicalPageText text={item.title} />}
               </h2>
-              <p className="mt-3 text-sm text-ink-soft">{item.text}</p>
+              <p className="mt-3 text-sm text-ink-soft">
+                {<TechnicalPageText text={item.text} />}
+              </p>
             </div>
           ))}
         </div>
@@ -76,22 +79,25 @@ export default function AgentsPage() {
       <Section eyebrow="Participation" title="How someone can become an agent">
         <div className="max-w-3xl space-y-4 text-ink-soft">
           <p>
-            The exact agent recruitment and training process is documented as
-            part of the project’s public governance and program material. At
-            this stage, the model is designed to be community-based and locally
-            accountable.
+            <TechnicalPageText
+              text={
+                "The exact agent recruitment and training process is documented as part of the project’s public governance and program material. At this stage, the model is designed to be community-based and locally accountable."
+              }
+            />
           </p>
           <p>
-            A prospective agent should expect to complete onboarding, receive
-            core training, and be prepared to support users with attention to
-            security, trust, and community context. A formal revenue or
-            commission model is not presented here as a confirmed public policy;
-            that information is still described as under development or not yet
-            finalized where appropriate.
+            <TechnicalPageText
+              text={
+                "A prospective agent should expect to complete onboarding, receive core training, and be prepared to support users with attention to security, trust, and community context. A formal revenue or commission model is not presented here as a confirmed public policy; that information is still described as under development or not yet finalized where appropriate."
+              }
+            />
           </p>
           <p className="font-medium text-ink">
-            Coming soon: finalized agent operating policy, onboarding
-            requirements, and compensation framework.
+            <TechnicalPageText
+              text={
+                "Coming soon: finalized agent operating policy, onboarding requirements, and compensation framework."
+              }
+            />
           </p>
         </div>
       </Section>

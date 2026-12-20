@@ -1,6 +1,7 @@
 import { LocalizedLink } from "@/components/LocalizedLink";
 
 import type { ReactNode } from "react";
+import { LocalizedText } from "@/components/LocalizedText";
 
 type Props = {
   number: string;
@@ -36,12 +37,14 @@ export function PillarCard({
         </span>
         <span className="font-mono text-xs text-muted">{number}</span>
       </div>
-      <h3 className="mt-4 font-display text-2xl font-semibold">{title}</h3>
+      <h3 className="mt-4 font-display text-2xl font-semibold">
+        <LocalizedText>{title}</LocalizedText>
+      </h3>
       <p className="mt-2 flex-1 text-sm leading-6 text-ink-soft">
-        {description}
+        <LocalizedText>{description}</LocalizedText>
       </p>
       <span className="mt-5 inline-flex items-center gap-1 text-sm font-bold text-navy-900 group-hover:gap-2">
-        Learn more
+        <LocalizedText>Learn more</LocalizedText>
         <span aria-hidden="true">→</span>
       </span>
     </LocalizedLink>

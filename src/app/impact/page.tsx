@@ -1,11 +1,12 @@
 import { LocalizedLink } from "@/components/LocalizedLink";
 import type { Metadata } from "next";
 
-import { Breadcrumbs } from "@/components/Breadcrumbs";
-import { PageHero } from "@/components/PageHero";
-import { Section } from "@/components/Section";
+import { TechnicalBreadcrumbs as Breadcrumbs } from "@/lib/translations-technical-pages";
+import { TechnicalPageText } from "@/lib/translations-technical-pages";
+import { TechnicalPageHero as PageHero } from "@/lib/translations-technical-pages";
+import { TechnicalPageSection as Section } from "@/lib/translations-technical-pages";
 import { StatGrid } from "@/components/StatGrid";
-import { CTASection } from "@/components/CTASection";
+import { TechnicalCTASection as CTASection } from "@/lib/translations-technical-pages";
 
 export const metadata: Metadata = {
   title: "Impact",
@@ -37,47 +38,83 @@ export default function ImpactPage() {
 
       <Section eyebrow="Education" title="What we measure">
         <ul className="max-w-2xl space-y-2 text-sm text-ink-soft dark:text-parchment-100/70">
-          <li>Training completion and participation records</li>
-          <li>Knowledge-check results and learning progress</li>
-          <li>Session feedback and material relevance</li>
+          <li>
+            <TechnicalPageText
+              text={"Training completion and participation records"}
+            />
+          </li>
+          <li>
+            <TechnicalPageText
+              text={"Knowledge-check results and learning progress"}
+            />
+          </li>
+          <li>
+            <TechnicalPageText
+              text={"Session feedback and material relevance"}
+            />
+          </li>
         </ul>
       </Section>
 
       <Section eyebrow="Agent Network" title="What we measure">
         <ul className="max-w-2xl space-y-2 text-sm text-ink-soft dark:text-parchment-100/70">
-          <li>Onboarding and training status</li>
-          <li>Service-related activity and local support patterns</li>
-          <li>Retention and operational quality over time</li>
+          <li>
+            <TechnicalPageText text={"Onboarding and training status"} />
+          </li>
+          <li>
+            <TechnicalPageText
+              text={"Service-related activity and local support patterns"}
+            />
+          </li>
+          <li>
+            <TechnicalPageText
+              text={"Retention and operational quality over time"}
+            />
+          </li>
         </ul>
       </Section>
 
       <Section eyebrow="Reforestation" title="What we measure">
         <ul className="max-w-2xl space-y-2 text-sm text-ink-soft dark:text-parchment-100/70">
-          <li>Planting records and supporting evidence</li>
-          <li>Verification status and monitoring observations</li>
-          <li>Public reporting tied to official reporting periods</li>
+          <li>
+            <TechnicalPageText
+              text={"Planting records and supporting evidence"}
+            />
+          </li>
+          <li>
+            <TechnicalPageText
+              text={"Verification status and monitoring observations"}
+            />
+          </li>
+          <li>
+            <TechnicalPageText
+              text={"Public reporting tied to official reporting periods"}
+            />
+          </li>
         </ul>
       </Section>
 
       <Section eyebrow="Public reporting" title="Starting in Phase 3">
         <p className="max-w-3xl text-ink-soft dark:text-parchment-100/75">
-          CeloHT commits to an annual transparency and impact report covering
-          all three pillars, in addition to recurring monthly community updates.
-          See{" "}
+          <TechnicalPageText
+            text={
+              "CeloHT commits to an annual transparency and impact report covering all three pillars, in addition to recurring monthly community updates. See"
+            }
+          />{" "}
           <LocalizedLink
             href="/transparency"
             className="underline underline-offset-2"
           >
-            Transparency
+            <TechnicalPageText text={"Transparency"} />
           </LocalizedLink>{" "}
-          for how we report, and{" "}
+          <TechnicalPageText text={"for how we report, and"} />{" "}
           <LocalizedLink
             href="/roadmap"
             className="underline underline-offset-2"
           >
-            Roadmap
+            <TechnicalPageText text={"Roadmap"} />
           </LocalizedLink>{" "}
-          for the timeline.
+          <TechnicalPageText text={"for the timeline."} />
         </p>
       </Section>
 

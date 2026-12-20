@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
-import { Breadcrumbs } from "@/components/Breadcrumbs";
-import { CTASection } from "@/components/CTASection";
-import { PageHero } from "@/components/PageHero";
-import { Section } from "@/components/Section";
+import { TechnicalBreadcrumbs as Breadcrumbs } from "@/lib/translations-technical-pages";
+import { TechnicalPageText } from "@/lib/translations-technical-pages";
+import { TechnicalCTASection as CTASection } from "@/lib/translations-technical-pages";
+import { TechnicalPageHero as PageHero } from "@/lib/translations-technical-pages";
+import { TechnicalPageSection as Section } from "@/lib/translations-technical-pages";
 
 export const metadata: Metadata = {
   title: "On-chain Transparency",
@@ -44,7 +45,7 @@ export default function OnChainTransparencyPage() {
               key={item}
               className="rounded-xl border border-navy-700/15 p-4 text-sm text-ink-soft"
             >
-              {item}
+              {<TechnicalPageText text={item} />}
             </div>
           ))}
         </div>
@@ -56,17 +57,18 @@ export default function OnChainTransparencyPage() {
       >
         <div className="max-w-3xl space-y-4 text-ink-soft">
           <p>
-            Some actions are inherently public on a blockchain, but not every
-            project decision, personal record, or operational detail is intended
-            for public disclosure. Transparent governance means publishing what
-            can be responsibly shared without exposing sensitive information or
-            creating security risks.
+            <TechnicalPageText
+              text={
+                "Some actions are inherently public on a blockchain, but not every project decision, personal record, or operational detail is intended for public disclosure. Transparent governance means publishing what can be responsibly shared without exposing sensitive information or creating security risks."
+              }
+            />
           </p>
           <p>
-            The project does not claim on-chain data where it has not been
-            published or verified. Where addresses or explorer links are not yet
-            confirmed, this website will clearly state that the information is
-            pending publication rather than inventing it.
+            <TechnicalPageText
+              text={
+                "The project does not claim on-chain data where it has not been published or verified. Where addresses or explorer links are not yet confirmed, this website will clearly state that the information is pending publication rather than inventing it."
+              }
+            />
           </p>
         </div>
       </Section>

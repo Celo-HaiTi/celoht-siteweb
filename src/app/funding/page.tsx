@@ -1,7 +1,8 @@
 import { LocalizedLink } from "@/components/LocalizedLink";
 import type { Metadata } from "next";
 
-import { DocumentationArticle } from "@/components/DocumentationArticle";
+import { TechnicalDocumentationArticle as DocumentationArticle } from "@/lib/translations-technical-pages";
+import { TechnicalPageText } from "@/lib/translations-technical-pages";
 
 export const metadata: Metadata = {
   title: "Funding Model",
@@ -21,12 +22,27 @@ export default function FundingPage() {
           title: "Published sources",
           children: (
             <ul className="max-w-3xl list-disc space-y-3 pl-6 text-ink-soft">
-              <li>Celo ecosystem grants and aligned programs.</li>
-              <li>Strategic partnerships tied to specific project work.</li>
-              <li>Voluntary community contributions.</li>
               <li>
-                Direct donations routed to a specific registered project where
-                the DApp flow supports it.
+                <TechnicalPageText
+                  text={"Celo ecosystem grants and aligned programs."}
+                />
+              </li>
+              <li>
+                <TechnicalPageText
+                  text={"Strategic partnerships tied to specific project work."}
+                />
+              </li>
+              <li>
+                <TechnicalPageText
+                  text={"Voluntary community contributions."}
+                />
+              </li>
+              <li>
+                <TechnicalPageText
+                  text={
+                    "Direct donations routed to a specific registered project where the DApp flow supports it."
+                  }
+                />
               </li>
             </ul>
           ),
@@ -35,15 +51,18 @@ export default function FundingPage() {
           title: "What funding is not",
           children: (
             <p className="max-w-3xl text-ink-soft">
-              CeloHT does not raise funds by selling a native project token,
-              running an ICO or IDO, or offering an investment product. The{" "}
+              <TechnicalPageText
+                text={
+                  "CeloHT does not raise funds by selling a native project token, running an ICO or IDO, or offering an investment product. The"
+                }
+              />{" "}
               <LocalizedLink
                 href="/no-token-policy"
                 className="font-semibold text-gold-300 hover:text-gold-500"
               >
-                No-Token Policy
+                <TechnicalPageText text={"No-Token Policy"} />
               </LocalizedLink>{" "}
-              is the dedicated public statement.
+              <TechnicalPageText text={"is the dedicated public statement."} />
             </p>
           ),
         },
@@ -51,11 +70,11 @@ export default function FundingPage() {
           title: "Allocation and sustainability",
           children: (
             <p className="max-w-3xl text-ink-soft">
-              Published policy identifies education material, agent-network
-              operations, and reforestation as core uses. The long-term
-              direction is to reduce dependence on grants through reasonable,
-              transparent service fees within the agent network while keeping
-              claims tied to verified reporting.
+              <TechnicalPageText
+                text={
+                  "Published policy identifies education material, agent-network operations, and reforestation as core uses. The long-term direction is to reduce dependence on grants through reasonable, transparent service fees within the agent network while keeping claims tied to verified reporting."
+                }
+              />
             </p>
           ),
         },
@@ -63,22 +82,25 @@ export default function FundingPage() {
           title: "Accountability",
           children: (
             <p className="max-w-3xl text-ink-soft">
-              Financial transparency is connected to governance and public
-              reporting. See{" "}
+              <TechnicalPageText
+                text={
+                  "Financial transparency is connected to governance and public reporting. See"
+                }
+              />{" "}
               <LocalizedLink
                 href="/transparency/financial"
                 className="font-semibold text-gold-300 hover:text-gold-500"
               >
-                Financial Transparency
+                <TechnicalPageText text={"Financial Transparency"} />
               </LocalizedLink>{" "}
-              for the public reporting model and{" "}
+              <TechnicalPageText text={"for the public reporting model and"} />{" "}
               <LocalizedLink
                 href="/governance"
                 className="font-semibold text-gold-300 hover:text-gold-500"
               >
-                Governance
+                <TechnicalPageText text={"Governance"} />
               </LocalizedLink>{" "}
-              for decision responsibilities.
+              <TechnicalPageText text={"for decision responsibilities."} />
             </p>
           ),
         },

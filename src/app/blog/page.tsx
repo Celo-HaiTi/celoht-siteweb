@@ -5,6 +5,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { PageHero } from "@/components/PageHero";
 import { Section } from "@/components/Section";
 import { blogPosts } from "@/lib/blog";
+import { LocalizedText } from "@/components/LocalizedText";
 
 export const metadata: Metadata = {
   title: "Blog",
@@ -32,20 +33,22 @@ export default function BlogIndexPage() {
               className="block rounded-2xl border border-navy-700/15 p-6 transition-colors hover:border-gold-500/50 dark:border-parchment-100/10"
             >
               <time className="font-mono text-xs uppercase tracking-wide text-ink-soft dark:text-parchment-100/50">
-                {new Date(post.date).toLocaleDateString("en-US", {
-                  year: "numeric",
-                  month: "long",
-                  day: "numeric",
-                })}
+                <LocalizedText>
+                  {new Date(post.date).toLocaleDateString("en-US", {
+                    year: "numeric",
+                    month: "long",
+                    day: "numeric",
+                  })}
+                </LocalizedText>
               </time>
               <h2 className="mt-2 font-display text-2xl font-semibold">
-                {post.title}
+                <LocalizedText>{post.title}</LocalizedText>
               </h2>
               <p className="mt-2 text-sm text-ink-soft dark:text-parchment-100/70">
-                {post.excerpt}
+                <LocalizedText>{post.excerpt}</LocalizedText>
               </p>
               <p className="mt-3 text-sm font-medium text-gold-800 dark:text-gold-300">
-                Read more →
+                <LocalizedText>Read more →</LocalizedText>
               </p>
             </LocalizedLink>
           ))}

@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
-import { Breadcrumbs } from "@/components/Breadcrumbs";
-import { PageHero } from "@/components/PageHero";
-import { Section } from "@/components/Section";
-import { CTASection } from "@/components/CTASection";
+import { TechnicalBreadcrumbs as Breadcrumbs } from "@/lib/translations-technical-pages";
+import { TechnicalPageText } from "@/lib/translations-technical-pages";
+import { TechnicalPageHero as PageHero } from "@/lib/translations-technical-pages";
+import { TechnicalPageSection as Section } from "@/lib/translations-technical-pages";
+import { TechnicalCTASection as CTASection } from "@/lib/translations-technical-pages";
 
 export const metadata: Metadata = {
   title: "Agent Network",
@@ -40,7 +41,7 @@ export default function AgentNetworkPage() {
               key={item}
               className="rounded-xl border border-navy-700/15 p-5 text-sm text-ink-soft dark:border-parchment-100/10 dark:text-parchment-100/70"
             >
-              {item}
+              {<TechnicalPageText text={item} />}
             </div>
           ))}
         </div>
@@ -49,28 +50,51 @@ export default function AgentNetworkPage() {
       <Section eyebrow="Operating standards" title="How agents work">
         <div className="grid gap-4 sm:grid-cols-2">
           <div className="rounded-xl border border-navy-700/15 p-5 dark:border-parchment-100/10">
-            <h3 className="font-semibold">Fee transparency</h3>
+            <h3 className="font-semibold">
+              <TechnicalPageText text={"Fee transparency"} />
+            </h3>
             <p className="mt-2 text-sm text-ink-soft dark:text-parchment-100/70">
-              Any fee must be disclosed clearly before a transaction happens.
+              <TechnicalPageText
+                text={
+                  "Any fee must be disclosed clearly before a transaction happens."
+                }
+              />
             </p>
           </div>
           <div className="rounded-xl border border-navy-700/15 p-5 dark:border-parchment-100/10">
-            <h3 className="font-semibold">Identity verification</h3>
+            <h3 className="font-semibold">
+              <TechnicalPageText text={"Identity verification"} />
+            </h3>
             <p className="mt-2 text-sm text-ink-soft dark:text-parchment-100/70">
-              A lightweight process adapted to local context, reducing fraud
-              without creating unreasonable barriers.
+              <TechnicalPageText
+                text={
+                  "A lightweight process adapted to local context, reducing fraud without creating unreasonable barriers."
+                }
+              />
             </p>
           </div>
           <div className="rounded-xl border border-navy-700/15 p-5 dark:border-parchment-100/10">
-            <h3 className="font-semibold">Ongoing training</h3>
+            <h3 className="font-semibold">
+              <TechnicalPageText text={"Ongoing training"} />
+            </h3>
             <p className="mt-2 text-sm text-ink-soft dark:text-parchment-100/70">
-              Regular refresher sessions, not a one-time certification.
+              <TechnicalPageText
+                text={
+                  "Regular refresher sessions, not a one-time certification."
+                }
+              />
             </p>
           </div>
           <div className="rounded-xl border border-navy-700/15 p-5 dark:border-parchment-100/10">
-            <h3 className="font-semibold">Code of conduct</h3>
+            <h3 className="font-semibold">
+              <TechnicalPageText text={"Code of conduct"} />
+            </h3>
             <p className="mt-2 text-sm text-ink-soft dark:text-parchment-100/70">
-              Specific standards designed to protect users from exploitation.
+              <TechnicalPageText
+                text={
+                  "Specific standards designed to protect users from exploitation."
+                }
+              />
             </p>
           </div>
         </div>
@@ -84,7 +108,7 @@ export default function AgentNetworkPage() {
                 {index + 1}
               </span>
               <span className="pt-1 text-sm text-ink-soft dark:text-parchment-100/70">
-                {step}
+                {<TechnicalPageText text={step} />}
               </span>
             </li>
           ))}
@@ -96,9 +120,11 @@ export default function AgentNetworkPage() {
         title="Many agents wear two hats"
       >
         <p className="max-w-3xl text-ink-soft dark:text-parchment-100/75">
-          Some community agents also take on responsibility for coordinating
-          local reforestation activity, creating a direct operational link
-          between financial inclusion and environmental sustainability.
+          <TechnicalPageText
+            text={
+              "Some community agents also take on responsibility for coordinating local reforestation activity, creating a direct operational link between financial inclusion and environmental sustainability."
+            }
+          />
         </p>
       </Section>
 

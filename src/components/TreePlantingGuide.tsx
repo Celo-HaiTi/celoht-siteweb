@@ -16,6 +16,7 @@ import {
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { PageHero } from "@/components/PageHero";
 import { Section } from "@/components/Section";
+import { LocalizedText } from "@/components/LocalizedText";
 
 type GuideStep = {
   number: string;
@@ -167,12 +168,12 @@ export function TreePlantingGuide() {
                       {step.number}
                     </p>
                     <h2 className="mt-1 font-display text-xl font-semibold">
-                      {step.title}
+                      <LocalizedText>{step.title}</LocalizedText>
                     </h2>
                   </div>
                 </div>
                 <p className="mt-5 text-sm leading-6 text-ink-soft dark:text-parchment-100/70">
-                  {step.detail}
+                  <LocalizedText>{step.detail}</LocalizedText>
                 </p>
               </article>
             );
@@ -184,20 +185,21 @@ export function TreePlantingGuide() {
         <div className="mx-auto grid max-w-6xl gap-8 px-4 py-12 sm:px-6 lg:grid-cols-[1fr_auto] lg:items-center lg:py-16">
           <div>
             <p className="font-mono text-xs uppercase tracking-[0.2em] text-forest-100">
-              {content.calloutEyebrow}
+              <LocalizedText>{content.calloutEyebrow}</LocalizedText>
             </p>
             <h2 className="mt-3 font-display text-3xl font-semibold">
-              {content.calloutTitle}
+              <LocalizedText>{content.calloutTitle}</LocalizedText>
             </h2>
             <p className="mt-4 max-w-2xl text-sm leading-6 text-forest-50/80">
-              {content.calloutBody}
+              <LocalizedText>{content.calloutBody}</LocalizedText>
             </p>
           </div>
           <LocalizedLink
             href={content.pillarHref}
             className="inline-flex w-fit items-center gap-2 rounded-full bg-gold-500 px-5 py-3 text-sm font-semibold text-navy-950 transition-colors hover:bg-gold-300"
           >
-            {content.backLink} <span aria-hidden="true">→</span>
+            <LocalizedText>{content.backLink}</LocalizedText>{" "}
+            <span aria-hidden="true">→</span>
           </LocalizedLink>
         </div>
       </section>

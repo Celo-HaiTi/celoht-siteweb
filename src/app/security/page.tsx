@@ -1,9 +1,10 @@
 import { LocalizedLink } from "@/components/LocalizedLink";
 import type { Metadata } from "next";
 
-import { Breadcrumbs } from "@/components/Breadcrumbs";
-import { PageHero } from "@/components/PageHero";
-import { Section } from "@/components/Section";
+import { TechnicalBreadcrumbs as Breadcrumbs } from "@/lib/translations-technical-pages";
+import { TechnicalPageText } from "@/lib/translations-technical-pages";
+import { TechnicalPageHero as PageHero } from "@/lib/translations-technical-pages";
+import { TechnicalPageSection as Section } from "@/lib/translations-technical-pages";
 
 export const metadata: Metadata = {
   title: "Security",
@@ -25,17 +26,20 @@ export default function SecurityPage() {
       <Section eyebrow="Reporting" title="Where to send a vulnerability report">
         <ul className="max-w-2xl space-y-2 text-sm text-ink-soft dark:text-parchment-100/70">
           <li>
-            Email:{" "}
+            <TechnicalPageText text={"Email:"} />{" "}
             <a
               href="mailto:security@celoht.com"
               className="underline underline-offset-2"
             >
-              security@celoht.com
+              <TechnicalPageText text={"security@celoht.com"} />
             </a>
           </li>
           <li>
-            For a sensitive issue, use the private address above and never share
-            personal data, a private key, or a recovery phrase.
+            <TechnicalPageText
+              text={
+                "For a sensitive issue, use the private address above and never share personal data, a private key, or a recovery phrase."
+              }
+            />
           </li>
         </ul>
       </Section>
@@ -43,13 +47,27 @@ export default function SecurityPage() {
       <Section eyebrow="This website" title="Practices">
         <ul className="max-w-2xl space-y-2 text-sm text-ink-soft dark:text-parchment-100/70">
           <li>
-            Security headers are configured for supported hosts; static hosting
-            uses the public host policy in <code>public/_headers</code>.
+            <TechnicalPageText
+              text={
+                "Security headers are configured for supported hosts; static hosting uses the public host policy in"
+              }
+            />{" "}
+            <code>
+              <TechnicalPageText text={"public/_headers"} />
+            </code>
+            .
           </li>
-          <li>No secrets committed - environment variables only</li>
           <li>
-            Dependency and repository security practices are documented in the
-            public GitHub organization and repository policies.
+            <TechnicalPageText
+              text={"No secrets committed - environment variables only"}
+            />
+          </li>
+          <li>
+            <TechnicalPageText
+              text={
+                "Dependency and repository security practices are documented in the public GitHub organization and repository policies."
+              }
+            />
           </li>
         </ul>
       </Section>
@@ -57,38 +75,53 @@ export default function SecurityPage() {
       <Section eyebrow="The dApp and contracts" title="Practices">
         <ul className="max-w-2xl space-y-2 text-sm text-ink-soft dark:text-parchment-100/70">
           <li>
-            OpenZeppelin&rsquo;s audited AccessControl, Pausable, and
-            ReentrancyGuard base contracts
+            <TechnicalPageText
+              text={
+                "OpenZeppelin’s audited AccessControl, Pausable, and ReentrancyGuard base contracts"
+              }
+            />
           </li>
           <li>
-            DonationManager&rsquo;s platform fee is hard-capped at 5% directly
-            in the contract code
+            <TechnicalPageText
+              text={
+                "DonationManager’s platform fee is hard-capped at 5% directly in the contract code"
+              }
+            />
           </li>
           <li>
-            Contract deployment and test claims are maintained in the dedicated
-            smart-contract repository, not represented as website activity.
+            <TechnicalPageText
+              text={
+                "Contract deployment and test claims are maintained in the dedicated smart-contract repository, not represented as website activity."
+              }
+            />
           </li>
         </ul>
       </Section>
 
       <Section eyebrow="User protection" title="Simple, verifiable rules">
         <p className="max-w-2xl text-sm leading-6 text-ink-soft dark:text-parchment-100/70">
-          CeloHT never asks for a recovery phrase, private key, or password. The{" "}
+          <TechnicalPageText
+            text={
+              "CeloHT never asks for a recovery phrase, private key, or password. The"
+            }
+          />{" "}
           <LocalizedLink
             href="/support"
             className="underline underline-offset-2"
           >
-            Support
+            <TechnicalPageText text={"Support"} />
           </LocalizedLink>{" "}
-          and
+          <TechnicalPageText text={"and"} />
           <LocalizedLink
             href="/contact"
             className="underline underline-offset-2"
           >
             {" "}
-            Contact
+            <TechnicalPageText text={"Contact"} />
           </LocalizedLink>{" "}
-          show the right channels for each request.
+          <TechnicalPageText
+            text={"show the right channels for each request."}
+          />
         </p>
       </Section>
     </>

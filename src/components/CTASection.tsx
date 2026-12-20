@@ -38,7 +38,7 @@ export function CTASection({
                 rel="noreferrer"
                 className="inline-flex min-h-12 items-center rounded-md bg-gold-500 px-6 py-3 text-sm font-bold text-navy-950 transition-colors hover:bg-gold-300"
               >
-                {primary.label}
+                <LocalizedText>{primary.label}</LocalizedText>
               </a>
             ) : (
               <LocalizedLink

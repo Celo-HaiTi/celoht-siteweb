@@ -5,6 +5,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { CTASection } from "@/components/CTASection";
 import { PageHero } from "@/components/PageHero";
 import { Section } from "@/components/Section";
+import { LocalizedText } from "@/components/LocalizedText";
 
 export const metadata: Metadata = {
   title: "Documentation",
@@ -61,8 +62,10 @@ export default function DocumentationHubPage() {
       />
 
       <Section
-        eyebrow="Browse by audience"
-        title="Documentation built for real users"
+        eyebrow={<LocalizedText>Browse by audience</LocalizedText>}
+        title={
+          <LocalizedText>Documentation built for real users</LocalizedText>
+        }
       >
         <div className="grid gap-8 lg:grid-cols-3">
           {audiences.map((group) => (
@@ -71,7 +74,7 @@ export default function DocumentationHubPage() {
               className="rounded-2xl border border-navy-700/15 p-6"
             >
               <h2 className="font-display text-2xl font-semibold">
-                {group.heading}
+                <LocalizedText>{group.heading}</LocalizedText>
               </h2>
               <ul className="mt-5 space-y-3">
                 {group.items.map((item) => (
@@ -80,7 +83,7 @@ export default function DocumentationHubPage() {
                       href={item.href}
                       className="text-sm text-ink-soft underline-offset-2 hover:text-ink hover:underline"
                     >
-                      {item.title}
+                      <LocalizedText>{item.title}</LocalizedText>
                     </LocalizedLink>
                   </li>
                 ))}
@@ -91,33 +94,41 @@ export default function DocumentationHubPage() {
       </Section>
 
       <Section
-        eyebrow="Documentation principles"
-        title="Clear before technical"
+        eyebrow={<LocalizedText>Documentation principles</LocalizedText>}
+        title={<LocalizedText>Clear before technical</LocalizedText>}
       >
         <div className="grid gap-6 md:grid-cols-3">
           <div className="rounded-2xl border border-navy-700/15 p-6">
             <h3 className="font-display text-xl font-semibold">
-              Understand first
+              <LocalizedText>Understand first</LocalizedText>
             </h3>
             <p className="mt-3 text-sm text-ink-soft">
-              The website explains what CeloHT is, why it exists, and what
-              problems it is trying to solve.
-            </p>
-          </div>
-          <div className="rounded-2xl border border-navy-700/15 p-6">
-            <h3 className="font-display text-xl font-semibold">Verify next</h3>
-            <p className="mt-3 text-sm text-ink-soft">
-              Governance, security, and transparency pages show the published
-              framework behind each decision.
+              <LocalizedText>
+                The website explains what CeloHT is, why it exists, and what
+                problems it is trying to solve.
+              </LocalizedText>
             </p>
           </div>
           <div className="rounded-2xl border border-navy-700/15 p-6">
             <h3 className="font-display text-xl font-semibold">
-              Act with context
+              <LocalizedText>Verify next</LocalizedText>
             </h3>
             <p className="mt-3 text-sm text-ink-soft">
-              The site pages provide useful context before any action or
-              contact.
+              <LocalizedText>
+                Governance, security, and transparency pages show the published
+                framework behind each decision.
+              </LocalizedText>
+            </p>
+          </div>
+          <div className="rounded-2xl border border-navy-700/15 p-6">
+            <h3 className="font-display text-xl font-semibold">
+              <LocalizedText>Act with context</LocalizedText>
+            </h3>
+            <p className="mt-3 text-sm text-ink-soft">
+              <LocalizedText>
+                The site pages provide useful context before any action or
+                contact.
+              </LocalizedText>
             </p>
           </div>
         </div>

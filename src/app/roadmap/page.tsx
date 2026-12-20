@@ -3,6 +3,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { PageHero } from "@/components/PageHero";
 import { Section } from "@/components/Section";
 import { CTASection } from "@/components/CTASection";
+import { LocalizedText } from "@/components/LocalizedText";
 
 export const metadata: Metadata = {
   title: "Roadmap",
@@ -120,14 +121,15 @@ export default function RoadmapPage() {
             >
               <div className="flex flex-wrap items-center justify-between gap-3">
                 <h2 className="font-display text-2xl font-semibold sm:text-3xl">
-                  {phase.name}
+                  <LocalizedText>{phase.name}</LocalizedText>
                 </h2>
                 <span className="rounded-md bg-gold-500/20 px-3 py-2 font-mono text-xs font-semibold uppercase tracking-wide text-gold-800">
-                  {phase.window} · {phase.status}
+                  <LocalizedText>{phase.window}</LocalizedText> ·{" "}
+                  <LocalizedText>{phase.status}</LocalizedText>
                 </span>
               </div>
               <p className="mt-3 max-w-2xl text-sm text-ink-soft dark:text-parchment-100/70">
-                {phase.goal}
+                <LocalizedText>{phase.goal}</LocalizedText>
               </p>
               <ul className="mt-5 space-y-2">
                 {phase.milestones.map((milestone) => (
@@ -152,10 +154,13 @@ export default function RoadmapPage() {
                           : "text-ink-soft dark:text-parchment-100/70"
                       }
                     >
-                      {milestone.text}
+                      <LocalizedText>{milestone.text}</LocalizedText>
                       <span className="sr-only">
                         {" "}
-                        - {milestone.done ? "done" : "not yet started"}
+                        -{" "}
+                        <LocalizedText>
+                          {milestone.done ? "done" : "not yet started"}
+                        </LocalizedText>
                       </span>
                     </span>
                   </li>

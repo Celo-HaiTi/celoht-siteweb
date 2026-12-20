@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
-import { Breadcrumbs } from "@/components/Breadcrumbs";
-import { CTASection } from "@/components/CTASection";
+import { TechnicalBreadcrumbs as Breadcrumbs } from "@/lib/translations-technical-pages";
+import { TechnicalPageText } from "@/lib/translations-technical-pages";
+import { TechnicalCTASection as CTASection } from "@/lib/translations-technical-pages";
 import { LaunchDappButton } from "@/components/LaunchDappButton";
-import { PageHero } from "@/components/PageHero";
-import { Section } from "@/components/Section";
+import { TechnicalPageHero as PageHero } from "@/lib/translations-technical-pages";
+import { TechnicalPageSection as Section } from "@/lib/translations-technical-pages";
 import { DAPP_URL } from "@/lib/constants";
 
 export const metadata: Metadata = {
@@ -67,10 +68,10 @@ export default function DAppPage() {
               className="rounded-2xl border border-navy-700/15 p-6"
             >
               <h2 className="font-display text-2xl font-semibold">
-                {feature.title}
+                {<TechnicalPageText text={feature.title} />}
               </h2>
               <p className="mt-3 text-sm text-ink-soft">
-                {feature.description}
+                {<TechnicalPageText text={feature.description} />}
               </p>
             </div>
           ))}
@@ -83,16 +84,18 @@ export default function DAppPage() {
       >
         <div className="max-w-3xl space-y-4 text-ink-soft">
           <p>
-            The DApp is not a technical appendix to the website. It is one of
-            the core public experiences through which people can learn, connect,
-            transact, support initiatives, and participate in community
-            processes.
+            <TechnicalPageText
+              text={
+                "The DApp is not a technical appendix to the website. It is one of the core public experiences through which people can learn, connect, transact, support initiatives, and participate in community processes."
+              }
+            />
           </p>
           <p>
-            It works best in relation to the wider CeloHT ecosystem: education
-            teaches the fundamentals, agents provide trusted local support,
-            payments flow through wallet-compatible tools, and transparent
-            reporting keeps the larger mission understandable.
+            <TechnicalPageText
+              text={
+                "It works best in relation to the wider CeloHT ecosystem: education teaches the fundamentals, agents provide trusted local support, payments flow through wallet-compatible tools, and transparent reporting keeps the larger mission understandable."
+              }
+            />
           </p>
         </div>
       </Section>
@@ -100,9 +103,11 @@ export default function DAppPage() {
       <Section eyebrow="Launch" title="Try the product">
         <div className="rounded-2xl border border-gold-500/30 bg-gold-500/10 p-6 sm:p-8">
           <p className="max-w-2xl text-ink-soft">
-            Use the DApp to explore the product experience, connect a wallet,
-            and continue into the broader CeloHT ecosystem with appropriate
-            wallet and network guidance.
+            <TechnicalPageText
+              text={
+                "Use the DApp to explore the product experience, connect a wallet, and continue into the broader CeloHT ecosystem with appropriate wallet and network guidance."
+              }
+            />
           </p>
           <div className="mt-6 flex flex-wrap items-center gap-4">
             <LaunchDappButton size="lg" />
@@ -112,7 +117,7 @@ export default function DAppPage() {
               rel="noreferrer"
               className="text-sm font-semibold underline-offset-4 hover:underline"
             >
-              Open directly
+              <TechnicalPageText text={"Open directly"} />
             </a>
           </div>
         </div>

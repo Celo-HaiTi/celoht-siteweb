@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import { CircleDollarSign, Fuel, Network, WalletCards } from "lucide-react";
-import { Breadcrumbs } from "@/components/Breadcrumbs";
-import { PageHero } from "@/components/PageHero";
-import { Section } from "@/components/Section";
-import { CTASection } from "@/components/CTASection";
+import { TechnicalBreadcrumbs as Breadcrumbs } from "@/lib/translations-technical-pages";
+import { TechnicalPageText } from "@/lib/translations-technical-pages";
+import { TechnicalPageHero as PageHero } from "@/lib/translations-technical-pages";
+import { TechnicalPageSection as Section } from "@/lib/translations-technical-pages";
+import { TechnicalCTASection as CTASection } from "@/lib/translations-technical-pages";
 import { WalletConnectivitySection } from "@/components/WalletConnectivitySection";
 
 export const metadata: Metadata = {
@@ -76,19 +77,19 @@ export default function TechnologyPage() {
                     <Icon size={21} aria-hidden="true" />
                   </div>
                   <span className="font-mono text-[0.62rem] tracking-[0.16em] text-parchment-100/40">
-                    {card.number}
+                    {<TechnicalPageText text={card.number} />}
                   </span>
                 </div>
                 <div className="relative mt-7">
                   <p className="font-mono text-[0.62rem] uppercase tracking-[0.18em] text-gold-300">
-                    {card.label}
+                    {<TechnicalPageText text={card.label} />}
                   </p>
                   <h3 className="mt-2 font-display text-2xl font-semibold text-parchment-50">
-                    {card.title}
+                    {<TechnicalPageText text={card.title} />}
                   </h3>
                 </div>
                 <p className="relative mt-4 text-sm leading-7 text-parchment-100/70">
-                  {card.description}
+                  {<TechnicalPageText text={card.description} />}
                 </p>
               </article>
             );
@@ -101,10 +102,11 @@ export default function TechnologyPage() {
         title="Governed, not assumed"
       >
         <p className="max-w-3xl text-ink-soft dark:text-parchment-100/75">
-          Celo and Valora are our current standard, but we&rsquo;re aware the
-          crypto ecosystem keeps evolving. Any change to this foundational
-          technology has to go through our governance process and be documented
-          publicly.
+          <TechnicalPageText
+            text={
+              "Celo and Valora are our current standard, but we’re aware the crypto ecosystem keeps evolving. Any change to this foundational technology has to go through our governance process and be documented publicly."
+            }
+          />
         </p>
       </Section>
 

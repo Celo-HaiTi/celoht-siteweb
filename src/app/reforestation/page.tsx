@@ -5,6 +5,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { PageHero } from "@/components/PageHero";
 import { Section } from "@/components/Section";
 import { CTASection } from "@/components/CTASection";
+import { LocalizedText } from "@/components/LocalizedText";
 
 export const metadata: Metadata = {
   title: "Reforestation",
@@ -24,87 +25,134 @@ export default function ReforestationPage() {
         tone="forest"
       />
 
-      <Section title="Why this belongs in a financial initiative">
+      <Section
+        title={
+          <LocalizedText>
+            Why this belongs in a financial initiative
+          </LocalizedText>
+        }
+      >
         <p className="max-w-3xl text-ink-soft dark:text-parchment-100/75">
-          Haiti faces serious environmental challenges, including significant
-          deforestation. Communities that depend on agriculture and natural
-          resources feel that impact directly in their economic security. We see
-          environmental health and financial health as connected, not as
-          separate goals competing for attention.
+          <LocalizedText>
+            Haiti faces serious environmental challenges, including significant
+            deforestation. Communities that depend on agriculture and natural
+            resources feel that impact directly in their economic security. We
+            see environmental health and financial health as connected, not as
+            separate goals competing for attention.
+          </LocalizedText>
         </p>
       </Section>
 
-      <Section eyebrow="How it works" title="Evidence-based workflow">
+      <Section
+        eyebrow={<LocalizedText>How it works</LocalizedText>}
+        title={<LocalizedText>Evidence-based workflow</LocalizedText>}
+      >
         <div className="grid gap-4 sm:grid-cols-2">
           <div className="rounded-2xl border border-forest-500/30 p-6">
-            <h3 className="font-semibold">Planting activity</h3>
+            <h3 className="font-semibold">
+              <LocalizedText>Planting activity</LocalizedText>
+            </h3>
             <p className="mt-2 text-sm text-ink-soft dark:text-parchment-100/70">
-              Community-led environmental restoration begins with local planting
-              activity and participation.
+              <LocalizedText>
+                Community-led environmental restoration begins with local
+                planting activity and participation.
+              </LocalizedText>
             </p>
           </div>
           <div className="rounded-2xl border border-forest-500/30 p-6">
-            <h3 className="font-semibold">Evidence collection</h3>
+            <h3 className="font-semibold">
+              <LocalizedText>Evidence collection</LocalizedText>
+            </h3>
             <p className="mt-2 text-sm text-ink-soft dark:text-parchment-100/70">
-              Records may include location, species, quantity, participants,
-              photographs, and other appropriate documentation.
+              <LocalizedText>
+                Records may include location, species, quantity, participants,
+                photographs, and other appropriate documentation.
+              </LocalizedText>
             </p>
           </div>
           <div className="rounded-2xl border border-forest-500/30 p-6">
-            <h3 className="font-semibold">Verification</h3>
+            <h3 className="font-semibold">
+              <LocalizedText>Verification</LocalizedText>
+            </h3>
             <p className="mt-2 text-sm text-ink-soft dark:text-parchment-100/70">
-              Field evidence is reviewed before any program claim is treated as
-              verified impact.
+              <LocalizedText>
+                Field evidence is reviewed before any program claim is treated
+                as verified impact.
+              </LocalizedText>
             </p>
           </div>
           <div className="rounded-2xl border border-forest-500/30 p-6">
-            <h3 className="font-semibold">Monitoring and reporting</h3>
+            <h3 className="font-semibold">
+              <LocalizedText>Monitoring and reporting</LocalizedText>
+            </h3>
             <p className="mt-2 text-sm text-ink-soft dark:text-parchment-100/70">
-              Long-term monitoring and public reporting help distinguish active
-              restoration from one-time planting activity.
+              <LocalizedText>
+                Long-term monitoring and public reporting help distinguish
+                active restoration from one-time planting activity.
+              </LocalizedText>
             </p>
           </div>
         </div>
       </Section>
 
-      <Section eyebrow="Core principles" title="Structure, not slogans">
+      <Section
+        eyebrow={<LocalizedText>Core principles</LocalizedText>}
+        title={<LocalizedText>Structure, not slogans</LocalizedText>}
+      >
         <ul className="max-w-3xl space-y-3 text-ink-soft dark:text-parchment-100/75">
           <li>
-            Planting activity is only part of the story; evidence, verification,
-            and monitoring matter just as much.
+            <LocalizedText>
+              Planting activity is only part of the story; evidence,
+              verification, and monitoring matter just as much.
+            </LocalizedText>
           </li>
           <li>
-            The program builds on existing local agricultural knowledge instead
-            of importing an outside model without adaptation.
+            <LocalizedText>
+              The program builds on existing local agricultural knowledge
+              instead of importing an outside model without adaptation.
+            </LocalizedText>
           </li>
           <li>
-            Public reporting remains tied to official evidence and reporting
-            periods; no unverified totals are treated as current impact.
+            <LocalizedText>
+              Public reporting remains tied to official evidence and reporting
+              periods; no unverified totals are treated as current impact.
+            </LocalizedText>
           </li>
         </ul>
       </Section>
 
-      <Section eyebrow="Current status" title="Design and pilot planning">
+      <Section
+        eyebrow={<LocalizedText>Current status</LocalizedText>}
+        title={<LocalizedText>Design and pilot planning</LocalizedText>}
+      >
         <p className="max-w-3xl text-ink-soft dark:text-parchment-100/75">
-          As of this writing, the reforestation program remains in design and
-          pilot planning. Verified totals, survival statistics, hectares, and
-          other environmental totals are only reported when they are backed by
-          official reporting periods and appropriate evidence.
+          <LocalizedText>
+            As of this writing, the reforestation program remains in design and
+            pilot planning. Verified totals, survival statistics, hectares, and
+            other environmental totals are only reported when they are backed by
+            official reporting periods and appropriate evidence.
+          </LocalizedText>
         </p>
       </Section>
 
-      <Section eyebrow="Take action" title="Plant a tree">
+      <Section
+        eyebrow={<LocalizedText>Take action</LocalizedText>}
+        title={<LocalizedText>Plant a tree</LocalizedText>}
+      >
         <div className="grid gap-8 lg:grid-cols-[1fr_0.8fr] lg:items-center">
           <p className="max-w-2xl text-lg leading-8 text-ink-soft dark:text-parchment-100/75">
-            Learn how to choose a young tree, prepare the ground, plant it
-            correctly, water it, protect it, and monitor it through
-            establishment.
+            <LocalizedText>
+              Learn how to choose a young tree, prepare the ground, plant it
+              correctly, water it, protect it, and monitor it through
+              establishment.
+            </LocalizedText>
           </p>
           <LocalizedLink
             href="/en/reforestation/plant-a-tree"
             className="inline-flex w-fit items-center gap-2 rounded-full bg-gold-500 px-5 py-3 text-sm font-semibold text-navy-950 transition-colors hover:bg-gold-600"
           >
-            Learn how to plant a tree <span aria-hidden="true">→</span>
+            <LocalizedText>Learn how to plant a tree</LocalizedText>{" "}
+            <span aria-hidden="true">→</span>
           </LocalizedLink>
         </div>
       </Section>

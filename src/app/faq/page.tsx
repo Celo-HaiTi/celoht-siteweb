@@ -3,6 +3,8 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { PageHero } from "@/components/PageHero";
 import { Section } from "@/components/Section";
 import { CTASection } from "@/components/CTASection";
+import { LocalizedText } from "@/components/LocalizedText";
+import { CorePageLocalizationBoundary } from "@/lib/translations-core-pages";
 
 export const metadata: Metadata = {
   title: "FAQ",
@@ -58,45 +60,47 @@ const jsonLd = {
 
 export default function FAQPage() {
   return (
-    <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
-      <Breadcrumbs items={[{ label: "FAQ" }]} />
-      <PageHero
-        eyebrow="FAQ"
-        title="Questions we hear often"
-        lead="Did not find your answer? Visit the Support page or contact the CeloHT team directly."
-      />
+    <CorePageLocalizationBoundary>
+      <>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
+        <Breadcrumbs items={[{ label: "FAQ" }]} />
+        <PageHero
+          eyebrow="FAQ"
+          title="Questions we hear often"
+          lead="Did not find your answer? Visit the Support page or contact the CeloHT team directly."
+        />
 
-      <Section>
-        <div className="max-w-3xl divide-y divide-navy-700/10 dark:divide-parchment-100/10">
-          {faqs.map((faq) => (
-            <details key={faq.q} className="group py-4">
-              <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-medium text-ink marker:content-none dark:text-parchment-100">
-                {faq.q}
-                <span
-                  aria-hidden="true"
-                  className="shrink-0 text-ink-soft transition-transform group-open:rotate-45 dark:text-parchment-100/60"
-                >
-                  +
-                </span>
-              </summary>
-              <p className="mt-3 text-sm text-ink-soft dark:text-parchment-100/70">
-                {faq.a}
-              </p>
-            </details>
-          ))}
-        </div>
-      </Section>
+        <Section>
+          <div className="max-w-3xl divide-y divide-navy-700/10 dark:divide-parchment-100/10">
+            {faqs.map((faq) => (
+              <details key={faq.q} className="group py-4">
+                <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-medium text-ink marker:content-none dark:text-parchment-100">
+                  <LocalizedText>{faq.q}</LocalizedText>
+                  <span
+                    aria-hidden="true"
+                    className="shrink-0 text-ink-soft transition-transform group-open:rotate-45 dark:text-parchment-100/60"
+                  >
+                    +
+                  </span>
+                </summary>
+                <p className="mt-3 text-sm text-ink-soft dark:text-parchment-100/70">
+                  <LocalizedText>{faq.a}</LocalizedText>
+                </p>
+              </details>
+            ))}
+          </div>
+        </Section>
 
-      <CTASection
-        title="Still have a question?"
-        description="Our team and community are reachable through several official channels."
-        primary={{ label: "Visit Support", href: "/support" }}
-        secondary={{ label: "Contact us", href: "/contact" }}
-      />
-    </>
+        <CTASection
+          title="Still have a question?"
+          description="Our team and community are reachable through several official channels."
+          primary={{ label: "Visit Support", href: "/support" }}
+          secondary={{ label: "Contact us", href: "/contact" }}
+        />
+      </>
+    </CorePageLocalizationBoundary>
   );
 }

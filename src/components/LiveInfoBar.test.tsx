@@ -1,9 +1,15 @@
 import { render, screen, waitFor } from "@testing-library/react";
 import { describe, expect, it, vi, afterEach } from "vitest";
-import { LiveInfoBar } from "@/components/LiveInfoBar";
+import { LiveInfoBar, formatRelativeTime } from "@/components/LiveInfoBar";
 import { resetLiveDataCache } from "@/lib/live-data";
 
 describe("LiveInfoBar", () => {
+  it("formats update times in Haitian Creole rather than the Intl English fallback", () => {
+    expect(formatRelativeTime(Date.now() / 1000 - 300, "ht")).toBe(
+      "Mizajou sa gen 5 minit",
+    );
+  });
+
   afterEach(() => {
     vi.restoreAllMocks();
     resetLiveDataCache();

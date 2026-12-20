@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
-import { Breadcrumbs } from "@/components/Breadcrumbs";
-import { PageHero } from "@/components/PageHero";
-import { Section } from "@/components/Section";
-import { CTASection } from "@/components/CTASection";
+import { TechnicalBreadcrumbs as Breadcrumbs } from "@/lib/translations-technical-pages";
+import { TechnicalPageText } from "@/lib/translations-technical-pages";
+import { TechnicalPageHero as PageHero } from "@/lib/translations-technical-pages";
+import { TechnicalPageSection as Section } from "@/lib/translations-technical-pages";
+import { TechnicalCTASection as CTASection } from "@/lib/translations-technical-pages";
 
 export const metadata: Metadata = {
   title: "Education",
@@ -57,13 +58,14 @@ export default function EducationPage() {
               className="rounded-2xl border border-gold-500/30 p-6 dark:border-gold-500/20"
             >
               <h3 className="font-display text-xl font-semibold">
-                {module.title}
+                {<TechnicalPageText text={module.title} />}
               </h3>
               <p className="mt-2 text-sm text-ink-soft dark:text-parchment-100/70">
-                {module.detail}
+                {<TechnicalPageText text={module.detail} />}
               </p>
               <p className="mt-4 font-mono text-xs uppercase tracking-wide text-gold-800 dark:text-gold-300">
-                Delivered before: {module.before}
+                <TechnicalPageText text={"Delivered before:"} />{" "}
+                {<TechnicalPageText text={module.before} />}
               </p>
             </div>
           ))}
@@ -72,18 +74,35 @@ export default function EducationPage() {
 
       <Section eyebrow="Delivery" title="Written, visual, and in person">
         <p className="max-w-3xl text-ink-soft dark:text-parchment-100/75">
-          Material combines written guides, visual diagrams, and in-person
-          community sessions - deliberately not confined to a single digital
-          channel, since not every participant has reliable connectivity at the
-          point they need the material most.
+          <TechnicalPageText
+            text={
+              "Material combines written guides, visual diagrams, and in-person community sessions - deliberately not confined to a single digital channel, since not every participant has reliable connectivity at the point they need the material most."
+            }
+          />
         </p>
       </Section>
 
       <Section eyebrow="Measuring effectiveness" title="What we track">
         <ul className="max-w-2xl space-y-2 text-sm text-ink-soft dark:text-parchment-100/70">
-          <li>Number of people who complete at least one training module</li>
-          <li>Pass rate on a basic knowledge assessment</li>
-          <li>Structured community feedback collected after each session</li>
+          <li>
+            <TechnicalPageText
+              text={
+                "Number of people who complete at least one training module"
+              }
+            />
+          </li>
+          <li>
+            <TechnicalPageText
+              text={"Pass rate on a basic knowledge assessment"}
+            />
+          </li>
+          <li>
+            <TechnicalPageText
+              text={
+                "Structured community feedback collected after each session"
+              }
+            />
+          </li>
         </ul>
       </Section>
 

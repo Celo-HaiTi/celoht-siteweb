@@ -8,6 +8,8 @@ import {
   Coins,
 } from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
+import { usePathname } from "next/navigation";
+import { getLocaleFromPathname, localeHtml, translateText } from "@/lib/i18n";
 import {
   getCachedLiveData,
   isLiveDataStale,
@@ -20,9 +22,10 @@ type LiveState = LiveData & {
   marketError: boolean;
 };
 
-function formatPrice(value: number | null) {
-  if (value === null || Number.isNaN(value)) return "Price data unavailable";
-  return new Intl.NumberFormat("en-US", {
+function formatPrice(value: number | null, locale: keyof typeof localeHtml) {
+  if (value === null || Number.isNaN(value))
+    return translateText("Price data unavailable", locale);
+  return new Intl.NumberFormat(localeHtml[locale], {
     style: "currency",
     currency: "USD",
     minimumFractionDigits: value < 1 ? 3 : 2,
@@ -30,21 +33,45 @@ function formatPrice(value: number | null) {
   }).format(value);
 }
 
-function formatChange(value: number | null) {
-  if (value === null || Number.isNaN(value)) return "Price data available";
+function formatChange(value: number | null, locale: keyof typeof localeHtml) {
+  if (value === null || Number.isNaN(value))
+    return translateText("Price data available", locale);
   const sign = value >= 0 ? "+" : "";
   return `${sign}${value.toFixed(2)}%`;
 }
 
-function formatRelativeTime(timestamp: number | null) {
-  if (!timestamp) return "Updated recently";
+export function formatRelativeTime(
+  timestamp: number | null,
+  locale: keyof typeof localeHtml,
+) {
+  if (!timestamp) return translateText("Updated recently", locale);
 
   const diff = Math.max(0, Date.now() / 1000 - timestamp);
+  if (locale === "ht") {
+    const time =
+      diff < 60
+        ? "kounye a"
+        : diff < 3600
+          ? `sa gen ${Math.round(diff / 60)} minit`
+          : diff < 86400
+            ? `sa gen ${Math.round(diff / 3600)} èdtan`
+            : `sa gen ${Math.round(diff / 86400)} jou`;
+    return translateText("Updated {time}", locale).replace("{time}", time);
+  }
 
-  if (diff < 60) return "Updated just now";
-  if (diff < 3600) return `Updated ${Math.round(diff / 60)} min ago`;
-  if (diff < 86400) return `Updated ${Math.round(diff / 3600)} hr ago`;
-  return `Updated ${Math.round(diff / 86400)} day(s) ago`;
+  const relativeTime = new Intl.RelativeTimeFormat(localeHtml[locale], {
+    numeric: "auto",
+  });
+  let time: string;
+
+  if (diff < 60) time = relativeTime.format(0, "second");
+  else if (diff < 3600)
+    time = relativeTime.format(-Math.round(diff / 60), "minute");
+  else if (diff < 86400)
+    time = relativeTime.format(-Math.round(diff / 3600), "hour");
+  else time = relativeTime.format(-Math.round(diff / 86400), "day");
+
+  return translateText("Updated {time}", locale).replace("{time}", time);
 }
 
 function AssetTile({
@@ -131,6 +158,7 @@ type MarketTile = {
 };
 
 export function LiveInfoBar() {
+  const locale = getLocaleFromPathname(usePathname());
   const [state, setState] = useState<LiveState>({
     loading: true,
     marketError: false,
@@ -206,29 +234,29 @@ export function LiveInfoBar() {
       {
         label: "CELO",
         symbol: "CELO",
-        value: formatPrice(state.celo?.usd ?? null),
-        change: formatChange(state.celo?.change ?? null),
-        updatedAt: formatRelativeTime(state.celo?.updatedAt ?? null),
+        value: formatPrice(state.celo?.usd ?? null, locale),
+        change: formatChange(state.celo?.change ?? null, locale),
+        updatedAt: formatRelativeTime(state.celo?.updatedAt ?? null, locale),
         state: tileState(state.celo?.change ?? null),
         icon: "celo",
       },
       {
         label: "USDm",
         symbol: "USDm",
-        value: formatPrice(state.usdm?.usd ?? null),
-        change: formatChange(state.usdm?.change ?? null),
-        updatedAt: formatRelativeTime(state.usdm?.updatedAt ?? null),
+        value: formatPrice(state.usdm?.usd ?? null, locale),
+        change: formatChange(state.usdm?.change ?? null, locale),
+        updatedAt: formatRelativeTime(state.usdm?.updatedAt ?? null, locale),
         state: tileState(state.usdm?.change ?? null),
         icon: "usdm",
       },
     ];
-  }, [state]);
+  }, [state, locale]);
 
   const isShowingError = state.marketError || !state.celo || !state.usdm;
 
   return (
     <section
-      aria-label="Live CeloHT market data"
+      aria-label={translateText("Live CeloHT market data", locale)}
       aria-live="polite"
       className="border-b border-parchment-100/10 bg-navy-950/95 text-parchment-50"
     >
@@ -236,10 +264,10 @@ export function LiveInfoBar() {
         <div className="mb-3 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
           <div className="flex items-center gap-2 text-[0.62rem] font-semibold uppercase tracking-[0.2em] text-parchment-100/70">
             <Activity size={10} aria-hidden="true" className="text-gold-300" />
-            Live market
+            {translateText("Live market", locale)}
           </div>
           <p className="font-mono text-[0.58rem] uppercase tracking-[0.14em] text-parchment-100/45">
-            Real-time Celo ecosystem market data
+            {translateText("Real-time Celo ecosystem market data", locale)}
           </p>
         </div>
 
@@ -247,10 +275,12 @@ export function LiveInfoBar() {
           <div
             role="status"
             aria-live="polite"
-            aria-label="Loading live market data"
+            aria-label={translateText("Loading live market data", locale)}
             className="grid grid-cols-2 gap-2 sm:gap-3"
           >
-            <span className="sr-only">Loading live market data</span>
+            <span className="sr-only">
+              {translateText("Loading live market data", locale)}
+            </span>
             {Array.from({ length: 2 }).map((_, index) => (
               <div
                 key={index}
@@ -275,7 +305,10 @@ export function LiveInfoBar() {
                   aria-hidden="true"
                   className="text-gold-300"
                 />
-                Market data is temporarily unavailable.
+                {translateText(
+                  "Market data is temporarily unavailable.",
+                  locale,
+                )}
               </div>
             ) : null}
 
@@ -295,7 +328,7 @@ export function LiveInfoBar() {
             </div>
 
             <div className="mt-3 flex items-center justify-between gap-2 border-t border-parchment-100/10 pt-3 text-[0.65rem] uppercase tracking-[0.14em] text-parchment-100/45">
-              <span>Market data source</span>
+              <span>{translateText("Market data source", locale)}</span>
               <span>CoinGecko</span>
             </div>
           </>

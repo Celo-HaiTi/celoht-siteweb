@@ -1,10 +1,11 @@
 import { LocalizedLink } from "@/components/LocalizedLink";
 import type { Metadata } from "next";
 
-import { Breadcrumbs } from "@/components/Breadcrumbs";
-import { PageHero } from "@/components/PageHero";
-import { Section } from "@/components/Section";
-import { CTASection } from "@/components/CTASection";
+import { TechnicalBreadcrumbs as Breadcrumbs } from "@/lib/translations-technical-pages";
+import { TechnicalPageText } from "@/lib/translations-technical-pages";
+import { TechnicalPageHero as PageHero } from "@/lib/translations-technical-pages";
+import { TechnicalPageSection as Section } from "@/lib/translations-technical-pages";
+import { TechnicalCTASection as CTASection } from "@/lib/translations-technical-pages";
 import { GITHUB_ORG_URL } from "@/lib/constants";
 
 export const metadata: Metadata = {
@@ -27,13 +28,32 @@ export default function TransparencyPage() {
       <Section eyebrow="What's public today" title="Open by default">
         <ul className="max-w-2xl space-y-2 text-sm text-ink-soft dark:text-parchment-100/70">
           <li>
-            Public repositories covering the core project, website, dApp,
-            infrastructure, governance, research, and documentation
+            <TechnicalPageText
+              text={
+                "Public repositories covering the core project, website, dApp, infrastructure, governance, research, and documentation"
+              }
+            />
           </li>
-          <li>Automated checks used for delivery quality and security</li>
-          <li>All Pull Request and Issue history</li>
-          <li>Governance decisions, discussed publicly before being applied</li>
-          <li>Every smart contract&rsquo;s source code and test suite</li>
+          <li>
+            <TechnicalPageText
+              text={"Automated checks used for delivery quality and security"}
+            />
+          </li>
+          <li>
+            <TechnicalPageText text={"All Pull Request and Issue history"} />
+          </li>
+          <li>
+            <TechnicalPageText
+              text={
+                "Governance decisions, discussed publicly before being applied"
+              }
+            />
+          </li>
+          <li>
+            <TechnicalPageText
+              text={"Every smart contract’s source code and test suite"}
+            />
+          </li>
         </ul>
       </Section>
 
@@ -42,16 +62,18 @@ export default function TransparencyPage() {
         title="Inspect the public system"
       >
         <p className="max-w-3xl text-ink-soft dark:text-parchment-100/75">
-          Projects and infrastructure are listed with their role and maturity so
-          that a repository is not mistaken for a production guarantee. Live
-          data, deployment evidence, and credentials remain separate concerns.
+          <TechnicalPageText
+            text={
+              "Projects and infrastructure are listed with their role and maturity so that a repository is not mistaken for a production guarantee. Live data, deployment evidence, and credentials remain separate concerns."
+            }
+          />
         </p>
         <div className="mt-6 flex flex-wrap gap-4">
           <LocalizedLink
             href="/projects"
             className="font-semibold text-ink underline-offset-4 hover:text-gold-800 hover:underline dark:text-parchment-50 dark:hover:text-gold-300"
           >
-            View Projects &amp; Public Infrastructure
+            <TechnicalPageText text={"View Projects & Public Infrastructure"} />
           </LocalizedLink>
           <a
             href={GITHUB_ORG_URL}
@@ -59,7 +81,8 @@ export default function TransparencyPage() {
             rel="noopener noreferrer"
             className="font-semibold text-ink underline-offset-4 hover:text-gold-800 hover:underline dark:text-parchment-50 dark:hover:text-gold-300"
           >
-            Inspect the GitHub organization <span aria-hidden="true">↗</span>
+            <TechnicalPageText text={"Inspect the GitHub organization"} />{" "}
+            <span aria-hidden="true">↗</span>
           </a>
         </div>
       </Section>
@@ -67,20 +90,27 @@ export default function TransparencyPage() {
       <Section eyebrow="Reporting cadence" title="Two recurring commitments">
         <div className="grid gap-6 sm:grid-cols-2">
           <div className="rounded-2xl border border-navy-700/15 p-6 dark:border-parchment-100/10">
-            <h3 className="font-semibold">Monthly community updates</h3>
+            <h3 className="font-semibold">
+              <TechnicalPageText text={"Monthly community updates"} />
+            </h3>
             <p className="mt-2 text-sm text-ink-soft dark:text-parchment-100/70">
-              A recurring, dated summary of progress across all three pillars,
-              shared through our social channels and repositories.
+              <TechnicalPageText
+                text={
+                  "A recurring, dated summary of progress across all three pillars, shared through our social channels and repositories."
+                }
+              />
             </p>
           </div>
           <div className="rounded-2xl border border-navy-700/15 p-6 dark:border-parchment-100/10">
             <h3 className="font-semibold">
-              Annual transparency & impact report
+              <TechnicalPageText text={"Annual transparency & impact report"} />
             </h3>
             <p className="mt-2 text-sm text-ink-soft dark:text-parchment-100/70">
-              Starting in Phase 3 of our roadmap: a published, dated report
-              covering education, agent network, and reforestation metrics
-              together.
+              <TechnicalPageText
+                text={
+                  "Starting in Phase 3 of our roadmap: a published, dated report covering education, agent network, and reforestation metrics together."
+                }
+              />
             </p>
           </div>
         </div>
@@ -91,17 +121,20 @@ export default function TransparencyPage() {
         title="No token, no hidden allocation"
       >
         <p className="max-w-3xl text-ink-soft dark:text-parchment-100/75">
-          CeloHT is a community-driven initiative, not a company issuing equity
-          or promising returns, and it has never created a token. Funding comes
-          from ecosystem grants, partnerships, and voluntary community
-          contributions - see our{" "}
+          <TechnicalPageText
+            text={
+              "CeloHT is a community-driven initiative, not a company issuing equity or promising returns, and it has never created a token. Funding comes from ecosystem grants, partnerships, and voluntary community contributions - see our"
+            }
+          />{" "}
           <LocalizedLink
             href="/documentation"
             className="underline underline-offset-2"
           >
-            public documentation
+            <TechnicalPageText text={"public documentation"} />
           </LocalizedLink>{" "}
-          for the funding model documented alongside the codebase.
+          <TechnicalPageText
+            text={"for the funding model documented alongside the codebase."}
+          />
         </p>
       </Section>
 

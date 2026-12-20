@@ -12,7 +12,11 @@ import {
   searchLanguageLabels,
   type SearchLanguage,
 } from "@/lib/nav";
-import { getLocaleFromPathname, localizedHref } from "@/lib/i18n";
+import {
+  getLocaleFromPathname,
+  localizedHref,
+  translateText,
+} from "@/lib/i18n";
 
 const searchUi: Record<
   SearchLanguage,
@@ -157,7 +161,7 @@ export function SearchDialog() {
             onChange={(event) =>
               setLanguageOverride(event.target.value as SearchLanguage)
             }
-            aria-label="Search language"
+            aria-label={translateText("Search language", language)}
             className="rounded border border-navy-700/20 bg-transparent px-2 py-1 text-xs text-ink dark:border-parchment-100/20 dark:text-parchment-100"
           >
             {(Object.keys(searchLanguageLabels) as SearchLanguage[]).map(
@@ -205,13 +209,8 @@ export function SearchDialog() {
                   className="block rounded-lg px-3 py-2 hover:bg-gold-500/10 focus:bg-gold-500/10"
                 >
                   <span className="block text-sm font-medium">
-                    {item.label}
+                    {translateText(item.label, routeLanguage)}
                   </span>
-                  {item.description && (
-                    <span className="block text-xs text-ink-soft">
-                      {item.description}
-                    </span>
-                  )}
                 </Link>
               </li>
             );

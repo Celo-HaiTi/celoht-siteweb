@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { DocumentationArticle } from "@/components/DocumentationArticle";
+import { TechnicalDocumentationArticle as DocumentationArticle } from "@/lib/translations-technical-pages";
+import { TechnicalPageText } from "@/lib/translations-technical-pages";
 import { LaunchDappButton } from "@/components/LaunchDappButton";
 import { GITHUB_CONTRACTS_URL } from "@/lib/constants";
 
@@ -22,9 +23,11 @@ export default function DAppDeploymentPage() {
           children: (
             <div className="space-y-4">
               <p className="max-w-3xl text-ink-soft">
-                The current website provides a single Launch CeloHT DApp
-                destination. Use it to open the product and review the wallet,
-                network, and safety context before taking action.
+                <TechnicalPageText
+                  text={
+                    "The current website provides a single Launch CeloHT DApp destination. Use it to open the product and review the wallet, network, and safety context before taking action."
+                  }
+                />
               </p>
               <LaunchDappButton size="lg" />
             </div>
@@ -35,12 +38,11 @@ export default function DAppDeploymentPage() {
           children: (
             <div>
               <p className="max-w-3xl text-ink-soft">
-                The current DApp and contract deployment path is documented as
-                Celo Sepolia, chain ID 11142220. Consult the official
-                smart-contract repository for the current deployment manifest
-                and verification evidence. Mainnet is not enabled or claimed;
-                any future deployment requires independent audit and operational
-                approval.
+                <TechnicalPageText
+                  text={
+                    "The current DApp and contract deployment path is documented as Celo Sepolia, chain ID 11142220. Consult the official smart-contract repository for the current deployment manifest and verification evidence. Mainnet is not enabled or claimed; any future deployment requires independent audit and operational approval."
+                  }
+                />
               </p>
               <a
                 href={GITHUB_CONTRACTS_URL}
@@ -48,7 +50,9 @@ export default function DAppDeploymentPage() {
                 rel="noopener noreferrer"
                 className="mt-4 inline-flex font-semibold text-gold-800 underline-offset-4 hover:underline"
               >
-                Review contract deployment evidence{" "}
+                <TechnicalPageText
+                  text={"Review contract deployment evidence"}
+                />{" "}
                 <span aria-hidden="true">↗</span>
               </a>
             </div>
@@ -59,16 +63,25 @@ export default function DAppDeploymentPage() {
           children: (
             <ul className="max-w-3xl list-disc space-y-3 pl-6 text-ink-soft">
               <li>
-                Check the live network status bar for current Celo RPC
-                verification.
+                <TechnicalPageText
+                  text={
+                    "Check the live network status bar for current Celo RPC verification."
+                  }
+                />
               </li>
               <li>
-                Never share a private key, seed phrase, or wallet password with
-                anyone claiming to represent CeloHT.
+                <TechnicalPageText
+                  text={
+                    "Never share a private key, seed phrase, or wallet password with anyone claiming to represent CeloHT."
+                  }
+                />
               </li>
               <li>
-                When a service is unavailable, return to the documentation and
-                support channels rather than assuming a transaction succeeded.
+                <TechnicalPageText
+                  text={
+                    "When a service is unavailable, return to the documentation and support channels rather than assuming a transaction succeeded."
+                  }
+                />
               </li>
             </ul>
           ),

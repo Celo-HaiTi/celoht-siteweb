@@ -9,6 +9,7 @@ import {
 import Image from "next/image";
 import { Section } from "@/components/Section";
 import { assetPath } from "@/lib/constants";
+import { LocalizedText } from "@/components/LocalizedText";
 
 const walletCards = [
   {
@@ -51,29 +52,36 @@ export function WalletConnectivitySection() {
   return (
     <Section
       id="wallet-connectivity"
-      eyebrow="Wallet infrastructure"
-      title="Wallet Connectivity"
+      eyebrow={<LocalizedText>Wallet infrastructure</LocalizedText>}
+      title={<LocalizedText>Wallet Connectivity</LocalizedText>}
       className="relative overflow-hidden"
     >
       <p className="max-w-3xl text-lg leading-8 text-ink-soft dark:text-parchment-100/75">
-        Connecting CeloHT to the next generation of mobile and Web3 wallets.
+        <LocalizedText>
+          Connecting CeloHT to the next generation of mobile and Web3 wallets.
+        </LocalizedText>
       </p>
       <p className="mt-4 max-w-3xl text-sm leading-7 text-ink-soft dark:text-parchment-100/65">
-        CeloHT is designed to make digital finance accessible across the Celo
-        ecosystem. Our wallet infrastructure is built to support seamless
-        connections between users, CeloHT applications, and modern Web3 wallets.
+        <LocalizedText>
+          CeloHT is designed to make digital finance accessible across the Celo
+          ecosystem. Our wallet infrastructure is built to support seamless
+          connections between users, CeloHT applications, and modern Web3
+          wallets.
+        </LocalizedText>
       </p>
 
       <div className="mt-8 flex flex-col gap-4 rounded-2xl border border-gold-500/20 bg-[linear-gradient(110deg,rgba(255,212,59,0.08),rgba(10,27,48,0.72))] p-5 shadow-[0_16px_44px_rgba(2,8,20,0.16)] sm:flex-row sm:items-center sm:justify-between sm:p-6">
         <div>
           <p className="font-mono text-[0.62rem] uppercase tracking-[0.18em] text-gold-300">
-            Current wallet reference
+            <LocalizedText>Current wallet reference</LocalizedText>
           </p>
           <p className="mt-2 text-sm leading-6 text-parchment-100/75">
-            Valora is recommended where applicable, but it is not affiliated
-            with CeloHT and is not the project&apos;s exclusive wallet. The
-            wider ecosystem remains open to MiniPay, WalletConnect-compatible
-            wallets, and other supported wallet experiences where appropriate.
+            <LocalizedText>
+              Valora is recommended where applicable, but it is not affiliated
+              with CeloHT and is not the project&apos;s exclusive wallet. The
+              wider ecosystem remains open to MiniPay, WalletConnect-compatible
+              wallets, and other supported wallet experiences where appropriate.
+            </LocalizedText>
           </p>
         </div>
         <a
@@ -82,7 +90,7 @@ export function WalletConnectivitySection() {
           rel="noopener noreferrer"
           className="inline-flex min-h-11 shrink-0 items-center gap-2 rounded-md border border-gold-300/40 px-4 py-2.5 text-sm font-semibold text-gold-300 transition-colors hover:border-gold-300 hover:bg-gold-500/10 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold-300"
         >
-          Valora wallet
+          <LocalizedText>Valora wallet</LocalizedText>
           <ArrowUpRight size={16} aria-hidden="true" />
         </a>
       </div>
@@ -112,7 +120,7 @@ export function WalletConnectivitySection() {
                   </div>
                   <div>
                     <p className="font-mono text-[0.62rem] uppercase tracking-[0.16em] text-gold-300">
-                      {card.badge}
+                      <LocalizedText>{card.badge}</LocalizedText>
                     </p>
                     <h3 className="mt-1 font-display text-2xl font-semibold text-parchment-50">
                       {card.title}
@@ -126,7 +134,7 @@ export function WalletConnectivitySection() {
                 />
               </div>
               <p className="relative mt-7 text-sm leading-7 text-parchment-100/70">
-                {card.description}
+                <LocalizedText>{card.description}</LocalizedText>
               </p>
               <ul className="relative mt-6 grid gap-3 border-t border-parchment-100/10 pt-6 text-sm text-parchment-100/80 sm:grid-cols-2">
                 {card.features.map((feature) => (
@@ -136,7 +144,9 @@ export function WalletConnectivitySection() {
                       className="mt-0.5 shrink-0 text-gold-300"
                       aria-hidden="true"
                     />
-                    <span>{feature}</span>
+                    <span>
+                      <LocalizedText>{feature}</LocalizedText>
+                    </span>
                   </li>
                 ))}
               </ul>
@@ -147,7 +157,7 @@ export function WalletConnectivitySection() {
                   rel="noopener noreferrer"
                   className="mt-8 inline-flex min-h-11 w-fit items-center gap-2 rounded-md bg-gold-500 px-5 py-3 text-sm font-bold text-navy-950 transition-all hover:-translate-y-0.5 hover:bg-gold-300 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold-300"
                 >
-                  Explore {card.title}
+                  <LocalizedText>Explore</LocalizedText> {card.title}
                   <ArrowUpRight size={16} aria-hidden="true" />
                 </a>
               </div>
@@ -158,7 +168,9 @@ export function WalletConnectivitySection() {
 
       <div className="mt-10 rounded-2xl border border-gold-500/20 bg-navy-900/65 px-5 py-7 sm:px-8">
         <p className="text-center font-mono text-[0.62rem] uppercase tracking-[0.2em] text-gold-300">
-          One accessible path into the Celo ecosystem
+          <LocalizedText>
+            One accessible path into the Celo ecosystem
+          </LocalizedText>
         </p>
         <div className="mt-7 grid items-center gap-3 text-center sm:grid-cols-[1fr_auto_1fr_auto_1fr_auto_1fr]">
           <div className="font-display text-lg font-semibold text-parchment-50">
@@ -187,7 +199,7 @@ export function WalletConnectivitySection() {
               className="text-gold-300"
               aria-hidden="true"
             />
-            Celo Network
+            <LocalizedText>Celo Network</LocalizedText>
           </div>
           <span className="hidden text-gold-300/70 sm:block" aria-hidden="true">
             -&gt;

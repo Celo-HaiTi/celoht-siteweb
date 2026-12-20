@@ -71,6 +71,8 @@ const navItemLabels: Record<Locale, Record<string, string>> = {
     Cookies: "Cookies",
     Security: "Sécurité",
     "Code of Conduct": "Code de conduite",
+    Accessibility: "Accessibilité",
+    Pillars: "Piliers",
   },
   ht: {
     About: "Sou CeloHT",
@@ -97,6 +99,8 @@ const navItemLabels: Record<Locale, Record<string, string>> = {
     Cookies: "Kuki",
     Security: "Sekirite",
     "Code of Conduct": "Kòd konpòtman",
+    Accessibility: "Aksesibilite",
+    Pillars: "Poto",
   },
   es: {
     About: "Acerca de",
@@ -123,6 +127,8 @@ const navItemLabels: Record<Locale, Record<string, string>> = {
     Cookies: "Cookies",
     Security: "Seguridad",
     "Code of Conduct": "Código de conducta",
+    Accessibility: "Accesibilidad",
+    Pillars: "Pilares",
   },
 };
 
