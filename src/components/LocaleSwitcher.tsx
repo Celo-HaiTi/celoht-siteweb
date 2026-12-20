@@ -25,10 +25,8 @@ export function LocaleSwitcher({ fullLabel = false }: { fullLabel?: boolean }) {
       }`}
     >
       <Globe2 size={16} aria-hidden="true" className="shrink-0 text-gold-300" />
-      {fullLabel ? (
+      {fullLabel && (
         <span className="mr-auto">{translateText("Language", current)}</span>
-      ) : (
-        <span className="sm:hidden">{current.toUpperCase()}</span>
       )}
       <select
         value={current}
