@@ -7,7 +7,7 @@ import { ServiceWorkerRegistration } from "@/components/ServiceWorkerRegistratio
 import { LocaleDocument } from "@/components/LocaleDocument";
 import { SITE_URL } from "@/lib/constants";
 
-const iconVersion = "20261107";
+const iconVersion = "20261220";
 const absoluteIcon = (path: string, size?: string) => {
   const url = new URL(path, SITE_URL);
   if (size) return `${url.toString()}?v=${iconVersion}&s=${size}`;

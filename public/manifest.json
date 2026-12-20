@@ -10,25 +10,25 @@
   "orientation": "portrait",
   "icons": [
     {
-      "src": "https://celoht.com/favicon-16x16.png?v=20261107",
+      "src": "https://celoht.com/favicon-16x16.png?v=20261220",
       "sizes": "16x16",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "https://celoht.com/favicon-32x32.png?v=20261107",
+      "src": "https://celoht.com/favicon-32x32.png?v=20261220",
       "sizes": "32x32",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "https://celoht.com/apple-touch-icon.png?v=20261107",
+      "src": "https://celoht.com/apple-touch-icon.png?v=20261220",
       "sizes": "180x180",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "https://celoht.com/celoht-logo.png?v=20261107",
+      "src": "https://celoht.com/celoht-logo.png?v=20261220",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
