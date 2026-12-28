@@ -144,6 +144,8 @@ export function Report2026() {
       title: "CeloHT Academy",
       paragraphs: [
         "CeloHT Academy development includes written lessons, exercises, assessments, and progression based on passing assessments. Five supported languages are Haitian Creole, English, Spanish, French, and Brazilian Portuguese.",
+        "The published curriculum direction includes Web3 and blockchain fundamentals, digital assets and stable-value finance, financial market fundamentals, digital payments and financial inclusion, financial literacy and digital opportunities, and online-safety and scam prevention.",
+        "The learning catalog structure should not be reported as completed or approved course volume. Course statistics are published only when supported by actual repository evidence.",
         "The community testing announcement was published on December 24, 2026. Technical development, course structures, community testing, linguistic review, and academic review and approval are separate stages.",
         "Community testing does not establish academic accreditation or completed academic validation.",
       ],
