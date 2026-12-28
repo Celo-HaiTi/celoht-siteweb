@@ -1,4 +1,4 @@
-export type SearchLanguage = "en" | "fr" | "ht" | "es";
+export type SearchLanguage = "en" | "fr" | "ht" | "es" | "pt";
 
 export type NavItem = {
   label: string;
@@ -12,6 +12,7 @@ export const searchLanguageLabels: Record<SearchLanguage, string> = {
   fr: "Français",
   ht: "Kreyòl Ayisyen",
   es: "Español",
+  pt: "Português",
 };
 
 const searchAliases: Record<string, string[]> = {
@@ -258,6 +259,7 @@ export const footerNav: { heading: string; items: NavItem[] }[] = [
       { label: "Vision", href: "/vision" },
       { label: "Governance", href: "/governance" },
       { label: "Transparency", href: "/transparency" },
+      { label: "2026 Year-End Report", href: "/reports/2026" },
     ],
   },
   {
@@ -393,6 +395,12 @@ export const searchIndex: NavItem[] = [
     href: "/impact",
     description:
       "Evidence-based reporting for education, agents, and reforestation",
+  },
+  {
+    label: "2026 Year-End Report",
+    href: "/reports/2026",
+    description:
+      "CeloHT's 2026 report on education, community engagement, reforestation, testing, and 2027 priorities",
   },
   {
     label: "Community",

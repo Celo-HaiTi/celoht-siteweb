@@ -1,4 +1,4 @@
-type Locale = "en" | "fr" | "ht" | "es";
+type Locale = "en" | "fr" | "ht" | "es" | "pt";
 
 const entries = [
   ["For everyone", "Pour tout le monde", "Pou tout moun", "Para todos"],
@@ -1668,4 +1668,5 @@ export const contentPageTranslations: Record<Locale, Record<string, string>> = {
   fr: dictionary(1),
   ht: dictionary(2),
   es: dictionary(3),
+  pt: {},
 };

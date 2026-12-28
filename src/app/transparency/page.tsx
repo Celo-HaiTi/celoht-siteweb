@@ -108,7 +108,7 @@ export default function TransparencyPage() {
             <p className="mt-2 text-sm text-ink-soft dark:text-parchment-100/70">
               <TechnicalPageText
                 text={
-                  "Starting in Phase 3 of our roadmap: a published, dated report covering education, agent network, and reforestation metrics together."
+                  "A dated report covering education, Agent Network, reforestation, technical development, and documented community engagement. The 2026 report is already published."
                 }
               />
             </p>

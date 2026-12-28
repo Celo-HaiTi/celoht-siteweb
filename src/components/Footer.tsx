@@ -17,6 +17,15 @@ import { getLocaleFromPathname, localizedHref, type Locale } from "@/lib/i18n";
 
 const footerLabels: Record<Locale, Record<string, string>> = {
   en: {},
+  pt: {
+    Organization: "Organização",
+    Projects: "Projetos",
+    Community: "Comunidade",
+    Support: "Apoio",
+    Legal: "Legal",
+    "Connect With Us": "Conecte-se conosco",
+    "All rights reserved.": "Todos os direitos reservados.",
+  },
   fr: {
     Organization: "Organisation",
     Projects: "Projets",
@@ -48,6 +57,7 @@ const footerLabels: Record<Locale, Record<string, string>> = {
 
 const navItemLabels: Record<Locale, Record<string, string>> = {
   en: {},
+  pt: {},
   fr: {
     About: "À propos",
     Mission: "Mission",

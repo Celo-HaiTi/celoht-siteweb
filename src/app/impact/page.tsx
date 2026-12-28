@@ -94,13 +94,9 @@ export default function ImpactPage() {
         </ul>
       </Section>
 
-      <Section eyebrow="Public reporting" title="Starting in Phase 3">
+      <Section eyebrow="Public reporting" title="2026 report and ongoing measurement">
         <p className="max-w-3xl text-ink-soft dark:text-parchment-100/75">
-          <TechnicalPageText
-            text={
-              "CeloHT commits to an annual transparency and impact report covering all three pillars, in addition to recurring monthly community updates. See"
-            }
-          />{" "}
+          <TechnicalPageText text={"CeloHT's 2026 year-end report documents community engagement and technical testing separately from independently measured outcomes. It does not present the nursery, community guidance, or testnet checks as verified impact totals."} />{" "}
           <LocalizedLink
             href="/transparency"
             className="underline underline-offset-2"

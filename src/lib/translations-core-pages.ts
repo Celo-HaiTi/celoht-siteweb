@@ -15,6 +15,7 @@ type Dictionary = Record<string, string>;
 
 export const corePageTranslations: Record<Locale, Dictionary> = {
   en: {},
+  pt: {},
   fr: {
     "About CeloHT": "À propos de CeloHT",
     "Built from within the community it serves":

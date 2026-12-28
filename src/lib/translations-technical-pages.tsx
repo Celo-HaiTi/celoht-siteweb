@@ -2832,7 +2832,7 @@ const es: Record<string, string> = {
 export const technicalPageTranslations: Record<
   Locale,
   Record<string, string>
-> = { en: {}, fr, ht, es };
+> = { en: {}, fr, ht, es, pt: {} };
 
 function useTechnicalLocale() {
   return getLocaleFromPathname(usePathname());

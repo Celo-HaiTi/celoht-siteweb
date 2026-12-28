@@ -61,6 +61,7 @@ import PlantATreePage from "@/app/en/reforestation/plant-a-tree/page";
 import ChoosingCeloPost from "@/app/blog/choosing-celo/page.mdx";
 import ReforestationPost from "@/app/blog/reforestation-as-infrastructure/page.mdx";
 import EducationPost from "@/app/blog/why-education-comes-first/page.mdx";
+import YearEndReport2026 from "@/app/reports/2026/page";
 
 const pages: Record<string, ComponentType> = {
   "": HomePage,
@@ -114,6 +115,7 @@ const pages: Record<string, ComponentType> = {
   transparency: TransparencyPage,
   values: ValuesPage,
   vision: VisionPage,
+  "reports/2026": YearEndReport2026,
 };
 
 export function generateStaticParams() {
@@ -134,6 +136,7 @@ const localizedDescriptions = {
   fr: "CeloHT est une initiative Web3 open source ancrée en Haïti, axée sur l’inclusion financière, l’éducation et l’accès numérique concret.",
   ht: "CeloHT se yon inisyativ Web3 sous louvri ki soti an Ayiti, ki konsantre sou enklizyon finansye, edikasyon ak aksè dijital pratik.",
   es: "CeloHT es una iniciativa Web3 de código abierto arraigada en Haití, centrada en la inclusión financiera, la educación y el acceso digital práctico.",
+  pt: "CeloHT é uma iniciativa Web3 de código aberto baseada no Haiti, voltada à inclusão financeira, à educação e ao acesso digital prático.",
 } as const;
 
 export async function generateMetadata({

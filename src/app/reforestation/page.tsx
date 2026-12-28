@@ -123,14 +123,16 @@ export default function ReforestationPage() {
 
       <Section
         eyebrow={<LocalizedText>Current status</LocalizedText>}
-        title={<LocalizedText>Design and pilot planning</LocalizedText>}
+        title={<LocalizedText>Existing nursery and Léogâne pilot</LocalizedText>}
       >
         <p className="max-w-3xl text-ink-soft dark:text-parchment-100/75">
           <LocalizedText>
-            As of this writing, the reforestation program remains in design and
-            pilot planning. Verified totals, survival statistics, hectares, and
-            other environmental totals are only reported when they are backed by
-            official reporting periods and appropriate evidence.
+            CeloHT publicly presented an existing tree nursery on June 11, 2026.
+            A pilot project is being developed in the Fifth Communal Section of
+            Palmiste-à-Vin, Léogâne, Haiti, with community and farmer engagement,
+            irrigation and water-access challenges, and a need for institutional
+            and financial partnerships. April 12, 2027 is a planned planting
+            session, not a completed activity.
           </LocalizedText>
         </p>
       </Section>

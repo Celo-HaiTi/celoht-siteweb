@@ -288,6 +288,11 @@ export default function HomePage() {
                   </span>
                 </div>
               </div>
+              <p className="mt-4 rounded-xl border border-navy-700/10 bg-parchment-100/40 px-4 py-3 text-xs leading-5 text-ink-soft">
+                <LocalizedText>
+                  Illustrative product preview. Displayed balances, transactions, activities, and indicators demonstrate intended interface functionality. They are not records of actual user transactions or verified real-world impact.
+                </LocalizedText>
+              </p>
 
               <LocalizedLink
                 href="/dapp"
@@ -503,9 +508,9 @@ export default function HomePage() {
                     <div className="mt-2.5 grid grid-cols-2 gap-1.5 md:grid-cols-4">
                       {[
                         ["USDm transferred", "$1,280.50"],
-                        ["Transactions completed", "18"],
+                        ["Illustrative transactions", "18"],
                         ["Education progress", "72%"],
-                        ["Trees supported", "640"],
+                        ["Illustrative tree indicator", "640"],
                       ].map(([label, value]) => (
                         <div
                           key={label}

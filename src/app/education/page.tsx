@@ -82,6 +82,15 @@ export default function EducationPage() {
         </p>
       </Section>
 
+      <Section eyebrow="CeloHT Academy" title="Development and responsible community testing">
+        <p className="max-w-3xl text-ink-soft dark:text-parchment-100/75">
+          <TechnicalPageText text={"The Academy is using written lessons, exercises, assessments, and progression based on passing assessments. It supports Haitian Creole, English, Spanish, French, and Brazilian Portuguese. A community testing announcement was published on December 24, 2026."} />
+        </p>
+        <p className="mt-4 max-w-3xl text-sm leading-7 text-ink-soft dark:text-parchment-100/70">
+          <TechnicalPageText text={"Technical development, course structures, community testing, linguistic review, and academic review and approval are separate stages. Community testing does not establish academic accreditation or completed academic validation."} />
+        </p>
+      </Section>
+
       <Section eyebrow="Measuring effectiveness" title="What we track">
         <ul className="max-w-2xl space-y-2 text-sm text-ink-soft dark:text-parchment-100/70">
           <li>

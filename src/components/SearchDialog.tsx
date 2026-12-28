@@ -46,6 +46,12 @@ const searchUi: Record<
     placeholder: "Buscar páginas…",
     noResults: "No hay páginas que coincidan con",
   },
+  pt: {
+    button: "Buscar",
+    label: "Buscar CeloHT",
+    placeholder: "Buscar páginas…",
+    noResults: "Nenhuma página corresponde a",
+  },
 };
 
 export function SearchDialog() {

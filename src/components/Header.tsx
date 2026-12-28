@@ -45,6 +45,15 @@ const navLabels: Record<Locale, Record<string, string>> = {
     Resources: "Recursos",
     Community: "Comunidad",
   },
+  pt: {
+    About: "Sobre",
+    Technology: "Tecnologia",
+    Projects: "Projetos",
+    Impact: "Impacto",
+    Transparency: "Transparência",
+    Resources: "Recursos",
+    Community: "Comunidade",
+  },
 };
 
 export function Header() {

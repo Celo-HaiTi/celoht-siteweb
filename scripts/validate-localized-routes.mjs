@@ -4,7 +4,7 @@ import { join, relative, resolve } from "node:path";
 const root = process.cwd();
 const outputRoot = resolve(root, "out");
 const sourceRoot = resolve(root, "src/app");
-const locales = ["en", "fr", "ht", "es"];
+const locales = ["en", "fr", "ht", "es", "pt"];
 const localizedRoutes = JSON.parse(
   readFileSync(resolve(root, "src/lib/localized-routes.json"), "utf8"),
 );

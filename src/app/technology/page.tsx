@@ -20,7 +20,7 @@ const technologyCards = [
     title: "Celo",
     label: "Base network",
     description:
-      "A public Layer-1 blockchain built for mobile-first access, using Proof-of-Stake consensus and EVM compatibility. CeloHT uses it as the base chain for agent-network transactions and reforestation rewards.",
+      "A public Layer-1 blockchain built for mobile-first access, using Proof-of-Stake consensus and EVM compatibility. CeloHT uses Celo as the ecosystem environment for education and testnet development.",
     icon: Network,
   },
   {
@@ -28,7 +28,7 @@ const technologyCards = [
     title: "USDm",
     label: "Stable-value payments",
     description:
-      "A stablecoin pegged to the US dollar, used for everyday transactions - cash-in/cash-out, transfers, and rewards - because price stability makes it practical for daily use.",
+      "A US-dollar-denominated stable-value digital asset used in supported Celo ecosystem applications. CeloHT does not own or operate USDm.",
     icon: CircleDollarSign,
   },
   {
@@ -58,6 +58,15 @@ export default function TechnologyPage() {
         title="Infrastructure we use, not infrastructure we own"
         lead="Celo, CELO, USDm, and Valora are our technical foundation. CeloHT doesn't operate any of them  -  we build the education and community process that makes them accessible."
       />
+
+      <Section eyebrow="Current development status" title="Celo Sepolia testnet, not a mainnet product">
+        <p className="max-w-3xl text-ink-soft dark:text-parchment-100/75">
+          <TechnicalPageText text={"The dApp is undergoing testing on Celo Sepolia (Chain ID 11142220). A December 19, 2026 audit reported 141 automated tests passed, 14 browser end-to-end tests passed, lint and TypeScript checks passed, a custom-domain build passed, and the public endpoint returned HTTP 200. Read-only checks confirmed the configured network and deployed contract code."} />
+        </p>
+        <p className="mt-4 max-w-3xl text-sm leading-7 text-ink-soft dark:text-parchment-100/70">
+          <TechnicalPageText text={"Backend health returned HTTP 503 because the rate-limit store was unavailable. These checks do not verify successful real wallet-signing operations or state-changing blockchain transactions. The dApp remains in testnet development, not a fully operational mainnet product."} />
+        </p>
+      </Section>
 
       <Section eyebrow="Core infrastructure" title="The infrastructure layer">
         <div className="grid gap-5 sm:grid-cols-2">
