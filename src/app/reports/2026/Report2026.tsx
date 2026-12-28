@@ -19,29 +19,34 @@ const translations: Record<Locale, Record<string, string>> = {
     Contents: "Sommaire",
     Section: "Section",
     "Continue with the 2027 roadmap": "Continuer avec la feuille de route 2027",
-    "See completed work, ongoing development, objectives, and conditional plans.": "Voir les activités terminées, les développements en cours, les objectifs et les plans conditionnels.",
+    "See completed work, ongoing development, objectives, and conditional plans.":
+      "Voir les activités terminées, les développements en cours, les objectifs et les plans conditionnels.",
   },
   ht: {
     "2026 Report": "Rapò 2026",
     "CeloHT 2026 Year-End Report: Building Digital Access, Education and Environmental Resilience from Haiti":
       "Rapò Fen Ane 2026 CeloHT: Bati Aksè Dijital, Edikasyon ak Rezilyans Anviwonmantal depi an Ayiti",
-    "A dated account of documented community activity, technical testing, Academy development, and the work remaining before CeloHT can describe itself as operational at larger scale.": "Yon kont ki gen dat sou angajman kominotè, tès teknik, devlopman Academy ak travay ki rete.",
+    "A dated account of documented community activity, technical testing, Academy development, and the work remaining before CeloHT can describe itself as operational at larger scale.":
+      "Yon kont ki gen dat sou angajman kominotè, tès teknik, devlopman Academy ak travay ki rete.",
     "Report contents": "Kontni rapò a",
     Contents: "Kontni",
     Section: "Seksyon",
     "Continue with the 2027 roadmap": "Kontinye ak fey wout 2027",
-    "See completed work, ongoing development, objectives, and conditional plans.": "Wè travay ki fini, devlopman k ap kontinye, objektif ak plan kondisyonèl.",
+    "See completed work, ongoing development, objectives, and conditional plans.":
+      "Wè travay ki fini, devlopman k ap kontinye, objektif ak plan kondisyonèl.",
   },
   es: {
     "2026 Report": "Informe 2026",
     "CeloHT 2026 Year-End Report: Building Digital Access, Education and Environmental Resilience from Haiti":
       "Informe de cierre de 2026 de CeloHT: construcción de acceso digital, educación y resiliencia ambiental desde Haití",
-    "A dated account of documented community activity, technical testing, Academy development, and the work remaining before CeloHT can describe itself as operational at larger scale.": "Un informe fechado de actividad comunitaria documentada, pruebas técnicas, desarrollo de la Academy y trabajo pendiente.",
+    "A dated account of documented community activity, technical testing, Academy development, and the work remaining before CeloHT can describe itself as operational at larger scale.":
+      "Un informe fechado de actividad comunitaria documentada, pruebas técnicas, desarrollo de la Academy y trabajo pendiente.",
     "Report contents": "Contenido del informe",
     Contents: "Contenido",
     Section: "Sección",
     "Continue with the 2027 roadmap": "Continuar con la hoja de ruta 2027",
-    "See completed work, ongoing development, objectives, and conditional plans.": "Consulte el trabajo completado, el desarrollo en curso, los objetivos y los planes condicionados.",
+    "See completed work, ongoing development, objectives, and conditional plans.":
+      "Consulte el trabajo completado, el desarrollo en curso, los objetivos y los planes condicionados.",
     "View roadmap": "Ver hoja de ruta",
     "Review transparency": "Revisar transparencia",
   },
@@ -49,12 +54,14 @@ const translations: Record<Locale, Record<string, string>> = {
     "2026 Report": "Relatório 2026",
     "CeloHT 2026 Year-End Report: Building Digital Access, Education and Environmental Resilience from Haiti":
       "Relatório de fim de ano 2026 da CeloHT: construindo acesso digital, educação e resiliência ambiental a partir do Haiti",
-    "A dated account of documented community activity, technical testing, Academy development, and the work remaining before CeloHT can describe itself as operational at larger scale.": "Um relato datado das atividades comunitárias documentadas, testes técnicos, desenvolvimento da Academy e trabalho restante.",
+    "A dated account of documented community activity, technical testing, Academy development, and the work remaining before CeloHT can describe itself as operational at larger scale.":
+      "Um relato datado das atividades comunitárias documentadas, testes técnicos, desenvolvimento da Academy e trabalho restante.",
     "Report contents": "Sumário do relatório",
     Contents: "Sumário",
     Section: "Seção",
     "Continue with the 2027 roadmap": "Continuar com o roteiro de 2027",
-    "See completed work, ongoing development, objectives, and conditional plans.": "Veja o trabalho concluído, o desenvolvimento em curso, os objetivos e os planos condicionais.",
+    "See completed work, ongoing development, objectives, and conditional plans.":
+      "Veja o trabalho concluído, o desenvolvimento em curso, os objetivos e os planos condicionais.",
     "View roadmap": "Ver roteiro",
     "Review transparency": "Revisar transparência",
   },
@@ -69,7 +76,11 @@ export function Report2026() {
   const title =
     "CeloHT 2026 Year-End Report: Building Digital Access, Education and Environmental Resilience from Haiti";
 
-  const sections: Array<{ eyebrow: string; title: string; paragraphs: string[] }> = [
+  const sections: Array<{
+    eyebrow: string;
+    title: string;
+    paragraphs: string[];
+  }> = [
     {
       eyebrow: "1",
       title: "Executive Summary",
@@ -198,18 +209,29 @@ export function Report2026() {
       <PageHero
         eyebrow={text("2026 Report", locale)}
         title={text(title, locale)}
-        lead={text("A dated account of documented community activity, technical testing, Academy development, and the work remaining before CeloHT can describe itself as operational at larger scale.", locale)}
+        lead={text(
+          "A dated account of documented community activity, technical testing, Academy development, and the work remaining before CeloHT can describe itself as operational at larger scale.",
+          locale,
+        )}
         tone="gold"
       />
       <Section>
         <div className="grid gap-8 lg:grid-cols-[13rem_minmax(0,1fr)]">
           <aside className="lg:sticky lg:top-28 lg:self-start">
-            <nav aria-label={text("Report contents", locale)} className="rounded-2xl border border-navy-700/15 p-4">
-              <p className="font-mono text-[0.62rem] uppercase tracking-[0.16em] text-gold-800">{text("Contents", locale)}</p>
+            <nav
+              aria-label={text("Report contents", locale)}
+              className="rounded-2xl border border-navy-700/15 p-4"
+            >
+              <p className="font-mono text-[0.62rem] uppercase tracking-[0.16em] text-gold-800">
+                {text("Contents", locale)}
+              </p>
               <ol className="mt-3 space-y-2 text-sm">
                 {sections.map((section) => (
                   <li key={section.title}>
-                    <a className="block text-ink-soft hover:text-gold-800" href={`#section-${section.eyebrow}`}>
+                    <a
+                      className="block text-ink-soft hover:text-gold-800"
+                      href={`#section-${section.eyebrow}`}
+                    >
                       {section.eyebrow}. {section.title}
                     </a>
                   </li>
@@ -219,11 +241,17 @@ export function Report2026() {
           </aside>
           <div className="space-y-6">
             {sections.map((section) => (
-              <article id={`section-${section.eyebrow}`} key={section.title} className="scroll-mt-28 rounded-2xl border border-navy-700/12 bg-white p-6 sm:p-8">
+              <article
+                id={`section-${section.eyebrow}`}
+                key={section.title}
+                className="scroll-mt-28 rounded-2xl border border-navy-700/12 bg-white p-6 sm:p-8"
+              >
                 <p className="font-mono text-[0.62rem] uppercase tracking-[0.18em] text-gold-800">
                   {text("Section", locale)} {section.eyebrow}
                 </p>
-                <h2 className="mt-3 font-display text-2xl font-semibold sm:text-3xl">{section.title}</h2>
+                <h2 className="mt-3 font-display text-2xl font-semibold sm:text-3xl">
+                  {section.title}
+                </h2>
                 <div className="mt-5 space-y-4 text-base leading-7 text-ink-soft">
                   {section.paragraphs.map((paragraph) => (
                     <p key={paragraph}>{paragraph}</p>
@@ -236,9 +264,15 @@ export function Report2026() {
       </Section>
       <CTASection
         title={text("Continue with the 2027 roadmap", locale)}
-        description={text("See completed work, ongoing development, objectives, and conditional plans.", locale)}
+        description={text(
+          "See completed work, ongoing development, objectives, and conditional plans.",
+          locale,
+        )}
         primary={{ label: text("View roadmap", locale), href: "/roadmap" }}
-        secondary={{ label: text("Review transparency", locale), href: "/transparency" }}
+        secondary={{
+          label: text("Review transparency", locale),
+          href: "/transparency",
+        }}
       />
     </>
   );

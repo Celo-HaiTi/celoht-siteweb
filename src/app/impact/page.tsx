@@ -94,9 +94,16 @@ export default function ImpactPage() {
         </ul>
       </Section>
 
-      <Section eyebrow="Public reporting" title="2026 report and ongoing measurement">
+      <Section
+        eyebrow="Public reporting"
+        title="2026 report and ongoing measurement"
+      >
         <p className="max-w-3xl text-ink-soft dark:text-parchment-100/75">
-          <TechnicalPageText text={"CeloHT's 2026 year-end report documents community engagement and technical testing separately from independently measured outcomes. It does not present the nursery, community guidance, or testnet checks as verified impact totals."} />{" "}
+          <TechnicalPageText
+            text={
+              "CeloHT's 2026 year-end report documents community engagement and technical testing separately from independently measured outcomes. It does not present the nursery, community guidance, or testnet checks as verified impact totals."
+            }
+          />{" "}
           <LocalizedLink
             href="/transparency"
             className="underline underline-offset-2"

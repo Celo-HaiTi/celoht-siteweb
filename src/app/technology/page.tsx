@@ -59,12 +59,23 @@ export default function TechnologyPage() {
         lead="Celo, CELO, USDm, and Valora are our technical foundation. CeloHT doesn't operate any of them  -  we build the education and community process that makes them accessible."
       />
 
-      <Section eyebrow="Current development status" title="Celo Sepolia testnet, not a mainnet product">
+      <Section
+        eyebrow="Current development status"
+        title="Celo Sepolia testnet, not a mainnet product"
+      >
         <p className="max-w-3xl text-ink-soft dark:text-parchment-100/75">
-          <TechnicalPageText text={"The dApp is undergoing testing on Celo Sepolia (Chain ID 11142220). A December 19, 2026 audit reported 141 automated tests passed, 14 browser end-to-end tests passed, lint and TypeScript checks passed, a custom-domain build passed, and the public endpoint returned HTTP 200. Read-only checks confirmed the configured network and deployed contract code."} />
+          <TechnicalPageText
+            text={
+              "The dApp is undergoing testing on Celo Sepolia (Chain ID 11142220). A December 19, 2026 audit reported 141 automated tests passed, 14 browser end-to-end tests passed, lint and TypeScript checks passed, a custom-domain build passed, and the public endpoint returned HTTP 200. Read-only checks confirmed the configured network and deployed contract code."
+            }
+          />
         </p>
         <p className="mt-4 max-w-3xl text-sm leading-7 text-ink-soft dark:text-parchment-100/70">
-          <TechnicalPageText text={"Backend health returned HTTP 503 because the rate-limit store was unavailable. These checks do not verify successful real wallet-signing operations or state-changing blockchain transactions. The dApp remains in testnet development, not a fully operational mainnet product."} />
+          <TechnicalPageText
+            text={
+              "Backend health returned HTTP 503 because the rate-limit store was unavailable. These checks do not verify successful real wallet-signing operations or state-changing blockchain transactions. The dApp remains in testnet development, not a fully operational mainnet product."
+            }
+          />
         </p>
       </Section>
 

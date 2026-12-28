@@ -73,7 +73,9 @@ export function Hero() {
 
             <p className="celoht-hero-reveal celoht-hero-reveal-3 mt-6 max-w-2xl text-lg leading-8 text-parchment-100/75">
               <LocalizedText>
-                CeloHT is an open-source initiative developing accessible digital infrastructure across education, financial access, community networks, and environmental sustainability.
+                CeloHT is an open-source initiative developing accessible
+                digital infrastructure across education, financial access,
+                community networks, and environmental sustainability.
               </LocalizedText>
             </p>
 

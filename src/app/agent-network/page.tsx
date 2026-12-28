@@ -29,21 +29,42 @@ export default function AgentNetworkPage() {
         lead="An app alone doesn't build confidence in a new financial tool. A trained person in the community does  -  that's what CeloHT's agent network is for. Current Agent Network work remains planned and in development, with operational status reported only when supported by clear public evidence."
       />
 
-      <Section eyebrow="2026 participation" title="Initial cohort and active contribution">
+      <Section
+        eyebrow="2026 participation"
+        title="Initial cohort and active contribution"
+      >
         <div className="grid gap-4 sm:grid-cols-2">
           <div className="rounded-xl border border-navy-700/15 p-5">
-            <p className="font-mono text-xs uppercase tracking-wide text-gold-800"><TechnicalPageText text={"Initial cohort"} /></p>
-            <p className="mt-3 text-3xl font-semibold"><TechnicalPageText text={"38 participants"} /></p>
-            <p className="mt-2 text-sm text-ink-soft"><TechnicalPageText text={"23 in Haiti · 15 in the diaspora"} /></p>
+            <p className="font-mono text-xs uppercase tracking-wide text-gold-800">
+              <TechnicalPageText text={"Initial cohort"} />
+            </p>
+            <p className="mt-3 text-3xl font-semibold">
+              <TechnicalPageText text={"38 participants"} />
+            </p>
+            <p className="mt-2 text-sm text-ink-soft">
+              <TechnicalPageText text={"23 in Haiti · 15 in the diaspora"} />
+            </p>
           </div>
           <div className="rounded-xl border border-navy-700/15 p-5">
-            <p className="font-mono text-xs uppercase tracking-wide text-gold-800"><TechnicalPageText text={"Year-end active tracking"} /></p>
-            <p className="mt-3 text-3xl font-semibold"><TechnicalPageText text={"9 contributors"} /></p>
-            <p className="mt-2 text-sm text-ink-soft"><TechnicalPageText text={"Haiti 1 · Brazil 1 · Chile 3 · United States 4"} /></p>
+            <p className="font-mono text-xs uppercase tracking-wide text-gold-800">
+              <TechnicalPageText text={"Year-end active tracking"} />
+            </p>
+            <p className="mt-3 text-3xl font-semibold">
+              <TechnicalPageText text={"9 contributors"} />
+            </p>
+            <p className="mt-2 text-sm text-ink-soft">
+              <TechnicalPageText
+                text={"Haiti 1 · Brazil 1 · Chile 3 · United States 4"}
+              />
+            </p>
           </div>
         </div>
         <p className="mt-5 max-w-3xl text-sm leading-7 text-ink-soft">
-          <TechnicalPageText text={"Initial participation and year-end active contribution are separate measures. Participation was voluntary and unpaid, and there was no joining fee. Insecurity, violence, displacement, and difficult operating conditions in Haiti affected participation."} />
+          <TechnicalPageText
+            text={
+              "Initial participation and year-end active contribution are separate measures. Participation was voluntary and unpaid, and there was no joining fee. Insecurity, violence, displacement, and difficult operating conditions in Haiti affected participation."
+            }
+          />
         </p>
       </Section>
 

@@ -128,38 +128,54 @@ const translations: Record<Locale, Record<string, string>> = {
     "23 in Haiti · 15 in the diaspora": "23 en Haïti · 15 dans la diaspora",
     "Year-end active tracking": "Suivi des actifs en fin d’année",
     "9 contributors": "9 contributeurs",
-    "Haiti 1 · Brazil 1 · Chile 3 · United States 4": "Haïti 1 · Brésil 1 · Chili 3 · États-Unis 4",
-    "Initial participation and year-end active contribution are separate measures. Participation was voluntary and unpaid, and there was no joining fee. Insecurity, violence, displacement, and difficult operating conditions in Haiti affected participation.": "La participation initiale et la contribution active en fin d’année sont des mesures distinctes. La participation était volontaire et non rémunérée, sans frais d’adhésion. L’insécurité, la violence, les déplacements et les conditions difficiles en Haïti ont affecté la participation.",
-    "The Academy is using written lessons, exercises, assessments, and progression based on passing assessments. It supports Haitian Creole, English, Spanish, French, and Brazilian Portuguese. A community testing announcement was published on December 24, 2026.": "L’Académie utilise des leçons écrites, des exercices, des évaluations et une progression fondée sur la réussite des évaluations. Elle prend en charge le créole haïtien, l’anglais, l’espagnol, le français et le portugais brésilien. Une annonce de test communautaire a été publiée le 24 décembre 2026.",
-    "Technical development, course structures, community testing, linguistic review, and academic review and approval are separate stages. Community testing does not establish academic accreditation or completed academic validation.": "Le développement technique, les structures de cours, les tests communautaires, la revue linguistique et la revue académique sont des étapes distinctes. Les tests communautaires ne constituent pas une accréditation académique ni une validation académique terminée.",
-    "CeloHT's 2026 year-end report documents community engagement and technical testing separately from independently measured outcomes. It does not present the nursery, community guidance, or testnet checks as verified impact totals.": "Le rapport de fin d’année 2026 de CeloHT distingue l’engagement communautaire et les essais techniques des résultats mesurés indépendamment. Il ne présente ni la pépinière, ni l’accompagnement communautaire, ni les contrôles testnet comme des totaux d’impact vérifiés.",
-    "CeloHT publicly presented an existing tree nursery on June 11, 2026. A pilot project is being developed in the Fifth Communal Section of Palmiste-à-Vin, Léogâne, Haiti, with community and farmer engagement, irrigation and water-access challenges, and a need for institutional and financial partnerships. April 12, 2027 is a planned planting session, not a completed activity.": "CeloHT a présenté publiquement une pépinière existante le 11 juin 2026. Un pilote est en développement dans la 5e section communale de Palmiste-à-Vin, Léogâne, Haïti. Le 12 avril 2027 reste une séance prévue, non réalisée.",
-    "The dApp is undergoing testing on Celo Sepolia (Chain ID 11142220). A December 19, 2026 audit reported 141 automated tests passed, 14 browser end-to-end tests passed, lint and TypeScript checks passed, a custom-domain build passed, and the public endpoint returned HTTP 200. Read-only checks confirmed the configured network and deployed contract code.": "La dApp est testée sur Celo Sepolia (Chain ID 11142220). Un audit du 19 décembre 2026 a confirmé 141 tests automatisés, 14 tests navigateur, les contrôles lint et TypeScript, une compilation de domaine personnalisé et HTTP 200.",
-    "Backend health returned HTTP 503 because the rate-limit store was unavailable. These checks do not verify successful real wallet-signing operations or state-changing blockchain transactions. The dApp remains in testnet development, not a fully operational mainnet product.": "La santé du backend a renvoyé HTTP 503, car le stockage des limites de débit était indisponible. Ces contrôles ne vérifient pas les signatures réelles ni les transactions modifiant l’état.",
-    "A dated report covering education, Agent Network, reforestation, technical development, and documented community engagement. The 2026 report is already published.": "Un rapport daté couvrant l’éducation, le réseau d’agents, le reboisement, le développement technique et l’engagement communautaire documenté.",
-    "The": "Le",
+    "Haiti 1 · Brazil 1 · Chile 3 · United States 4":
+      "Haïti 1 · Brésil 1 · Chili 3 · États-Unis 4",
+    "Initial participation and year-end active contribution are separate measures. Participation was voluntary and unpaid, and there was no joining fee. Insecurity, violence, displacement, and difficult operating conditions in Haiti affected participation.":
+      "La participation initiale et la contribution active en fin d’année sont des mesures distinctes. La participation était volontaire et non rémunérée, sans frais d’adhésion. L’insécurité, la violence, les déplacements et les conditions difficiles en Haïti ont affecté la participation.",
+    "The Academy is using written lessons, exercises, assessments, and progression based on passing assessments. It supports Haitian Creole, English, Spanish, French, and Brazilian Portuguese. A community testing announcement was published on December 24, 2026.":
+      "L’Académie utilise des leçons écrites, des exercices, des évaluations et une progression fondée sur la réussite des évaluations. Elle prend en charge le créole haïtien, l’anglais, l’espagnol, le français et le portugais brésilien. Une annonce de test communautaire a été publiée le 24 décembre 2026.",
+    "Technical development, course structures, community testing, linguistic review, and academic review and approval are separate stages. Community testing does not establish academic accreditation or completed academic validation.":
+      "Le développement technique, les structures de cours, les tests communautaires, la revue linguistique et la revue académique sont des étapes distinctes. Les tests communautaires ne constituent pas une accréditation académique ni une validation académique terminée.",
+    "CeloHT's 2026 year-end report documents community engagement and technical testing separately from independently measured outcomes. It does not present the nursery, community guidance, or testnet checks as verified impact totals.":
+      "Le rapport de fin d’année 2026 de CeloHT distingue l’engagement communautaire et les essais techniques des résultats mesurés indépendamment. Il ne présente ni la pépinière, ni l’accompagnement communautaire, ni les contrôles testnet comme des totaux d’impact vérifiés.",
+    "CeloHT publicly presented an existing tree nursery on June 11, 2026. A pilot project is being developed in the Fifth Communal Section of Palmiste-à-Vin, Léogâne, Haiti, with community and farmer engagement, irrigation and water-access challenges, and a need for institutional and financial partnerships. April 12, 2027 is a planned planting session, not a completed activity.":
+      "CeloHT a présenté publiquement une pépinière existante le 11 juin 2026. Un pilote est en développement dans la 5e section communale de Palmiste-à-Vin, Léogâne, Haïti. Le 12 avril 2027 reste une séance prévue, non réalisée.",
+    "The dApp is undergoing testing on Celo Sepolia (Chain ID 11142220). A December 19, 2026 audit reported 141 automated tests passed, 14 browser end-to-end tests passed, lint and TypeScript checks passed, a custom-domain build passed, and the public endpoint returned HTTP 200. Read-only checks confirmed the configured network and deployed contract code.":
+      "La dApp est testée sur Celo Sepolia (Chain ID 11142220). Un audit du 19 décembre 2026 a confirmé 141 tests automatisés, 14 tests navigateur, les contrôles lint et TypeScript, une compilation de domaine personnalisé et HTTP 200.",
+    "Backend health returned HTTP 503 because the rate-limit store was unavailable. These checks do not verify successful real wallet-signing operations or state-changing blockchain transactions. The dApp remains in testnet development, not a fully operational mainnet product.":
+      "La santé du backend a renvoyé HTTP 503, car le stockage des limites de débit était indisponible. Ces contrôles ne vérifient pas les signatures réelles ni les transactions modifiant l’état.",
+    "A dated report covering education, Agent Network, reforestation, technical development, and documented community engagement. The 2026 report is already published.":
+      "Un rapport daté couvrant l’éducation, le réseau d’agents, le reboisement, le développement technique et l’engagement communautaire documenté.",
+    The: "Le",
     "CeloHT 2026 Year-End Report": "Rapport annuel 2026 de CeloHT",
-    "documents completed activity, existing infrastructure, community engagement, testnet development, challenges, and planned work.": "documente les activités réalisées, l’infrastructure existante, l’engagement communautaire, le développement testnet, les défis et les travaux prévus.",
+    "documents completed activity, existing infrastructure, community engagement, testnet development, challenges, and planned work.":
+      "documente les activités réalisées, l’infrastructure existante, l’engagement communautaire, le développement testnet, les défis et les travaux prévus.",
     "2026 Year-End Report": "Rapport annuel 2026",
     "2026 participation": "Participation en 2026",
-    "Initial cohort and active contribution": "Cohorte initiale et contribution active",
+    "Initial cohort and active contribution":
+      "Cohorte initiale et contribution active",
     "CeloHT Academy": "Académie CeloHT",
-    "Development and responsible community testing": "Développement et test communautaire responsable",
+    "Development and responsible community testing":
+      "Développement et test communautaire responsable",
     "2026 report and ongoing measurement": "Rapport 2026 et mesure continue",
     "Illustrative product preview. Displayed balances, transactions, activities, and indicators demonstrate intended interface functionality. They are not records of actual user transactions or verified real-world impact.":
       "Aperçu illustratif du produit. Les soldes, transactions, activités et indicateurs affichés démontrent la fonctionnalité prévue. Ils ne représentent pas des transactions réelles ni un impact réel vérifié.",
-    "Existing nursery and Léogâne pilot": "Pépinière existante et pilote de Léogâne",
+    "Existing nursery and Léogâne pilot":
+      "Pépinière existante et pilote de Léogâne",
     "2027 Roadmap": "Feuille de route 2027",
-    "Build reliability before expansion": "Renforcer la fiabilité avant l’expansion",
+    "Build reliability before expansion":
+      "Renforcer la fiabilité avant l’expansion",
     "CeloHT's priorities reflect completed 2026 foundations, ongoing development, and conditional objectives. Testnet progress is not presented as production readiness.":
       "Les priorités de CeloHT reflètent les fondations 2026 réalisées, les développements en cours et les objectifs conditionnels. Les progrès sur le réseau de test ne constituent pas une préparation à la production.",
     "Annual report": "Rapport annuel",
-    "Review 2026 before 2027 priorities": "Examiner 2026 avant les priorités 2027",
+    "Review 2026 before 2027 priorities":
+      "Examiner 2026 avant les priorités 2027",
     "Follow progress with context": "Suivre les progrès avec leur contexte",
     "Monthly updates and public evidence should distinguish activity from verified outcomes.":
       "Les mises à jour mensuelles et les preuves publiques doivent distinguer les activités des résultats vérifiés.",
     "Current development status": "État actuel du développement",
-    "Celo Sepolia testnet, not a mainnet product": "Réseau de test Celo Sepolia, pas un produit sur le réseau principal",
+    "Celo Sepolia testnet, not a mainnet product":
+      "Réseau de test Celo Sepolia, pas un produit sur le réseau principal",
     Language: "Langue",
     "Change language": "Changer de langue",
     "Primary navigation": "Navigation principale",
@@ -284,27 +300,40 @@ const translations: Record<Locale, Record<string, string>> = {
     "23 in Haiti · 15 in the diaspora": "23 an Ayiti · 15 nan dyaspora",
     "Year-end active tracking": "Swivi kontribitè aktif fen ane",
     "9 contributors": "9 kontribitè",
-    "Haiti 1 · Brazil 1 · Chile 3 · United States 4": "Ayiti 1 · Brezil 1 · Chili 3 · Etazini 4",
-    "Initial participation and year-end active contribution are separate measures. Participation was voluntary and unpaid, and there was no joining fee. Insecurity, violence, displacement, and difficult operating conditions in Haiti affected participation.": "Patisipasyon premye ak kontribisyon aktif fen ane se mezi diferan. Patisipasyon te volontè san frè rantre, epi kondisyon an Ayiti te afekte li.",
-    "The Academy is using written lessons, exercises, assessments, and progression based on passing assessments. It supports Haitian Creole, English, Spanish, French, and Brazilian Portuguese. A community testing announcement was published on December 24, 2026.": "Akademi a ap itilize leson ekri, egzèsis, evalyasyon ak pwogresyon ki baze sou reyisi evalyasyon yo. Li sipòte Kreyòl ayisyen, anglè, panyòl, franse ak Pòtigè brezilyen. Yo te pibliye yon anons pou tès kominotè le 24 desanm 2026.",
-    "Technical development, course structures, community testing, linguistic review, and academic review and approval are separate stages. Community testing does not establish academic accreditation or completed academic validation.": "Dvlopman teknik, estrikti kou, tès kominotè, revizyon lengwistik ak revizyon akademik se etap diferan.",
-    "CeloHT's 2026 year-end report documents community engagement and technical testing separately from independently measured outcomes. It does not present the nursery, community guidance, or testnet checks as verified impact totals.": "Rapò fen ane CeloHT a separe angajman kominotè ak tès teknik ak rezilta ki mezire endepandamman.",
-    "CeloHT publicly presented an existing tree nursery on June 11, 2026. A pilot project is being developed in the Fifth Communal Section of Palmiste-à-Vin, Léogâne, Haiti, with community and farmer engagement, irrigation and water-access challenges, and a need for institutional and financial partnerships. April 12, 2027 is a planned planting session, not a completed activity.": "CeloHT te prezante yon pepinye ki egziste deja le 11 jen 2026. Yon pwojè pilòt ap devlope nan 5yèm Seksyon Kominal Palmiste-à-Vin, Léogâne, Ayiti. 12 avril 2027 se yon sesyon planifye, pa yon aktivite ki fèt.",
-    "The dApp is undergoing testing on Celo Sepolia (Chain ID 11142220). A December 19, 2026 audit reported 141 automated tests passed, 14 browser end-to-end tests passed, lint and TypeScript checks passed, a custom-domain build passed, and the public endpoint returned HTTP 200. Read-only checks confirmed the configured network and deployed contract code.": "DApp a ap pase tès sou Celo Sepolia (Chain ID 11142220). Yon odit 19 desanm 2026 te rapòte 141 tès otomatik, 14 tès navigatè, lint ak TypeScript, epi HTTP 200.",
-    "Backend health returned HTTP 503 because the rate-limit store was unavailable. These checks do not verify successful real wallet-signing operations or state-changing blockchain transactions. The dApp remains in testnet development, not a fully operational mainnet product.": "Sante backend la te retounen HTTP 503 paske magazen limit pousantaj la pa te disponib. Chèk sa yo pa verifye siyati reyèl oswa tranzaksyon ki chanje eta.",
-    "A dated report covering education, Agent Network, reforestation, technical development, and documented community engagement. The 2026 report is already published.": "Yon rapò ki gen dat sou edikasyon, Rezo Ajan, rebwazman, devlopman teknik ak angajman kominotè.",
-    "The": "La",
+    "Haiti 1 · Brazil 1 · Chile 3 · United States 4":
+      "Ayiti 1 · Brezil 1 · Chili 3 · Etazini 4",
+    "Initial participation and year-end active contribution are separate measures. Participation was voluntary and unpaid, and there was no joining fee. Insecurity, violence, displacement, and difficult operating conditions in Haiti affected participation.":
+      "Patisipasyon premye ak kontribisyon aktif fen ane se mezi diferan. Patisipasyon te volontè san frè rantre, epi kondisyon an Ayiti te afekte li.",
+    "The Academy is using written lessons, exercises, assessments, and progression based on passing assessments. It supports Haitian Creole, English, Spanish, French, and Brazilian Portuguese. A community testing announcement was published on December 24, 2026.":
+      "Akademi a ap itilize leson ekri, egzèsis, evalyasyon ak pwogresyon ki baze sou reyisi evalyasyon yo. Li sipòte Kreyòl ayisyen, anglè, panyòl, franse ak Pòtigè brezilyen. Yo te pibliye yon anons pou tès kominotè le 24 desanm 2026.",
+    "Technical development, course structures, community testing, linguistic review, and academic review and approval are separate stages. Community testing does not establish academic accreditation or completed academic validation.":
+      "Dvlopman teknik, estrikti kou, tès kominotè, revizyon lengwistik ak revizyon akademik se etap diferan.",
+    "CeloHT's 2026 year-end report documents community engagement and technical testing separately from independently measured outcomes. It does not present the nursery, community guidance, or testnet checks as verified impact totals.":
+      "Rapò fen ane CeloHT a separe angajman kominotè ak tès teknik ak rezilta ki mezire endepandamman.",
+    "CeloHT publicly presented an existing tree nursery on June 11, 2026. A pilot project is being developed in the Fifth Communal Section of Palmiste-à-Vin, Léogâne, Haiti, with community and farmer engagement, irrigation and water-access challenges, and a need for institutional and financial partnerships. April 12, 2027 is a planned planting session, not a completed activity.":
+      "CeloHT te prezante yon pepinye ki egziste deja le 11 jen 2026. Yon pwojè pilòt ap devlope nan 5yèm Seksyon Kominal Palmiste-à-Vin, Léogâne, Ayiti. 12 avril 2027 se yon sesyon planifye, pa yon aktivite ki fèt.",
+    "The dApp is undergoing testing on Celo Sepolia (Chain ID 11142220). A December 19, 2026 audit reported 141 automated tests passed, 14 browser end-to-end tests passed, lint and TypeScript checks passed, a custom-domain build passed, and the public endpoint returned HTTP 200. Read-only checks confirmed the configured network and deployed contract code.":
+      "DApp a ap pase tès sou Celo Sepolia (Chain ID 11142220). Yon odit 19 desanm 2026 te rapòte 141 tès otomatik, 14 tès navigatè, lint ak TypeScript, epi HTTP 200.",
+    "Backend health returned HTTP 503 because the rate-limit store was unavailable. These checks do not verify successful real wallet-signing operations or state-changing blockchain transactions. The dApp remains in testnet development, not a fully operational mainnet product.":
+      "Sante backend la te retounen HTTP 503 paske magazen limit pousantaj la pa te disponib. Chèk sa yo pa verifye siyati reyèl oswa tranzaksyon ki chanje eta.",
+    "A dated report covering education, Agent Network, reforestation, technical development, and documented community engagement. The 2026 report is already published.":
+      "Yon rapò ki gen dat sou edikasyon, Rezo Ajan, rebwazman, devlopman teknik ak angajman kominotè.",
+    The: "La",
     "CeloHT 2026 Year-End Report": "Rapò Fen Ane 2026 CeloHT",
-    "documents completed activity, existing infrastructure, community engagement, testnet development, challenges, and planned work.": "dokimante aktivite ki fèt, enfrastrikti ki egziste, angajman kominotè, devlopman testnet, defi ak travay ki planifye.",
+    "documents completed activity, existing infrastructure, community engagement, testnet development, challenges, and planned work.":
+      "dokimante aktivite ki fèt, enfrastrikti ki egziste, angajman kominotè, devlopman testnet, defi ak travay ki planifye.",
     "2026 Year-End Report": "Rapò Fen Ane 2026",
     "2026 participation": "Patisipasyon 2026",
-    "Initial cohort and active contribution": "Premye gwoup ak kontribisyon aktif",
+    "Initial cohort and active contribution":
+      "Premye gwoup ak kontribisyon aktif",
     "CeloHT Academy": "Akademi CeloHT",
-    "Development and responsible community testing": "Dvlopman ak tès kominotè responsab",
+    "Development and responsible community testing":
+      "Dvlopman ak tès kominotè responsab",
     "2026 report and ongoing measurement": "Rapò 2026 ak mezi kontinyèl",
     "Illustrative product preview. Displayed balances, transactions, activities, and indicators demonstrate intended interface functionality. They are not records of actual user transactions or verified real-world impact.":
       "Yon apèsi ilistratif sou pwodwi a. Balans, tranzaksyon, aktivite ak endikatè yo montre fonksyonalite entèfas yo vle. Yo pa dosye sou tranzaksyon itilizatè reyèl oswa enpak reyèl verifye.",
-    "Existing nursery and Léogâne pilot": "Pepinye ki egziste deja ak pwojè pilòt Léogâne",
+    "Existing nursery and Léogâne pilot":
+      "Pepinye ki egziste deja ak pwojè pilòt Léogâne",
     "2027 Roadmap": "Fèy wout 2027",
     "Build reliability before expansion": "Bati fyabite anvan ekspansyon",
     "CeloHT's priorities reflect completed 2026 foundations, ongoing development, and conditional objectives. Testnet progress is not presented as production readiness.":
@@ -315,7 +344,8 @@ const translations: Record<Locale, Record<string, string>> = {
     "Monthly updates and public evidence should distinguish activity from verified outcomes.":
       "Mizajou chak mwa ak prèv piblik yo dwe distenge aktivite ak rezilta ki verifye.",
     "Current development status": "Eta devlopman aktyèl",
-    "Celo Sepolia testnet, not a mainnet product": "Rezo tès Celo Sepolia, pa yon pwodui sou rezo prensipal",
+    "Celo Sepolia testnet, not a mainnet product":
+      "Rezo tès Celo Sepolia, pa yon pwodui sou rezo prensipal",
     Language: "Lang",
     "Change language": "Chanje lang",
     "Primary navigation": "Navigasyon prensipal",
@@ -389,8 +419,7 @@ const translations: Record<Locale, Record<string, string>> = {
     "Build for the long term.": "Bati pou tan kap vini an.",
     "Web3 infrastructure built in Haiti, designed for real-world access everywhere.":
       "Enfrastrikti Web3 bati an Ayiti, fèt pou moun ka jwenn aksè reyèl nenpòt kote.",
-    "Building the Future of Digital Access.":
-      "Bati avni aksè dijital la.",
+    "Building the Future of Digital Access.": "Bati avni aksè dijital la.",
     "CeloHT is an open-source Web3 initiative rooted in Haiti. It connects education, wallet access, community agents, digital payments, and reforestation through practical infrastructure that can evolve beyond a single geography.":
       "CeloHT se yon inisyativ Web3 sous louvri ki soti an Ayiti. Li konekte edikasyon, aksè nan bous, ajan kominote yo, peman dijital ak rebwa atravè yon enfrastrikti pratik ki ka elaji pi lwen pase yon sèl rejyon.",
     "CeloHT is an open-source initiative developing accessible digital infrastructure across education, financial access, community networks, and environmental sustainability.":
@@ -439,38 +468,55 @@ const translations: Record<Locale, Record<string, string>> = {
     "23 in Haiti · 15 in the diaspora": "23 en Haití · 15 en la diáspora",
     "Year-end active tracking": "Seguimiento activo al cierre",
     "9 contributors": "9 colaboradores",
-    "Haiti 1 · Brazil 1 · Chile 3 · United States 4": "Haití 1 · Brasil 1 · Chile 3 · Estados Unidos 4",
-    "Initial participation and year-end active contribution are separate measures. Participation was voluntary and unpaid, and there was no joining fee. Insecurity, violence, displacement, and difficult operating conditions in Haiti affected participation.": "La participación inicial y la contribución activa al cierre son medidas distintas. La participación fue voluntaria y no remunerada, sin cuota de ingreso.",
-    "The Academy is using written lessons, exercises, assessments, and progression based on passing assessments. It supports Haitian Creole, English, Spanish, French, and Brazilian Portuguese. A community testing announcement was published on December 24, 2026.": "La Academia utiliza lecciones escritas, ejercicios, evaluaciones y progresión basada en aprobar evaluaciones. Admite criollo haitiano, inglés, español, francés y portugués brasileño.",
-    "Technical development, course structures, community testing, linguistic review, and academic review and approval are separate stages. Community testing does not establish academic accreditation or completed academic validation.": "El desarrollo técnico, los cursos, las pruebas comunitarias y las revisiones lingüísticas y académicas son etapas distintas.",
-    "CeloHT's 2026 year-end report documents community engagement and technical testing separately from independently measured outcomes. It does not present the nursery, community guidance, or testnet checks as verified impact totals.": "El informe de CeloHT documenta por separado la participación comunitaria y las pruebas técnicas de los resultados medidos independientemente.",
-    "CeloHT publicly presented an existing tree nursery on June 11, 2026. A pilot project is being developed in the Fifth Communal Section of Palmiste-à-Vin, Léogâne, Haiti, with community and farmer engagement, irrigation and water-access challenges, and a need for institutional and financial partnerships. April 12, 2027 is a planned planting session, not a completed activity.": "CeloHT presentó públicamente un vivero existente el 11 de junio de 2026. Se desarrolla un piloto en Palmiste-à-Vin, Léogâne. El 12 de abril de 2027 es una jornada planificada, no realizada.",
-    "The dApp is undergoing testing on Celo Sepolia (Chain ID 11142220). A December 19, 2026 audit reported 141 automated tests passed, 14 browser end-to-end tests passed, lint and TypeScript checks passed, a custom-domain build passed, and the public endpoint returned HTTP 200. Read-only checks confirmed the configured network and deployed contract code.": "La dApp se prueba en Celo Sepolia (Chain ID 11142220). Una auditoría del 19 de diciembre de 2026 confirmó 141 pruebas automatizadas, 14 pruebas navegador, lint y TypeScript y HTTP 200.",
-    "Backend health returned HTTP 503 because the rate-limit store was unavailable. These checks do not verify successful real wallet-signing operations or state-changing blockchain transactions. The dApp remains in testnet development, not a fully operational mainnet product.": "La salud del backend devolvió HTTP 503 porque el almacén de límites no estaba disponible. Estas comprobaciones no verifican firmas reales ni transacciones que cambien el estado.",
-    "A dated report covering education, Agent Network, reforestation, technical development, and documented community engagement. The 2026 report is already published.": "Un informe fechado sobre educación, red de agentes, reforestación, desarrollo técnico y participación comunitaria documentada.",
-    "The": "El",
+    "Haiti 1 · Brazil 1 · Chile 3 · United States 4":
+      "Haití 1 · Brasil 1 · Chile 3 · Estados Unidos 4",
+    "Initial participation and year-end active contribution are separate measures. Participation was voluntary and unpaid, and there was no joining fee. Insecurity, violence, displacement, and difficult operating conditions in Haiti affected participation.":
+      "La participación inicial y la contribución activa al cierre son medidas distintas. La participación fue voluntaria y no remunerada, sin cuota de ingreso.",
+    "The Academy is using written lessons, exercises, assessments, and progression based on passing assessments. It supports Haitian Creole, English, Spanish, French, and Brazilian Portuguese. A community testing announcement was published on December 24, 2026.":
+      "La Academia utiliza lecciones escritas, ejercicios, evaluaciones y progresión basada en aprobar evaluaciones. Admite criollo haitiano, inglés, español, francés y portugués brasileño.",
+    "Technical development, course structures, community testing, linguistic review, and academic review and approval are separate stages. Community testing does not establish academic accreditation or completed academic validation.":
+      "El desarrollo técnico, los cursos, las pruebas comunitarias y las revisiones lingüísticas y académicas son etapas distintas.",
+    "CeloHT's 2026 year-end report documents community engagement and technical testing separately from independently measured outcomes. It does not present the nursery, community guidance, or testnet checks as verified impact totals.":
+      "El informe de CeloHT documenta por separado la participación comunitaria y las pruebas técnicas de los resultados medidos independientemente.",
+    "CeloHT publicly presented an existing tree nursery on June 11, 2026. A pilot project is being developed in the Fifth Communal Section of Palmiste-à-Vin, Léogâne, Haiti, with community and farmer engagement, irrigation and water-access challenges, and a need for institutional and financial partnerships. April 12, 2027 is a planned planting session, not a completed activity.":
+      "CeloHT presentó públicamente un vivero existente el 11 de junio de 2026. Se desarrolla un piloto en Palmiste-à-Vin, Léogâne. El 12 de abril de 2027 es una jornada planificada, no realizada.",
+    "The dApp is undergoing testing on Celo Sepolia (Chain ID 11142220). A December 19, 2026 audit reported 141 automated tests passed, 14 browser end-to-end tests passed, lint and TypeScript checks passed, a custom-domain build passed, and the public endpoint returned HTTP 200. Read-only checks confirmed the configured network and deployed contract code.":
+      "La dApp se prueba en Celo Sepolia (Chain ID 11142220). Una auditoría del 19 de diciembre de 2026 confirmó 141 pruebas automatizadas, 14 pruebas navegador, lint y TypeScript y HTTP 200.",
+    "Backend health returned HTTP 503 because the rate-limit store was unavailable. These checks do not verify successful real wallet-signing operations or state-changing blockchain transactions. The dApp remains in testnet development, not a fully operational mainnet product.":
+      "La salud del backend devolvió HTTP 503 porque el almacén de límites no estaba disponible. Estas comprobaciones no verifican firmas reales ni transacciones que cambien el estado.",
+    "A dated report covering education, Agent Network, reforestation, technical development, and documented community engagement. The 2026 report is already published.":
+      "Un informe fechado sobre educación, red de agentes, reforestación, desarrollo técnico y participación comunitaria documentada.",
+    The: "El",
     "CeloHT 2026 Year-End Report": "Informe de cierre de 2026 de CeloHT",
-    "documents completed activity, existing infrastructure, community engagement, testnet development, challenges, and planned work.": "documenta la actividad realizada, la infraestructura existente, la participación comunitaria, el desarrollo testnet, los desafíos y el trabajo previsto.",
+    "documents completed activity, existing infrastructure, community engagement, testnet development, challenges, and planned work.":
+      "documenta la actividad realizada, la infraestructura existente, la participación comunitaria, el desarrollo testnet, los desafíos y el trabajo previsto.",
     "2026 Year-End Report": "Informe de cierre de 2026",
     "2026 participation": "Participación de 2026",
-    "Initial cohort and active contribution": "Cohorte inicial y contribución activa",
+    "Initial cohort and active contribution":
+      "Cohorte inicial y contribución activa",
     "CeloHT Academy": "Academia CeloHT",
-    "Development and responsible community testing": "Desarrollo y pruebas comunitarias responsables",
-    "2026 report and ongoing measurement": "Informe de 2026 y medición continua",
+    "Development and responsible community testing":
+      "Desarrollo y pruebas comunitarias responsables",
+    "2026 report and ongoing measurement":
+      "Informe de 2026 y medición continua",
     "Illustrative product preview. Displayed balances, transactions, activities, and indicators demonstrate intended interface functionality. They are not records of actual user transactions or verified real-world impact.":
       "Vista previa ilustrativa del producto. Los saldos, las transacciones, las actividades y los indicadores muestran la funcionalidad prevista. No son registros de transacciones reales ni de impacto real verificado.",
-    "Existing nursery and Léogâne pilot": "Vivero existente y piloto de Léogâne",
+    "Existing nursery and Léogâne pilot":
+      "Vivero existente y piloto de Léogâne",
     "2027 Roadmap": "Hoja de ruta 2027",
-    "Build reliability before expansion": "Construir confiabilidad antes de expandir",
+    "Build reliability before expansion":
+      "Construir confiabilidad antes de expandir",
     "CeloHT's priorities reflect completed 2026 foundations, ongoing development, and conditional objectives. Testnet progress is not presented as production readiness.":
       "Las prioridades de CeloHT reflejan las bases completadas de 2026, el desarrollo en curso y objetivos condicionados. El progreso en testnet no se presenta como preparación para producción.",
     "Annual report": "Informe anual",
-    "Review 2026 before 2027 priorities": "Revisar 2026 antes de las prioridades de 2027",
+    "Review 2026 before 2027 priorities":
+      "Revisar 2026 antes de las prioridades de 2027",
     "Follow progress with context": "Seguir el progreso con contexto",
     "Monthly updates and public evidence should distinguish activity from verified outcomes.":
       "Las actualizaciones mensuales y las pruebas públicas deben distinguir la actividad de los resultados verificados.",
     "Current development status": "Estado actual del desarrollo",
-    "Celo Sepolia testnet, not a mainnet product": "Testnet Celo Sepolia, no un producto de mainnet",
+    "Celo Sepolia testnet, not a mainnet product":
+      "Testnet Celo Sepolia, no un producto de mainnet",
     Language: "Idioma",
     "Change language": "Cambiar idioma",
     "Primary navigation": "Navegación principal",

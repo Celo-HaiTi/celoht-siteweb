@@ -92,9 +92,14 @@ export default function RoadmapPage() {
       <Section>
         <div className="grid gap-5 lg:grid-cols-2">
           {priorities.map((priority) => (
-            <article key={priority.title} className="rounded-2xl border border-navy-700/15 bg-white p-6 sm:p-8">
+            <article
+              key={priority.title}
+              className="rounded-2xl border border-navy-700/15 bg-white p-6 sm:p-8"
+            >
               <div className="flex items-center justify-between gap-3">
-                <h2 className="font-display text-2xl font-semibold">{priority.title}</h2>
+                <h2 className="font-display text-2xl font-semibold">
+                  {priority.title}
+                </h2>
                 <span className="rounded-full bg-gold-500/15 px-3 py-1 font-mono text-[0.62rem] uppercase tracking-[0.12em] text-gold-800">
                   <LocalizedText>{priority.status}</LocalizedText>
                 </span>
@@ -102,7 +107,10 @@ export default function RoadmapPage() {
               <ul className="mt-5 space-y-3 text-sm leading-6 text-ink-soft">
                 {priority.items.map((item) => (
                   <li key={item} className="flex gap-3">
-                    <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-gold-500" />
+                    <span
+                      aria-hidden="true"
+                      className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-gold-500"
+                    />
                     <LocalizedText>{item}</LocalizedText>
                   </li>
                 ))}
@@ -112,20 +120,32 @@ export default function RoadmapPage() {
         </div>
       </Section>
 
-      <Section eyebrow="Annual report" title="Review 2026 before 2027 priorities">
+      <Section
+        eyebrow="Annual report"
+        title="Review 2026 before 2027 priorities"
+      >
         <p className="max-w-3xl leading-7 text-ink-soft">
           <LocalizedText>The</LocalizedText>{" "}
-          <LocalizedLink href="/reports/2026" className="font-semibold underline">
+          <LocalizedLink
+            href="/reports/2026"
+            className="font-semibold underline"
+          >
             <LocalizedText>CeloHT 2026 Year-End Report</LocalizedText>
           </LocalizedLink>{" "}
-          <LocalizedText>documents completed activity, existing infrastructure, community engagement, testnet development, challenges, and planned work.</LocalizedText>
+          <LocalizedText>
+            documents completed activity, existing infrastructure, community
+            engagement, testnet development, challenges, and planned work.
+          </LocalizedText>
         </p>
       </Section>
 
       <CTASection
         title="Follow progress with context"
         description="Monthly updates and public evidence should distinguish activity from verified outcomes."
-        primary={{ label: "Read transparency practices", href: "/transparency" }}
+        primary={{
+          label: "Read transparency practices",
+          href: "/transparency",
+        }}
         secondary={{ label: "View the 2026 report", href: "/reports/2026" }}
       />
     </>

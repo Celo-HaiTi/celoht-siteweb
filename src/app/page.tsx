@@ -290,7 +290,10 @@ export default function HomePage() {
               </div>
               <p className="mt-4 rounded-xl border border-navy-700/10 bg-parchment-100/40 px-4 py-3 text-xs leading-5 text-ink-soft">
                 <LocalizedText>
-                  Illustrative product preview. Displayed balances, transactions, activities, and indicators demonstrate intended interface functionality. They are not records of actual user transactions or verified real-world impact.
+                  Illustrative product preview. Displayed balances,
+                  transactions, activities, and indicators demonstrate intended
+                  interface functionality. They are not records of actual user
+                  transactions or verified real-world impact.
                 </LocalizedText>
               </p>
 
