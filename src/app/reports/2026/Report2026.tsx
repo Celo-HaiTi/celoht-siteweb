@@ -17,7 +17,6 @@ const translations: Record<Locale, Record<string, string>> = {
       "Une présentation datée des activités communautaires documentées, des essais techniques, du développement de l’Academy et du travail restant avant que CeloHT puisse être présenté comme opérationnel à grande échelle.",
     "Report contents": "Sommaire du rapport",
     Contents: "Sommaire",
-    Section: "Section",
     Date: "Date",
     "Evidence status": "Statut des preuves",
     "Continue with the 2027 roadmap": "Continuer avec la feuille de route 2027",
@@ -208,7 +207,6 @@ const translations: Record<Locale, Record<string, string>> = {
       "Yon kont ki gen dat sou angajman kominotè, tès teknik, devlopman Academy ak travay ki rete.",
     "Report contents": "Kontni rapò a",
     Contents: "Kontni",
-    Section: "Seksyon",
     Date: "Dat",
     "Evidence status": "Estati prèv",
     "Continue with the 2027 roadmap": "Kontinye ak fey wout 2027",
@@ -393,7 +391,6 @@ const translations: Record<Locale, Record<string, string>> = {
       "Un informe fechado de actividad comunitaria documentada, pruebas técnicas, desarrollo de la Academy y trabajo pendiente.",
     "Report contents": "Contenido del informe",
     Contents: "Contenido",
-    Section: "Sección",
     Date: "Fecha",
     "Evidence status": "Estado de la evidencia",
     "Continue with the 2027 roadmap": "Continuar con la hoja de ruta 2027",
@@ -581,7 +578,6 @@ const translations: Record<Locale, Record<string, string>> = {
       "Um relato datado das atividades comunitárias documentadas, testes técnicos, desenvolvimento da Academy e trabalho restante.",
     "Report contents": "Sumário do relatório",
     Contents: "Sumário",
-    Section: "Seção",
     Date: "Data",
     "Evidence status": "Status da evidência",
     "Continue with the 2027 roadmap": "Continuar com o roteiro de 2027",
@@ -773,7 +769,7 @@ export function Report2026() {
     "CeloHT 2026 Year-End Report: Building Digital Access, Education and Environmental Resilience from Haiti";
 
   const sections: Array<{
-    eyebrow: string;
+    id: string;
     title: string;
     paragraphs: string[];
     evidenceItems?: Array<{
@@ -789,7 +785,7 @@ export function Report2026() {
     }>;
   }> = [
     {
-      eyebrow: "1",
+      id: "1",
       title: "Executive Summary",
       paragraphs: [
         "Reporting cutoff: December 28, 2026. This report separates completed and documented activities from ongoing development, technical testing, proposals, and future plans.",
@@ -798,7 +794,7 @@ export function Report2026() {
       ],
     },
     {
-      eyebrow: "2",
+      id: "2",
       title: "About CeloHT",
       paragraphs: [
         "Celo-HaiTi is the official organization name and CeloHT is the project name. CeloHT is an open-source, Haiti-rooted initiative within the Celo ecosystem.",
@@ -808,7 +804,7 @@ export function Report2026() {
       ],
     },
     {
-      eyebrow: "3",
+      id: "3",
       title: "Mission and Strategic Priorities",
       paragraphs: [
         "CeloHT prioritizes practical, community-centered access to financial knowledge and digital tools while preserving clear boundaries between education, participation, testing, and verified impact.",
@@ -816,7 +812,7 @@ export function Report2026() {
       ],
     },
     {
-      eyebrow: "4",
+      id: "4",
       title: "Education",
       paragraphs: [
         "Education remained the entry point to CeloHT’s community work. Guidance covered financial literacy, digital-wallet understanding, wallet security, peer-to-peer transfers, family remittance practices, and responsible use of digital payment tools.",
@@ -824,7 +820,7 @@ export function Report2026() {
       ],
     },
     {
-      eyebrow: "5",
+      id: "5",
       title: "Agent Network",
       paragraphs: [
         "The initial Agent Network cohort included 38 participants: 23 in Haiti and 15 in the diaspora. Year-end internal participation tracking identified 9 active contributors: 1 in Haiti, 1 in Brazil, 3 in Chile, and 4 in the United States.",
@@ -833,7 +829,7 @@ export function Report2026() {
       ],
     },
     {
-      eyebrow: "6",
+      id: "6",
       title: "Reforestation",
       paragraphs: [
         "CeloHT’s reforestation pillar is active, with a pilot focused on Léogâne. A public CeloHT Facebook post dated June 11, 2026 documented an existing tree nursery. Photographs showed seedlings and prepared planting areas.",
@@ -842,7 +838,7 @@ export function Report2026() {
       ],
     },
     {
-      eyebrow: "7",
+      id: "7",
       title: "Community Engagement and Digital Financial Access",
       paragraphs: [
         "Approximately 472 people received guidance or assistance related to Valora and MiniPay, digital wallets, peer-to-peer transfers, family remittances, digital payment access, and informal local cash-reception practices.",
@@ -851,7 +847,7 @@ export function Report2026() {
       ],
     },
     {
-      eyebrow: "8",
+      id: "8",
       title: "dApp Development and Technical Progress",
       paragraphs: [
         "The previous Demo phase has permanently ended. The dApp is transitioning toward Celo Sepolia Testnet rather than maintaining a parallel Demo Mode.",
@@ -863,7 +859,7 @@ export function Report2026() {
       ],
     },
     {
-      eyebrow: "9",
+      id: "9",
       title: "CeloHT Academy",
       paragraphs: [
         "CeloHT Academy supports five language options: Haitian Creole, English, Spanish, French, and Brazilian Portuguese. Language-selector availability does not establish professional translation or academic approval.",
@@ -874,7 +870,7 @@ export function Report2026() {
       ],
     },
     {
-      eyebrow: "10",
+      id: "10",
       title: "Challenges and Lessons Learned",
       paragraphs: [
         "Difficult operating conditions, insecurity, and displacement affected community participation. Backend reliability and the reported unavailable rateLimitStore require evidence-based follow-up before broader testing.",
@@ -882,7 +878,7 @@ export function Report2026() {
       ],
     },
     {
-      eyebrow: "11",
+      id: "11",
       title: "Transparency and Accountability",
       paragraphs: [
         "CeloHT reports completed activity, existing infrastructure, community engagement, technical testing, ongoing development, and future objectives separately. Public claims identify evidence and status.",
@@ -892,7 +888,7 @@ export function Report2026() {
       ],
     },
     {
-      eyebrow: "12",
+      id: "12",
       title: "2027 Strategic Priorities",
       paragraphs: [
         "Planned priorities include improving dApp reliability, determining the current backend infrastructure status, advancing Sepolia verification, improving CeloHT Academy content quality, completing professional linguistic review and academic review, and expanding responsible community testing.",
@@ -901,7 +897,7 @@ export function Report2026() {
       ],
     },
     {
-      eyebrow: "13",
+      id: "13",
       title: "Partnerships and Opportunities",
       paragraphs: [
         "FreClean: Strategic Ecosystem Collaboration. FreClean is an independent Haiti-based cleaning services and household-care products business founded in Léogâne on April 16, 2025. Its activities include professional cleaning services, cleaning essentials, room fragrances, household-care products, and local entrepreneurship opportunities.",
@@ -912,7 +908,7 @@ export function Report2026() {
       ],
     },
     {
-      eyebrow: "14",
+      id: "14",
       title: "Conclusion",
       paragraphs: [
         "CeloHT’s 2026 work established foundations across education, community support, environmental infrastructure, and testnet development. The project enters 2027 with meaningful work to complete and clear responsibilities for evidence, reliability, and transparency.",
@@ -920,7 +916,7 @@ export function Report2026() {
       ],
     },
     {
-      eyebrow: "15",
+      id: "15",
       title: "Evidence and Verification Register",
       paragraphs: [
         "This register identifies the public or repository evidence available for the report as of December 28, 2026. “Verified public evidence” means a public source can support the statement; “verified repository evidence” means it is supported by this repository or its cited source; “self-reported / internal record” means the report is based on a statement or record that has not been independently published through a public audit source.",
@@ -1092,9 +1088,9 @@ export function Report2026() {
                   <li key={section.title}>
                     <a
                       className="block text-parchment-100/70 hover:text-gold-300"
-                      href={`#section-${section.eyebrow}`}
+                      href={`#section-${section.id}`}
                     >
-                      {section.eyebrow}. {text(section.title, locale)}
+                      {text(section.title, locale)}
                     </a>
                   </li>
                 ))}
@@ -1104,14 +1100,11 @@ export function Report2026() {
           <div className="space-y-12">
             {sections.map((section) => (
               <article
-                id={`section-${section.eyebrow}`}
+                id={`section-${section.id}`}
                 key={section.title}
                 className="scroll-mt-28 border-b border-parchment-100/15 pb-10 last:border-b-0"
               >
-                <p className="font-mono text-[0.62rem] uppercase tracking-[0.18em] text-gold-300">
-                  {text("Section", locale)} {section.eyebrow}
-                </p>
-                <h2 className="mt-3 font-display text-2xl font-semibold sm:text-3xl">
+                <h2 className="font-display text-2xl font-semibold sm:text-3xl">
                   {text(section.title, locale)}
                 </h2>
                 <div className="mt-5 space-y-4 text-base leading-7 text-ink-soft">

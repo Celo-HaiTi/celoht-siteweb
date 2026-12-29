@@ -34,6 +34,40 @@ test.describe("Primary navigation", () => {
       .toBe("rgb(13, 33, 55)");
   });
 
+  test("report section labels and contents are unnumbered in every language", async ({
+    page,
+  }) => {
+    const reportRoutes = [
+      ["/reports/2026", "Executive Summary"],
+      ["/fr/rapports/2026", "Résumé exécutif"],
+      ["/ht/rapo/2026", "Rezime Egzekitif"],
+      ["/es/informes/2026", "Resumen ejecutivo"],
+      ["/pt/relatorios/2026", "Resumo executivo"],
+    ];
+
+    for (const [route, heading] of reportRoutes) {
+      await page.goto(route, { waitUntil: "domcontentloaded" });
+      await expect(
+        page.getByRole("heading", { name: heading, level: 2 }),
+      ).toBeVisible();
+      await expect(
+        page.getByText(/^(Section|Seksyon|Sección|Seção)\s+\d+$/),
+      ).toHaveCount(0);
+
+      const contentsLinks = await page
+        .locator("aside nav ol a")
+        .allTextContents();
+      expect(contentsLinks).toHaveLength(15);
+      expect(contentsLinks.every((text) => !/^\d+\.\s/.test(text.trim()))).toBe(
+        true,
+      );
+
+      if (route === "/reports/2026") {
+        await expect(page.getByText(/38 participants/).first()).toBeVisible();
+      }
+    }
+  });
+
   test("Launch dApp button is visible and points to the dApp", async ({
     page,
   }) => {
