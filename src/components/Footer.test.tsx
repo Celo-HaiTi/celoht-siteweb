@@ -1,3 +1,5 @@
+import { readFileSync } from "node:fs";
+import { resolve } from "node:path";
 import { render, screen, within } from "@testing-library/react";
 import { describe, expect, it } from "vitest";
 import { Footer } from "@/components/Footer";
@@ -72,13 +74,22 @@ describe("Footer", () => {
     }
   });
 
-  it("renders the multicolor TikTok logo asset on a light backdrop", () => {
+  it("renders the multicolor TikTok logo asset at the larger dark-background size", () => {
     const { container } = render(<Footer />);
     const tiktokLink = within(container).getByRole("link", { name: "TikTok" });
     const logo = tiktokLink.querySelector("img");
 
     expect(logo).toHaveAttribute("src", "/social/tiktok.svg");
     expect(logo).toHaveAttribute("alt", "");
-    expect(logo?.parentElement?.className).toContain("bg-white");
+    expect(logo).toHaveAttribute("width", "20");
+    expect(logo).toHaveAttribute("height", "20");
+
+    const svg = readFileSync(
+      resolve(process.cwd(), "public/social/tiktok.svg"),
+      "utf8",
+    );
+    expect(svg).toContain('fill="#FF004F"');
+    expect(svg).toContain('fill="#00F2EA"');
+    expect(svg).toContain('fill="#ffffff"');
   });
 });
