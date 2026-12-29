@@ -89,6 +89,13 @@ export function WalletConnectivitySection() {
           rel="noopener noreferrer"
           className="inline-flex min-h-11 shrink-0 items-center gap-2 rounded-md border border-gold-300/40 px-4 py-2.5 text-sm font-semibold text-gold-300 transition-colors hover:border-gold-300 hover:bg-gold-500/10 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold-300"
         >
+          <Image
+            src={assetPath("/valora-app-icon.webp")}
+            alt=""
+            width={24}
+            height={24}
+            className="rounded-md"
+          />
           <LocalizedText>Valora wallet</LocalizedText>
           <ArrowUpRight size={16} aria-hidden="true" />
         </a>

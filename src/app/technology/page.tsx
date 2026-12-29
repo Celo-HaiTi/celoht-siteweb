@@ -1,11 +1,19 @@
 import type { Metadata } from "next";
-import { CircleDollarSign, Fuel, Network, WalletCards } from "lucide-react";
+import Image from "next/image";
+import {
+  CircleDollarSign,
+  Fuel,
+  Network,
+  WalletCards,
+  type LucideIcon,
+} from "lucide-react";
 import { TechnicalBreadcrumbs as Breadcrumbs } from "@/lib/translations-technical-pages";
 import { TechnicalPageText } from "@/lib/translations-technical-pages";
 import { TechnicalPageHero as PageHero } from "@/lib/translations-technical-pages";
 import { TechnicalPageSection as Section } from "@/lib/translations-technical-pages";
 import { TechnicalCTASection as CTASection } from "@/lib/translations-technical-pages";
 import { WalletConnectivitySection } from "@/components/WalletConnectivitySection";
+import { assetPath } from "@/lib/constants";
 
 export const metadata: Metadata = {
   title: "Technology",
@@ -14,7 +22,16 @@ export const metadata: Metadata = {
   alternates: { canonical: "/technology" },
 };
 
-const technologyCards = [
+type TechnologyCard = {
+  number: string;
+  title: string;
+  label: string;
+  description: string;
+  icon: LucideIcon;
+  logo?: string;
+};
+
+const technologyCards: TechnologyCard[] = [
   {
     number: "01",
     title: "Celo",
@@ -46,6 +63,7 @@ const technologyCards = [
     description:
       "A mobile wallet built for simplicity, letting users send and receive USDm and CELO without needing to understand everything under the hood. CeloHT does not own or operate it.",
     icon: WalletCards,
+    logo: "/valora-app-icon.webp",
   },
 ] as const;
 
@@ -94,7 +112,17 @@ export default function TechnologyPage() {
                 />
                 <div className="relative flex items-start justify-between gap-4">
                   <div className="flex h-11 w-11 items-center justify-center rounded-xl border border-gold-500/25 bg-gold-500/10 text-gold-300">
-                    <Icon size={21} aria-hidden="true" />
+                    {card.logo ? (
+                      <Image
+                        src={assetPath(card.logo)}
+                        alt=""
+                        width={44}
+                        height={44}
+                        className="h-full w-full rounded-[0.65rem] object-cover"
+                      />
+                    ) : (
+                      <Icon size={21} aria-hidden="true" />
+                    )}
                   </div>
                   <span className="font-mono text-[0.62rem] tracking-[0.16em] text-parchment-100/40">
                     {<TechnicalPageText text={card.number} />}
