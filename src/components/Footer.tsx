@@ -3,7 +3,6 @@
 import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
-import { BookOpen, Github, Instagram, Linkedin, Music2 } from "lucide-react";
 import {
   assetPath,
   GITHUB_ORG_URL,
@@ -173,11 +172,11 @@ const navItemLabels: Record<Locale, Record<string, string>> = {
 };
 
 const socialLinks = [
-  { label: "GitHub", href: GITHUB_ORG_URL, icon: Github },
-  { label: "Instagram", href: INSTAGRAM_URL, icon: Instagram },
-  { label: "LinkedIn", href: LINKEDIN_URL, icon: Linkedin },
-  { label: "TikTok", href: TIKTOK_URL, icon: Music2 },
-  { label: "Medium", href: MEDIUM_URL, icon: BookOpen },
+  { label: "GitHub", href: GITHUB_ORG_URL, icon: "/social/github.svg" },
+  { label: "Instagram", href: INSTAGRAM_URL, icon: "/social/instagram.svg" },
+  { label: "LinkedIn", href: LINKEDIN_URL, icon: "/social/linkedin.svg" },
+  { label: "TikTok", href: TIKTOK_URL, icon: "/social/tiktok.svg" },
+  { label: "Medium", href: MEDIUM_URL, icon: "/social/medium.svg" },
 ];
 
 export function Footer() {
@@ -241,7 +240,20 @@ export function Footer() {
                       aria-label={label}
                       className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-parchment-100/10 bg-navy-900/80 text-parchment-100/80 transition-all duration-200 hover:-translate-y-0.5 hover:border-gold-400/50 hover:bg-gold-500/10 hover:text-gold-300"
                     >
-                      <Icon size={16} aria-hidden="true" />
+                      <span
+                        aria-hidden="true"
+                        className="h-4 w-4 shrink-0 bg-current"
+                        style={{
+                          maskImage: `url("${assetPath(Icon)}")`,
+                          WebkitMaskImage: `url("${assetPath(Icon)}")`,
+                          maskRepeat: "no-repeat",
+                          WebkitMaskRepeat: "no-repeat",
+                          maskPosition: "center",
+                          WebkitMaskPosition: "center",
+                          maskSize: "contain",
+                          WebkitMaskSize: "contain",
+                        }}
+                      />
                     </a>
                   ))}
                 </div>
