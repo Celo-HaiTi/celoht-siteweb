@@ -6,6 +6,7 @@ import { searchTranslations } from "@/lib/translations-search";
 import { contentPageTranslations } from "@/lib/translations-content-pages";
 import { corePageTranslations } from "@/lib/translations-core-pages";
 import { technicalPageTranslations } from "@/lib/translations-technical-pages";
+import { portugueseTranslations } from "@/lib/translations-portuguese";
 
 export type Locale = "en" | "fr" | "ht" | "es" | "pt";
 
@@ -640,6 +641,7 @@ const translations: Record<Locale, Record<string, string>> = {
 export function translateText(text: string, locale: Locale): string {
   const key = text.replace(/\s+/g, " ").trim();
   return (
+    (locale === "pt" ? portugueseTranslations[key] : undefined) ??
     translations[locale][key] ??
     homeTranslations[locale]?.[key] ??
     sharedTranslations[locale]?.[key] ??
@@ -691,6 +693,8 @@ export function hasTranslation(text: string, locale: Locale): boolean {
       dictionary !== undefined && hasDictionaryTranslation(dictionary, key),
   );
   return (
-    found || (key.startsWith("- ") && hasTranslation(key.slice(2), locale))
+    found ||
+    (locale === "pt" && hasDictionaryTranslation(portugueseTranslations, key)) ||
+    (key.startsWith("- ") && hasTranslation(key.slice(2), locale))
   );
 }

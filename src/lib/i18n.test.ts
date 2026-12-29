@@ -379,14 +379,14 @@ describe("localized routes", () => {
 
   it("maps every localized slug back to one source route", () => {
     for (const [routeKey, slugs] of Object.entries(routeSlugs)) {
-      for (const locale of ["en", "fr", "ht", "es"] as const) {
+      for (const locale of ["en", "fr", "ht", "es", "pt"] as const) {
         expect(getLocalizedRouteKey(slugs[locale], locale)).toBe(routeKey);
       }
     }
   });
 
   it("translates every visible search result label for supported locales", () => {
-    for (const locale of ["fr", "ht", "es"] as const) {
+    for (const locale of ["fr", "ht", "es", "pt"] as const) {
       const missing = searchIndex
         .map((item) => item.label)
         .filter((label) => !hasTranslation(label, locale));
@@ -410,7 +410,7 @@ describe("localized routes", () => {
       "Every site needs a different kind of care.",
     ];
 
-    for (const locale of ["fr", "ht", "es"] as const) {
+    for (const locale of ["fr", "ht", "es", "pt"] as const) {
       for (const phrase of text) {
         expect(hasTranslation(phrase, locale), `${locale}: ${phrase}`).toBe(
           true,
@@ -431,8 +431,9 @@ describe("localized routes", () => {
   });
 
   it("has translations for static text, page headings, and accessibility labels", () => {
-    const missing = collectLocalizedSources().flatMap(({ file, text }) =>
-      (["fr", "ht", "es"] as const)
+    const localizedSources = collectLocalizedSources();
+    const missing = localizedSources.flatMap(({ file, text }) =>
+      (["fr", "ht", "es", "pt"] as const)
         .filter(
           (locale) => !isLanguageNeutral(text) && !hasTranslation(text, locale),
         )
