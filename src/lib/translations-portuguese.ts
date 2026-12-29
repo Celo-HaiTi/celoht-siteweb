@@ -35,6 +35,12 @@ export const portugueseTranslations: Record<string, string> = {
     "Johnny Dubic, fundador da CeloHT, identificou a Celo como um ambiente técnico adequado devido ao seu design mobile-first, acesso à carteira pública e compatibilidade com o ecossistema. CeloHT se baseia nessa base por meio de educação, apoio de agentes e trabalho de reflorestamento, ao mesmo tempo que mantém a governança, a autoridade do tesouro e as decisões operacionais dentro do processo coletivo documentado do projeto.",
   "CeloHT was featured in a Celo Forum “Founders” post in March 2026, a small but real marker of recognition within the broader Celo ecosystem.":
     "CeloHT foi destaque em uma postagem de “Fundadores” do Fórum Celo em março de 2026, um pequeno, mas real marcador de reconhecimento dentro do ecossistema Celo mais amplo.",
+  "CeloHT Academy: Building More Accessible Web3 Education in Five Languages":
+    "CeloHT Academy: Construindo uma educação Web3 mais acessível em cinco idiomas",
+  "A year-end report reviewing CeloHT's 2026 activity in education, community support, reforestation, and testnet development, with lessons and priorities for 2027.":
+    "Um relatório de fim de ano sobre as atividades da CeloHT em 2026 em educação, apoio comunitário, reflorestamento e desenvolvimento em testnet, com aprendizados e prioridades para 2027.",
+  "An invitation to educators, developers, students, and learners to test the Academy and share feedback on its lessons, translations, assessments, accessibility, and technical functionality.":
+    "Um convite a educadores, desenvolvedores, estudantes e aprendizes para testar a Academy e compartilhar comentários sobre lições, traduções, avaliações, acessibilidade e funcionamento técnico.",
   "Want the full picture?": "Quer a imagem completa?",
   "Read our mission, our vision for 2030, and the values that shape every program we build.":
     "Leia a nossa missão, a nossa visão para 2030 e os valores que moldam cada programa que construímos.",

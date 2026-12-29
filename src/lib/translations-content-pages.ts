@@ -1020,6 +1020,24 @@ const entries = [
     "CeloHT apareció en una publicación «Founders» de Celo Forum, una señal de reconocimiento dentro del ecosistema Celo en general.",
   ],
   [
+    "CeloHT Academy: Building More Accessible Web3 Education in Five Languages",
+    "CeloHT Academy : développer une éducation Web3 plus accessible en cinq langues",
+    "CeloHT Academy: N ap rann edikasyon Web3 la pi aksesib nan senk lang",
+    "CeloHT Academy: Construir una educación Web3 más accesible en cinco idiomas",
+  ],
+  [
+    "A year-end report reviewing CeloHT's 2026 activity in education, community support, reforestation, and testnet development, with lessons and priorities for 2027.",
+    "Un bilan de fin d’année sur les activités de CeloHT en 2026 dans l’éducation, l’accompagnement communautaire, le reboisement et le développement sur testnet, avec des enseignements et des priorités pour 2027.",
+    "Yon bilan fen ane sou aktivite CeloHT nan edikasyon, sipò kominotè, rebwazman ak devlopman sou testnet an 2026, ansanm ak sa nou aprann ak priyorite pou 2027.",
+    "Un informe de fin de año sobre la actividad de CeloHT en 2026 en educación, apoyo comunitario, reforestación y desarrollo en testnet, con aprendizajes y prioridades para 2027.",
+  ],
+  [
+    "An invitation to educators, developers, students, and learners to test the Academy and share feedback on its lessons, translations, assessments, accessibility, and technical functionality.",
+    "Une invitation aux enseignants, développeurs, étudiants et apprenants à tester l’Académie et à donner leur avis sur les leçons, les traductions, les évaluations, l’accessibilité et le fonctionnement technique.",
+    "Yon envitasyon pou edikatè, devlopè, elèv ak moun k ap aprann teste Akademi an epi bay opinyon yo sou leson, tradiksyon, evalyasyon, aksesibilite ak fonksyonman teknik li.",
+    "Una invitación a docentes, desarrolladores, estudiantes y personas interesadas en aprender para probar la Academia y compartir comentarios sobre sus lecciones, traducciones, evaluaciones, accesibilidad y funcionamiento técnico.",
+  ],
+  [
     "Updates as they actually happen",
     "Des nouvelles au fil des événements",
     "Nouvèl yo pandan bagay yo ap pase toutbon",

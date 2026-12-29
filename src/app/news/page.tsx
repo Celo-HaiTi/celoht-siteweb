@@ -12,7 +12,27 @@ export const metadata: Metadata = {
   alternates: { canonical: "/news" },
 };
 
-const posts = [
+type NewsPost = {
+  date: string;
+  title: string;
+  body: string;
+  href?: string;
+};
+
+const posts: NewsPost[] = [
+  {
+    date: "2026-12-28",
+    title: "CeloHT 2026 Year-End Report",
+    body: "A year-end report reviewing CeloHT's 2026 activity in education, community support, reforestation, and testnet development, with lessons and priorities for 2027.",
+    href: "https://medium.com/@celoht3/celoht-2026-year-end-report-7dd1a3c8a4e3",
+  },
+  {
+    date: "2026-12-24",
+    title:
+      "CeloHT Academy: Building More Accessible Web3 Education in Five Languages",
+    body: "An invitation to educators, developers, students, and learners to test the Academy and share feedback on its lessons, translations, assessments, accessibility, and technical functionality.",
+    href: "https://medium.com/@celoht3/celoht-academy-building-more-accessible-web3-education-in-five-languages-1c77012ed706",
+  },
   {
     date: "2026-07",
     title: "Official website relaunched",
@@ -57,7 +77,18 @@ export default function NewsPage() {
                 {post.date}
               </time>
               <h2 className="mt-1 font-display text-2xl font-semibold">
-                <LocalizedText>{post.title}</LocalizedText>
+                {post.href ? (
+                  <a
+                    href={post.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="transition-colors hover:text-gold-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-500 dark:hover:text-gold-300"
+                  >
+                    <LocalizedText>{post.title}</LocalizedText>
+                  </a>
+                ) : (
+                  <LocalizedText>{post.title}</LocalizedText>
+                )}
               </h2>
               <p className="mt-2 text-sm text-ink-soft dark:text-parchment-100/70">
                 <LocalizedText>{post.body}</LocalizedText>
