@@ -1,5 +1,18 @@
 export const sharedTranslations: Record<string, Record<string, string>> = {
   fr: {
+    "CeloHT nursery photo gallery": "Galerie photos de la pépinière CeloHT",
+    "Nursery beds": "Planches de pépinière",
+    "Rows of young seedlings growing in organized nursery beds.":
+      "Rangées de jeunes plants dans des planches de pépinière bien organisées.",
+    "Seedlings in grow bags": "Jeunes plants en sachets de culture",
+    "Young tree seedlings growing in individual nursery bags.":
+      "Jeunes plants d’arbres poussant dans des sachets individuels.",
+    "Seedling detail": "Détail des jeunes plants",
+    "A close view of young green seedlings.":
+      "Vue rapprochée de jeunes plants verts.",
+    "Prepared planting area": "Zone de plantation préparée",
+    "Prepared soil marked out for planting.":
+      "Sol préparé et délimité pour la plantation.",
     "Live CeloHT market data": "Données du marché CeloHT en direct",
     "Live market": "Marché en direct",
     "Real-time Celo ecosystem market data":
@@ -76,6 +89,18 @@ export const sharedTranslations: Record<string, Record<string, string>> = {
     and: "et",
   },
   ht: {
+    "CeloHT nursery photo gallery": "Galri foto pepinyè CeloHT",
+    "Nursery beds": "Kabann pepinyè",
+    "Rows of young seedlings growing in organized nursery beds.":
+      "Ranje jèn plant k ap grandi nan kabann pepinyè ki byen ranje.",
+    "Seedlings in grow bags": "Jèn plant nan sache pepinyè",
+    "Young tree seedlings growing in individual nursery bags.":
+      "Jèn plant pyebwa k ap grandi nan sache pepinyè pa yo.",
+    "Seedling detail": "Detay sou ti plant yo",
+    "A close view of young green seedlings.": "Yon foto pwòch ti plant vèt yo.",
+    "Prepared planting area": "Zòn pou plante ki pare",
+    "Prepared soil marked out for planting.":
+      "Tè yo prepare epi make pou plante.",
     "Live CeloHT market data": "Done sou mache CeloHT an dirèk",
     "Live market": "Mache an dirèk",
     "Real-time Celo ecosystem market data":
@@ -150,6 +175,19 @@ export const sharedTranslations: Record<string, Record<string, string>> = {
     and: "ak",
   },
   es: {
+    "CeloHT nursery photo gallery": "Galería de fotos del vivero CeloHT",
+    "Nursery beds": "Camas de vivero",
+    "Rows of young seedlings growing in organized nursery beds.":
+      "Hileras de plántulas jóvenes creciendo en camas de vivero organizadas.",
+    "Seedlings in grow bags": "Plántulas en bolsas de cultivo",
+    "Young tree seedlings growing in individual nursery bags.":
+      "Plántulas de árboles jóvenes creciendo en bolsas individuales.",
+    "Seedling detail": "Detalle de las plántulas",
+    "A close view of young green seedlings.":
+      "Vista de cerca de las plántulas verdes.",
+    "Prepared planting area": "Zona de plantación preparada",
+    "Prepared soil marked out for planting.":
+      "Suelo preparado y marcado para la siembra.",
     "Live CeloHT market data": "Datos del mercado de CeloHT en vivo",
     "Live market": "Mercado en vivo",
     "Real-time Celo ecosystem market data":
@@ -223,5 +261,20 @@ export const sharedTranslations: Record<string, Record<string, string>> = {
     "Documentation navigation": "Navegación de la documentación",
     "CeloHT preview navigation": "Navegación de la vista previa de CeloHT",
     and: "y",
+  },
+  pt: {
+    "CeloHT nursery photo gallery": "Galeria de fotos do viveiro CeloHT",
+    "Nursery beds": "Canteiros do viveiro",
+    "Rows of young seedlings growing in organized nursery beds.":
+      "Fileiras de mudas jovens crescendo em canteiros organizados.",
+    "Seedlings in grow bags": "Mudas em sacos de cultivo",
+    "Young tree seedlings growing in individual nursery bags.":
+      "Mudas de árvores jovens crescendo em sacos individuais.",
+    "Seedling detail": "Detalhe das mudas",
+    "A close view of young green seedlings.":
+      "Uma visão próxima das mudas verdes.",
+    "Prepared planting area": "Área de plantio preparada",
+    "Prepared soil marked out for planting.":
+      "Solo preparado e demarcado para o plantio.",
   },
 };

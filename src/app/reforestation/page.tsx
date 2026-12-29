@@ -6,6 +6,7 @@ import { PageHero } from "@/components/PageHero";
 import { Section } from "@/components/Section";
 import { CTASection } from "@/components/CTASection";
 import { LocalizedText } from "@/components/LocalizedText";
+import { NurseryPhotoGallery } from "@/components/NurseryPhotoGallery";
 
 export const metadata: Metadata = {
   title: "Reforestation",
@@ -137,6 +138,7 @@ export default function ReforestationPage() {
             planned planting session, not a completed activity.
           </LocalizedText>
         </p>
+        <NurseryPhotoGallery />
       </Section>
 
       <Section
