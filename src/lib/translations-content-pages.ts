@@ -324,18 +324,6 @@ const entries = [
   ],
   ["Logo", "Logo", "Logo", "Logotipo"],
   [
-    "Download PNG logo",
-    "Télécharger le logo PNG",
-    "Telechaje logo PNG la",
-    "Descargar el logotipo PNG",
-  ],
-  [
-    "Download WebP logo",
-    "Télécharger le logo WebP",
-    "Telechaje logo WebP la",
-    "Descargar el logotipo WebP",
-  ],
-  [
     "Use the logo unmodified, with adequate clear space. See our full logo usage policy in the flagship repository’s documentation for what requires written permission.",
     "Utilisez le logo sans le modifier et en laissant suffisamment d’espace libre autour. Consultez la documentation du dépôt principal pour connaître notre politique complète d’utilisation du logo et les usages nécessitant une autorisation écrite.",
     "Sèvi ak logo a san w pa modifye l, epi kite ase espas vid toutotou l. Gade règleman konplè sou itilizasyon logo a nan dokimantasyon depo prensipal la pou konnen kilè sa mande pèmisyon alekri.",

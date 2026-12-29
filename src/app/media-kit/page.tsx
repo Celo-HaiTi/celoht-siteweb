@@ -4,7 +4,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { PageHero } from "@/components/PageHero";
 import { Section } from "@/components/Section";
 import { LocalizedText } from "@/components/LocalizedText";
-import { assetPath, SITE_URL } from "@/lib/constants";
+import { assetPath } from "@/lib/constants";
 
 export const metadata: Metadata = {
   title: "Media Kit",
@@ -14,19 +14,6 @@ export const metadata: Metadata = {
 };
 
 export default function MediaKitPage() {
-  const logoFiles = [
-    {
-      label: "Download PNG logo",
-      path: "/celoht-logo.png",
-      filename: "celoht-logo.png",
-    },
-    {
-      label: "Download WebP logo",
-      path: "/celoht-logo.webp",
-      filename: "celoht-logo.webp",
-    },
-  ];
-
   return (
     <>
       <Breadcrumbs items={[{ label: "Media Kit" }]} />
@@ -44,27 +31,13 @@ export default function MediaKitPage() {
             width={96}
             height={96}
           />
-          <div>
-            <p className="max-w-md text-sm text-ink-soft dark:text-parchment-100/70">
-              <LocalizedText>
-                Use the logo unmodified, with adequate clear space. See our full
-                logo usage policy in the flagship repository&rsquo;s
-                documentation for what requires written permission.
-              </LocalizedText>
-            </p>
-            <div className="mt-4 flex flex-wrap gap-3">
-              {logoFiles.map(({ label, path, filename }) => (
-                <a
-                  key={path}
-                  href={new URL(assetPath(path), SITE_URL).toString()}
-                  download={filename}
-                  className="inline-flex min-h-11 items-center rounded-md bg-gold-500 px-4 py-2.5 text-sm font-bold text-navy-950 transition-colors hover:bg-gold-300 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold-300"
-                >
-                  <LocalizedText>{label}</LocalizedText>
-                </a>
-              ))}
-            </div>
-          </div>
+          <p className="max-w-md text-sm text-ink-soft dark:text-parchment-100/70">
+            <LocalizedText>
+              Use the logo unmodified, with adequate clear space. See our full
+              logo usage policy in the flagship repository&rsquo;s documentation
+              for what requires written permission.
+            </LocalizedText>
+          </p>
         </div>
       </Section>
 
