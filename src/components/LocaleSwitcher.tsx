@@ -1,7 +1,9 @@
 "use client";
 
+import Image from "next/image";
 import { usePathname } from "next/navigation";
-import { ChevronDown, Globe2 } from "lucide-react";
+import { ChevronDown } from "lucide-react";
+import { assetPath } from "@/lib/constants";
 import {
   localeNames,
   locales,
@@ -24,7 +26,14 @@ export function LocaleSwitcher({ fullLabel = false }: { fullLabel?: boolean }) {
         fullLabel ? "w-full justify-between px-3" : ""
       }`}
     >
-      <Globe2 size={16} aria-hidden="true" className="shrink-0 text-gold-300" />
+      <Image
+        src={assetPath("/earth-blue-marble.jpg")}
+        alt=""
+        width={20}
+        height={20}
+        sizes="20px"
+        className="h-5 w-5 shrink-0 rounded-full object-cover"
+      />
       {fullLabel && (
         <span className="mr-auto">{translateText("Language", current)}</span>
       )}

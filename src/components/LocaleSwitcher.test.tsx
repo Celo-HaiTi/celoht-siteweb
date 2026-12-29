@@ -20,4 +20,12 @@ describe("LocaleSwitcher", () => {
 
     expect(screen.getAllByText("FR", { exact: true })).toHaveLength(1);
   });
+
+  it("uses a round Earth photograph instead of a globe icon", () => {
+    const { container } = render(<LocaleSwitcher />);
+    const earthPhoto = container.querySelector("img");
+
+    expect(earthPhoto?.getAttribute("src")).toContain("earth-blue-marble.jpg");
+    expect(earthPhoto?.classList.contains("rounded-full")).toBe(true);
+  });
 });
