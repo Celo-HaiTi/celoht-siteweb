@@ -114,12 +114,14 @@ button {
 .celoht-surface {
   background: linear-gradient(
     145deg,
-    rgba(21, 48, 75, 0.78),
-    rgba(7, 21, 37, 0.96)
+    rgba(25, 55, 82, 0.84),
+    rgba(10, 28, 47, 0.96) 58%,
+    rgba(7, 21, 37, 0.98)
   );
   box-shadow:
-    0 24px 60px rgba(1, 8, 18, 0.22),
-    inset 0 1px 0 rgba(255, 255, 255, 0.035);
+    0 24px 60px rgba(1, 8, 18, 0.28),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.018);
 }
 
 .celoht-grid {
@@ -140,7 +142,11 @@ button {
   transition:
     transform 220ms ease,
     border-color 220ms ease,
-    background-color 220ms ease;
+    background-color 220ms ease,
+    box-shadow 220ms ease;
+  box-shadow:
+    0 12px 32px rgba(1, 8, 18, 0.16),
+    inset 0 1px 0 rgba(255, 255, 255, 0.045);
 }
 
 .celoht-pillar-card::before,
@@ -168,8 +174,11 @@ button {
 .celoht-metric-card:hover,
 .celoht-resource-card:hover,
 .celoht-market-card:hover {
-  transform: translateY(-3px);
+  transform: translateY(-4px);
   border-color: rgba(248, 211, 79, 0.35);
+  box-shadow:
+    0 24px 52px rgba(1, 8, 18, 0.28),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
 }
 
 .celoht-step-card {
@@ -772,11 +781,50 @@ header {
 .rounded-2xl.border,
 .rounded-3xl.border {
   background-color: var(--color-surface-soft);
+  box-shadow:
+    0 12px 30px rgba(1, 8, 18, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.045);
 }
 
 button,
 a {
   -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  font-weight: 600;
+  transition:
+    color 180ms ease,
+    background-color 180ms ease,
+    border-color 180ms ease,
+    box-shadow 180ms ease,
+    transform 180ms ease;
+}
+
+button:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 26px rgba(1, 8, 18, 0.24);
+}
+
+button:active:not(:disabled) {
+  transform: translateY(0) scale(0.98);
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.58;
+}
+
+a[class*="rounded-"][class*="border"]:hover {
+  box-shadow:
+    0 18px 38px rgba(1, 8, 18, 0.22),
+    inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+a[class*="bg-gold-500"]:hover {
+  box-shadow:
+    0 16px 34px rgba(248, 211, 79, 0.2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.34);
 }
 
 :focus-visible {
