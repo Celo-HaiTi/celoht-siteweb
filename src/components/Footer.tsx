@@ -172,11 +172,37 @@ const navItemLabels: Record<Locale, Record<string, string>> = {
 };
 
 const socialLinks = [
-  { label: "GitHub", href: GITHUB_ORG_URL, icon: "/social/github.svg" },
-  { label: "Instagram", href: INSTAGRAM_URL, icon: "/social/instagram.svg" },
-  { label: "LinkedIn", href: LINKEDIN_URL, icon: "/social/linkedin.svg" },
-  { label: "TikTok", href: TIKTOK_URL, icon: "/social/tiktok.svg" },
-  { label: "Medium", href: MEDIUM_URL, icon: "/social/medium.svg" },
+  {
+    label: "GitHub",
+    href: GITHUB_ORG_URL,
+    icon: "/social/github.svg",
+    color: "#ffffff",
+  },
+  {
+    label: "Instagram",
+    href: INSTAGRAM_URL,
+    icon: "/social/instagram.svg",
+    color:
+      "linear-gradient(45deg, #feda75 0%, #fa7e1e 25%, #d62976 50%, #962fbf 75%, #4f5bd5 100%)",
+  },
+  {
+    label: "LinkedIn",
+    href: LINKEDIN_URL,
+    icon: "/social/linkedin.svg",
+    color: "#0a66c2",
+  },
+  {
+    label: "TikTok",
+    href: TIKTOK_URL,
+    icon: "/social/tiktok.svg",
+    color: "#25f4ee",
+  },
+  {
+    label: "Medium",
+    href: MEDIUM_URL,
+    icon: "/social/medium.svg",
+    color: "#ffffff",
+  },
 ];
 
 export function Footer() {
@@ -231,7 +257,7 @@ export function Footer() {
                   {footerLabels[locale]["Connect With Us"]}
                 </h3>
                 <div className="mt-4 flex flex-wrap gap-2.5">
-                  {socialLinks.map(({ label, href, icon: Icon }) => (
+                  {socialLinks.map(({ label, href, icon, color }) => (
                     <a
                       key={label}
                       href={href}
@@ -242,10 +268,11 @@ export function Footer() {
                     >
                       <span
                         aria-hidden="true"
-                        className="h-4 w-4 shrink-0 bg-current"
+                        className="h-4 w-4 shrink-0"
                         style={{
-                          maskImage: `url("${assetPath(Icon)}")`,
-                          WebkitMaskImage: `url("${assetPath(Icon)}")`,
+                          background: color,
+                          maskImage: `url("${assetPath(icon)}")`,
+                          WebkitMaskImage: `url("${assetPath(icon)}")`,
                           maskRepeat: "no-repeat",
                           WebkitMaskRepeat: "no-repeat",
                           maskPosition: "center",

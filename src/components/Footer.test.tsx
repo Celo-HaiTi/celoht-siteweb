@@ -1,4 +1,4 @@
-import { render, screen } from "@testing-library/react";
+import { render, screen, within } from "@testing-library/react";
 import { describe, expect, it } from "vitest";
 import { Footer } from "@/components/Footer";
 
@@ -42,5 +42,34 @@ describe("Footer", () => {
     );
 
     expect(screen.getByText(/organization/i)).toBeInTheDocument();
+  });
+
+  it("uses each social brand's SVG mark and color", () => {
+    const { container } = render(<Footer />);
+    const footer = within(container);
+
+    const brands = [
+      { label: "GitHub", icon: "github", color: "#ffffff" },
+      {
+        label: "Instagram",
+        icon: "instagram",
+        color:
+          "linear-gradient(45deg, #feda75 0%, #fa7e1e 25%, #d62976 50%, #962fbf 75%, #4f5bd5 100%)",
+      },
+      { label: "LinkedIn", icon: "linkedin", color: "#0a66c2" },
+      { label: "TikTok", icon: "tiktok", color: "#25f4ee" },
+      { label: "Medium", icon: "medium", color: "#ffffff" },
+    ];
+
+    for (const brand of brands) {
+      const icon = footer
+        .getByRole("link", { name: brand.label })
+        .querySelector("span");
+
+      expect(icon?.getAttribute("style")).toContain(
+        `/social/${brand.icon}.svg`,
+      );
+      expect(icon).toHaveStyle({ background: brand.color });
+    }
   });
 });
