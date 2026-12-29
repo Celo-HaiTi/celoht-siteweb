@@ -116,7 +116,11 @@ function AssetTile({
                 width={24}
                 height={24}
                 sizes="24px"
-                className="h-6 w-6 object-contain"
+                className={
+                  logo === "celo"
+                    ? "h-6 w-6 rounded-full object-cover"
+                    : "h-6 w-6 object-contain"
+                }
               />
             </span>
             <span className="font-display text-lg font-semibold text-parchment-50 sm:text-xl">

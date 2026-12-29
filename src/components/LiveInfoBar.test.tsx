@@ -60,16 +60,17 @@ describe("LiveInfoBar", () => {
     );
     expect(screen.getByText("$0.065")).toBeInTheDocument();
     expect(screen.getAllByText("USDm").length).toBeGreaterThan(0);
-    const marketLogoSources = Array.from(
-      document.querySelectorAll(".celoht-market-card img"),
-      (logo) => logo.getAttribute("src"),
+    const marketLogos = Array.from(
+      document.querySelectorAll<HTMLImageElement>(".celoht-market-card img"),
     );
-    expect(
-      marketLogoSources.some((source) => source?.includes("celo-logo.png")),
-    ).toBe(true);
-    expect(
-      marketLogoSources.some((source) => source?.includes("usdm-logo.svg")),
-    ).toBe(true);
+    const celoLogo = marketLogos.find((logo) =>
+      logo.getAttribute("src")?.includes("celo-logo.png"),
+    );
+    const usdmLogo = marketLogos.find((logo) =>
+      logo.getAttribute("src")?.includes("usdm-logo.svg"),
+    );
+    expect(celoLogo?.classList.contains("rounded-full")).toBe(true);
+    expect(usdmLogo).toBeDefined();
     expect(screen.getByText(/live market/i)).toBeInTheDocument();
     expect(screen.queryByText(/Celo Network/i)).not.toBeInTheDocument();
   });
