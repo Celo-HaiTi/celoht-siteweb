@@ -82,7 +82,7 @@ export function Hero() {
                 href={DAPP_URL}
                 target="_blank"
                 rel="noreferrer"
-                className="group inline-flex min-h-12 items-center gap-2 rounded-full border border-parchment-100/25 bg-white/5 px-6 py-3 text-sm font-semibold text-white shadow-[0_12px_30px_rgba(255,212,59,0.12)] transition-all duration-300 hover:-translate-y-0.5 hover:border-gold-300 hover:text-gold-300"
+                className="group inline-flex min-h-12 items-center gap-2 rounded-full border border-gold-300/50 bg-gold-500 px-6 py-3 text-sm font-bold text-navy-950 shadow-[0_12px_30px_rgba(248,211,79,0.2)] transition-all duration-300 hover:-translate-y-0.5 hover:border-gold-300 hover:bg-gold-300 hover:text-navy-950"
               >
                 <LocalizedText>Open CeloHT dApp</LocalizedText>
                 <ArrowRight

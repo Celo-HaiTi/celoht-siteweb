@@ -27,7 +27,7 @@ export function LaunchDappButton({ size = "md", className }: Props) {
       rel="noreferrer"
       aria-label={label}
       className={cn(
-        "inline-flex min-h-11 items-center gap-1.5 rounded-md bg-gold-500 font-bold text-navy-950 transition-colors hover:bg-gold-300",
+        "inline-flex min-h-11 items-center gap-1.5 rounded-full border border-gold-300/50 bg-gold-500 font-bold text-navy-950 shadow-[0_12px_28px_rgba(248,211,79,0.18)] transition-all duration-200 hover:-translate-y-0.5 hover:bg-gold-300",
         sizeClasses[size],
         className,
       )}
