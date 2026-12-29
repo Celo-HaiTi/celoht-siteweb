@@ -339,6 +339,8 @@ export const portugueseTranslations: Record<string, string> = {
   "Material combines written guides, visual diagrams, and in-person community sessions. It is not confined to a single digital channel, since not every participant has reliable connectivity when they need the material most.":
     "O material combina guias escritos, diagramas visuais e sessões comunitárias presenciais. Não se limita a um único canal digital, pois nem todos os participantes têm conectividade confiável quando mais precisam do material.",
   "CeloHT Academy": "Academia CeloHT",
+  "CeloHT Academy learning platform":
+    "Plataforma de aprendizagem da Academia CeloHT",
   "In development": "Em desenvolvimento",
   "Development and responsible community testing":
     "Desenvolvimento e testes comunitários responsáveis",

@@ -156,6 +156,8 @@ const translations: Record<Locale, Record<string, string>> = {
     "Initial cohort and active contribution":
       "Cohorte initiale et contribution active",
     "CeloHT Academy": "Académie CeloHT",
+    "CeloHT Academy learning platform":
+      "Plateforme d’apprentissage Académie CeloHT",
     "Development and responsible community testing":
       "Développement et test communautaire responsable",
     "2026 report and ongoing measurement": "Rapport 2026 et mesure continue",
@@ -328,6 +330,8 @@ const translations: Record<Locale, Record<string, string>> = {
     "Initial cohort and active contribution":
       "Premye gwoup ak kontribisyon aktif",
     "CeloHT Academy": "Akademi CeloHT",
+    "CeloHT Academy learning platform":
+      "Platfòm aprantisaj Akademi CeloHT",
     "Development and responsible community testing":
       "Dvlopman ak tès kominotè responsab",
     "2026 report and ongoing measurement": "Rapò 2026 ak mezi kontinyèl",
@@ -496,6 +500,8 @@ const translations: Record<Locale, Record<string, string>> = {
     "Initial cohort and active contribution":
       "Cohorte inicial y contribución activa",
     "CeloHT Academy": "Academia CeloHT",
+    "CeloHT Academy learning platform":
+      "Plataforma de aprendizaje de Academia CeloHT",
     "Development and responsible community testing":
       "Desarrollo y pruebas comunitarias responsables",
     "2026 report and ongoing measurement":
