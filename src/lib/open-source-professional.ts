@@ -6,7 +6,6 @@ import {
   GITHUB_BACKEND_URL,
   GITHUB_CONTRACTS_URL,
   GITHUB_DAPP_URL,
-  GITHUB_DEMO_URL,
   GITHUB_DOCS_URL,
   GITHUB_FLAGSHIP_URL,
   GITHUB_GOVERNANCE_URL,
@@ -186,16 +185,6 @@ export const publicProjects: PublicProject[] = [
     status: "IN_DEVELOPMENT",
     technology: "TypeScript / React / Web3",
     documentation: GITHUB_DAPP_URL,
-    category: "Core & Public Layer",
-  },
-  {
-    name: "CeloHT Demo",
-    purpose:
-      "Experimental interactive demonstration of CeloHT workflows, interfaces and ecosystem concepts.",
-    role: "Experimental demonstration",
-    status: "EXPERIMENTAL",
-    technology: "TypeScript / Web application",
-    documentation: GITHUB_DEMO_URL,
     category: "Core & Public Layer",
   },
   {

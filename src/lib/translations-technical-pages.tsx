@@ -815,9 +815,6 @@ const fr: Record<string, string> = {
   "CeloHT's public application layer connecting users with education, digital payments, wallet functionality, agent infrastructure and ecosystem services.":
     "Couche applicative publique de CeloHT reliant les utilisateurs à l’éducation, aux paiements numériques, aux fonctions de portefeuille, à l’infrastructure des agents et aux services de l’écosystème.",
   "Public application layer": "Couche applicative publique",
-  "Experimental interactive demonstration of CeloHT workflows, interfaces and ecosystem concepts.":
-    "Démonstration interactive expérimentale des parcours, interfaces et concepts de l’écosystème CeloHT.",
-  "Experimental demonstration": "Démonstration expérimentale",
   "Backend service layer providing authenticated APIs and application services connecting the CeloHT frontend, data layer and blockchain infrastructure.":
     "Couche de services dorsaux fournissant des API authentifiées et reliant l’interface CeloHT, la couche de données et l’infrastructure blockchain.",
   "Backend application infrastructure": "Infrastructure applicative dorsale",
@@ -1679,9 +1676,6 @@ const ht: Record<string, string> = {
   "CeloHT's public application layer connecting users with education, digital payments, wallet functionality, agent infrastructure and ecosystem services.":
     "Kouch aplikasyon piblik CeloHT ki konekte itilizatè yo ak edikasyon, peman dijital, fonksyon bous, enfrastrikti ajan ak sèvis ekosistèm.",
   "Public application layer": "Kouch aplikasyon piblik",
-  "Experimental interactive demonstration of CeloHT workflows, interfaces and ecosystem concepts.":
-    "Demonstrasyon entèaktif eksperimantal sou pwosesis CeloHT, entèfas ak konsèp ekosistèm.",
-  "Experimental demonstration": "Demonstrasyon eksperimantal",
   "Backend service layer providing authenticated APIs and application services connecting the CeloHT frontend, data layer and blockchain infrastructure.":
     "Kouch sèvis backend ki bay API otantifye epi konekte entèfas CeloHT, kouch done ak enfrastrikti blòkchèn.",
   "Backend application infrastructure": "Enfrastrikti aplikasyon backend",
@@ -2615,9 +2609,6 @@ const es: Record<string, string> = {
   "CeloHT's public application layer connecting users with education, digital payments, wallet functionality, agent infrastructure and ecosystem services.":
     "Capa de aplicaciones públicas de CeloHT que conecta a los usuarios con educación, pagos digitales, funciones de billetera, infraestructura de agentes y servicios del ecosistema.",
   "Public application layer": "Capa de aplicaciones públicas",
-  "Experimental interactive demonstration of CeloHT workflows, interfaces and ecosystem concepts.":
-    "Demostración interactiva experimental de los flujos de trabajo, interfaces y conceptos del ecosistema CeloHT.",
-  "Experimental demonstration": "Demostración experimental",
   "Backend service layer providing authenticated APIs and application services connecting the CeloHT frontend, data layer and blockchain infrastructure.":
     "Capa de servicios backend que proporciona API autenticadas y conecta la interfaz de CeloHT, la capa de datos y la infraestructura blockchain.",
   "Backend application infrastructure":

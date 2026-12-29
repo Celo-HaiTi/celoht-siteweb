@@ -42,7 +42,6 @@ export const GITHUB_CONTRACTS_URL =
 export const GITHUB_BRAND_URL = "https://github.com/Celo-HaiTi/celoht-brand";
 export const GITHUB_RESEARCH_URL =
   "https://github.com/Celo-HaiTi/celoht-research";
-export const GITHUB_DEMO_URL = "https://github.com/Celo-HaiTi/celoht-demo";
 export const GITHUB_BOOK_URL =
   "https://github.com/Celo-HaiTi/celoht-investor-book";
 export const GITHUB_BACKEND_URL =
