@@ -29,7 +29,7 @@ export default function PrivacyPage() {
           <p className="max-w-3xl text-ink-soft dark:text-parchment-100/75">
             <LocalizedText>
               This website does not use tracking cookies or third-party
-              analytics - see our
+              analytics. See our
             </LocalizedText>{" "}
             <LocalizedLink
               href="/cookies"
@@ -47,8 +47,8 @@ export default function PrivacyPage() {
         <Section title="What the dApp collects">
           <p className="max-w-3xl text-ink-soft dark:text-parchment-100/75">
             <LocalizedText>
-              The CeloHT dApp interacts with public blockchain data by nature -
-              any on-chain action (registering as an agent, donating, voting) is
+              The CeloHT dApp interacts with public blockchain data by nature.
+              Any on-chain action (registering as an agent, donating, voting) is
               inherently public. See the dApp&rsquo;s own Privacy Policy, linked
               from the dApp itself, for full detail.
             </LocalizedText>
@@ -60,25 +60,28 @@ export default function PrivacyPage() {
             <li>
               <strong className="text-ink dark:text-parchment-100">
                 <LocalizedText>Minimization</LocalizedText>
-              </strong>{" "}
+              </strong>
+              :{" "}
               <LocalizedText>
-                - we only collect what&rsquo;s genuinely necessary.
+                We only collect what&rsquo;s genuinely necessary.
               </LocalizedText>
             </li>
             <li>
               <strong className="text-ink dark:text-parchment-100">
                 <LocalizedText>Transparency</LocalizedText>
-              </strong>{" "}
+              </strong>
+              :{" "}
               <LocalizedText>
-                - users are told what&rsquo;s collected and why.
+                Users are told what&rsquo;s collected and why.
               </LocalizedText>
             </li>
             <li>
               <strong className="text-ink dark:text-parchment-100">
                 <LocalizedText>No data sales</LocalizedText>
-              </strong>{" "}
+              </strong>
+              :{" "}
               <LocalizedText>
-                - CeloHT does not sell personal information to third parties.
+                CeloHT does not sell personal information to third parties.
               </LocalizedText>
             </li>
           </ul>

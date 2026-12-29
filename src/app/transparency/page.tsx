@@ -21,7 +21,7 @@ export default function TransparencyPage() {
       <Breadcrumbs items={[{ label: "Transparency" }]} />
       <PageHero
         eyebrow="Transparency"
-        title="Radical transparency isn't a slogan here  -  it's a mechanism"
+        title="Radical transparency is a mechanism, not a slogan"
         lead="An organization asking communities to trust it with financial education should be auditable, not opaque. Here's specifically how we keep it that way."
       />
 
@@ -123,7 +123,7 @@ export default function TransparencyPage() {
         <p className="max-w-3xl text-ink-soft dark:text-parchment-100/75">
           <TechnicalPageText
             text={
-              "CeloHT is a community-driven initiative, not a company issuing equity or promising returns, and it has never created a token. Funding comes from ecosystem grants, partnerships, and voluntary community contributions - see our"
+              "CeloHT is a community-driven initiative, not a company issuing equity or promising returns, and it has never created a token. Funding comes from ecosystem grants, partnerships, and voluntary community contributions. See our"
             }
           />{" "}
           <LocalizedLink
@@ -140,7 +140,7 @@ export default function TransparencyPage() {
 
       <CTASection
         title="See what we've committed to"
-        description="Our roadmap lists dated milestones and honest status markers  -  done, in progress, or planned."
+        description="Our roadmap lists dated milestones and honest status markers: done, in progress, or planned."
         primary={{ label: "View the roadmap", href: "/roadmap" }}
         secondary={{ label: "Read our values", href: "/mission" }}
       />

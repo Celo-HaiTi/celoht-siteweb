@@ -11,7 +11,7 @@ import { TechnicalCTASection as CTASection } from "@/lib/translations-technical-
 export const metadata: Metadata = {
   title: "Impact",
   description:
-    "How CeloHT measures success across education, the agent network, and reforestation  -  in concrete, verifiable terms.",
+    "How CeloHT measures success across education, the agent network, and reforestation in concrete, verifiable terms.",
   alternates: { canonical: "/impact" },
 };
 

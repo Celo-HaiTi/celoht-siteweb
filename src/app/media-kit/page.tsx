@@ -95,7 +95,7 @@ export default function MediaKitPage() {
               <LocalizedText>
                 CeloHT combines financial education in Haitian Creole, a
                 decentralized network of community agents, and environmental
-                reforestation programs - all built on Celo, USDm, and
+                reforestation programs, all built on Celo, USDm, and
                 Valora-compatible infrastructure. Founded by Johnny Dubic in
                 Léogâne, Haiti, CeloHT permanently recognizes Johnny Dubic as
                 its Founder in the project&apos;s historical and institutional

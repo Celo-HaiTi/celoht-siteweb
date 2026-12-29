@@ -11,7 +11,7 @@ import { LocalizedText } from "@/components/LocalizedText";
 export const metadata: Metadata = {
   title: "Mission",
   description:
-    "Expand financial inclusion through education, a decentralized network of community agents, and environmental reforestation  -  built on the Celo ecosystem.",
+    "Expand financial inclusion through education, a decentralized network of community agents, and environmental reforestation, all built on the Celo ecosystem.",
   alternates: { canonical: "/mission" },
 };
 
@@ -23,7 +23,7 @@ export default function MissionPage() {
         <PageHero
           eyebrow="Our mission"
           title="Expand financial inclusion through education, agents, and reforestation"
-          lead="Built on the Celo ecosystem as our technical foundation  -  three pillars working together, not three separate projects."
+          lead="The Celo ecosystem is our technical foundation. Our three pillars work together as one initiative."
           tone="gold"
         />
 
@@ -33,7 +33,7 @@ export default function MissionPage() {
               <LocalizedText>
                 Education is named first because we treat it as a prerequisite,
                 not a companion feature. Nobody should use a financial tool they
-                don&rsquo;t understand - so every CeloHT program starts with a
+                don&rsquo;t understand, so every CeloHT program starts with a
                 curriculum, in Haitian Creole, before Valora or USDm ever enters
                 the conversation.
               </LocalizedText>
@@ -48,10 +48,10 @@ export default function MissionPage() {
             </p>
             <p>
               <LocalizedText>
-                Reforestation is third - not because it matters less, but
-                because it&rsquo;s the pillar most directly tied to the
-                long-term economic security of the same communities the first
-                two pillars serve.
+                Reforestation is third, not because it matters less, but because
+                it&rsquo;s the pillar most directly tied to the long-term
+                economic security of the same communities the first two pillars
+                serve.
               </LocalizedText>
             </p>
           </div>
@@ -106,7 +106,7 @@ export default function MissionPage() {
 
         <CTASection
           title="See where the mission is headed"
-          description="Our vision describes what success looks like by 2030  -  and our roadmap breaks it into phases with real milestones."
+          description="Our vision describes what success looks like by 2030. Our roadmap breaks it into phases with real milestones."
           primary={{ label: "Read our vision", href: "/vision" }}
           secondary={{ label: "View the roadmap", href: "/roadmap" }}
         />

@@ -28,7 +28,7 @@ const fr: Record<string, string> = {
     "Un portefeuille mobile conçu pour être simple, qui permet d’envoyer et de recevoir des USDm et des CELO sans devoir comprendre toute la technologie sous-jacente. CeloHT ne le possède pas et ne l’exploite pas.",
   "Infrastructure we use, not infrastructure we own":
     "Une infrastructure que nous utilisons, et non que nous possédons",
-  "Celo, CELO, USDm, and Valora are our technical foundation. CeloHT doesn't operate any of them  -  we build the education and community process that makes them accessible.":
+  "Celo, CELO, USDm, and Valora are our technical foundation. CeloHT doesn't operate any of them. We build the education and community programs that help make them accessible.":
     "Celo, CELO, USDm et Valora constituent notre fondation technique. CeloHT ne les exploite pas : nous développons le parcours éducatif et communautaire qui les rend accessibles.",
   "Core infrastructure": "Infrastructure de base",
   "The infrastructure layer": "La couche d’infrastructure",
@@ -258,8 +258,8 @@ const fr: Record<string, string> = {
   "Pillar 02 · Agent Network": "Pilier 02 · Réseau d’agents",
   "Trust is a human problem, not just a design problem":
     "La confiance est une question humaine, pas seulement une question de conception",
-  "An app alone doesn't build confidence in a new financial tool. A trained person in the community does  -  that's what CeloHT's agent network is for. Current Agent Network work remains planned and in development, with operational status reported only when supported by clear public evidence.":
-    "Une application ne suffit pas à instaurer la confiance dans un nouvel outil financier. Une personne formée au sein de la communauté le peut : c’est le rôle du réseau d’agents CeloHT. Les activités du réseau restent prévues et en cours de développement; leur état opérationnel ne sera communiqué qu’avec des preuves publiques claires.",
+  "An app alone doesn't build confidence in a new financial tool. A trained person in the community can. That's the purpose of CeloHT's agent network. Current Agent Network work remains planned and in development, with operational status reported only when supported by clear public evidence.":
+    "Une application seule ne suffit pas à créer un climat de confiance autour d’un nouvel outil financier. Une personne formée de la communauté peut le faire. C’est le rôle du réseau d’agents de CeloHT. Les activités du réseau restent planifiées et en cours de développement. Leur état opérationnel ne sera communiqué qu’avec des preuves publiques claires.",
   "What an agent does": "Le rôle d’un agent",
   "Four responsibilities": "Quatre responsabilités",
   "Supports local onboarding and education for digital finance tools":
@@ -365,14 +365,14 @@ const fr: Record<string, string> = {
   "Operational participation": "Participation opérationnelle",
   "Pillar 01 · Education": "Pilier 01 · Éducation",
   "Understanding comes before access": "Comprendre avant d’accéder",
-  "Give communities the financial, blockchain, and digital skills they need to use digital financial services with real confidence  -  before they're ever handed a specific tool or workflow.":
+  "Give communities the financial, blockchain, and digital skills they need to use digital financial services with real confidence before they're ever handed a specific tool or workflow.":
     "Donner aux communautés les compétences financières, numériques et liées à la blockchain nécessaires pour utiliser les services financiers numériques en toute confiance, avant de leur confier un outil ou un parcours précis.",
   Curriculum: "Programme pédagogique",
   "Four modules, in order": "Quatre modules, dans l’ordre",
   Delivery: "Format",
   "Written, visual, and in person": "Écrit, visuel et en personne",
   "Delivered before:": "À suivre avant :",
-  "Material combines written guides, visual diagrams, and in-person community sessions - deliberately not confined to a single digital channel, since not every participant has reliable connectivity at the point they need the material most.":
+  "Material combines written guides, visual diagrams, and in-person community sessions. It is not confined to a single digital channel, since not every participant has reliable connectivity when they need the material most.":
     "Le matériel combine des guides écrits, des schémas visuels et des séances communautaires en personne. Il ne se limite volontairement pas à un seul canal numérique, car tous les participants ne disposent pas d’une connexion fiable au moment où ils en ont le plus besoin.",
   "Measuring effectiveness": "Mesurer l’efficacité",
   "What we track": "Ce que nous suivons",
@@ -462,7 +462,7 @@ const fr: Record<string, string> = {
     "Les données d’impact apparaîtront ici à mesure que les programmes passeront de la phase pilote à des pratiques vérifiées.",
   "See how we report": "Découvrir nos méthodes de rapport",
   Transparency: "Transparence",
-  "Radical transparency isn't a slogan here  -  it's a mechanism":
+  "Radical transparency is a mechanism, not a slogan":
     "Ici, la transparence radicale n’est pas un slogan : c’est un mécanisme",
   "An organization asking communities to trust it with financial education should be auditable, not opaque. Here's specifically how we keep it that way.":
     "Une organisation qui demande aux communautés de lui confier leur éducation financière doit être vérifiable, et non opaque. Voici comment nous veillons concrètement à cela.",
@@ -496,13 +496,13 @@ const fr: Record<string, string> = {
     "À partir de la phase 3 de la feuille de route : un rapport daté et publié réunissant les indicateurs de l’éducation, du réseau d’agents et du reboisement.",
   "Financial transparency": "Transparence financière",
   "No token, no hidden allocation": "Pas de jeton, pas d’affectation cachée",
-  "CeloHT is a community-driven initiative, not a company issuing equity or promising returns, and it has never created a token. Funding comes from ecosystem grants, partnerships, and voluntary community contributions - see our":
+  "CeloHT is a community-driven initiative, not a company issuing equity or promising returns, and it has never created a token. Funding comes from ecosystem grants, partnerships, and voluntary community contributions. See our":
     "CeloHT est une initiative communautaire, et non une entreprise qui émet des parts ou promet des rendements; elle n’a jamais créé de jeton. Son financement provient de subventions de l’écosystème, de partenariats et de contributions volontaires de la communauté. Consultez notre",
   "public documentation": "documentation publique",
   "for the funding model documented alongside the codebase.":
     "pour connaître le modèle de financement documenté avec le code source.",
   "See what we've committed to": "Voir nos engagements",
-  "Our roadmap lists dated milestones and honest status markers  -  done, in progress, or planned.":
+  "Our roadmap lists dated milestones and honest status markers: done, in progress, or planned.":
     "Notre feuille de route présente des jalons datés et des statuts sincères : terminé, en cours ou prévu.",
   "View the roadmap": "Voir la feuille de route",
   "Read our values": "Lire nos valeurs",
@@ -580,7 +580,7 @@ const fr: Record<string, string> = {
   Practices: "Pratiques",
   "Security headers are configured for supported hosts; static hosting uses the public host policy in":
     "Les en-têtes de sécurité sont configurés pour les hébergeurs pris en charge; l’hébergement statique utilise la politique publique de l’hébergeur dans",
-  "No secrets committed - environment variables only":
+  "No secrets committed. Environment variables only.":
     "Aucun secret n’est intégré au dépôt : seules des variables d’environnement sont utilisées",
   "Dependency and repository security practices are documented in the public GitHub organization and repository policies.":
     "Les pratiques de sécurité des dépendances et des dépôts sont documentées dans l’organisation GitHub publique et les politiques des dépôts.",
@@ -767,7 +767,7 @@ const fr: Record<string, string> = {
   "CeloHT maintains a public roadmap distinguishing completed work, current work, near-term plans, and longer-term vision. This allows the community to understand our development direction and progress.":
     "CeloHT tient une feuille de route publique qui distingue les travaux terminés, en cours, prévus à court terme et la vision à plus long terme. La communauté peut ainsi comprendre notre orientation et nos progrès.",
   "CeloHT's brand resources, including logos, visual identity, typography, and brand story, are publicly available for reference and approved uses.":
-    "Les ressources de marque de CeloHT — logos, identité visuelle, typographie et récit de marque — sont accessibles au public pour consultation et utilisation autorisée.",
+    "Les ressources de marque de CeloHT, notamment les logos, l’identité visuelle, la typographie et le récit de marque, sont accessibles au public pour consultation et utilisation autorisée.",
   "Important public information is documented and made accessible.":
     "Les informations publiques importantes sont documentées et rendues accessibles.",
   Verifiability: "Vérifiabilité",
@@ -983,8 +983,8 @@ const ht: Record<string, string> = {
     "Yon bous mobil ki fasil pou itilize, ki pèmèt moun voye ak resevwa USDm ak CELO san yo pa bezwen konprann tout teknik ki dèyè l. CeloHT pa posede l ni opere l.",
   "Infrastructure we use, not infrastructure we own":
     "Enfrastrikti nou itilize, men nou pa posede",
-  "Celo, CELO, USDm, and Valora are our technical foundation. CeloHT doesn't operate any of them  -  we build the education and community process that makes them accessible.":
-    "Celo, CELO, USDm ak Valora se fondasyon teknik nou. CeloHT pa opere okenn ladan yo — nou devlope edikasyon ak sipò kominotè ki rann yo aksesib.",
+  "Celo, CELO, USDm, and Valora are our technical foundation. CeloHT doesn't operate any of them. We build the education and community programs that help make them accessible.":
+    "Celo, CELO, USDm ak Valora se fondasyon teknik nou. CeloHT pa opere okenn ladan yo. Nou devlope pwogram edikasyon ak kominotè ki ede rann yo aksesib.",
   "Core infrastructure": "Enfrastrikti prensipal",
   "The infrastructure layer": "Kouch enfrastrikti a",
   "Not a permanent, exclusive choice": "Se pa yon chwa pèmanan ni eksklizif",
@@ -1190,8 +1190,8 @@ const ht: Record<string, string> = {
   "Pillar 02 · Agent Network": "Poto 02 · Rezo Ajan",
   "Trust is a human problem, not just a design problem":
     "Konfyans se yon kesyon moun, se pa yon kesyon konsepsyon sèlman",
-  "An app alone doesn't build confidence in a new financial tool. A trained person in the community does  -  that's what CeloHT's agent network is for. Current Agent Network work remains planned and in development, with operational status reported only when supported by clear public evidence.":
-    "Yon aplikasyon poukont li pa bay moun konfyans nan yon nouvo zouti finansye. Yon moun ki resevwa fòmasyon nan kominote a kapab fè sa — se rezon rezo ajan CeloHT la egziste. Travay rezo ajan an toujou nan planifikasyon ak devlopman; n ap bay sitiyasyon operasyonèl li sèlman lè gen prèv piblik ki klè.",
+  "An app alone doesn't build confidence in a new financial tool. A trained person in the community can. That's the purpose of CeloHT's agent network. Current Agent Network work remains planned and in development, with operational status reported only when supported by clear public evidence.":
+    "Yon aplikasyon poukont li pa bay moun konfyans nan yon nouvo zouti finansye. Yon moun ki resevwa fòmasyon nan kominote a kapab fè sa. Se rezon rezo ajan CeloHT la egziste. Travay rezo ajan an toujou nan planifikasyon ak devlopman; n ap bay sitiyasyon operasyonèl li sèlman lè gen prèv piblik ki klè.",
   "What an agent does": "Sa yon ajan fè",
   "Four responsibilities": "Kat responsablite",
   "Supports local onboarding and education for digital finance tools":
@@ -1291,14 +1291,14 @@ const ht: Record<string, string> = {
   "Operational participation": "Patisipasyon nan operasyon yo",
   "Pillar 01 · Education": "Poto 01 · Edikasyon",
   "Understanding comes before access": "Konprann anvan jwenn aksè",
-  "Give communities the financial, blockchain, and digital skills they need to use digital financial services with real confidence  -  before they're ever handed a specific tool or workflow.":
-    "Bay kominote yo konpetans finansye, blòkchèn ak dijital yo bezwen pou sèvi ak sèvis finansye dijital avèk konfyans toutbon — anvan yo ba yo yon zouti oswa yon pwosesis patikilye.",
+  "Give communities the financial, blockchain, and digital skills they need to use digital financial services with real confidence before they're ever handed a specific tool or workflow.":
+    "Bay kominote yo konpetans finansye, blòkchèn ak dijital yo bezwen pou sèvi ak sèvis finansye dijital avèk konfyans toutbon anvan yo ba yo yon zouti oswa yon pwosesis patikilye.",
   Curriculum: "Pwogram aprantisaj",
   "Four modules, in order": "Kat modil, nan lòd",
   Delivery: "Fason n ap bay li",
   "Written, visual, and in person": "Ekri, vizyèl ak an pèsòn",
   "Delivered before:": "Bay anvan:",
-  "Material combines written guides, visual diagrams, and in-person community sessions - deliberately not confined to a single digital channel, since not every participant has reliable connectivity at the point they need the material most.":
+  "Material combines written guides, visual diagrams, and in-person community sessions. It is not confined to a single digital channel, since not every participant has reliable connectivity when they need the material most.":
     "Materyèl la melanje gid ekri, desen vizyèl ak sesyon an pèsòn nan kominote a. Nou pa limite l ak yon sèl chanèl dijital paske tout patisipan pa gen bon koneksyon lè yo plis bezwen materyèl la.",
   "Measuring effectiveness": "Mezire efikasite",
   "What we track": "Sa n ap swiv",
@@ -1385,8 +1385,8 @@ const ht: Record<string, string> = {
     "Done sou enpak ap parèt sou paj sa a pandan pwogram yo ap soti nan pilòt pou rive nan pratik ki verifye.",
   "See how we report": "Gade kijan n ap fè rapò",
   Transparency: "Transparans",
-  "Radical transparency isn't a slogan here  -  it's a mechanism":
-    "Transparans total pa yon eslogan isit la — se yon mekanis",
+  "Radical transparency is a mechanism, not a slogan":
+    "Transparans total se yon mekanis, se pa yon eslogan",
   "An organization asking communities to trust it with financial education should be auditable, not opaque. Here's specifically how we keep it that way.":
     "Yon òganizasyon ki mande kominote yo fè l konfyans pou edikasyon finansye dwe kapab verifye, li pa dwe rete kache. Men kijan nou fè sa.",
   "What's public today": "Sa ki piblik jodi a",
@@ -1417,14 +1417,14 @@ const ht: Record<string, string> = {
     "Apati Etap 3 nan plan devlopman an: yon rapò pibliye ki gen dat epi ki mete ansanm mezi edikasyon, rezo ajan ak rebwazman.",
   "Financial transparency": "Transparans finansye",
   "No token, no hidden allocation": "Pa gen jeton, pa gen lajan kache",
-  "CeloHT is a community-driven initiative, not a company issuing equity or promising returns, and it has never created a token. Funding comes from ecosystem grants, partnerships, and voluntary community contributions - see our":
+  "CeloHT is a community-driven initiative, not a company issuing equity or promising returns, and it has never created a token. Funding comes from ecosystem grants, partnerships, and voluntary community contributions. See our":
     "CeloHT se yon inisyativ kominotè, se pa yon konpayi k ap vann aksyon oswa pwomèt pwofi, epi li pa janm kreye jeton. Lajan an soti nan sibvansyon ekosistèm, patenarya ak kontribisyon volontè kominote a. Gade",
   "public documentation": "dokimantasyon piblik la",
   "for the funding model documented alongside the codebase.":
     "pou modèl finansman ki dokimante ansanm ak kòd la.",
   "See what we've committed to": "Gade sa nou pran angajman pou fè",
-  "Our roadmap lists dated milestones and honest status markers  -  done, in progress, or planned.":
-    "Plan devlopman nou an bay etap ki gen dat ak sitiyasyon onèt — fini, an kou oswa planifye.",
+  "Our roadmap lists dated milestones and honest status markers: done, in progress, or planned.":
+    "Plan devlopman nou an bay etap ki gen dat ak sitiyasyon onèt: fini, an kou oswa planifye.",
   "View the roadmap": "Gade plan devlopman an",
   "Read our values": "Li valè nou yo",
   "Funding model and grant or partnership support":
@@ -1500,8 +1500,8 @@ const ht: Record<string, string> = {
   Practices: "Pratik",
   "Security headers are configured for supported hosts; static hosting uses the public host policy in":
     "Yo konfigire antèt sekirite pou sèvè ki sipòte yo; hosting estatik sèvi ak politik sèvè piblik ki nan",
-  "No secrets committed - environment variables only":
-    "Pa gen sekrè nan kòd la — varyab anviwònman sèlman",
+  "No secrets committed. Environment variables only.":
+    "Pa gen sekrè nan kòd la. Se varyab anviwònman sèlman.",
   "Dependency and repository security practices are documented in the public GitHub organization and repository policies.":
     "Pratik sekirite depandans ak depo yo dokimante nan òganizasyon GitHub piblik la ak politik depo yo.",
   "The dApp and contracts": "DApp la ak kontra yo",
@@ -1900,8 +1900,8 @@ const es: Record<string, string> = {
     "Una billetera móvil sencilla que permite enviar y recibir USDm y CELO sin tener que comprender toda la tecnología subyacente. CeloHT no la posee ni la opera.",
   "Infrastructure we use, not infrastructure we own":
     "Infraestructura que usamos, no que poseemos",
-  "Celo, CELO, USDm, and Valora are our technical foundation. CeloHT doesn't operate any of them  -  we build the education and community process that makes them accessible.":
-    "Celo, CELO, USDm y Valora son nuestra base técnica. CeloHT no opera ninguno de ellos; desarrollamos los procesos educativos y comunitarios que los hacen accesibles.",
+  "Celo, CELO, USDm, and Valora are our technical foundation. CeloHT doesn't operate any of them. We build the education and community programs that help make them accessible.":
+    "Celo, CELO, USDm y Valora son nuestra base técnica. CeloHT no opera ninguno de ellos. Desarrollamos programas educativos y comunitarios que ayudan a hacerlos accesibles.",
   "Core infrastructure": "Infraestructura central",
   "The infrastructure layer": "La capa de infraestructura",
   "Not a permanent, exclusive choice":
@@ -2113,7 +2113,7 @@ const es: Record<string, string> = {
   "Pillar 02 · Agent Network": "Pilar 02 · Red de agentes",
   "Trust is a human problem, not just a design problem":
     "La confianza es un asunto humano, no solo de diseño",
-  "An app alone doesn't build confidence in a new financial tool. A trained person in the community does  -  that's what CeloHT's agent network is for. Current Agent Network work remains planned and in development, with operational status reported only when supported by clear public evidence.":
+  "An app alone doesn't build confidence in a new financial tool. A trained person in the community can. That's the purpose of CeloHT's agent network. Current Agent Network work remains planned and in development, with operational status reported only when supported by clear public evidence.":
     "Una aplicación por sí sola no genera confianza en una nueva herramienta financiera; sí puede hacerlo una persona capacitada de la comunidad. Para eso existe la red de agentes de CeloHT. El trabajo de la red sigue planificado y en desarrollo; el estado operativo solo se comunicará con pruebas públicas claras.",
   "What an agent does": "Qué hace un agente",
   "Four responsibilities": "Cuatro responsabilidades",
@@ -2216,14 +2216,14 @@ const es: Record<string, string> = {
   "Operational participation": "Participación operativa",
   "Pillar 01 · Education": "Pilar 01 · Educación",
   "Understanding comes before access": "Comprender antes de acceder",
-  "Give communities the financial, blockchain, and digital skills they need to use digital financial services with real confidence  -  before they're ever handed a specific tool or workflow.":
+  "Give communities the financial, blockchain, and digital skills they need to use digital financial services with real confidence before they're ever handed a specific tool or workflow.":
     "Ofrecer a las comunidades las habilidades financieras, digitales y de blockchain necesarias para usar servicios financieros digitales con confianza, antes de entregarles una herramienta o un proceso específico.",
   Curriculum: "Plan de estudios",
   "Four modules, in order": "Cuatro módulos, en orden",
   Delivery: "Modalidad",
   "Written, visual, and in person": "Escrita, visual y presencial",
   "Delivered before:": "Impartido antes de:",
-  "Material combines written guides, visual diagrams, and in-person community sessions - deliberately not confined to a single digital channel, since not every participant has reliable connectivity at the point they need the material most.":
+  "Material combines written guides, visual diagrams, and in-person community sessions. It is not confined to a single digital channel, since not every participant has reliable connectivity when they need the material most.":
     "El material combina guías escritas, diagramas visuales y sesiones comunitarias presenciales. No se limita a un único canal digital, ya que no todos tienen una conexión confiable cuando más necesitan el material.",
   "Measuring effectiveness": "Medir la eficacia",
   "What we track": "Qué medimos",
@@ -2311,7 +2311,7 @@ const es: Record<string, string> = {
     "Los datos de impacto aparecerán aquí a medida que los programas pasen de piloto a prácticas verificadas.",
   "See how we report": "Cómo presentamos nuestros informes",
   Transparency: "Transparencia",
-  "Radical transparency isn't a slogan here  -  it's a mechanism":
+  "Radical transparency is a mechanism, not a slogan":
     "Aquí la transparencia radical no es un eslogan: es un mecanismo",
   "An organization asking communities to trust it with financial education should be auditable, not opaque. Here's specifically how we keep it that way.":
     "Una organización que pide a las comunidades confiarle su educación financiera debe ser auditable, no opaca. Así es como lo garantizamos.",
@@ -2345,13 +2345,13 @@ const es: Record<string, string> = {
     "A partir de la fase 3 de la hoja de ruta: un informe publicado y fechado que reúne métricas de educación, la red de agentes y reforestación.",
   "Financial transparency": "Transparencia financiera",
   "No token, no hidden allocation": "Sin token ni asignaciones ocultas",
-  "CeloHT is a community-driven initiative, not a company issuing equity or promising returns, and it has never created a token. Funding comes from ecosystem grants, partnerships, and voluntary community contributions - see our":
+  "CeloHT is a community-driven initiative, not a company issuing equity or promising returns, and it has never created a token. Funding comes from ecosystem grants, partnerships, and voluntary community contributions. See our":
     "CeloHT es una iniciativa comunitaria, no una empresa que emite acciones o promete rendimientos, y nunca ha creado un token. Se financia con subvenciones, alianzas y aportes voluntarios de la comunidad. Consulta nuestra",
   "public documentation": "documentación pública",
   "for the funding model documented alongside the codebase.":
     "para conocer el modelo de financiación documentado junto al código.",
   "See what we've committed to": "Conoce nuestros compromisos",
-  "Our roadmap lists dated milestones and honest status markers  -  done, in progress, or planned.":
+  "Our roadmap lists dated milestones and honest status markers: done, in progress, or planned.":
     "Nuestra hoja de ruta incluye hitos fechados y estados claros: completado, en curso o planificado.",
   "View the roadmap": "Ver la hoja de ruta",
   "Read our values": "Leer nuestros valores",
@@ -2431,7 +2431,7 @@ const es: Record<string, string> = {
   Practices: "Prácticas",
   "Security headers are configured for supported hosts; static hosting uses the public host policy in":
     "Los encabezados de seguridad están configurados para los proveedores compatibles; el alojamiento estático utiliza la política pública del proveedor en",
-  "No secrets committed - environment variables only":
+  "No secrets committed. Environment variables only.":
     "No se incluyen secretos en el repositorio: solo variables de entorno",
   "Dependency and repository security practices are documented in the public GitHub organization and repository policies.":
     "Las prácticas de seguridad de dependencias y repositorios están documentadas en la organización pública de GitHub y en las políticas de los repositorios.",
@@ -2564,7 +2564,7 @@ const es: Record<string, string> = {
   "CeloHT maintains a public roadmap distinguishing completed work, current work, near-term plans, and longer-term vision. This allows the community to understand our development direction and progress.":
     "CeloHT mantiene una hoja de ruta pública que distingue el trabajo completado, el actual, los planes a corto plazo y la visión a largo plazo. Así, la comunidad puede comprender nuestra dirección y progreso.",
   "CeloHT's brand resources, including logos, visual identity, typography, and brand story, are publicly available for reference and approved uses.":
-    "Los recursos de marca de CeloHT —logotipos, identidad visual, tipografía e historia de marca— están disponibles públicamente para consulta y usos autorizados.",
+    "Los recursos de marca de CeloHT, incluidos los logotipos, la identidad visual, la tipografía y la historia de marca, están disponibles para consulta y usos autorizados.",
   "Projects & Public Infrastructure": "Proyectos e infraestructura pública",
   "Explore the public repositories and infrastructure that make up the CeloHT open-source ecosystem.":
     "Explora los repositorios públicos y la infraestructura que componen el ecosistema de código abierto de CeloHT.",

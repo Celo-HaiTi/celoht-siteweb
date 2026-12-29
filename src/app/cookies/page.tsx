@@ -9,7 +9,7 @@ import { CorePageLocalizationBoundary } from "@/lib/translations-core-pages";
 
 export const metadata: Metadata = {
   title: "Cookies",
-  description: "CeloHT's cookie policy  -  we use no tracking cookies.",
+  description: "CeloHT's cookie policy. We use no tracking cookies.",
   alternates: { canonical: "/cookies" },
 };
 
@@ -29,19 +29,21 @@ export default function CookiesPage() {
             <p>
               <strong className="text-ink dark:text-parchment-100">
                 <LocalizedText>Visual identity</LocalizedText>
-              </strong>{" "}
+              </strong>
+              :{" "}
               <LocalizedText>
-                - CeloHT uses one permanent navy and gold visual system; no
-                theme preference is stored between visits. Never transmitted to
-                a server.
+                CeloHT uses one permanent navy and gold visual system. No theme
+                preference is stored between visits. Never transmitted to a
+                server.
               </LocalizedText>
             </p>
             <p>
               <strong className="text-ink dark:text-parchment-100">
                 <LocalizedText>Service worker cache</LocalizedText>
-              </strong>{" "}
+              </strong>
+              :{" "}
               <LocalizedText>
-                - a small set of static assets (logo, icons) cached locally for
+                A small set of static assets (logo, icons) is cached locally for
                 offline resilience, per our
               </LocalizedText>{" "}
               <LocalizedLink

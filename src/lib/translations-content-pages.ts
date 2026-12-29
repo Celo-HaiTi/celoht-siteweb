@@ -366,7 +366,7 @@ const entries = [
     "Mediana (un párrafo)",
   ],
   [
-    "CeloHT combines financial education in Haitian Creole, a decentralized network of community agents, and environmental reforestation programs - all built on Celo, USDm, and Valora-compatible infrastructure. Founded by Johnny Dubic in Léogâne, Haiti, CeloHT permanently recognizes Johnny Dubic as its Founder in the project's historical and institutional record. CeloHT aims to make modern financial tools accessible to communities with limited access to traditional banking.",
+    "CeloHT combines financial education in Haitian Creole, a decentralized network of community agents, and environmental reforestation programs, all built on Celo, USDm, and Valora-compatible infrastructure. Founded by Johnny Dubic in Léogâne, Haiti, CeloHT permanently recognizes Johnny Dubic as its Founder in the project's historical and institutional record. CeloHT aims to make modern financial tools accessible to communities with limited access to traditional banking.",
     "CeloHT associe l’éducation financière en créole haïtien, un réseau décentralisé d’agents communautaires et des programmes de reboisement environnemental, le tout reposant sur Celo, USDm et une infrastructure compatible avec Valora. Fondée par Johnny Dubic à Léogâne, en Haïti, CeloHT reconnaît en permanence Johnny Dubic comme son fondateur dans ses archives historiques et institutionnelles. CeloHT vise à rendre les outils financiers modernes accessibles aux communautés qui ont peu accès aux services bancaires traditionnels.",
     "CeloHT mete ansanm edikasyon finansye an kreyòl ayisyen, yon rezo ajan kominotè ki desantralize, ak pwogram rebwazman pou anviwònman an; tout sa bati sou Celo, USDm ak yon enfrastrikti ki konpatib ak Valora. Johnny Dubic te fonde CeloHT nan Leyogàn, Ayiti, epi CeloHT rekonèt li nèt ale kòm Fondatè nan achiv istorik ak enstitisyonèl pwojè a. CeloHT vle rann zouti finansye modèn yo aksesib pou kominote ki pa gen anpil aksè ak bank tradisyonèl yo.",
     "CeloHT combina educación financiera en criollo haitiano, una red descentralizada de agentes comunitarios y programas de reforestación ambiental, todo basado en Celo, USDm e infraestructura compatible con Valora. Fundada por Johnny Dubic en Léogâne, Haití, CeloHT reconoce permanentemente a Johnny Dubic como su fundador en el registro histórico e institucional del proyecto. CeloHT busca facilitar el acceso a herramientas financieras modernas a comunidades con acceso limitado a la banca tradicional.",
@@ -728,7 +728,7 @@ const entries = [
     "Complementamos el trabajo existente, no lo duplicamos",
   ],
   [
-    "CeloHT looks for partners whose work already overlaps with our mission  -  and brings a specific, honest offer to that conversation.",
+    "CeloHT looks for partners whose work already overlaps with our mission and brings a specific, honest offer to that conversation.",
     "CeloHT recherche des partenaires dont le travail rejoint déjà sa mission et apporte à la discussion une proposition précise et honnête.",
     "CeloHT ap chèche patnè ki deja fè travay ki gen rapò ak misyon nou an, epi ki ka pote yon pwopozisyon klè ak onèt nan konvèsasyon an.",
     "CeloHT busca socios cuyo trabajo ya coincide con nuestra misión y aporta a la conversación una propuesta concreta y honesta.",
@@ -926,7 +926,7 @@ const entries = [
     "0 % por defecto, con un máximo del 5 %",
   ],
   [
-    "The platform fee on donations defaults to 0% and is hard-capped at 5% directly in the smart contract’s code - no administrator can raise it further without redeploying the contract entirely, which would be a publicly visible, auditable change.",
+    "The platform fee on donations defaults to 0% and is hard-capped at 5% directly in the smart contract’s code. No administrator can raise it further without redeploying the contract entirely, which would be a publicly visible, auditable change.",
     "Les frais de plateforme sur les dons sont de 0 % par défaut et plafonnés à 5 % directement dans le code du contrat intelligent. Aucun administrateur ne peut les augmenter davantage sans redéployer entièrement le contrat, une modification visible publiquement et vérifiable.",
     "Frè platfòm nan sou don yo se 0 % pa defo, epi kòd kontra entelijan an fikse yon limit maksimòm 5 %. Okenn administratè pa ka ogmante frè a pi plis san li pa deplwaye kontra a ankò nèt, sa ki t ap yon chanjman piblik epi oditab.",
     "La comisión de plataforma sobre donaciones es del 0 % por defecto y está limitada al 5 % directamente en el código del contrato inteligente. Ningún administrador puede aumentarla más sin volver a desplegar todo el contrato, un cambio que sería público y auditable.",
@@ -1026,7 +1026,7 @@ const entries = [
     "Actualizaciones a medida que ocurren",
   ],
   [
-    "We post here when something real ships  -  not on a content calendar. For deeper reading, see our Blog.",
+    "We post here when something real ships, not according to a content calendar. For deeper reading, see our Blog.",
     "Nous publions ici lorsqu’un résultat concret est livré, et non selon un calendrier éditorial. Pour approfondir, consultez notre blog.",
     "Nou pibliye isit la lè gen yon bagay reyèl ki pare, se pa dapre yon kalandriye kontni. Pou plis detay, gade Blog nou an.",
     "Publicamos aquí cuando se concreta algo real, no según un calendario de contenidos. Para profundizar, consulta nuestro blog.",
@@ -1489,9 +1489,9 @@ const entries = [
     "Pilar 03 · Reforestación",
   ],
   [
-    "We treat land the way we treat financial access  -  as infrastructure",
+    "We treat land as infrastructure, just like financial access",
     "Nous considérons la terre comme l’accès financier : une infrastructure",
-    "Nou trete tè a menm jan ak aksè finansye — kòm enfrastrikti",
+    "Pou nou, tè a se yon enfrastrikti menm jan ak aksè finansye",
     "Consideramos la tierra, igual que el acceso financiero, como infraestructura",
   ],
   [
@@ -1554,7 +1554,7 @@ const entries = [
     "El apoyo llega directamente a un proyecto registrado",
   ],
   [
-    "Donations happen inside the CeloHT dApp, where they're routed through our open-source DonationManager contract  -  earmarked to a specific project, never pooled into a general fund CeloHT controls freely.",
+    "Donations happen inside the CeloHT dApp and are routed through our open-source DonationManager contract to a specific project. They are never pooled into a general fund that CeloHT can freely control.",
     "Les dons sont effectués dans la dApp CeloHT et acheminés par notre contrat DonationManager open source. Ils sont affectés à un projet précis et ne sont jamais regroupés dans un fonds général que CeloHT pourrait gérer librement.",
     "Moun fè don yo nan dApp CeloHT la, kote kontra DonationManager nou an, ki sous ouvè, voye yo sou yon pwojè presi. Yo pa janm mete yo ansanm nan yon fon jeneral CeloHT ta ka kontwole jan li vle.",
     "Las donaciones se realizan dentro de la dApp de CeloHT y se canalizan mediante nuestro contrato DonationManager de código abierto. Se asignan a un proyecto específico y nunca se agrupan en un fondo general que CeloHT controle libremente.",
@@ -1619,7 +1619,7 @@ const entries = [
     "Actualizaciones a medida que ocurren",
   ],
   [
-    "We post here when something real ships  -  not on a content calendar. For deeper reading, see our Blog.",
+    "We post here when something real ships, not according to a content calendar. For deeper reading, see our Blog.",
     "Nous publions ici lorsqu’un résultat concret est livré, et non selon un calendrier éditorial. Pour approfondir, consultez notre blog.",
     "Nou pibliye isit la lè gen yon bagay reyèl ki pare, se pa dapre yon kalandriye kontni. Pou plis detay, gade Blog nou an.",
     "Publicamos aquí cuando se concreta algo real, no según un calendario de contenidos. Para profundizar, consulta nuestro blog.",

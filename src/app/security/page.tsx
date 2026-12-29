@@ -59,7 +59,7 @@ export default function SecurityPage() {
           </li>
           <li>
             <TechnicalPageText
-              text={"No secrets committed - environment variables only"}
+              text={"No secrets committed. Environment variables only."}
             />
           </li>
           <li>

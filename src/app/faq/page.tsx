@@ -28,7 +28,7 @@ const faqs = [
   },
   {
     q: "Why does CeloHT use Celo specifically?",
-    a: "Its mobile-first design and low transaction fees match the realities of the communities we serve  -  see our Technology page for detail.",
+    a: "Its mobile-first design and low transaction fees match the realities of the communities we serve. See our Technology page for detail.",
   },
   {
     q: "How is CeloHT funded?",
@@ -36,7 +36,7 @@ const faqs = [
   },
   {
     q: "How can I get involved?",
-    a: "Take a course, become a community agent, or contribute to the repository  -  see our Community page for each path.",
+    a: "Take a course, become a community agent, or contribute to the repository. See our Community page for each path.",
   },
   {
     q: "Where do I launch the dApp?",

@@ -9,7 +9,7 @@ import { LocalizedText } from "@/components/LocalizedText";
 export const metadata: Metadata = {
   title: "Donate",
   description:
-    "Support CeloHT's work directly through the dApp's donation flow  -  no intermediary custody of funds.",
+    "Support CeloHT's work directly through the dApp's donation flow without intermediary custody of funds.",
   alternates: { canonical: "/donate" },
 };
 
@@ -20,7 +20,7 @@ export default function DonatePage() {
       <PageHero
         eyebrow="Donate"
         title="Support goes directly to a registered project"
-        lead="Donations happen inside the CeloHT dApp, where they're routed through our open-source DonationManager contract  -  earmarked to a specific project, never pooled into a general fund CeloHT controls freely."
+        lead="Donations happen inside the CeloHT dApp and are routed through our open-source DonationManager contract to a specific project. They are never pooled into a general fund that CeloHT can freely control."
       />
 
       <Section
@@ -70,9 +70,9 @@ export default function DonatePage() {
         <p className="max-w-3xl text-ink-soft dark:text-parchment-100/75">
           <LocalizedText>
             The platform fee on donations defaults to 0% and is hard-capped at
-            5% directly in the smart contract&rsquo;s code - no administrator
-            can raise it further without redeploying the contract entirely,
-            which would be a publicly visible, auditable change.
+            5% directly in the smart contract&rsquo;s code. No administrator can
+            raise it further without redeploying the contract entirely, which
+            would be a publicly visible, auditable change.
           </LocalizedText>
         </p>
       </Section>

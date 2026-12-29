@@ -56,7 +56,7 @@ export default function TechnologyPage() {
       <PageHero
         eyebrow="Technology"
         title="Infrastructure we use, not infrastructure we own"
-        lead="Celo, CELO, USDm, and Valora are our technical foundation. CeloHT doesn't operate any of them  -  we build the education and community process that makes them accessible."
+        lead="Celo, CELO, USDm, and Valora are our technical foundation. CeloHT doesn't operate any of them. We build the education and community programs that help make them accessible."
       />
 
       <Section

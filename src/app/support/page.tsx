@@ -10,7 +10,7 @@ import { CorePageLocalizationBoundary } from "@/lib/translations-core-pages";
 export const metadata: Metadata = {
   title: "Support",
   description:
-    "How to get help with CeloHT  -  general questions, bug reports, and security issues.",
+    "How to get help with CeloHT, including general questions, bug reports, and security issues.",
   alternates: { canonical: "/support" },
 };
 
@@ -29,7 +29,7 @@ export default function SupportPage() {
         <PageHero
           eyebrow="Support"
           title="Get help"
-          lead="Where to go depends on what you need  -  here's the fastest path for each."
+          lead="The best place to go depends on what you need. Here's the fastest path for each."
         />
 
         <Section

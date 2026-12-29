@@ -10,7 +10,7 @@ import { CorePageLocalizationBoundary } from "@/lib/translations-core-pages";
 export const metadata: Metadata = {
   title: "Community",
   description:
-    "Ways to get involved with CeloHT  -  as a learner, a community agent, or simply someone following along.",
+    "Ways to get involved with CeloHT as a learner, a community agent, or simply someone following along.",
   alternates: { canonical: "/community" },
 };
 

@@ -34,8 +34,8 @@ export default function AccessibilityPage() {
             </li>
             <li>
               <LocalizedText>
-                Semantic HTML - nav, main, section, and headings that increment
-                logically
+                Semantic HTML, including nav, main, section, and headings that
+                increment logically
               </LocalizedText>
             </li>
             <li>

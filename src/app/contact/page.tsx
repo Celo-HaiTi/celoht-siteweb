@@ -10,7 +10,7 @@ import { CorePageLocalizationBoundary } from "@/lib/translations-core-pages";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Official CeloHT contact channels  -  general questions, partnerships, press, security, and conduct.",
+    "Official CeloHT contact channels for general questions, partnerships, press, security, and conduct.",
   alternates: { canonical: "/contact" },
 };
 

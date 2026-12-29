@@ -11,7 +11,7 @@ import { CorePageLocalizationBoundary } from "@/lib/translations-core-pages";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "CeloHT is a community-driven, open-source initiative built on the Celo ecosystem  -  here's who we are, and, just as importantly, who we're not.",
+    "CeloHT is a community-driven, open-source initiative built on the Celo ecosystem. Here's who we are and, just as importantly, who we're not.",
   alternates: { canonical: "/about" },
 };
 
@@ -48,7 +48,7 @@ export default function AboutPage() {
             <p>
               <LocalizedText>
                 We&rsquo;re explicit about what CeloHT is not, because the
-                distinction matters - both legally and to the communities we
+                distinction matters, both legally and to the communities we
                 serve, many of whom have seen fintech and crypto projects
                 overpromise before.
               </LocalizedText>
@@ -79,7 +79,7 @@ export default function AboutPage() {
                   aria-hidden="true"
                   className="mt-0.5 text-navy-500 dark:text-parchment-100/40"
                 >
-                  -
+                  •
                 </span>
                 <span className="text-ink-soft dark:text-parchment-100/70">
                   <LocalizedText>{item}</LocalizedText>
@@ -96,20 +96,20 @@ export default function AboutPage() {
           <div className="max-w-3xl space-y-4 text-ink-soft dark:text-parchment-100/75">
             <p>
               <LocalizedText>
-                Johnny Dubic — Founder — identified Celo as a suitable technical
-                environment because of its mobile-first design, public wallet
-                access, and ecosystem compatibility. CeloHT builds on that
-                foundation through education, agent support, and reforestation
-                work while keeping governance, treasury authority, and
-                operational decisions within the project&apos;s documented
-                collective process.
+                Johnny Dubic, CeloHT&apos;s Founder, identified Celo as a
+                suitable technical environment because of its mobile-first
+                design, public wallet access, and ecosystem compatibility.
+                CeloHT builds on that foundation through education, agent
+                support, and reforestation work while keeping governance,
+                treasury authority, and operational decisions within the
+                project&apos;s documented collective process.
               </LocalizedText>
             </p>
             <p>
               <LocalizedText>
                 CeloHT was featured in a Celo Forum &ldquo;Founders&rdquo; post
-                in March 2026 - a small but real marker of recognition within
-                the broader Celo ecosystem.
+                in March 2026, a small but real marker of recognition within the
+                broader Celo ecosystem.
               </LocalizedText>
             </p>
           </div>

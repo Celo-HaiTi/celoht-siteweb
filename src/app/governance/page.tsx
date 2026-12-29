@@ -35,10 +35,11 @@ export default function GovernancePage() {
               </h3>
               <p className="mt-2 text-sm text-ink-soft dark:text-parchment-100/70">
                 <LocalizedText>
-                  Johnny Dubic — Founder. Founder status is historical and
-                  institutional recognition. It does not create automatic voting
-                  rights, governance-council membership, treasury authority,
-                  veto power, or unilateral decision-making authority.
+                  Johnny Dubic is CeloHT&apos;s Founder. Founder status is
+                  historical and institutional recognition. It does not create
+                  automatic voting rights, governance-council membership,
+                  treasury authority, veto power, or unilateral decision-making
+                  authority.
                 </LocalizedText>
               </p>
             </div>
@@ -91,33 +92,36 @@ export default function GovernancePage() {
             <p>
               <strong className="text-ink dark:text-parchment-100">
                 <LocalizedText>Idea</LocalizedText>
-              </strong>{" "}
-              <LocalizedText>- a possible direction or change.</LocalizedText>
+              </strong>
+              : <LocalizedText>A possible direction or change.</LocalizedText>
             </p>
             <p>
               <strong className="text-ink dark:text-parchment-100">
                 <LocalizedText>Proposal</LocalizedText>
-              </strong>{" "}
+              </strong>
+              :{" "}
               <LocalizedText>
-                - a public, reviewable submission that is not yet an official
+                A public, reviewable submission that is not yet an official
                 decision.
               </LocalizedText>
             </p>
             <p>
               <strong className="text-ink dark:text-parchment-100">
                 <LocalizedText>Deliberation</LocalizedText>
-              </strong>{" "}
+              </strong>
+              :{" "}
               <LocalizedText>
-                - public discussion, review, and refinement under the documented
+                Public discussion, review, and refinement under the documented
                 governance process.
               </LocalizedText>
             </p>
             <p>
               <strong className="text-ink dark:text-parchment-100">
                 <LocalizedText>Decision</LocalizedText>
-              </strong>{" "}
+              </strong>
+              :{" "}
               <LocalizedText>
-                - a documented outcome reached through the collective governance
+                A documented outcome reached through the collective governance
                 process; no single person may declare it unilaterally.
               </LocalizedText>
             </p>

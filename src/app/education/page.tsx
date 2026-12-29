@@ -46,7 +46,7 @@ export default function EducationPage() {
       <PageHero
         eyebrow="Pillar 01 · Education"
         title="Understanding comes before access"
-        lead="Give communities the financial, blockchain, and digital skills they need to use digital financial services with real confidence  -  before they're ever handed a specific tool or workflow."
+        lead="Give communities the financial, blockchain, and digital skills they need to use digital financial services with real confidence before they're ever handed a specific tool or workflow."
         tone="gold"
       />
 
@@ -76,7 +76,7 @@ export default function EducationPage() {
         <p className="max-w-3xl text-ink-soft dark:text-parchment-100/75">
           <TechnicalPageText
             text={
-              "Material combines written guides, visual diagrams, and in-person community sessions - deliberately not confined to a single digital channel, since not every participant has reliable connectivity at the point they need the material most."
+              "Material combines written guides, visual diagrams, and in-person community sessions. It is not confined to a single digital channel, since not every participant has reliable connectivity when they need the material most."
             }
           />
         </p>

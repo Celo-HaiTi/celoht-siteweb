@@ -22,7 +22,7 @@ export const corePageTranslations: Record<Locale, Dictionary> = {
       "Bâti au sein de la communauté qu’il sert",
     "CeloHT started in Léogâne, Haiti, out of a simple observation: a lot of people in rural and semi-rural communities don't have easy access to a traditional bank, but more and more of them carry a smartphone. That gap is where CeloHT lives.":
       "CeloHT est né à Léogâne, en Haïti, d’un simple constat : de nombreuses personnes vivant dans des communautés rurales et semi-rurales n’ont pas facilement accès à une banque traditionnelle, mais sont de plus en plus nombreuses à posséder un smartphone. C’est dans cet écart que CeloHT intervient.",
-    "We’re explicit about what CeloHT is not, because the distinction matters - both legally and to the communities we serve, many of whom have seen fintech and crypto projects overpromise before.":
+    "We’re explicit about what CeloHT is not, because the distinction matters, both legally and to the communities we serve, many of whom have seen fintech and crypto projects overpromise before.":
       "Nous précisons clairement ce que CeloHT n’est pas, car cette distinction compte, tant sur le plan juridique que pour les communautés que nous servons, dont beaucoup ont déjà vu des projets fintech et crypto faire des promesses excessives.",
     "A blockchain or a Layer 1 network":
       "Une blockchain ou un réseau de couche 1",
@@ -36,10 +36,10 @@ export const corePageTranslations: Record<Locale, Dictionary> = {
     "A DeFi protocol": "Un protocole DeFi",
     "The owner or operator of Valora":
       "Le propriétaire ou l’exploitant de Valora",
-    "Johnny Dubic — Founder — identified Celo as a suitable technical environment because of its mobile-first design, public wallet access, and ecosystem compatibility. CeloHT builds on that foundation through education, agent support, and reforestation work while keeping governance, treasury authority, and operational decisions within the project's documented collective process.":
-      "Johnny Dubic — fondateur — a identifié Celo comme un environnement technique adapté grâce à sa conception axée sur le mobile, à l’accès public aux portefeuilles et à sa compatibilité avec l’écosystème. CeloHT s’appuie sur ces fondations par l’éducation, le soutien des agents et le reboisement, tout en maintenant la gouvernance, l’autorité sur la trésorerie et les décisions opérationnelles dans le cadre du processus collectif documenté du projet.",
-    "CeloHT was featured in a Celo Forum “Founders” post in March 2026 - a small but real marker of recognition within the broader Celo ecosystem.":
-      "CeloHT a été présenté dans une publication « Founders » du Celo Forum en mars 2026 — un signe modeste mais réel de reconnaissance au sein de l’écosystème Celo.",
+    "Johnny Dubic, CeloHT's Founder, identified Celo as a suitable technical environment because of its mobile-first design, public wallet access, and ecosystem compatibility. CeloHT builds on that foundation through education, agent support, and reforestation work while keeping governance, treasury authority, and operational decisions within the project's documented collective process.":
+      "Johnny Dubic, fondateur de CeloHT, a identifié Celo comme un environnement technique adapté grâce à sa conception axée sur le mobile, à l’accès public aux portefeuilles et à sa compatibilité avec l’écosystème. CeloHT s’appuie sur ces fondations par l’éducation, le soutien des agents et le reboisement, tout en maintenant la gouvernance, l’autorité sur la trésorerie et les décisions opérationnelles dans le cadre du processus collectif documenté du projet.",
+    "CeloHT was featured in a Celo Forum “Founders” post in March 2026, a small but real marker of recognition within the broader Celo ecosystem.":
+      "CeloHT a été présenté dans une publication « Founders » du Celo Forum en mars 2026. C’est un signe modeste, mais réel, de reconnaissance au sein de l’écosystème Celo.",
     "Want the full picture?": "Vous voulez avoir une vue d’ensemble ?",
     "Read our mission, our vision for 2030, and the values that shape every program we build.":
       "Découvrez notre mission, notre vision pour 2030 et les valeurs qui façonnent chacun de nos programmes.",
@@ -110,13 +110,13 @@ export const corePageTranslations: Record<Locale, Dictionary> = {
       "Non. CeloHT crée du contenu éducatif et des fonctionnalités compatibles avec l’application ; Valora est développé et exploité indépendamment.",
     "Why does CeloHT use Celo specifically?":
       "Pourquoi CeloHT utilise-t-il précisément Celo ?",
-    "Its mobile-first design and low transaction fees match the realities of the communities we serve  -  see our Technology page for detail.":
+    "Its mobile-first design and low transaction fees match the realities of the communities we serve. See our Technology page for detail.":
       "Sa conception axée sur le mobile et ses faibles frais de transaction correspondent aux réalités des communautés que nous servons. Consultez notre page Technologie pour en savoir plus.",
     "How is CeloHT funded?": "Comment CeloHT est-il financé ?",
     "Primarily through Celo ecosystem grants and strategic partnerships today, with a planned transition toward partial self-sustainability through agent-network fees.":
       "Aujourd’hui, principalement grâce aux subventions de l’écosystème Celo et à des partenariats stratégiques, avec une transition prévue vers une autonomie partielle grâce aux frais du réseau d’agents.",
     "How can I get involved?": "Comment puis-je participer ?",
-    "Take a course, become a community agent, or contribute to the repository  -  see our Community page for each path.":
+    "Take a course, become a community agent, or contribute to the repository. See our Community page for each path.":
       "Suivez une formation, devenez agent communautaire ou contribuez au dépôt. Consultez notre page Communauté pour découvrir chaque possibilité.",
     "Where do I launch the dApp?": "Où puis-je lancer la dApp ?",
     "Use the “Open CeloHT dApp” button in the site header.":
@@ -138,8 +138,8 @@ export const corePageTranslations: Record<Locale, Dictionary> = {
     "What we've implemented": "Ce que nous avons mis en place",
     "A skip-to-content link for keyboard and screen reader users":
       "Un lien d’accès direct au contenu pour les personnes utilisant un clavier ou un lecteur d’écran",
-    "Semantic HTML - nav, main, section, and headings that increment logically":
-      "Des éléments HTML sémantiques — nav, main, section — et des titres dont la hiérarchie est logique",
+    "Semantic HTML, including nav, main, section, and headings that increment logically":
+      "Des éléments HTML sémantiques, dont nav, main et section, avec des titres à la hiérarchie logique",
     "A visible focus outline on every interactive element, not just default browser styling":
       "Un contour de focus visible sur chaque élément interactif, au-delà du style par défaut du navigateur",
     "Full keyboard operability, including the search dialog and mobile menu":
@@ -181,10 +181,10 @@ export const corePageTranslations: Record<Locale, Dictionary> = {
       "Cette page explique clairement ce que nous enregistrons ou non dans votre navigateur.",
     "What we store": "Ce que nous enregistrons",
     "Visual identity": "Identité visuelle",
-    "CeloHT uses one permanent navy and gold visual system; no theme preference is stored between visits. Never transmitted to a server.":
+    "CeloHT uses one permanent navy and gold visual system. No theme preference is stored between visits. Never transmitted to a server.":
       "CeloHT utilise en permanence une identité visuelle bleu marine et or ; aucune préférence de thème n’est enregistrée entre les visites. Ces données ne sont jamais transmises à un serveur.",
     "Service worker cache": "Cache du service worker",
-    "a small set of static assets (logo, icons) cached locally for offline resilience, per our":
+    "A small set of static assets (logo, icons) is cached locally for offline resilience, per our":
       "un petit ensemble de ressources statiques (logo, icônes) mis en cache localement pour permettre une utilisation hors ligne, conformément à notre",
     "Progressive Web App support":
       "prise en charge des applications Web progressives",
@@ -202,24 +202,22 @@ export const corePageTranslations: Record<Locale, Dictionary> = {
     "Last reviewed alongside our documentation repository.":
       "Dernière révision effectuée en même temps que celle de notre dépôt de documentation.",
     "What this website collects": "Ce que ce site Web collecte",
-    "This website does not use tracking cookies or third-party analytics -":
-      "Ce site Web n’utilise ni témoins de suivi ni outils d’analyse tiers —",
+    "This website does not use tracking cookies or third-party analytics. See our":
+      "Ce site Web n’utilise ni témoins de suivi ni outils d’analyse tiers. Consultez notre",
     "Cookie Policy": "Politique relative aux témoins",
     "except for a local theme preference. Information shared with external services is subject to their own privacy policies.":
       "à l’exception d’une préférence de thème enregistrée localement. Les informations partagées avec des services externes sont soumises à leurs propres politiques de confidentialité.",
     "What the dApp collects": "Ce que la dApp collecte",
-    "The CeloHT dApp interacts with public blockchain data by nature - any on-chain action (registering as an agent, donating, voting) is inherently public. See the dApp’s own Privacy Policy, linked from the dApp itself, for full detail.":
+    "The CeloHT dApp interacts with public blockchain data by nature. Any on-chain action (registering as an agent, donating, voting) is inherently public. See the dApp’s own Privacy Policy, linked from the dApp itself, for full detail.":
       "La dApp CeloHT interagit par nature avec des données publiques de la blockchain : toute action sur la chaîne (inscription comme agent, don, vote) est publique. Consultez la politique de confidentialité propre à la dApp, accessible depuis celle-ci, pour tous les détails.",
     "Principles we follow": "Nos principes",
     Minimization: "Minimisation",
-    " - we only collect what’s genuinely necessary.":
-      " — nous ne collectons que ce qui est réellement nécessaire.",
+    "We only collect what’s genuinely necessary.":
+      "Nous ne collectons que ce qui est réellement nécessaire.",
     Transparency: "Transparence",
-    " - users are told what’s collected and why.":
-      " — les utilisateurs sont informés de ce qui est collecté et pourquoi.",
+    "Users are told what’s collected and why.":
+      "Les utilisateurs sont informés de ce qui est collecté et pourquoi.",
     "No data sales": "Aucune vente de données",
-    " - CeloHT does not sell personal information to third parties.":
-      " — CeloHT ne vend pas de renseignements personnels à des tiers.",
     "Privacy questions:": "Questions sur la confidentialité :",
     Terms: "Conditions",
     "Terms of use": "Conditions d’utilisation",
@@ -246,8 +244,8 @@ export const corePageTranslations: Record<Locale, Dictionary> = {
     "This website and its content are provided “as is,” without warranty of any kind, to the extent permitted by applicable law.":
       "Ce site Web et son contenu sont fournis « en l’état », sans garantie d’aucune sorte, dans la mesure permise par la loi applicable.",
     "Get help": "Obtenir de l’aide",
-    "Where to go depends on what you need  -  here's the fastest path for each.":
-      "La démarche dépend de vos besoins — voici la façon la plus rapide de procéder dans chaque cas.",
+    "The best place to go depends on what you need. Here's the fastest path for each.":
+      "Le meilleur endroit où s’adresser dépend de vos besoins. Voici le moyen le plus rapide pour chaque situation.",
     "Requests and incidents": "Demandes et incidents",
     "A clear path for every need": "Une démarche claire pour chaque besoin",
     "Website problem: describe it to":
@@ -273,8 +271,8 @@ export const corePageTranslations: Record<Locale, Dictionary> = {
     Structure: "Structure",
     "Core governance model": "Modèle de gouvernance central",
     Founder: "Fondateur",
-    "Johnny Dubic — Founder. Founder status is historical and institutional recognition. It does not create automatic voting rights, governance-council membership, treasury authority, veto power, or unilateral decision-making authority.":
-      "Johnny Dubic — fondateur. Le statut de fondateur constitue une reconnaissance historique et institutionnelle. Il ne confère automatiquement ni droit de vote, ni siège au conseil de gouvernance, ni autorité sur la trésorerie, ni droit de veto, ni pouvoir décisionnel unilatéral.",
+    "Johnny Dubic is CeloHT's Founder. Founder status is historical and institutional recognition. It does not create automatic voting rights, governance-council membership, treasury authority, veto power, or unilateral decision-making authority.":
+      "Johnny Dubic est le fondateur de CeloHT. Ce statut est une reconnaissance historique et institutionnelle. Il ne confère automatiquement ni droit de vote, ni siège au conseil de gouvernance, ni autorité sur la trésorerie, ni droit de veto, ni pouvoir décisionnel unilatéral.",
     "Proposal authors": "Auteurs de propositions",
     "Individuals may propose ideas or initiate proposals in a public, reviewable process. A proposal remains a proposal until the documented collective process reaches a decision.":
       "Toute personne peut proposer des idées ou lancer une proposition dans le cadre d’un processus public et vérifiable. Une proposition le reste jusqu’à ce que le processus collectif documenté aboutisse à une décision.",
@@ -290,17 +288,17 @@ export const corePageTranslations: Record<Locale, Dictionary> = {
     "Proposal, review, and collective decision":
       "Proposition, examen et décision collective",
     Idea: "Idée",
-    " - a possible direction or change.":
-      " — une orientation ou un changement possible.",
+    "A possible direction or change.":
+      "Une orientation ou un changement possible.",
     Proposal: "Proposition",
-    " - a public, reviewable submission that is not yet an official decision.":
-      " — une soumission publique et vérifiable qui ne constitue pas encore une décision officielle.",
+    "A public, reviewable submission that is not yet an official decision.":
+      "Une soumission publique et vérifiable qui ne constitue pas encore une décision officielle.",
     Deliberation: "Délibération",
-    " - public discussion, review, and refinement under the documented governance process.":
-      " — discussion publique, examen et amélioration dans le cadre du processus de gouvernance documenté.",
+    "Public discussion, review, and refinement under the documented governance process.":
+      "Discussion publique, examen et amélioration dans le cadre du processus de gouvernance documenté.",
     Decision: "Décision",
-    " - a documented outcome reached through the collective governance process; no single person may declare it unilaterally.":
-      " — résultat documenté obtenu par le processus collectif de gouvernance ; aucune personne ne peut le déclarer unilatéralement.",
+    "A documented outcome reached through the collective governance process; no single person may declare it unilaterally.":
+      "Résultat documenté obtenu par le processus collectif de gouvernance. Aucune personne ne peut le déclarer unilatéralement.",
     "No governance token": "Aucun jeton de gouvernance",
     "Role-based, not token-weighted":
       "Fondée sur les rôles, et non sur le nombre de jetons",
@@ -322,14 +320,14 @@ export const corePageTranslations: Record<Locale, Dictionary> = {
     "Our mission": "Notre mission",
     "Expand financial inclusion through education, agents, and reforestation":
       "Étendre l’inclusion financière par l’éducation, les agents et le reboisement",
-    "Built on the Celo ecosystem as our technical foundation  -  three pillars working together, not three separate projects.":
-      "S’appuyer sur l’écosystème Celo comme fondement technique : trois piliers qui agissent ensemble, et non trois projets distincts.",
+    "The Celo ecosystem is our technical foundation. Our three pillars work together as one initiative.":
+      "L’écosystème Celo constitue notre fondement technique. Nos trois piliers agissent ensemble au sein d’une même initiative.",
     "Why this order matters": "Pourquoi cet ordre est important",
-    "Education is named first because we treat it as a prerequisite, not a companion feature. Nobody should use a financial tool they don't understand - so every CeloHT program starts with a curriculum, in Haitian Creole, before Valora or USDm ever enters the conversation.":
+    "Education is named first because we treat it as a prerequisite, not a companion feature. Nobody should use a financial tool they don't understand, so every CeloHT program starts with a curriculum, in Haitian Creole, before Valora or USDm ever enters the conversation.":
       "L’éducation vient en premier parce que nous la considérons comme un prérequis, et non comme une fonction complémentaire. Personne ne devrait utiliser un outil financier qu’il ne comprend pas. C’est pourquoi chaque programme CeloHT commence par un cursus en créole haïtien, avant même d’aborder Valora ou USDm.",
     "The agent network comes second because trust is a human problem, not just a design problem. An app alone doesn't build confidence in a new financial tool; a trained person from the community does.":
       "Le réseau d’agents vient ensuite, car la confiance est une question humaine, et pas seulement de conception. Une application à elle seule ne donne pas confiance dans un nouvel outil financier ; une personne formée issue de la communauté, oui.",
-    "Reforestation is third - not because it matters less, but because it's the pillar most directly tied to the long-term economic security of the same communities the first two pillars serve.":
+    "Reforestation is third, not because it matters less, but because it's the pillar most directly tied to the long-term economic security of the same communities the first two pillars serve.":
       "Le reboisement vient en troisième position, non pas parce qu’il est moins important, mais parce que c’est le pilier le plus directement lié à la sécurité économique à long terme des communautés servies par les deux premiers.",
     "How it works": "Comment cela fonctionne",
     "Mission in practice": "La mission en pratique",
@@ -344,21 +342,21 @@ export const corePageTranslations: Record<Locale, Dictionary> = {
       "Plantation coordonnée d’arbres liée à une activité vérifiée et récompensée en USDm.",
     "See where the mission is headed":
       "Découvrez la direction que prend la mission",
-    "Our vision describes what success looks like by 2030  -  and our roadmap breaks it into phases with real milestones.":
+    "Our vision describes what success looks like by 2030. Our roadmap breaks it into phases with real milestones.":
       "Notre vision décrit à quoi ressemble la réussite en 2030, et notre feuille de route la décline en étapes assorties de jalons concrets.",
     "Our vision": "Notre vision",
     "Access shouldn't depend on distance from a bank branch":
       "L’accès ne devrait pas dépendre de la distance d’une agence bancaire",
-    "We want to see a Haiti  -  and eventually a wider Caribbean  -  where people don't just have a wallet on their phone, but understand how to use it, and where economic progress doesn't cost the land people depend on.":
-      "Nous voulons voir Haïti — puis toute la région des Caraïbes — où les gens possèdent un portefeuille sur leur téléphone et savent s’en servir, et où le progrès économique ne se fait pas au détriment des terres dont ils dépendent.",
+    "We want to see a Haiti, and eventually a wider Caribbean, where people don't just have a wallet on their phone but understand how to use it, and where economic progress doesn't cost the land they depend on.":
+      "Nous voulons voir un Haïti, puis une région des Caraïbes plus vaste, où les gens ont un portefeuille sur leur téléphone et savent s’en servir, et où le progrès économique ne se fait pas au détriment des terres dont ils dépendent.",
     "Three observations that shaped this vision":
       "Trois constats qui ont façonné cette vision",
     "Mobile reach already exceeds banking reach in much of rural Haiti. Where a branch is hours away, a phone signal often isn’t.":
       "Dans une grande partie des zones rurales d’Haïti, la couverture mobile dépasse déjà celle des services bancaires. Là où une agence se trouve à plusieurs heures, le réseau téléphonique est souvent accessible.",
     "Access without understanding is a liability, not a benefit. A tool handed over without education creates new risks instead of solving old ones.":
       "L’accès sans compréhension est un risque, et non un avantage. Fournir un outil sans formation crée de nouveaux risques au lieu de résoudre les anciens.",
-    "Financial development and environmental health aren’t separate tracks - communities whose security depends on land can’t be served by an initiative that ignores deforestation.":
-      "Le développement financier et la santé environnementale ne sont pas des enjeux distincts : une initiative qui ignore la déforestation ne peut servir les communautés dont la sécurité dépend de la terre.",
+    "Financial development and environmental health aren’t separate tracks. Communities whose security depends on land can’t be served by an initiative that ignores deforestation.":
+      "Le développement financier et la santé environnementale ne sont pas des enjeux distincts. Une initiative qui ignore la déforestation ne peut servir les communautés dont la sécurité dépend de la terre.",
     "By 2030": "D’ici 2030",
     "What success looks like": "À quoi ressemble la réussite",
     "Thousands of people who’ve completed financial and Web3 training in Haitian Creole":
@@ -455,11 +453,11 @@ export const corePageTranslations: Record<Locale, Dictionary> = {
     or: "ou",
     "CeloHT does not sell personal information to third parties.":
       "CeloHT ne vend pas de renseignements personnels à des tiers.",
-    "Education is named first because we treat it as a prerequisite, not a companion feature. Nobody should use a financial tool they don’t understand - so every CeloHT program starts with a curriculum, in Haitian Creole, before Valora or USDm ever enters the conversation.":
+    "Education is named first because we treat it as a prerequisite, not a companion feature. Nobody should use a financial tool they don’t understand, so every CeloHT program starts with a curriculum, in Haitian Creole, before Valora or USDm ever enters the conversation.":
       "L’éducation vient en premier parce que nous la considérons comme un prérequis, et non comme une fonction complémentaire. Personne ne devrait utiliser un outil financier qu’il ne comprend pas. C’est pourquoi chaque programme CeloHT commence par un cursus en créole haïtien, avant même d’aborder Valora ou USDm.",
     "The agent network comes second because trust is a human problem, not just a design problem. An app alone doesn’t build confidence in a new financial tool; a trained person from the community does.":
       "Le réseau d’agents vient ensuite, car la confiance est une question humaine, et pas seulement de conception. Une application à elle seule ne donne pas confiance dans un nouvel outil financier ; une personne formée issue de la communauté, oui.",
-    "Reforestation is third - not because it matters less, but because it’s the pillar most directly tied to the long-term economic security of the same communities the first two pillars serve.":
+    "Reforestation is third, not because it matters less, but because it’s the pillar most directly tied to the long-term economic security of the same communities the first two pillars serve.":
       "Le reboisement vient en troisième position, non pas parce qu’il est moins important, mais parce que c’est le pilier le plus directement lié à la sécurité économique à long terme des communautés servies par les deux premiers.",
     "A community initiative, not a company":
       "Une initiative communautaire, pas une entreprise",
@@ -486,7 +484,7 @@ export const corePageTranslations: Record<Locale, Dictionary> = {
       "Bati anndan kominote li sèvi a",
     "CeloHT started in Léogâne, Haiti, out of a simple observation: a lot of people in rural and semi-rural communities don't have easy access to a traditional bank, but more and more of them carry a smartphone. That gap is where CeloHT lives.":
       "CeloHT te kòmanse nan Leyogàn, Ayiti, apre yon senp obsèvasyon: anpil moun nan kominote riral ak kominote ki pa twò lwen vil pa fasil jwenn aksè nan yon bank tradisyonèl, men chak jou gen plis ladan yo ki gen yon telefòn entèlijan. Se nan diferans sa a CeloHT pran plas li.",
-    "We’re explicit about what CeloHT is not, because the distinction matters - both legally and to the communities we serve, many of whom have seen fintech and crypto projects overpromise before.":
+    "We’re explicit about what CeloHT is not, because the distinction matters, both legally and to the communities we serve, many of whom have seen fintech and crypto projects overpromise before.":
       "Nou di klèman sa CeloHT pa ye, paske diferans lan enpòtan ni nan lalwa ni pou kominote n ap sèvi yo. Anpil nan kominote sa yo deja wè pwojè fintech ak kripto fè twòp pwomès.",
     "A blockchain or a Layer 1 network": "Yon blokchèn oswa yon rezo Layer 1",
     "A native project token or memecoin":
@@ -497,10 +495,10 @@ export const corePageTranslations: Record<Locale, Dictionary> = {
     "An investment or trading platform": "Yon platfòm envestisman oswa komès",
     "A DeFi protocol": "Yon pwotokòl DeFi",
     "The owner or operator of Valora": "Pwopriyetè oswa operatè Valora",
-    "Johnny Dubic — Founder — identified Celo as a suitable technical environment because of its mobile-first design, public wallet access, and ecosystem compatibility. CeloHT builds on that foundation through education, agent support, and reforestation work while keeping governance, treasury authority, and operational decisions within the project's documented collective process.":
-      "Johnny Dubic — Fondatè — te wè Celo kòm yon bon anviwònman teknik paske konsepsyon li fèt pou telefòn, aksè nan bous li piblik, epi li mache ak ekosistèm nan. CeloHT sèvi ak fondasyon sa a pou edikasyon, sipò ajan ak rebwazman, pandan gouvènans, otorite sou trezò a ak desizyon operasyonèl yo rete nan pwosesis kolektif pwojè a dokimante.",
-    "CeloHT was featured in a Celo Forum “Founders” post in March 2026 - a small but real marker of recognition within the broader Celo ecosystem.":
-      "Yo te prezante CeloHT nan yon pòs « Founders » sou Celo Forum nan mwa mas 2026 — yon ti siy rekonesans ki reyèl nan pi gwo ekosistèm Celo a.",
+    "Johnny Dubic, CeloHT's Founder, identified Celo as a suitable technical environment because of its mobile-first design, public wallet access, and ecosystem compatibility. CeloHT builds on that foundation through education, agent support, and reforestation work while keeping governance, treasury authority, and operational decisions within the project's documented collective process.":
+      "Johnny Dubic, Fondatè CeloHT, te wè Celo kòm yon bon anviwònman teknik paske konsepsyon li fèt pou telefòn, aksè nan bous li piblik, epi li mache ak ekosistèm nan. CeloHT sèvi ak fondasyon sa a pou edikasyon, sipò ajan ak rebwazman, pandan gouvènans, otorite sou trezò a ak desizyon operasyonèl yo rete nan pwosesis kolektif pwojè a dokimante.",
+    "CeloHT was featured in a Celo Forum “Founders” post in March 2026, a small but real marker of recognition within the broader Celo ecosystem.":
+      "Yo te prezante CeloHT nan yon pòs « Founders » sou Celo Forum nan mwa mas 2026. Se yon ti siy rekonesans reyèl nan pi gwo ekosistèm Celo a.",
     "Want the full picture?": "Ou vle wè tout detay yo?",
     "Read our mission, our vision for 2030, and the values that shape every program we build.":
       "Li misyon nou, vizyon nou pou 2030 ak valè ki gide tout pwogram nou yo.",
@@ -570,13 +568,13 @@ export const corePageTranslations: Record<Locale, Dictionary> = {
       "Non. CeloHT kreye kontni edikatif ak fonksyon aplikasyon ki konpatib; Valora devlope epi opere poukont li.",
     "Why does CeloHT use Celo specifically?":
       "Poukisa CeloHT itilize Celo espesyalman?",
-    "Its mobile-first design and low transaction fees match the realities of the communities we serve  -  see our Technology page for detail.":
+    "Its mobile-first design and low transaction fees match the realities of the communities we serve. See our Technology page for detail.":
       "Konsepsyon li fèt pou telefòn epi frè tranzaksyon li yo ba, sa koresponn ak reyalite kominote n ap sèvi yo. Gade paj Teknoloji a pou plis detay.",
     "How is CeloHT funded?": "Kijan CeloHT jwenn finansman?",
     "Primarily through Celo ecosystem grants and strategic partnerships today, with a planned transition toward partial self-sustainability through agent-network fees.":
       "Jodi a, sitou grasa sibvansyon ekosistèm Celo a ak patenarya estratejik; plan an se rive jwenn yon pati nan finansman an atravè frè rezo ajan an.",
     "How can I get involved?": "Kijan mwen ka patisipe?",
-    "Take a course, become a community agent, or contribute to the repository  -  see our Community page for each path.":
+    "Take a course, become a community agent, or contribute to the repository. See our Community page for each path.":
       "Swiv yon kou, vin yon ajan kominotè oswa kontribye nan depo kòd la. Gade paj Kominote a pou chak opsyon.",
     "Where do I launch the dApp?": "Ki kote pou m ouvri dApp la?",
     "Use the “Open CeloHT dApp” button in the site header.":
@@ -597,8 +595,8 @@ export const corePageTranslations: Record<Locale, Dictionary> = {
     "What we've implemented": "Sa nou mete an plas",
     "A skip-to-content link for keyboard and screen reader users":
       "Yon lyen pou ale dirèkteman nan kontni an pou moun k ap itilize klavye oswa lektè ekran",
-    "Semantic HTML - nav, main, section, and headings that increment logically":
-      "Eleman HTML semantik — nav, main, section — ak tit ki swiv bon lòd lojik",
+    "Semantic HTML, including nav, main, section, and headings that increment logically":
+      "Eleman HTML semantik, tankou nav, main ak section, ansanm ak tit ki swiv bon lòd lojik",
     "A visible focus outline on every interactive element, not just default browser styling":
       "Yon kontou fokis vizib sou chak eleman entèaktif, pa sèlman stil navigatè a bay pa defo",
     "Full keyboard operability, including the search dialog and mobile menu":
@@ -640,10 +638,10 @@ export const corePageTranslations: Record<Locale, Dictionary> = {
       "Paj sa a esplike aklè sa nou estoke oswa sa nou pa estoke nan navigatè w la.",
     "What we store": "Sa nou estoke",
     "Visual identity": "Idantite vizyèl",
-    "CeloHT uses one permanent navy and gold visual system; no theme preference is stored between visits. Never transmitted to a server.":
+    "CeloHT uses one permanent navy and gold visual system. No theme preference is stored between visits. Never transmitted to a server.":
       "CeloHT toujou itilize menm koulè ble fonse ak dore yo; nou pa estoke chwa tèm ou ant vizit yo. Nou pa janm voye enfòmasyon sa a bay yon sèvè.",
     "Service worker cache": "Kach sèvis worker la",
-    "a small set of static assets (logo, icons) cached locally for offline resilience, per our":
+    "A small set of static assets (logo, icons) is cached locally for offline resilience, per our":
       "kèk fichye estatik (logo, ikon) ki anrejistre lokalman pou sit la ka mache san koneksyon, jan sa dekri nan paj nou an sou",
     "Progressive Web App support": "sipò pou aplikasyon Web pwogresif",
     "What we don't use": "Sa nou pa itilize",
@@ -659,24 +657,22 @@ export const corePageTranslations: Record<Locale, Dictionary> = {
     "Last reviewed alongside our documentation repository.":
       "Nou te revize sa ansanm ak depo dokimantasyon nou an.",
     "What this website collects": "Sa sit entènèt sa a kolekte",
-    "This website does not use tracking cookies or third-party analytics -":
-      "Sit entènèt sa a pa itilize bonbon pou swiv moun ni zouti analiz twazyèm pati —",
+    "This website does not use tracking cookies or third-party analytics. See our":
+      "Sit entènèt sa a pa itilize bonbon pou swiv moun ni zouti analiz twazyèm pati. Gade",
     "Cookie Policy": "Règleman sou bonbon",
     "except for a local theme preference. Information shared with external services is subject to their own privacy policies.":
       "eksepte chwa tèm ki rete sou aparèy ou an. Enfòmasyon ou pataje ak sèvis ekstèn yo suiv pwòp règleman konfidansyalite sèvis sa yo.",
     "What the dApp collects": "Sa dApp la kolekte",
-    "The CeloHT dApp interacts with public blockchain data by nature - any on-chain action (registering as an agent, donating, voting) is inherently public. See the dApp’s own Privacy Policy, linked from the dApp itself, for full detail.":
+    "The CeloHT dApp interacts with public blockchain data by nature. Any on-chain action (registering as an agent, donating, voting) is inherently public. See the dApp’s own Privacy Policy, linked from the dApp itself, for full detail.":
       "dApp CeloHT la travay ak done piblik sou blokchèn nan. Tout aksyon sou chèn nan (enskri kòm ajan, fè don, vote) piblik. Gade Règleman sou enfòmasyon prive dApp la, ki lye nan dApp la menm, pou tout detay yo.",
     "Principles we follow": "Prensip nou suiv",
     Minimization: "Minimizasyon",
-    " - we only collect what’s genuinely necessary.":
-      " — nou kolekte sèlman sa ki vrèman nesesè.",
+    "We only collect what’s genuinely necessary.":
+      "Nou kolekte sèlman sa ki vrèman nesesè.",
     Transparency: "Transparans",
-    " - users are told what’s collected and why.":
-      " — nou di itilizatè yo sa n ap kolekte ak rezon an.",
+    "Users are told what’s collected and why.":
+      "Nou di itilizatè yo sa n ap kolekte ak rezon an.",
     "No data sales": "Pa gen vant done",
-    " - CeloHT does not sell personal information to third parties.":
-      " — CeloHT pa vann enfòmasyon pèsonèl bay twazyèm pati.",
     "Privacy questions:": "Kesyon sou enfòmasyon prive:",
     Terms: "Kondisyon",
     "Terms of use": "Kondisyon itilizasyon",
@@ -703,8 +699,8 @@ export const corePageTranslations: Record<Locale, Dictionary> = {
     "This website and its content are provided “as is,” without warranty of any kind, to the extent permitted by applicable law.":
       "Nou bay sit entènèt sa a ak kontni li « jan yo ye a », san okenn garanti, nan limit lalwa ki aplikab la pèmèt.",
     "Get help": "Jwenn èd",
-    "Where to go depends on what you need  -  here's the fastest path for each.":
-      "Kote pou ale a depann de sa ou bezwen — men chemen ki pi rapid pou chak sitiyasyon.",
+    "The best place to go depends on what you need. Here's the fastest path for each.":
+      "Pi bon kote pou ale a depann de sa ou bezwen. Men chemen ki pi rapid pou chak sitiyasyon.",
     "Requests and incidents": "Demann ak ensidan",
     "A clear path for every need": "Yon chemen klè pou chak bezwen",
     "Website problem: describe it to":
@@ -730,8 +726,8 @@ export const corePageTranslations: Record<Locale, Dictionary> = {
     Structure: "Estrikti",
     "Core governance model": "Modèl prensipal gouvènans lan",
     Founder: "Fondatè",
-    "Johnny Dubic — Founder. Founder status is historical and institutional recognition. It does not create automatic voting rights, governance-council membership, treasury authority, veto power, or unilateral decision-making authority.":
-      "Johnny Dubic — Fondatè. Tit fondatè a se yon rekonesans istorik ak enstitisyonèl. Li pa bay dwa pou vote otomatikman, manm Konsèy Gouvènans, otorite sou trezò a, dwa veto oswa pouvwa pou pran desizyon poukont li.",
+    "Johnny Dubic is CeloHT's Founder. Founder status is historical and institutional recognition. It does not create automatic voting rights, governance-council membership, treasury authority, veto power, or unilateral decision-making authority.":
+      "Johnny Dubic se Fondatè CeloHT. Tit sa a se yon rekonesans istorik ak enstitisyonèl. Li pa bay dwa pou vote otomatikman, manm Konsèy Gouvènans, otorite sou trezò a, dwa veto oswa pouvwa pou pran desizyon poukont li.",
     "Proposal authors": "Moun ki ekri pwopozisyon",
     "Individuals may propose ideas or initiate proposals in a public, reviewable process. A proposal remains a proposal until the documented collective process reaches a decision.":
       "Moun ka pwopoze lide oswa lanse pwopozisyon nan yon pwosesis piblik ki ka verifye. Yon pwopozisyon rete yon pwopozisyon toutotan pwosesis kolektif ki dokimante a poko pran desizyon.",
@@ -747,17 +743,16 @@ export const corePageTranslations: Record<Locale, Dictionary> = {
     "Proposal, review, and collective decision":
       "Pwopozisyon, revizyon ak desizyon kolektif",
     Idea: "Lide",
-    " - a possible direction or change.":
-      " — yon direksyon oswa chanjman ki posib.",
+    "A possible direction or change.": "Yon direksyon oswa chanjman ki posib.",
     Proposal: "Pwopozisyon",
-    " - a public, reviewable submission that is not yet an official decision.":
-      " — yon soumèt piblik yo ka revize ki poko yon desizyon ofisyèl.",
+    "A public, reviewable submission that is not yet an official decision.":
+      "Yon soumèt piblik yo ka revize ki poko yon desizyon ofisyèl.",
     Deliberation: "Deliberasyon",
-    " - public discussion, review, and refinement under the documented governance process.":
-      " — diskisyon piblik, revizyon ak amelyorasyon selon pwosesis gouvènans ki dokimante a.",
+    "Public discussion, review, and refinement under the documented governance process.":
+      "Diskisyon piblik, revizyon ak amelyorasyon selon pwosesis gouvènans ki dokimante a.",
     Decision: "Desizyon",
-    " - a documented outcome reached through the collective governance process; no single person may declare it unilaterally.":
-      " — yon rezilta dokimante pwosesis kolektif gouvènans lan jwenn; yon sèl moun pa ka deklare l poukont li.",
+    "A documented outcome reached through the collective governance process; no single person may declare it unilaterally.":
+      "Yon rezilta dokimante pwosesis kolektif gouvènans lan jwenn. Yon sèl moun pa ka deklare l poukont li.",
     "No governance token": "Pa gen token gouvènans",
     "Role-based, not token-weighted": "Baze sou wòl, pa sou kantite token",
     "CeloHT does not have a native governance token and does not use token-weighted voting. Governance is community-driven and based on the published proposal and review process rather than ownership or token holdings. See our":
@@ -778,14 +773,14 @@ export const corePageTranslations: Record<Locale, Dictionary> = {
     "Our mission": "Misyon nou",
     "Expand financial inclusion through education, agents, and reforestation":
       "Elaji enklizyon finansye atravè edikasyon, ajan ak rebwazman",
-    "Built on the Celo ecosystem as our technical foundation  -  three pillars working together, not three separate projects.":
-      "Bati sou ekosistèm Celo a kòm baz teknik nou — twa poto k ap travay ansanm, se pa twa pwojè apa.",
+    "The Celo ecosystem is our technical foundation. Our three pillars work together as one initiative.":
+      "Ekosistèm Celo a se baz teknik nou. Twa poto nou yo travay ansanm nan yon sèl inisyativ.",
     "Why this order matters": "Poukisa lòd sa a enpòtan",
-    "Education is named first because we treat it as a prerequisite, not a companion feature. Nobody should use a financial tool they don't understand - so every CeloHT program starts with a curriculum, in Haitian Creole, before Valora or USDm ever enters the conversation.":
+    "Education is named first because we treat it as a prerequisite, not a companion feature. Nobody should use a financial tool they don't understand, so every CeloHT program starts with a curriculum, in Haitian Creole, before Valora or USDm ever enters the conversation.":
       "Nou mete edikasyon an premye paske nou konsidere l kòm yon kondisyon ki nesesè, se pa yon fonksyon anplis. Pèsonn pa ta dwe itilize yon zouti finansye li pa konprann. Se poutèt sa tout pwogram CeloHT kòmanse ak yon kourikoulòm an kreyòl ayisyen, anvan nou pale de Valora oswa USDm.",
     "The agent network comes second because trust is a human problem, not just a design problem. An app alone doesn't build confidence in a new financial tool; a trained person from the community does.":
       "Rezo ajan an vini apre, paske konfyans se yon kesyon imen, se pa sèlman yon kesyon konsepsyon. Yon aplikasyon poukont li pa ka fè moun gen konfyans nan yon nouvo zouti finansye; yon moun nan kominote a ki resevwa fòmasyon kapab.",
-    "Reforestation is third - not because it matters less, but because it's the pillar most directly tied to the long-term economic security of the same communities the first two pillars serve.":
+    "Reforestation is third, not because it matters less, but because it's the pillar most directly tied to the long-term economic security of the same communities the first two pillars serve.":
       "Rebwazman vini twazyèm — se pa paske li gen mwens enpòtans, men paske se poto ki pi konekte dirèkteman ak sekirite ekonomik alontèm menm kominote de premye poto yo sèvi yo.",
     "How it works": "Kijan sa fonksyone",
     "Mission in practice": "Misyon an an pratik",
@@ -799,20 +794,20 @@ export const corePageTranslations: Record<Locale, Dictionary> = {
     "Coordinated tree-planting tied to verified activity and rewarded through USDm.":
       "Plante pyebwa ansanm, ki lye ak aktivite verifye epi ki jwenn rekonpans an USDm.",
     "See where the mission is headed": "Gade ki kote misyon an prale",
-    "Our vision describes what success looks like by 2030  -  and our roadmap breaks it into phases with real milestones.":
+    "Our vision describes what success looks like by 2030. Our roadmap breaks it into phases with real milestones.":
       "Vizyon nou dekri siksè jan li ta dwe ye nan lane 2030, epi plan travay nou divize l an etap ak objektif konkrè.",
     "Our vision": "Vizyon nou",
     "Access shouldn't depend on distance from a bank branch":
       "Aksè pa ta dwe depann de distans ak yon filyal labank",
-    "We want to see a Haiti  -  and eventually a wider Caribbean  -  where people don't just have a wallet on their phone, but understand how to use it, and where economic progress doesn't cost the land people depend on.":
-      "Nou vle wè yon Ayiti — epi pita yon Karayib ki pi laj — kote moun pa sèlman gen yon bous nan telefòn yo, men yo konprann kijan pou itilize l, epi kote pwogrè ekonomik pa fèt sou do tè moun depann de li.",
+    "We want to see a Haiti, and eventually a wider Caribbean, where people don't just have a wallet on their phone but understand how to use it, and where economic progress doesn't cost the land they depend on.":
+      "Nou vle wè yon Ayiti, epi pita yon Karayib ki pi laj, kote moun pa sèlman gen yon bous nan telefòn yo men yo konprann kijan pou itilize l, epi kote pwogrè ekonomik pa fèt sou do tè yo depann de li.",
     "Three observations that shaped this vision":
       "Twa obsèvasyon ki te fòme vizyon sa a",
     "Mobile reach already exceeds banking reach in much of rural Haiti. Where a branch is hours away, a phone signal often isn’t.":
       "Nan anpil zòn riral ann Ayiti, rezo telefòn rive pi lwen pase sèvis labank deja. Kote yon filyal pran plizyè èdtan pou rive, souvan siyal telefòn nan la.",
     "Access without understanding is a liability, not a benefit. A tool handed over without education creates new risks instead of solving old ones.":
       "Aksè san konpreyansyon se yon risk, se pa yon avantaj. Bay yon zouti san edikasyon kreye nouvo danje olye li rezoud ansyen yo.",
-    "Financial development and environmental health aren’t separate tracks - communities whose security depends on land can’t be served by an initiative that ignores deforestation.":
+    "Financial development and environmental health aren’t separate tracks. Communities whose security depends on land can’t be served by an initiative that ignores deforestation.":
       "Devlopman finansye ak sante anviwònman pa de bagay apa. Yon inisyativ ki inyore debwazman pa ka sèvi kominote sekirite yo depann de tè a.",
     "By 2030": "Rive 2030",
     "What success looks like": "Men jan siksè a sanble",
@@ -910,12 +905,12 @@ export const corePageTranslations: Record<Locale, Dictionary> = {
     or: "oswa",
     "CeloHT does not sell personal information to third parties.":
       "CeloHT pa vann enfòmasyon pèsonèl bay twazyèm pati.",
-    "Education is named first because we treat it as a prerequisite, not a companion feature. Nobody should use a financial tool they don’t understand - so every CeloHT program starts with a curriculum, in Haitian Creole, before Valora or USDm ever enters the conversation.":
+    "Education is named first because we treat it as a prerequisite, not a companion feature. Nobody should use a financial tool they don’t understand, so every CeloHT program starts with a curriculum, in Haitian Creole, before Valora or USDm ever enters the conversation.":
       "Nou mete edikasyon an premye paske nou konsidere l kòm yon kondisyon ki nesesè, se pa yon fonksyon anplis. Pèsonn pa ta dwe itilize yon zouti finansye li pa konprann. Se poutèt sa tout pwogram CeloHT kòmanse ak yon kourikoulòm an kreyòl ayisyen, anvan nou pale de Valora oswa USDm.",
     "The agent network comes second because trust is a human problem, not just a design problem. An app alone doesn’t build confidence in a new financial tool; a trained person from the community does.":
       "Rezo ajan an vini apre, paske konfyans se yon kesyon imen, se pa sèlman yon kesyon konsepsyon. Yon aplikasyon poukont li pa ka fè moun gen konfyans nan yon nouvo zouti finansye; yon moun nan kominote a ki resevwa fòmasyon kapab.",
-    "Reforestation is third - not because it matters less, but because it’s the pillar most directly tied to the long-term economic security of the same communities the first two pillars serve.":
-      "Rebwazman vini twazyèm — se pa paske li gen mwens enpòtans, men paske se poto ki pi konekte dirèkteman ak sekirite ekonomik alontèm menm kominote de premye poto yo sèvi yo.",
+    "Reforestation is third, not because it matters less, but because it’s the pillar most directly tied to the long-term economic security of the same communities the first two pillars serve.":
+      "Rebwazman vini twazyèm, se pa paske li gen mwens enpòtans, men paske se poto ki pi konekte dirèkteman ak sekirite ekonomik alontèm menm kominote de premye poto yo sèvi yo.",
     "A community initiative, not a company":
       "Yon inisyativ kominote, pa yon konpayi",
     "Clarity first": "Klate an premye",
@@ -941,7 +936,7 @@ export const corePageTranslations: Record<Locale, Dictionary> = {
       "Creado desde la comunidad a la que sirve",
     "CeloHT started in Léogâne, Haiti, out of a simple observation: a lot of people in rural and semi-rural communities don't have easy access to a traditional bank, but more and more of them carry a smartphone. That gap is where CeloHT lives.":
       "CeloHT nació en Léogâne, Haití, a partir de una observación sencilla: muchas personas de comunidades rurales y semiurbanas no tienen fácil acceso a un banco tradicional, pero cada vez más cuentan con un teléfono inteligente. CeloHT existe para atender esa brecha.",
-    "We’re explicit about what CeloHT is not, because the distinction matters - both legally and to the communities we serve, many of whom have seen fintech and crypto projects overpromise before.":
+    "We’re explicit about what CeloHT is not, because the distinction matters, both legally and to the communities we serve, many of whom have seen fintech and crypto projects overpromise before.":
       "Explicamos claramente qué no es CeloHT, porque la distinción importa tanto desde el punto de vista legal como para las comunidades a las que servimos, muchas de las cuales ya han visto proyectos fintech y cripto hacer promesas exageradas.",
     "A blockchain or a Layer 1 network": "Una blockchain o una red de capa 1",
     "A native project token or memecoin":
@@ -953,10 +948,10 @@ export const corePageTranslations: Record<Locale, Dictionary> = {
       "Una plataforma de inversión o trading",
     "A DeFi protocol": "Un protocolo DeFi",
     "The owner or operator of Valora": "El propietario u operador de Valora",
-    "Johnny Dubic — Founder — identified Celo as a suitable technical environment because of its mobile-first design, public wallet access, and ecosystem compatibility. CeloHT builds on that foundation through education, agent support, and reforestation work while keeping governance, treasury authority, and operational decisions within the project's documented collective process.":
-      "Johnny Dubic — fundador — identificó Celo como un entorno técnico adecuado por su diseño centrado en móviles, el acceso público a las billeteras y su compatibilidad con el ecosistema. CeloHT aprovecha esa base mediante educación, apoyo de agentes y reforestación, mientras mantiene la gobernanza, la autoridad sobre la tesorería y las decisiones operativas dentro del proceso colectivo documentado del proyecto.",
-    "CeloHT was featured in a Celo Forum “Founders” post in March 2026 - a small but real marker of recognition within the broader Celo ecosystem.":
-      "CeloHT apareció en una publicación «Founders» de Celo Forum en marzo de 2026, una muestra pequeña pero real de reconocimiento dentro del ecosistema Celo.",
+    "Johnny Dubic, CeloHT's Founder, identified Celo as a suitable technical environment because of its mobile-first design, public wallet access, and ecosystem compatibility. CeloHT builds on that foundation through education, agent support, and reforestation work while keeping governance, treasury authority, and operational decisions within the project's documented collective process.":
+      "Johnny Dubic, fundador de CeloHT, identificó Celo como un entorno técnico adecuado por su diseño centrado en móviles, el acceso público a las billeteras y su compatibilidad con el ecosistema. CeloHT aprovecha esa base mediante educación, apoyo de agentes y reforestación, mientras mantiene la gobernanza, la autoridad sobre la tesorería y las decisiones operativas dentro del proceso colectivo documentado del proyecto.",
+    "CeloHT was featured in a Celo Forum “Founders” post in March 2026, a small but real marker of recognition within the broader Celo ecosystem.":
+      "CeloHT apareció en una publicación «Founders» de Celo Forum en marzo de 2026. Es una muestra pequeña pero real de reconocimiento dentro del ecosistema Celo.",
     "Want the full picture?": "¿Quieres conocer el panorama completo?",
     "Read our mission, our vision for 2030, and the values that shape every program we build.":
       "Lee nuestra misión, nuestra visión para 2030 y los valores que dan forma a cada programa que desarrollamos.",
@@ -1027,13 +1022,13 @@ export const corePageTranslations: Record<Locale, Dictionary> = {
       "No. CeloHT crea contenido educativo y funciones de aplicación compatibles; Valora se desarrolla y opera de forma independiente.",
     "Why does CeloHT use Celo specifically?":
       "¿Por qué CeloHT utiliza específicamente Celo?",
-    "Its mobile-first design and low transaction fees match the realities of the communities we serve  -  see our Technology page for detail.":
+    "Its mobile-first design and low transaction fees match the realities of the communities we serve. See our Technology page for detail.":
       "Su diseño centrado en móviles y sus bajas comisiones por transacción se ajustan a la realidad de las comunidades a las que servimos. Consulta nuestra página de Tecnología para más detalles.",
     "How is CeloHT funded?": "¿Cómo se financia CeloHT?",
     "Primarily through Celo ecosystem grants and strategic partnerships today, with a planned transition toward partial self-sustainability through agent-network fees.":
       "Actualmente, principalmente mediante subvenciones del ecosistema Celo y alianzas estratégicas, con una transición prevista hacia cierta autosostenibilidad mediante las tarifas de la red de agentes.",
     "How can I get involved?": "¿Cómo puedo participar?",
-    "Take a course, become a community agent, or contribute to the repository  -  see our Community page for each path.":
+    "Take a course, become a community agent, or contribute to the repository. See our Community page for each path.":
       "Haz un curso, conviértete en agente comunitario o contribuye al repositorio. Consulta nuestra página de Comunidad para conocer cada opción.",
     "Where do I launch the dApp?": "¿Dónde puedo abrir la dApp?",
     "Use the “Open CeloHT dApp” button in the site header.":
@@ -1055,8 +1050,8 @@ export const corePageTranslations: Record<Locale, Dictionary> = {
     "What we've implemented": "Lo que hemos implementado",
     "A skip-to-content link for keyboard and screen reader users":
       "Un enlace para ir al contenido dirigido a quienes usan teclado o lector de pantalla",
-    "Semantic HTML - nav, main, section, and headings that increment logically":
-      "HTML semántico — nav, main, section y encabezados con una jerarquía lógica",
+    "Semantic HTML, including nav, main, section, and headings that increment logically":
+      "HTML semántico, incluidos nav, main y section, con encabezados en un orden lógico",
     "A visible focus outline on every interactive element, not just default browser styling":
       "Un contorno de foco visible en todos los elementos interactivos, además del estilo predeterminado del navegador",
     "Full keyboard operability, including the search dialog and mobile menu":
@@ -1098,10 +1093,10 @@ export const corePageTranslations: Record<Locale, Dictionary> = {
       "Esta página explica claramente qué almacenamos y qué no en tu navegador.",
     "What we store": "Qué almacenamos",
     "Visual identity": "Identidad visual",
-    "CeloHT uses one permanent navy and gold visual system; no theme preference is stored between visits. Never transmitted to a server.":
+    "CeloHT uses one permanent navy and gold visual system. No theme preference is stored between visits. Never transmitted to a server.":
       "CeloHT utiliza siempre el mismo sistema visual azul marino y dorado; no guardamos preferencias de tema entre visitas. Nunca se transmite a un servidor.",
     "Service worker cache": "Caché del service worker",
-    "a small set of static assets (logo, icons) cached locally for offline resilience, per our":
+    "A small set of static assets (logo, icons) is cached locally for offline resilience, per our":
       "un pequeño conjunto de recursos estáticos (logotipo, iconos) almacenados localmente para permitir el uso sin conexión, según nuestra página de",
     "Progressive Web App support":
       "compatibilidad con aplicaciones web progresivas",
@@ -1120,24 +1115,22 @@ export const corePageTranslations: Record<Locale, Dictionary> = {
     "Last reviewed alongside our documentation repository.":
       "Revisado por última vez junto con nuestro repositorio de documentación.",
     "What this website collects": "Qué recopila este sitio web",
-    "This website does not use tracking cookies or third-party analytics -":
-      "Este sitio web no utiliza cookies de seguimiento ni analítica de terceros —",
+    "This website does not use tracking cookies or third-party analytics. See our":
+      "Este sitio web no utiliza cookies de seguimiento ni analítica de terceros. Consulta nuestra",
     "Cookie Policy": "Política de cookies",
     "except for a local theme preference. Information shared with external services is subject to their own privacy policies.":
       "salvo una preferencia de tema almacenada localmente. La información compartida con servicios externos se rige por sus propias políticas de privacidad.",
     "What the dApp collects": "Qué recopila la dApp",
-    "The CeloHT dApp interacts with public blockchain data by nature - any on-chain action (registering as an agent, donating, voting) is inherently public. See the dApp’s own Privacy Policy, linked from the dApp itself, for full detail.":
+    "The CeloHT dApp interacts with public blockchain data by nature. Any on-chain action (registering as an agent, donating, voting) is inherently public. See the dApp’s own Privacy Policy, linked from the dApp itself, for full detail.":
       "La dApp de CeloHT interactúa por naturaleza con datos públicos de la blockchain. Cualquier acción en cadena (registrarse como agente, donar o votar) es pública. Consulta la política de privacidad de la propia dApp, enlazada desde ella, para obtener todos los detalles.",
     "Principles we follow": "Principios que seguimos",
     Minimization: "Minimización",
-    " - we only collect what’s genuinely necessary.":
-      " — solo recopilamos lo que es realmente necesario.",
+    "We only collect what’s genuinely necessary.":
+      "Solo recopilamos lo que es realmente necesario.",
     Transparency: "Transparencia",
-    " - users are told what’s collected and why.":
-      " — informamos a las personas usuarias qué se recopila y por qué.",
+    "Users are told what’s collected and why.":
+      "Informamos a las personas usuarias qué se recopila y por qué.",
     "No data sales": "No vendemos datos",
-    " - CeloHT does not sell personal information to third parties.":
-      " — CeloHT no vende información personal a terceros.",
     "Privacy questions:": "Consultas sobre privacidad:",
     Terms: "Condiciones",
     "Terms of use": "Condiciones de uso",
@@ -1164,7 +1157,7 @@ export const corePageTranslations: Record<Locale, Dictionary> = {
     "This website and its content are provided “as is,” without warranty of any kind, to the extent permitted by applicable law.":
       "Este sitio web y su contenido se proporcionan «tal cual», sin garantía de ningún tipo, en la medida permitida por la legislación aplicable.",
     "Get help": "Obtener ayuda",
-    "Where to go depends on what you need  -  here's the fastest path for each.":
+    "The best place to go depends on what you need. Here's the fastest path for each.":
       "El lugar al que debes acudir depende de lo que necesites; aquí tienes la vía más rápida para cada caso.",
     "Requests and incidents": "Solicitudes e incidentes",
     "A clear path for every need": "Una vía clara para cada necesidad",
@@ -1190,8 +1183,8 @@ export const corePageTranslations: Record<Locale, Dictionary> = {
     Structure: "Estructura",
     "Core governance model": "Modelo central de gobernanza",
     Founder: "Fundador",
-    "Johnny Dubic — Founder. Founder status is historical and institutional recognition. It does not create automatic voting rights, governance-council membership, treasury authority, veto power, or unilateral decision-making authority.":
-      "Johnny Dubic — fundador. La condición de fundador es un reconocimiento histórico e institucional. No otorga automáticamente derechos de voto, pertenencia al consejo de gobernanza, autoridad sobre la tesorería, poder de veto ni capacidad para tomar decisiones unilateralmente.",
+    "Johnny Dubic is CeloHT's Founder. Founder status is historical and institutional recognition. It does not create automatic voting rights, governance-council membership, treasury authority, veto power, or unilateral decision-making authority.":
+      "Johnny Dubic es el fundador de CeloHT. Esta condición es un reconocimiento histórico e institucional. No otorga automáticamente derechos de voto, pertenencia al consejo de gobernanza, autoridad sobre la tesorería, poder de veto ni capacidad para tomar decisiones unilateralmente.",
     "Proposal authors": "Autores de propuestas",
     "Individuals may propose ideas or initiate proposals in a public, reviewable process. A proposal remains a proposal until the documented collective process reaches a decision.":
       "Cualquier persona puede proponer ideas o iniciar propuestas en un proceso público y revisable. Una propuesta sigue siendo una propuesta hasta que el proceso colectivo documentado toma una decisión.",
@@ -1207,17 +1200,16 @@ export const corePageTranslations: Record<Locale, Dictionary> = {
     "Proposal, review, and collective decision":
       "Propuesta, revisión y decisión colectiva",
     Idea: "Idea",
-    " - a possible direction or change.":
-      " — una posible orientación o cambio.",
+    "A possible direction or change.": "Una posible orientación o cambio.",
     Proposal: "Propuesta",
-    " - a public, reviewable submission that is not yet an official decision.":
-      " — una presentación pública y revisable que aún no es una decisión oficial.",
+    "A public, reviewable submission that is not yet an official decision.":
+      "Una presentación pública y revisable que aún no es una decisión oficial.",
     Deliberation: "Deliberación",
-    " - public discussion, review, and refinement under the documented governance process.":
-      " — debate público, revisión y perfeccionamiento según el proceso de gobernanza documentado.",
+    "Public discussion, review, and refinement under the documented governance process.":
+      "Debate público, revisión y perfeccionamiento según el proceso de gobernanza documentado.",
     Decision: "Decisión",
-    " - a documented outcome reached through the collective governance process; no single person may declare it unilaterally.":
-      " — resultado documentado del proceso colectivo de gobernanza; ninguna persona puede declararlo unilateralmente.",
+    "A documented outcome reached through the collective governance process; no single person may declare it unilaterally.":
+      "Resultado documentado del proceso colectivo de gobernanza. Ninguna persona puede declararlo unilateralmente.",
     "No governance token": "Sin token de gobernanza",
     "Role-based, not token-weighted":
       "Basada en roles, no en la cantidad de tokens",
@@ -1239,14 +1231,14 @@ export const corePageTranslations: Record<Locale, Dictionary> = {
     "Our mission": "Nuestra misión",
     "Expand financial inclusion through education, agents, and reforestation":
       "Ampliar la inclusión financiera mediante educación, agentes y reforestación",
-    "Built on the Celo ecosystem as our technical foundation  -  three pillars working together, not three separate projects.":
+    "The Celo ecosystem is our technical foundation. Our three pillars work together as one initiative.":
       "El ecosistema Celo es nuestra base técnica: tres pilares que trabajan juntos, no tres proyectos separados.",
     "Why this order matters": "Por qué importa este orden",
-    "Education is named first because we treat it as a prerequisite, not a companion feature. Nobody should use a financial tool they don't understand - so every CeloHT program starts with a curriculum, in Haitian Creole, before Valora or USDm ever enters the conversation.":
+    "Education is named first because we treat it as a prerequisite, not a companion feature. Nobody should use a financial tool they don't understand, so every CeloHT program starts with a curriculum, in Haitian Creole, before Valora or USDm ever enters the conversation.":
       "La educación aparece primero porque la consideramos un requisito previo, no una función complementaria. Nadie debería utilizar una herramienta financiera que no comprende; por eso cada programa de CeloHT comienza con un plan de estudios en criollo haitiano, antes de hablar siquiera de Valora o USDm.",
     "The agent network comes second because trust is a human problem, not just a design problem. An app alone doesn't build confidence in a new financial tool; a trained person from the community does.":
       "La red de agentes ocupa el segundo lugar porque la confianza es una cuestión humana, no solo de diseño. Una aplicación por sí sola no genera confianza en una nueva herramienta financiera; sí puede hacerlo una persona capacitada de la comunidad.",
-    "Reforestation is third - not because it matters less, but because it's the pillar most directly tied to the long-term economic security of the same communities the first two pillars serve.":
+    "Reforestation is third, not because it matters less, but because it's the pillar most directly tied to the long-term economic security of the same communities the first two pillars serve.":
       "La reforestación ocupa el tercer lugar, no porque sea menos importante, sino porque es el pilar más directamente vinculado a la seguridad económica a largo plazo de las mismas comunidades a las que sirven los dos primeros.",
     "How it works": "Cómo funciona",
     "Mission in practice": "La misión en la práctica",
@@ -1261,20 +1253,20 @@ export const corePageTranslations: Record<Locale, Dictionary> = {
       "Plantación coordinada de árboles vinculada a actividad verificada y recompensada mediante USDm.",
     "See where the mission is headed":
       "Descubre hacia dónde se dirige la misión",
-    "Our vision describes what success looks like by 2030  -  and our roadmap breaks it into phases with real milestones.":
+    "Our vision describes what success looks like by 2030. Our roadmap breaks it into phases with real milestones.":
       "Nuestra visión describe cómo sería el éxito en 2030, y nuestra hoja de ruta lo divide en fases con hitos concretos.",
     "Our vision": "Nuestra visión",
     "Access shouldn't depend on distance from a bank branch":
       "El acceso no debería depender de la distancia a una sucursal bancaria",
-    "We want to see a Haiti  -  and eventually a wider Caribbean  -  where people don't just have a wallet on their phone, but understand how to use it, and where economic progress doesn't cost the land people depend on.":
-      "Queremos ver un Haití — y, con el tiempo, un Caribe más amplio — donde las personas no solo tengan una billetera en el teléfono, sino que sepan utilizarla, y donde el progreso económico no perjudique las tierras de las que dependen.",
+    "We want to see a Haiti, and eventually a wider Caribbean, where people don't just have a wallet on their phone but understand how to use it, and where economic progress doesn't cost the land they depend on.":
+      "Queremos ver un Haití, y más adelante un Caribe más amplio, donde las personas no solo tengan una billetera en el teléfono, sino que sepan utilizarla y donde el progreso económico no perjudique las tierras de las que dependen.",
     "Three observations that shaped this vision":
       "Tres observaciones que dieron forma a esta visión",
     "Mobile reach already exceeds banking reach in much of rural Haiti. Where a branch is hours away, a phone signal often isn’t.":
       "En gran parte del Haití rural, la cobertura móvil ya supera el alcance de los servicios bancarios. Donde una sucursal está a varias horas, suele haber señal telefónica.",
     "Access without understanding is a liability, not a benefit. A tool handed over without education creates new risks instead of solving old ones.":
       "El acceso sin comprensión es un riesgo, no un beneficio. Entregar una herramienta sin formación crea nuevos riesgos en lugar de resolver los anteriores.",
-    "Financial development and environmental health aren’t separate tracks - communities whose security depends on land can’t be served by an initiative that ignores deforestation.":
+    "Financial development and environmental health aren’t separate tracks. Communities whose security depends on land can’t be served by an initiative that ignores deforestation.":
       "El desarrollo financiero y la salud ambiental no son caminos separados: una iniciativa que ignora la deforestación no puede servir a comunidades cuya seguridad depende de la tierra.",
     "By 2030": "Para 2030",
     "What success looks like": "Cómo sería el éxito",
@@ -1371,11 +1363,11 @@ export const corePageTranslations: Record<Locale, Dictionary> = {
     or: "o",
     "CeloHT does not sell personal information to third parties.":
       "CeloHT no vende información personal a terceros.",
-    "Education is named first because we treat it as a prerequisite, not a companion feature. Nobody should use a financial tool they don’t understand - so every CeloHT program starts with a curriculum, in Haitian Creole, before Valora or USDm ever enters the conversation.":
+    "Education is named first because we treat it as a prerequisite, not a companion feature. Nobody should use a financial tool they don’t understand, so every CeloHT program starts with a curriculum, in Haitian Creole, before Valora or USDm ever enters the conversation.":
       "La educación aparece primero porque la consideramos un requisito previo, no una función complementaria. Nadie debería utilizar una herramienta financiera que no comprende; por eso cada programa de CeloHT comienza con un plan de estudios en criollo haitiano, antes de hablar siquiera de Valora o USDm.",
     "The agent network comes second because trust is a human problem, not just a design problem. An app alone doesn’t build confidence in a new financial tool; a trained person from the community does.":
       "La red de agentes ocupa el segundo lugar porque la confianza es una cuestión humana, no solo de diseño. Una aplicación por sí sola no genera confianza en una nueva herramienta financiera; sí puede hacerlo una persona capacitada de la comunidad.",
-    "Reforestation is third - not because it matters less, but because it’s the pillar most directly tied to the long-term economic security of the same communities the first two pillars serve.":
+    "Reforestation is third, not because it matters less, but because it’s the pillar most directly tied to the long-term economic security of the same communities the first two pillars serve.":
       "La reforestación ocupa el tercer lugar, no porque sea menos importante, sino porque es el pilar más directamente vinculado a la seguridad económica a largo plazo de las mismas comunidades a las que sirven los dos primeros.",
     "A community initiative, not a company":
       "Una iniciativa comunitaria, no una empresa",
@@ -1430,7 +1422,7 @@ function translatedPhrase(text: string, locale: Locale): string {
       corePageTranslations[locale][withoutDash] ??
       translateText(withoutDash, locale);
     if (translatedWithoutDash !== withoutDash) {
-      translation = `— ${translatedWithoutDash}`;
+      translation = translatedWithoutDash;
     }
   }
   translation ??= translateText(phrase, locale);
