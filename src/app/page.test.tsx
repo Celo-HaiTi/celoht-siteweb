@@ -9,6 +9,7 @@ describe("HomePage", () => {
 
     expect(screen.getByText(/The CeloHT product layer/i)).toBeInTheDocument();
     expect(screen.getByText(/CeloHT · Finance/i)).toBeInTheDocument();
+    expect(screen.getByRole("img", { name: "CeloHT" })).toBeInTheDocument();
     expect(screen.getByText(/0xAC4F2AE7…9c94Bb66/i)).toBeInTheDocument();
     expect(screen.getAllByText(/Celo Sepolia/i).length).toBeGreaterThan(0);
     expect(screen.getByText(/Connected wallet/i)).toBeInTheDocument();

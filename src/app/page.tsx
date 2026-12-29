@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 
 import {
   ArrowRight,
@@ -330,8 +331,15 @@ export default function HomePage() {
 
                     <div className="mt-3 flex items-center justify-between gap-3">
                       <div className="flex items-center gap-2.5">
-                        <div className="flex h-8 w-8 items-center justify-center rounded-full border border-gold-300/30 bg-[linear-gradient(135deg,rgba(248,211,79,0.2),rgba(13,33,55,0.75))] text-[0.7rem] font-bold text-gold-300">
-                          C
+                        <div className="flex h-8 w-8 items-center justify-center overflow-hidden rounded-full border border-gold-300/30 bg-[linear-gradient(135deg,rgba(248,211,79,0.2),rgba(13,33,55,0.75))]">
+                          <Image
+                            src={assetPath("/celoht-logo.webp")}
+                            alt="CeloHT"
+                            width={32}
+                            height={32}
+                            sizes="32px"
+                            className="h-full w-full rounded-full object-cover"
+                          />
                         </div>
                         <div>
                           <p className="font-display text-sm font-semibold leading-none text-parchment-50">
@@ -345,7 +353,7 @@ export default function HomePage() {
 
                       <button
                         type="button"
-                        className="rounded-full border border-parchment-100/15 bg-parchment-100/5 px-2.5 py-1.5 text-[0.5rem] font-medium uppercase tracking-[0.12em] text-parchment-100/75 transition-colors hover:border-gold-300/40 hover:text-gold-300"
+                        className="min-w-0 max-w-full whitespace-normal break-words rounded-full border border-parchment-100/15 bg-parchment-100/5 px-2.5 py-1.5 text-center text-[0.5rem] font-medium uppercase tracking-[0.12em] text-parchment-100/75 transition-colors hover:border-gold-300/40 hover:text-gold-300"
                       >
                         <LocalizedText>Apps</LocalizedText>
                       </button>
@@ -431,17 +439,29 @@ export default function HomePage() {
                     <div className="mt-3 grid grid-cols-2 gap-2">
                       <button
                         type="button"
-                        className="inline-flex items-center justify-center gap-1 rounded-xl border border-gold-300/25 bg-gold-500/12 px-2 py-2 text-[0.56rem] font-semibold text-gold-300 transition-all hover:border-gold-300 hover:bg-gold-500/18 active:scale-95"
+                        className="inline-flex min-w-0 max-w-full flex-wrap items-center justify-center gap-1 whitespace-normal rounded-xl border border-gold-300/25 bg-gold-500/12 px-2 py-2 text-[0.56rem] font-semibold text-gold-300 transition-all hover:border-gold-300 hover:bg-gold-500/18 active:scale-95"
                       >
-                        <ArrowUpFromLine size={13} aria-hidden="true" />
-                        <LocalizedText>Send</LocalizedText>
+                        <ArrowUpFromLine
+                          size={13}
+                          aria-hidden="true"
+                          className="shrink-0"
+                        />
+                        <span className="min-w-0 break-words text-center leading-tight">
+                          <LocalizedText>Send</LocalizedText>
+                        </span>
                       </button>
                       <button
                         type="button"
-                        className="inline-flex items-center justify-center gap-1 rounded-xl border border-parchment-100/15 bg-parchment-100/5 px-2 py-2 text-[0.56rem] font-semibold text-parchment-50 transition-all hover:border-gold-300/40 hover:text-gold-300 active:scale-95"
+                        className="inline-flex min-w-0 max-w-full flex-wrap items-center justify-center gap-1 whitespace-normal rounded-xl border border-parchment-100/15 bg-parchment-100/5 px-2 py-2 text-[0.56rem] font-semibold text-parchment-50 transition-all hover:border-gold-300/40 hover:text-gold-300 active:scale-95"
                       >
-                        <ArrowDownToLine size={13} aria-hidden="true" />
-                        <LocalizedText>Receive</LocalizedText>
+                        <ArrowDownToLine
+                          size={13}
+                          aria-hidden="true"
+                          className="shrink-0"
+                        />
+                        <span className="min-w-0 break-words text-center leading-tight">
+                          <LocalizedText>Receive</LocalizedText>
+                        </span>
                       </button>
                     </div>
 
@@ -549,14 +569,20 @@ export default function HomePage() {
                             key={label}
                             href={href}
                             aria-current={index === 0 ? "page" : undefined}
-                            className={`flex min-h-[3.25rem] flex-col items-center justify-center gap-0.5 rounded-[0.95rem] border px-1 text-[0.42rem] font-semibold uppercase tracking-[0.08em] transition-all duration-200 sm:min-h-[3.75rem] sm:text-[0.5rem] ${
+                            className={`flex min-h-[3.25rem] min-w-0 flex-col items-center justify-center gap-0.5 rounded-[0.95rem] border px-1 text-center text-[0.42rem] font-semibold uppercase tracking-[0.08em] transition-all duration-200 sm:min-h-[3.75rem] sm:text-[0.5rem] ${
                               index === 0
                                 ? "border-gold-300/35 bg-[linear-gradient(180deg,rgba(248,211,79,0.18),rgba(17,39,58,0.72))] text-gold-300 shadow-[0_10px_20px_rgba(248,211,79,0.12)]"
                                 : "border-parchment-100/10 bg-[linear-gradient(180deg,rgba(17,39,58,0.44),rgba(9,22,37,0.7))] text-parchment-100/60 hover:border-gold-300/30 hover:bg-[linear-gradient(180deg,rgba(17,39,58,0.68),rgba(9,22,37,0.9))] hover:text-parchment-50"
                             }`}
                           >
-                            <NavIcon size={15} aria-hidden="true" />
-                            <LocalizedText>{label}</LocalizedText>
+                            <NavIcon
+                              size={15}
+                              aria-hidden="true"
+                              className="shrink-0"
+                            />
+                            <span className="min-w-0 max-w-full break-words leading-tight">
+                              <LocalizedText>{label}</LocalizedText>
+                            </span>
                           </LocalizedLink>
                         );
                       })}
