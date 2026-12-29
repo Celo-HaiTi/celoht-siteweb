@@ -694,7 +694,8 @@ export function hasTranslation(text: string, locale: Locale): boolean {
   );
   return (
     found ||
-    (locale === "pt" && hasDictionaryTranslation(portugueseTranslations, key)) ||
+    (locale === "pt" &&
+      hasDictionaryTranslation(portugueseTranslations, key)) ||
     (key.startsWith("- ") && hasTranslation(key.slice(2), locale))
   );
 }
