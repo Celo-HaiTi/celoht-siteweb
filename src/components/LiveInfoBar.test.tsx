@@ -71,6 +71,10 @@ describe("LiveInfoBar", () => {
     );
     expect(celoLogo?.classList.contains("rounded-full")).toBe(true);
     expect(usdmLogo).toBeDefined();
+    expect(celoLogo?.classList.contains("h-full")).toBe(true);
+    expect(celoLogo?.classList.contains("w-full")).toBe(true);
+    expect(usdmLogo?.classList.contains("h-full")).toBe(true);
+    expect(usdmLogo?.classList.contains("w-full")).toBe(true);
     expect(screen.getByText(/live market/i)).toBeInTheDocument();
     expect(screen.queryByText(/Celo Network/i)).not.toBeInTheDocument();
   });

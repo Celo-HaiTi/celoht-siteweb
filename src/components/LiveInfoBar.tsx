@@ -105,7 +105,7 @@ function AssetTile({
           </p>
           <div className="mt-3 flex items-center gap-2">
             <span
-              className="flex h-8 w-8 items-center justify-center rounded-full bg-navy-950 text-gold-300 sm:h-9 sm:w-9"
+              className="flex h-8 w-8 items-center justify-center overflow-hidden rounded-full bg-navy-950 text-gold-300 sm:h-9 sm:w-9"
               aria-hidden="true"
             >
               <Image
@@ -113,14 +113,10 @@ function AssetTile({
                   logo === "celo" ? "/celo-logo.png" : "/usdm-logo.svg",
                 )}
                 alt=""
-                width={24}
-                height={24}
-                sizes="24px"
-                className={
-                  logo === "celo"
-                    ? "h-6 w-6 rounded-full object-cover"
-                    : "h-6 w-6 object-contain"
-                }
+                width={36}
+                height={36}
+                sizes="(min-width: 640px) 36px, 32px"
+                className="h-full w-full rounded-full object-cover"
               />
             </span>
             <span className="font-display text-lg font-semibold text-parchment-50 sm:text-xl">
