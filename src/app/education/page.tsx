@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { TechnicalBreadcrumbs as Breadcrumbs } from "@/lib/translations-technical-pages";
 import { TechnicalPageText } from "@/lib/translations-technical-pages";
 import { TechnicalPageHero as PageHero } from "@/lib/translations-technical-pages";
 import { TechnicalPageSection as Section } from "@/lib/translations-technical-pages";
 import { TechnicalCTASection as CTASection } from "@/lib/translations-technical-pages";
+import { assetPath } from "@/lib/constants";
 
 export const metadata: Metadata = {
   title: "Education",
@@ -86,20 +88,49 @@ export default function EducationPage() {
         eyebrow="CeloHT Academy"
         title="Development and responsible community testing"
       >
-        <p className="max-w-3xl text-ink-soft dark:text-parchment-100/75">
-          <TechnicalPageText
-            text={
-              "The Academy is using written lessons, exercises, assessments, and progression based on passing assessments. It supports Haitian Creole, English, Spanish, French, and Brazilian Portuguese. A community testing announcement was published on December 24, 2026."
-            }
-          />
-        </p>
-        <p className="mt-4 max-w-3xl text-sm leading-7 text-ink-soft dark:text-parchment-100/70">
-          <TechnicalPageText
-            text={
-              "Technical development, course structures, community testing, linguistic review, and academic review and approval are separate stages. Community testing does not establish academic accreditation or completed academic validation."
-            }
-          />
-        </p>
+        <div className="grid items-center gap-8 lg:grid-cols-[0.82fr_1.18fr] lg:gap-12">
+          <div>
+            <p className="max-w-3xl text-ink-soft dark:text-parchment-100/75">
+              <TechnicalPageText
+                text={
+                  "The Academy is using written lessons, exercises, assessments, and progression based on passing assessments. It supports Haitian Creole, English, Spanish, French, and Brazilian Portuguese. A community testing announcement was published on December 24, 2026."
+                }
+              />
+            </p>
+            <p className="mt-4 max-w-3xl text-sm leading-7 text-ink-soft dark:text-parchment-100/70">
+              <TechnicalPageText
+                text={
+                  "Technical development, course structures, community testing, linguistic review, and academic review and approval are separate stages. Community testing does not establish academic accreditation or completed academic validation."
+                }
+              />
+            </p>
+          </div>
+
+          <figure className="group relative isolate overflow-hidden rounded-[1.75rem] border border-gold-300/25 bg-navy-950 p-2 shadow-[0_24px_70px_rgba(2,12,24,0.28)] ring-1 ring-gold-300/10">
+            <div className="relative aspect-video overflow-hidden rounded-[1.25rem]">
+              <Image
+                src={assetPath("/celoht-academy.jpg")}
+                alt="CeloHT Academy learning platform"
+                fill
+                sizes="(max-width: 1024px) 100vw, 58vw"
+                className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.025]"
+                priority
+              />
+              <div
+                className="pointer-events-none absolute inset-0 bg-gradient-to-t from-navy-950/35 via-transparent to-gold-300/[0.04]"
+                aria-hidden="true"
+              />
+            </div>
+            <figcaption className="flex items-center justify-between gap-3 px-3 py-3 sm:px-4">
+              <span className="font-mono text-[0.58rem] uppercase tracking-[0.16em] text-gold-300">
+                <TechnicalPageText text="CeloHT Academy" />
+              </span>
+              <span className="rounded-full border border-gold-300/20 bg-gold-500/10 px-2.5 py-1 font-mono text-[0.5rem] uppercase tracking-[0.14em] text-gold-300">
+                <TechnicalPageText text="In development" />
+              </span>
+            </figcaption>
+          </figure>
+        </div>
       </Section>
 
       <Section eyebrow="Measuring effectiveness" title="What we track">
