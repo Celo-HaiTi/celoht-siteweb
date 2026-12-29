@@ -52,6 +52,11 @@ export const portugueseTranslations: Record<string, string> = {
   "Reporting an issue": "Relatando um problema",
   "Have you encountered an accessibility barrier? Contact us through the": "Você encontrou uma barreira de acessibilidade? Contate-nos através do",
   "Support": "Suporte",
+  "Support community action and local entrepreneurship.":
+    "Apoiar a ação comunitária e o empreendedorismo local.",
+  "Contribute to measurable environmental and social progress.":
+    "Contribuir para o progresso ambiental e social mensurável.",
+  "Education progress": "Progresso educacional",
   "page.": "página.",
   "Pillar 02 · Agent Network": "Pilar 02 · Rede de Agentes",
   "Trust is a human problem, not just a design problem": "A confiança é um problema humano, não apenas um problema de design",
@@ -775,6 +780,11 @@ export const portugueseTranslations: Record<string, string> = {
   "Learn more": "Saiba mais",
   "Wallet infrastructure": "Infraestrutura de carteira",
   "Wallet Connectivity": "Conectividade da carteira",
+  "Public development direction and project planning.":
+    "Direção pública de desenvolvimento e planejamento do projeto.",
+  "CeloHT Applications": "Aplicações da CeloHT",
+  "Important knowledge should exist in durable public documentation.":
+    "Conhecimentos importantes devem permanecer em documentação pública duradoura.",
   "Wallet tools should be clear, accessible, and easy to understand.": "As ferramentas da carteira devem ser claras, acessíveis e fáceis de entender.",
   "CeloHT works on wallet access across the Celo ecosystem. The goal is straightforward connections between people, CeloHT applications, and supported Web3 wallets.": "CeloHT trabalha no acesso à carteira em todo o ecossistema Celo. O objetivo são conexões diretas entre pessoas, aplicativos CeloHT e carteiras Web3 suportadas.",
   "Current wallet reference": "Referência da carteira atual",
