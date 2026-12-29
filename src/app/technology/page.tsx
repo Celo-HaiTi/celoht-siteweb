@@ -39,6 +39,7 @@ const technologyCards: TechnologyCard[] = [
     description:
       "A public Layer-1 blockchain built for mobile-first access, using Proof-of-Stake consensus and EVM compatibility. CeloHT uses Celo as the ecosystem environment for education and testnet development.",
     icon: Network,
+    logo: "/celo-logo.png",
   },
   {
     number: "02",
@@ -47,6 +48,7 @@ const technologyCards: TechnologyCard[] = [
     description:
       "A US-dollar-denominated stable-value digital asset used in supported Celo ecosystem applications. CeloHT does not own or operate USDm.",
     icon: CircleDollarSign,
+    logo: "/usdm-logo.svg",
   },
   {
     number: "03",
