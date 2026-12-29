@@ -58,15 +58,14 @@ export function WalletConnectivitySection() {
     >
       <p className="max-w-3xl text-lg leading-8 text-ink-soft dark:text-parchment-100/75">
         <LocalizedText>
-          Connecting CeloHT to the next generation of mobile and Web3 wallets.
+          Wallet tools should be clear, accessible, and easy to understand.
         </LocalizedText>
       </p>
       <p className="mt-4 max-w-3xl text-sm leading-7 text-ink-soft dark:text-parchment-100/65">
         <LocalizedText>
-          CeloHT is designed to make digital finance accessible across the Celo
-          ecosystem. Our wallet infrastructure is built to support seamless
-          connections between users, CeloHT applications, and modern Web3
-          wallets.
+          CeloHT works on wallet access across the Celo ecosystem. The goal is
+          straightforward connections between people, CeloHT applications, and
+          supported Web3 wallets.
         </LocalizedText>
       </p>
 

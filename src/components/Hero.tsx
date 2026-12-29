@@ -66,16 +66,14 @@ export function Hero() {
               id="hero-title"
               className="celoht-hero-reveal celoht-hero-reveal-2 mt-5 max-w-3xl font-display text-5xl font-bold leading-[0.96] tracking-[-0.05em] text-parchment-50 sm:text-6xl lg:text-7xl"
             >
-              <LocalizedText>
-                Building the Future of Digital Access.
-              </LocalizedText>
+              <LocalizedText>Digital Access Starts with People.</LocalizedText>
             </h1>
 
             <p className="celoht-hero-reveal celoht-hero-reveal-3 mt-6 max-w-2xl text-lg leading-8 text-parchment-100/75">
               <LocalizedText>
-                CeloHT is an open-source initiative developing accessible
-                digital infrastructure across education, financial access,
-                community networks, and environmental sustainability.
+                CeloHT is a Haiti-rooted open-source initiative. We share
+                practical education and digital tools for payments, community
+                support, reforestation, and everyday use.
               </LocalizedText>
             </p>
 

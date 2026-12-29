@@ -1,5 +1,15 @@
 export const homeTranslations: Record<string, Record<string, string>> = {
   fr: {
+    "Digital Access Starts with People.":
+      "L’accès numérique commence avec les personnes.",
+    "CeloHT is a Haiti-rooted open-source initiative. We share practical education and digital tools for payments, community support, reforestation, and everyday use.":
+      "CeloHT est une initiative open source née en Haïti. Nous partageons une éducation pratique et des outils numériques pour les paiements, le soutien communautaire, le reboisement et l’usage quotidien.",
+    "Digital tools need to fit real life.":
+      "Les outils numériques doivent s’adapter à la vie réelle.",
+    "A practical, Haitian approach.": "Une approche pratique et haïtienne.",
+    "Care for the land.": "Prendre soin de la terre.",
+    "CeloHT supports reforestation work in Léogâne, with local participation and practical needs such as water and nursery care.":
+      "CeloHT soutient le travail de reboisement à Léogâne, avec la participation locale et des besoins pratiques comme l’eau et l’entretien des pépinières.",
     "CeloHT logo": "Logo CeloHT",
     "Core project and institutional reference":
       "Référence institutionnelle et cœur du projet",
@@ -81,6 +91,15 @@ export const homeTranslations: Record<string, Record<string, string>> = {
     Explore: "Explorer",
   },
   ht: {
+    "Digital Access Starts with People.": "Aksè dijital kòmanse ak moun.",
+    "CeloHT is a Haiti-rooted open-source initiative. We share practical education and digital tools for payments, community support, reforestation, and everyday use.":
+      "CeloHT se yon inisyativ sous louvri ki soti an Ayiti. Nou pataje edikasyon pratik ak zouti dijital pou peman, sipò kominote, rebwazman ak itilizasyon chak jou.",
+    "Digital tools need to fit real life.":
+      "Zouti dijital yo dwe mache ak lavi reyèl moun yo.",
+    "A practical, Haitian approach.": "Yon apwòch pratik ak ayisyen.",
+    "Care for the land.": "Pran swen pou tè a.",
+    "CeloHT supports reforestation work in Léogâne, with local participation and practical needs such as water and nursery care.":
+      "CeloHT sipòte travay rebwazman nan Leyogàn, ak patisipasyon lokal ak bezwen pratik tankou dlo ak swen pepinyè a.",
     "CeloHT logo": "Logo CeloHT",
     "Core project and institutional reference":
       "Pwojè prensipal la ak referans enstitisyonèl",
@@ -162,6 +181,16 @@ export const homeTranslations: Record<string, Record<string, string>> = {
     Explore: "Eksplore",
   },
   es: {
+    "Digital Access Starts with People.":
+      "El acceso digital comienza con las personas.",
+    "CeloHT is a Haiti-rooted open-source initiative. We share practical education and digital tools for payments, community support, reforestation, and everyday use.":
+      "CeloHT es una iniciativa de código abierto nacida en Haití. Compartimos educación práctica y herramientas digitales para pagos, apoyo comunitario, reforestación y uso cotidiano.",
+    "Digital tools need to fit real life.":
+      "Las herramientas digitales deben encajar en la vida real.",
+    "A practical, Haitian approach.": "Un enfoque práctico y haitiano.",
+    "Care for the land.": "Cuidar la tierra.",
+    "CeloHT supports reforestation work in Léogâne, with local participation and practical needs such as water and nursery care.":
+      "CeloHT apoya el trabajo de reforestación en Léogâne, con participación local y necesidades prácticas como agua y cuidado del vivero.",
     "CeloHT logo": "Logotipo de CeloHT",
     "Core project and institutional reference":
       "Proyecto central y referencia institucional",

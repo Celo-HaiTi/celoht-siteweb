@@ -35,6 +35,10 @@ export const sharedTranslations: Record<string, Record<string, string>> = {
       "J’accepte de recevoir des actualités de CeloHT et comprends que je peux me désinscrire à tout moment. Consultez la",
     "Wallet infrastructure": "Infrastructure de portefeuille",
     "Wallet Connectivity": "Connectivité des portefeuilles",
+    "Wallet tools should be clear, accessible, and easy to understand.":
+      "Les outils de portefeuille doivent être clairs, accessibles et faciles à comprendre.",
+    "CeloHT works on wallet access across the Celo ecosystem. The goal is straightforward connections between people, CeloHT applications, and supported Web3 wallets.":
+      "CeloHT travaille sur l’accès aux portefeuilles dans l’écosystème Celo. L’objectif est une connexion simple entre les personnes, les applications CeloHT et les portefeuilles Web3 pris en charge.",
     "Connecting CeloHT to the next generation of mobile and Web3 wallets.":
       "Connecter CeloHT à la nouvelle génération de portefeuilles mobiles et Web3.",
     "CeloHT is designed to make digital finance accessible across the Celo ecosystem. Our wallet infrastructure is built to support seamless connections between users, CeloHT applications, and modern Web3 wallets.":
@@ -106,6 +110,10 @@ export const sharedTranslations: Record<string, Record<string, string>> = {
       "Mwen dakò pou resevwa nouvèl nan men CeloHT, epi mwen konnen mwen ka retire non mwen nenpòt lè. Gade",
     "Wallet infrastructure": "Enfrastrikti bous",
     "Wallet Connectivity": "Koneksyon bous",
+    "Wallet tools should be clear, accessible, and easy to understand.":
+      "Zouti bous yo dwe klè, aksesib epi fasil pou konprann.",
+    "CeloHT works on wallet access across the Celo ecosystem. The goal is straightforward connections between people, CeloHT applications, and supported Web3 wallets.":
+      "CeloHT ap travay sou aksè bous nan ekosistèm Celo a. Objektif la se fè koneksyon senp ant moun, aplikasyon CeloHT yo ak bous Web3 yo sipòte.",
     "Connecting CeloHT to the next generation of mobile and Web3 wallets.":
       "Konekte CeloHT ak nouvo jenerasyon bous mobil ak Web3 yo.",
     "CeloHT is designed to make digital finance accessible across the Celo ecosystem. Our wallet infrastructure is built to support seamless connections between users, CeloHT applications, and modern Web3 wallets.":
@@ -177,6 +185,10 @@ export const sharedTranslations: Record<string, Record<string, string>> = {
       "Acepto recibir novedades de CeloHT y entiendo que puedo cancelar la suscripción en cualquier momento. Consulta la",
     "Wallet infrastructure": "Infraestructura de billeteras",
     "Wallet Connectivity": "Conectividad de billeteras",
+    "Wallet tools should be clear, accessible, and easy to understand.":
+      "Las herramientas de billetera deben ser claras, accesibles y fáciles de entender.",
+    "CeloHT works on wallet access across the Celo ecosystem. The goal is straightforward connections between people, CeloHT applications, and supported Web3 wallets.":
+      "CeloHT trabaja en el acceso a billeteras dentro del ecosistema Celo. El objetivo es conectar de forma sencilla a las personas, las aplicaciones de CeloHT y las billeteras Web3 compatibles.",
     "Connecting CeloHT to the next generation of mobile and Web3 wallets.":
       "Conectamos CeloHT con la nueva generación de billeteras móviles y Web3.",
     "CeloHT is designed to make digital finance accessible across the Celo ecosystem. Our wallet infrastructure is built to support seamless connections between users, CeloHT applications, and modern Web3 wallets.":

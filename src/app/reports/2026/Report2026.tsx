@@ -95,7 +95,7 @@ const translations: Record<Locale, Record<string, string>> = {
       "Cet engagement communautaire ne doit pas être présenté comme un Réseau d’agents pleinement opérationnel ou commercialement mature. Son développement et son expansion responsable restent en cours.",
     "CeloHT’s reforestation pillar is active, with a pilot focused on Léogâne. A public CeloHT Facebook post dated June 11, 2026 documented an existing tree nursery. Photographs showed seedlings and prepared planting areas.":
       "Le pilier reboisement de CeloHT est actif, avec un pilote axé sur Léogâne. Une publication publique CeloHT sur Facebook datée du 11 juin 2026 documente une pépinière existante. Les photographies montrent des plants et des zones de plantation préparées.",
-    "The nursery is an existing foundation and resource for the pilot, not merely a future plan. The report does not estimate trees planted, seedlings, species, hectares restored, survival rates, or environmental impact because those records were not provided.":
+    "The nursery already exists and is a foundation for the pilot. The report does not estimate trees planted, seedlings, species, hectares restored, survival rates, or environmental impact because those records were not provided.":
       "La pépinière constitue une fondation et une ressource existantes pour le pilote, et pas seulement un projet futur. Le rapport n’estime ni arbres plantés, ni plants, ni espèces, ni hectares restaurés, ni taux de survie, ni impact environnemental, faute de données vérifiables.",
     "Irrigation and water access remain practical constraints. A planting activity is planned for April 12, 2027; it is a future planned activity and was not completed in 2026.":
       "L’irrigation et l’accès à l’eau restent des contraintes pratiques. Une activité de plantation est prévue le 12 avril 2027 ; il s’agit d’une activité future, non réalisée en 2026.",
@@ -282,7 +282,7 @@ const translations: Record<Locale, Record<string, string>> = {
       "Pa dwe dekri angajman kominote sa a kòm yon Rezo Ajan ki konplètman operasyonèl oswa ki gen maturite komèsyal. Devlopman ak ekspansyon responsab toujou ap kontinye.",
     "CeloHT’s reforestation pillar is active, with a pilot focused on Léogâne. A public CeloHT Facebook post dated June 11, 2026 documented an existing tree nursery. Photographs showed seedlings and prepared planting areas.":
       "Poto rebwazman CeloHT aktiv, ak yon pilòt ki konsantre sou Leyogàn. Yon piblikasyon CeloHT sou Facebook ki gen 11 jen 2026 kòm dat te dokimante yon pepinyè ki deja egziste. Foto yo te montre plant ak zòn plantasyon ki prepare.",
-    "The nursery is an existing foundation and resource for the pilot, not merely a future plan. The report does not estimate trees planted, seedlings, species, hectares restored, survival rates, or environmental impact because those records were not provided.":
+    "The nursery already exists and is a foundation for the pilot. The report does not estimate trees planted, seedlings, species, hectares restored, survival rates, or environmental impact because those records were not provided.":
       "Pepinyè a se yon fondasyon ak yon resous ki deja egziste pou pilòt la, pa sèlman yon plan pou lavni. Rapò a pa estime pyebwa plante, plant, espès, èkta ki retabli, to siviv oswa enpak anviwonmantal paske dosye sa yo pa te bay.",
     "Irrigation and water access remain practical constraints. A planting activity is planned for April 12, 2027; it is a future planned activity and was not completed in 2026.":
       "Irigasyon ak aksè dlo rete kontrent pratik. Yo planifye yon aktivite plantasyon pou 12 avril 2027; se yon aktivite pou lavni epi li pa t fini an 2026.",
@@ -470,7 +470,7 @@ const translations: Record<Locale, Record<string, string>> = {
       "Esta participación comunitaria no debe describirse como una Red de agentes plenamente operativa o comercialmente madura. El desarrollo y la expansión responsable continúan.",
     "CeloHT’s reforestation pillar is active, with a pilot focused on Léogâne. A public CeloHT Facebook post dated June 11, 2026 documented an existing tree nursery. Photographs showed seedlings and prepared planting areas.":
       "El pilar de reforestación de CeloHT está activo, con un piloto centrado en Léogâne. Una publicación pública de CeloHT en Facebook fechada el 11 de junio de 2026 documentó un vivero existente. Las fotografías mostraban plantones y áreas de plantación preparadas.",
-    "The nursery is an existing foundation and resource for the pilot, not merely a future plan. The report does not estimate trees planted, seedlings, species, hectares restored, survival rates, or environmental impact because those records were not provided.":
+    "The nursery already exists and is a foundation for the pilot. The report does not estimate trees planted, seedlings, species, hectares restored, survival rates, or environmental impact because those records were not provided.":
       "El vivero es una base y un recurso existentes para el piloto, no solo un plan futuro. El informe no estima árboles plantados, plantones, especies, hectáreas restauradas, tasas de supervivencia ni impacto ambiental porque no se proporcionaron esos registros.",
     "Irrigation and water access remain practical constraints. A planting activity is planned for April 12, 2027; it is a future planned activity and was not completed in 2026.":
       "El riego y el acceso al agua siguen siendo restricciones prácticas. La actividad de plantación está prevista para el 12 de abril de 2027; es una actividad futura planificada y no se realizó en 2026.",
@@ -658,7 +658,7 @@ const translations: Record<Locale, Record<string, string>> = {
       "Esse engajamento comunitário não deve ser descrito como uma Rede de Agentes plenamente operacional ou comercialmente madura. O desenvolvimento e a expansão responsável continuam.",
     "CeloHT’s reforestation pillar is active, with a pilot focused on Léogâne. A public CeloHT Facebook post dated June 11, 2026 documented an existing tree nursery. Photographs showed seedlings and prepared planting areas.":
       "O pilar de reflorestamento da CeloHT está ativo, com um piloto voltado a Léogâne. Uma publicação pública da CeloHT no Facebook, datada de 11 de junho de 2026, documentou um viveiro existente. Fotografias mostravam mudas e áreas de plantio preparadas.",
-    "The nursery is an existing foundation and resource for the pilot, not merely a future plan. The report does not estimate trees planted, seedlings, species, hectares restored, survival rates, or environmental impact because those records were not provided.":
+    "The nursery already exists and is a foundation for the pilot. The report does not estimate trees planted, seedlings, species, hectares restored, survival rates, or environmental impact because those records were not provided.":
       "O viveiro é uma base e um recurso existentes para o piloto, não apenas um plano futuro. O relatório não estima árvores plantadas, mudas, espécies, hectares restaurados, taxas de sobrevivência ou impacto ambiental porque esses registros não foram fornecidos.",
     "Irrigation and water access remain practical constraints. A planting activity is planned for April 12, 2027; it is a future planned activity and was not completed in 2026.":
       "Irrigação e acesso à água continuam sendo limitações práticas. Uma atividade de plantio está prevista para 12 de abril de 2027; é uma atividade planejada para o futuro e não foi concluída em 2026.",
@@ -837,7 +837,7 @@ export function Report2026() {
       title: "Reforestation",
       paragraphs: [
         "CeloHT’s reforestation pillar is active, with a pilot focused on Léogâne. A public CeloHT Facebook post dated June 11, 2026 documented an existing tree nursery. Photographs showed seedlings and prepared planting areas.",
-        "The nursery is an existing foundation and resource for the pilot, not merely a future plan. The report does not estimate trees planted, seedlings, species, hectares restored, survival rates, or environmental impact because those records were not provided.",
+        "The nursery already exists and is a foundation for the pilot. The report does not estimate trees planted, seedlings, species, hectares restored, survival rates, or environmental impact because those records were not provided.",
         "Irrigation and water access remain practical constraints. A planting activity is planned for April 12, 2027; it is a future planned activity and was not completed in 2026.",
       ],
     },

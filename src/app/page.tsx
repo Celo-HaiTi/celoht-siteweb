@@ -31,9 +31,9 @@ import { LocalizedLink } from "@/components/LocalizedLink";
 import { LocalizedNav } from "@/components/LocalizedNav";
 
 export const metadata: Metadata = {
-  title: "CeloHT | Open-source Haitian Web3 infrastructure",
+  title: "CeloHT | Open-source, Haiti-rooted digital work",
   description:
-    "CeloHT is an open-source Web3 initiative rooted in Haiti, building practical infrastructure for education, financial access, community participation, and real-world use.",
+    "CeloHT is an open-source initiative rooted in Haiti. We work on education, financial access, community participation, and practical use of digital tools.",
   alternates: { canonical: "/" },
 };
 
@@ -44,7 +44,7 @@ const jsonLd = {
   url: SITE_URL,
   logo: `${SITE_URL}${assetPath("/celoht-logo.png")}`,
   description:
-    "An open-source Web3 initiative rooted in Haiti, building practical infrastructure for education, financial access, community participation, and real-world use.",
+    "An open-source initiative rooted in Haiti. CeloHT works on education, financial access, community participation, and practical use of digital tools.",
   sameAs: [SITE_URL, GITHUB_ORG_URL, INSTAGRAM_URL, TIKTOK_URL, MEDIUM_URL],
 };
 
@@ -68,8 +68,8 @@ const ecosystemPaths = [
   {
     icon: Leaf,
     label: "Reforestation",
-    title: "Build for the long term.",
-    copy: "Environmental restoration is designed as a transparent community program, measured over time and tied to local resilience.",
+    title: "Care for the land.",
+    copy: "CeloHT supports reforestation work in Léogâne, with local participation and practical needs such as water and nursery care.",
     href: "/reforestation",
     iconClass: "text-forest-400",
   },
@@ -89,16 +89,12 @@ export default function HomePage() {
         <Section
           eyebrow={<LocalizedText>Why CeloHT</LocalizedText>}
           title={
-            <LocalizedText>
-              Digital tools only work when people can actually enter them.
-            </LocalizedText>
+            <LocalizedText>Digital tools need to fit real life.</LocalizedText>
           }
         >
           <div className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
             <p className="font-display text-3xl leading-tight text-ink dark:text-parchment-50 sm:text-4xl">
-              <LocalizedText>
-                A Haitian approach to practical digital infrastructure.
-              </LocalizedText>
+              <LocalizedText>A practical, Haitian approach.</LocalizedText>
             </p>
             <div className="max-w-2xl space-y-5 text-base leading-7 text-ink-soft dark:text-parchment-100/70">
               <p>
