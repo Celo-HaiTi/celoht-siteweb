@@ -616,39 +616,31 @@ export default function HomePage() {
           <div className="grid gap-4 md:grid-cols-5">
             {[
               {
-                number: "01",
                 label: "Learn",
                 text: "Build basic understanding in Haitian Creole.",
               },
               {
-                number: "02",
                 label: "Access",
                 text: "Use wallet-compatible tools in a trusted setup.",
               },
               {
-                number: "03",
                 label: "Use",
                 text: "Send, receive, and participate in local flows.",
               },
               {
-                number: "04",
                 label: "Build",
                 text: "Support community action and local entrepreneurship.",
               },
               {
-                number: "05",
                 label: "Impact",
                 text: "Contribute to measurable environmental and social progress.",
               },
             ].map((step) => (
               <div
-                key={step.number}
+                key={step.label}
                 className="celoht-step-card rounded-2xl border border-navy-700/15 bg-parchment-100/30 p-5"
               >
-                <p className="font-mono text-[0.62rem] uppercase tracking-[0.18em] text-gold-800">
-                  {step.number}
-                </p>
-                <h3 className="mt-4 font-display text-2xl font-semibold text-ink">
+                <h3 className="font-display text-2xl font-semibold text-ink">
                   <LocalizedText>{step.label}</LocalizedText>
                 </h3>
                 <p className="mt-2 text-sm leading-6 text-ink-soft">

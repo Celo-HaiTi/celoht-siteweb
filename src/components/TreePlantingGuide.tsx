@@ -19,7 +19,6 @@ import { Section } from "@/components/Section";
 import { LocalizedText } from "@/components/LocalizedText";
 
 type GuideStep = {
-  number: string;
   icon: LucideIcon;
   title: string;
   detail: string;
@@ -102,7 +101,6 @@ function makeSteps(
   values: readonly (readonly [string, string])[],
 ): GuideStep[] {
   return values.map(([title, detail], index) => ({
-    number: String(index + 1).padStart(2, "0"),
     icon: icons[index],
     title,
     detail,
@@ -156,7 +154,7 @@ export function TreePlantingGuide() {
             const Icon = step.icon;
             return (
               <article
-                key={step.number}
+                key={step.title}
                 className="relative rounded-2xl border border-forest-500/25 bg-parchment-50/80 p-6 shadow-[0_10px_30px_rgba(15,23,42,0.04)] dark:bg-navy-900/60"
               >
                 <div className="flex items-start gap-4">
@@ -164,10 +162,7 @@ export function TreePlantingGuide() {
                     <Icon size={21} aria-hidden="true" />
                   </div>
                   <div>
-                    <p className="font-mono text-xs tracking-[0.18em] text-forest-600 dark:text-forest-400">
-                      {step.number}
-                    </p>
-                    <h2 className="mt-1 font-display text-xl font-semibold">
+                    <h2 className="font-display text-xl font-semibold">
                       <LocalizedText>{step.title}</LocalizedText>
                     </h2>
                   </div>

@@ -24,7 +24,7 @@ export default function AgentNetworkPage() {
     <>
       <Breadcrumbs items={[{ label: "Agent Network" }]} />
       <PageHero
-        eyebrow="Pillar 02 · Agent Network"
+        eyebrow="Agent Network"
         title="Trust is a human problem, not just a design problem"
         lead="An app alone doesn't build confidence in a new financial tool. A trained person in the community can. That's the purpose of CeloHT's agent network. Current Agent Network work remains planned and in development, with operational status reported only when supported by clear public evidence."
       />
@@ -141,12 +141,13 @@ export default function AgentNetworkPage() {
 
       <Section eyebrow="Becoming an agent" title="Four steps">
         <ol className="max-w-2xl space-y-3">
-          {steps.map((step, index) => (
+          {steps.map((step) => (
             <li key={step} className="flex items-start gap-4">
-              <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-navy-950 font-mono text-sm text-parchment-50 dark:bg-gold-500 dark:text-navy-950">
-                {index + 1}
-              </span>
-              <span className="pt-1 text-sm text-ink-soft dark:text-parchment-100/70">
+              <span
+                className="mt-2 h-2 w-2 shrink-0 rounded-full bg-gold-500"
+                aria-hidden="true"
+              />
+              <span className="text-sm text-ink-soft dark:text-parchment-100/70">
                 {<TechnicalPageText text={step} />}
               </span>
             </li>

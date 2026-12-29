@@ -83,7 +83,7 @@ export const portugueseTranslations: Record<string, string> = {
     "Contribuir para o progresso ambiental e social mensurável.",
   "Education progress": "Progresso educacional",
   "page.": "página.",
-  "Pillar 02 · Agent Network": "Pilar 02 · Rede de Agentes",
+  "Agent Network": "Rede de Agentes",
   "Trust is a human problem, not just a design problem":
     "A confiança é um problema humano, não apenas um problema de design",
   "An app alone doesn't build confidence in a new financial tool. A trained person in the community can. That's the purpose of CeloHT's agent network. Current Agent Network work remains planned and in development, with operational status reported only when supported by clear public evidence.":
@@ -125,7 +125,6 @@ export const portugueseTranslations: Record<string, string> = {
   "Interested in becoming an agent?": "Interessado em se tornar um agente?",
   "Reach out through our community channels to learn about the current education cohort in your area.":
     "Entre em contato por meio de nossos canais comunitários para saber mais sobre o atual grupo educacional em sua área.",
-  "Agent Network": "Rede de Agentes",
   "People who make digital access understandable":
     "Pessoas que tornam o acesso digital compreensível",
   "The CeloHT agent model is a community-driven access layer for education, wallet use, and local support. It helps put the ecosystem in the hands of people who can explain it clearly.":
@@ -329,7 +328,6 @@ export const portugueseTranslations: Record<string, string> = {
   "Ready to donate?": "Pronto para doar?",
   "Open the dApp to connect your wallet and support a project directly.":
     "Abra o dApp para conectar sua carteira e apoiar um projeto diretamente.",
-  "Pillar 01 · Education": "Pilar 01 · Educação",
   "Understanding comes before access": "A compreensão vem antes do acesso",
   "Give communities the financial, blockchain, and digital skills they need to use digital financial services with real confidence before they're ever handed a specific tool or workflow.":
     "Dê às comunidades as habilidades financeiras, de blockchain e digitais necessárias para usar serviços financeiros digitais com confiança real, antes mesmo de receberem uma ferramenta ou fluxo de trabalho específico.",
@@ -741,7 +739,6 @@ export const portugueseTranslations: Record<string, string> = {
   "Read the project context": "Leia o contexto do projeto",
   "The Open Source center connects these repositories to CeloHT's policies, governance, research, and transparency commitments.":
     "O centro Open Source conecta esses repositórios às políticas, governança, pesquisa e compromissos de transparência da CeloHT.",
-  "Pillar 03 · Reforestation": "Pilar 03 · Reflorestamento",
   "We treat land as infrastructure, just like financial access":
     "Tratamos a terra como infraestrutura, assim como o acesso financeiro",
   "Reforestation is a permanent pillar, not a side initiative funded when convenient. The same communities we serve financially are often the ones most exposed to the economic consequences of deforestation. Current reforestation work is framed as evidence-based restoration, with public reporting only when supported by clear records and official reporting periods.":

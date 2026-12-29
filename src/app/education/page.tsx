@@ -44,7 +44,7 @@ export default function EducationPage() {
     <>
       <Breadcrumbs items={[{ label: "Education" }]} />
       <PageHero
-        eyebrow="Pillar 01 · Education"
+        eyebrow="Education"
         title="Understanding comes before access"
         lead="Give communities the financial, blockchain, and digital skills they need to use digital financial services with real confidence before they're ever handed a specific tool or workflow."
         tone="gold"

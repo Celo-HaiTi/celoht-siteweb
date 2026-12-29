@@ -255,7 +255,6 @@ const fr: Record<string, string> = {
   Documentation: "Documentation",
   "Documentation navigation": "Navigation de la documentation",
   "Agent Network": "Réseau d’agents",
-  "Pillar 02 · Agent Network": "Pilier 02 · Réseau d’agents",
   "Trust is a human problem, not just a design problem":
     "La confiance est une question humaine, pas seulement une question de conception",
   "An app alone doesn't build confidence in a new financial tool. A trained person in the community can. That's the purpose of CeloHT's agent network. Current Agent Network work remains planned and in development, with operational status reported only when supported by clear public evidence.":
@@ -363,7 +362,6 @@ const fr: Record<string, string> = {
   "How the Celo ecosystem fits into digital payments, community services, and responsible everyday access.":
     "Le rôle de l’écosystème Celo dans les paiements numériques, les services communautaires et l’accès responsable au quotidien.",
   "Operational participation": "Participation opérationnelle",
-  "Pillar 01 · Education": "Pilier 01 · Éducation",
   "Understanding comes before access": "Comprendre avant d’accéder",
   "Give communities the financial, blockchain, and digital skills they need to use digital financial services with real confidence before they're ever handed a specific tool or workflow.":
     "Donner aux communautés les compétences financières, numériques et liées à la blockchain nécessaires pour utiliser les services financiers numériques en toute confiance, avant de leur confier un outil ou un parcours précis.",
@@ -1184,7 +1182,6 @@ const ht: Record<string, string> = {
   "Documentation navigation": "Navigasyon dokimantasyon",
   "A planned, designed, and in-development community support network for local onboarding, education, digital payment assistance, and trusted service flows.":
     "Yon rezo sipò kominotè ki planifye epi k ap devlope pou ede moun lokalman antre nan sistèm nan, aprann, jwenn asistans pou peman dijital ak sèvi ak sèvis yo avèk konfyans.",
-  "Pillar 02 · Agent Network": "Poto 02 · Rezo Ajan",
   "Trust is a human problem, not just a design problem":
     "Konfyans se yon kesyon moun, se pa yon kesyon konsepsyon sèlman",
   "An app alone doesn't build confidence in a new financial tool. A trained person in the community can. That's the purpose of CeloHT's agent network. Current Agent Network work remains planned and in development, with operational status reported only when supported by clear public evidence.":
@@ -1286,7 +1283,7 @@ const ht: Record<string, string> = {
   "How the Celo ecosystem fits into digital payments, community services, and responsible everyday access.":
     "Kijan ekosistèm Celo a antre nan peman dijital, sèvis kominotè ak aksè responsab chak jou.",
   "Operational participation": "Patisipasyon nan operasyon yo",
-  "Pillar 01 · Education": "Poto 01 · Edikasyon",
+  "Education": "Edikasyon",
   "Understanding comes before access": "Konprann anvan jwenn aksè",
   "Give communities the financial, blockchain, and digital skills they need to use digital financial services with real confidence before they're ever handed a specific tool or workflow.":
     "Bay kominote yo konpetans finansye, blòkchèn ak dijital yo bezwen pou sèvi ak sèvis finansye dijital avèk konfyans toutbon anvan yo ba yo yon zouti oswa yon pwosesis patikilye.",
@@ -1870,7 +1867,6 @@ const ht: Record<string, string> = {
   Policies: "Politik",
   "Code of Conduct": "Kòd Konduit",
   Governance: "Gouvènans",
-  Education: "Edikasyon",
   Experimental: "Eksperimantal",
   "CeloHT smart contract layer connected to six protocol components":
     "Kouch kontra entelijan CeloHT konekte ak sis konpozan pwotokòl",
@@ -2104,7 +2100,6 @@ const es: Record<string, string> = {
   "Agent Network": "Red de agentes",
   "A planned, designed, and in-development community support network for local onboarding, education, digital payment assistance, and trusted service flows.":
     "Una red comunitaria de apoyo planificada y en desarrollo para facilitar la incorporación local, la educación, la asistencia con pagos digitales y servicios confiables.",
-  "Pillar 02 · Agent Network": "Pilar 02 · Red de agentes",
   "Trust is a human problem, not just a design problem":
     "La confianza es un asunto humano, no solo de diseño",
   "An app alone doesn't build confidence in a new financial tool. A trained person in the community can. That's the purpose of CeloHT's agent network. Current Agent Network work remains planned and in development, with operational status reported only when supported by clear public evidence.":
@@ -2208,7 +2203,7 @@ const es: Record<string, string> = {
   "How the Celo ecosystem fits into digital payments, community services, and responsible everyday access.":
     "Cómo se integra el ecosistema Celo con los pagos digitales, los servicios comunitarios y el acceso cotidiano responsable.",
   "Operational participation": "Participación operativa",
-  "Pillar 01 · Education": "Pilar 01 · Educación",
+  "Education": "Educación",
   "Understanding comes before access": "Comprender antes de acceder",
   "Give communities the financial, blockchain, and digital skills they need to use digital financial services with real confidence before they're ever handed a specific tool or workflow.":
     "Ofrecer a las comunidades las habilidades financieras, digitales y de blockchain necesarias para usar servicios financieros digitales con confianza, antes de entregarles una herramienta o un proceso específico.",
@@ -2813,7 +2808,6 @@ const es: Record<string, string> = {
   Policies: "Políticas",
   "Code of Conduct": "Código de conducta",
   Governance: "Gobernanza",
-  Education: "Educación",
   Roadmap: "Hoja de ruta",
   Experimental: "Experimental",
   "CeloHT smart contract layer connected to six protocol components":

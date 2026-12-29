@@ -20,7 +20,7 @@ export default function ReforestationPage() {
     <>
       <Breadcrumbs items={[{ label: "Reforestation" }]} />
       <PageHero
-        eyebrow="Pillar 03 · Reforestation"
+        eyebrow="Reforestation"
         title="We treat land as infrastructure, just like financial access"
         lead="Reforestation is a permanent pillar, not a side initiative funded when convenient. The same communities we serve financially are often the ones most exposed to the economic consequences of deforestation. Current reforestation work is framed as evidence-based restoration, with public reporting only when supported by clear records and official reporting periods."
         tone="forest"

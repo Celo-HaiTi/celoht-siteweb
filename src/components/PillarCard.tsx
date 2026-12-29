@@ -4,7 +4,6 @@ import type { ReactNode } from "react";
 import { LocalizedText } from "@/components/LocalizedText";
 
 type Props = {
-  number: string;
   title: string;
   description: string;
   href: string;
@@ -19,7 +18,6 @@ const accentClasses: Record<Props["accent"], string> = {
 };
 
 export function PillarCard({
-  number,
   title,
   description,
   href,
@@ -37,9 +35,6 @@ export function PillarCard({
           className="flex h-12 w-12 items-center justify-center rounded-2xl border border-gold-300/15 bg-gold-500/10 text-2xl"
         >
           {icon}
-        </span>
-        <span className="font-mono text-xs tracking-[0.16em] text-parchment-100/45">
-          {number}
         </span>
       </div>
       <h3 className="mt-8 font-display text-2xl font-semibold tracking-tight">

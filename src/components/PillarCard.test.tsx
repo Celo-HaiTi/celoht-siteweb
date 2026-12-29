@@ -6,7 +6,6 @@ describe("PillarCard", () => {
   it("renders the title, description, and a link to the given href", () => {
     render(
       <PillarCard
-        number="01"
         title="Education"
         description="Financial literacy and Web3 fundamentals."
         href="/education"

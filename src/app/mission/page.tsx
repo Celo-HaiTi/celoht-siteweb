@@ -60,7 +60,6 @@ export default function MissionPage() {
         <Section eyebrow="How it works" title="Mission in practice">
           <div className="grid gap-6 sm:grid-cols-3">
             <PillarCard
-              number="01"
               title="Education"
               description="Creole-language curriculum on financial literacy, blockchain and Web3 fundamentals, and hands-on Valora/USDm use."
               href="/education"
@@ -74,7 +73,6 @@ export default function MissionPage() {
               }
             />
             <PillarCard
-              number="02"
               title="Agent Network"
               description="Trained community members who handle cash-in/cash-out, transfers, and local support."
               href="/agent-network"
@@ -88,7 +86,6 @@ export default function MissionPage() {
               }
             />
             <PillarCard
-              number="03"
               title="Reforestation"
               description="Coordinated tree-planting tied to verified activity and rewarded through USDm."
               href="/reforestation"

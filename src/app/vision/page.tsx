@@ -28,10 +28,7 @@ export default function VisionPage() {
         <Section title="Three observations that shaped this vision">
           <div className="grid gap-6 sm:grid-cols-3">
             <div className="rounded-xl border border-navy-700/15 p-5 dark:border-parchment-100/10">
-              <p className="font-mono text-xs uppercase tracking-wide text-ink-soft dark:text-parchment-100/50">
-                01
-              </p>
-              <p className="mt-2 text-sm text-ink-soft dark:text-parchment-100/70">
+              <p className="text-sm text-ink-soft dark:text-parchment-100/70">
                 <LocalizedText>
                   Mobile reach already exceeds banking reach in much of rural
                   Haiti. Where a branch is hours away, a phone signal often
@@ -40,10 +37,7 @@ export default function VisionPage() {
               </p>
             </div>
             <div className="rounded-xl border border-navy-700/15 p-5 dark:border-parchment-100/10">
-              <p className="font-mono text-xs uppercase tracking-wide text-ink-soft dark:text-parchment-100/50">
-                02
-              </p>
-              <p className="mt-2 text-sm text-ink-soft dark:text-parchment-100/70">
+              <p className="text-sm text-ink-soft dark:text-parchment-100/70">
                 <LocalizedText>
                   Access without understanding is a liability, not a benefit. A
                   tool handed over without education creates new risks instead
@@ -52,10 +46,7 @@ export default function VisionPage() {
               </p>
             </div>
             <div className="rounded-xl border border-navy-700/15 p-5 dark:border-parchment-100/10">
-              <p className="font-mono text-xs uppercase tracking-wide text-ink-soft dark:text-parchment-100/50">
-                03
-              </p>
-              <p className="mt-2 text-sm text-ink-soft dark:text-parchment-100/70">
+              <p className="text-sm text-ink-soft dark:text-parchment-100/70">
                 <LocalizedText>
                   Financial development and environmental health aren&rsquo;t
                   separate tracks. Communities whose security depends on land
