@@ -1,14 +1,10 @@
 "use client";
 
-import {
-  Activity,
-  AlertTriangle,
-  ArrowUpRight,
-  CircleDollarSign,
-  Coins,
-} from "lucide-react";
+import Image from "next/image";
+import { Activity, AlertTriangle, ArrowUpRight } from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
 import { usePathname } from "next/navigation";
+import { assetPath } from "@/lib/constants";
 import { getLocaleFromPathname, localeHtml, translateText } from "@/lib/i18n";
 import {
   getCachedLiveData,
@@ -81,7 +77,7 @@ function AssetTile({
   change,
   updatedAt,
   state,
-  icon,
+  logo,
 }: {
   label: string;
   symbol: string;
@@ -89,7 +85,7 @@ function AssetTile({
   change: string;
   updatedAt: string;
   state: "up" | "down" | "neutral" | "error";
-  icon: "celo" | "usdm";
+  logo: "celo" | "usdm";
 }) {
   const accentClass =
     state === "up"
@@ -112,11 +108,16 @@ function AssetTile({
               className="flex h-8 w-8 items-center justify-center rounded-full bg-navy-950 text-gold-300 sm:h-9 sm:w-9"
               aria-hidden="true"
             >
-              {icon === "celo" ? (
-                <Coins size={16} />
-              ) : (
-                <CircleDollarSign size={16} />
-              )}
+              <Image
+                src={assetPath(
+                  logo === "celo" ? "/celo-logo.png" : "/usdm-logo.svg",
+                )}
+                alt=""
+                width={24}
+                height={24}
+                sizes="24px"
+                className="h-6 w-6 object-contain"
+              />
             </span>
             <span className="font-display text-lg font-semibold text-parchment-50 sm:text-xl">
               {symbol}
@@ -154,7 +155,7 @@ type MarketTile = {
   change: string;
   updatedAt: string;
   state: "up" | "down" | "neutral" | "error";
-  icon: "celo" | "usdm";
+  logo: "celo" | "usdm";
 };
 
 export function LiveInfoBar() {
@@ -238,7 +239,7 @@ export function LiveInfoBar() {
         change: formatChange(state.celo?.change ?? null, locale),
         updatedAt: formatRelativeTime(state.celo?.updatedAt ?? null, locale),
         state: tileState(state.celo?.change ?? null),
-        icon: "celo",
+        logo: "celo",
       },
       {
         label: "USDm",
@@ -247,7 +248,7 @@ export function LiveInfoBar() {
         change: formatChange(state.usdm?.change ?? null, locale),
         updatedAt: formatRelativeTime(state.usdm?.updatedAt ?? null, locale),
         state: tileState(state.usdm?.change ?? null),
-        icon: "usdm",
+        logo: "usdm",
       },
     ];
   }, [state, locale]);
@@ -322,7 +323,7 @@ export function LiveInfoBar() {
                   change={tile.change}
                   updatedAt={tile.updatedAt}
                   state={tile.state}
-                  icon={tile.icon}
+                  logo={tile.logo}
                 />
               ))}
             </div>
