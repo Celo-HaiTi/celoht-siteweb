@@ -7,7 +7,7 @@ import { ServiceWorkerRegistration } from "@/components/ServiceWorkerRegistratio
 import { LocaleDocument } from "@/components/LocaleDocument";
 import { SITE_URL } from "@/lib/constants";
 
-const iconVersion = "20261220";
+const iconVersion = "20261229";
 const absoluteIcon = (path: string, size?: string) => {
   const url = new URL(path, SITE_URL);
   if (size) return `${url.toString()}?v=${iconVersion}&s=${size}`;
@@ -78,7 +78,7 @@ export const metadata: Metadata = {
       },
     ],
     apple: absoluteIcon("/apple-touch-icon.png", "180x180"),
-    shortcut: absoluteIcon("/celoht-logo.png", "512x512"),
+    shortcut: absoluteIcon("/favicon-32x32.png", "32x32"),
   },
   alternates: { canonical: SITE_URL },
 };

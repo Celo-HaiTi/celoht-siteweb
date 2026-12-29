@@ -4,7 +4,7 @@ import path from "node:path";
 import { metadata } from "@/app/layout";
 
 describe("application metadata branding", () => {
-  const iconVersion = "20261220";
+  const iconVersion = "20261229";
 
   it("uses the official CeloHT logo and production URLs for browser and PWA assets", () => {
     const titleValue = metadata.title;
@@ -24,6 +24,7 @@ describe("application metadata branding", () => {
       | {
           icon?: Array<{ url?: string }>;
           apple?: string;
+          shortcut?: string;
         }
       | undefined;
 
@@ -46,6 +47,9 @@ describe("application metadata branding", () => {
     expect(icons?.apple).toBe(
       `https://celoht.com/apple-touch-icon.png?v=${iconVersion}&s=180x180`,
     );
+    expect(icons?.shortcut).toBe(
+      `https://celoht.com/favicon-32x32.png?v=${iconVersion}&s=32x32`,
+    );
 
     expect(JSON.stringify(metadata)).not.toContain("vercel");
     expect(JSON.stringify(metadata)).not.toContain("next.svg");
@@ -63,6 +67,6 @@ describe("application metadata branding", () => {
     expect(manifest.icons.every((icon) => icon.src.includes(iconVersion))).toBe(
       true,
     );
-    expect(serviceWorker).toContain('const CACHE_NAME = "celoht-static-v8"');
+    expect(serviceWorker).toContain('const CACHE_NAME = "celoht-static-v9"');
   });
 });
