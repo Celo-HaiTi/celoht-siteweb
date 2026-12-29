@@ -80,8 +80,8 @@ export default function PartnersPage() {
               <Image
                 src={assetPath("/freclean-logo.jpg")}
                 alt="FreClean"
-                width={1536}
-                height={1536}
+                width={512}
+                height={512}
                 className="relative z-10 h-20 w-20 object-contain sm:h-24 sm:w-24"
               />
             </div>

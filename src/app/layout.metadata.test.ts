@@ -63,6 +63,6 @@ describe("application metadata branding", () => {
     expect(manifest.icons.every((icon) => icon.src.includes(iconVersion))).toBe(
       true,
     );
-    expect(serviceWorker).toContain('const CACHE_NAME = "celoht-static-v7"');
+    expect(serviceWorker).toContain('const CACHE_NAME = "celoht-static-v8"');
   });
 });
