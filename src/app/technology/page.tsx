@@ -23,7 +23,6 @@ export const metadata: Metadata = {
 };
 
 type TechnologyCard = {
-  number: string;
   title: string;
   label: string;
   description: string;
@@ -33,7 +32,6 @@ type TechnologyCard = {
 
 const technologyCards: TechnologyCard[] = [
   {
-    number: "01",
     title: "Celo",
     label: "Base network",
     description:
@@ -42,7 +40,6 @@ const technologyCards: TechnologyCard[] = [
     logo: "/celo-logo.png",
   },
   {
-    number: "02",
     title: "USDm",
     label: "Stable-value payments",
     description:
@@ -51,15 +48,14 @@ const technologyCards: TechnologyCard[] = [
     logo: "/usdm-logo.svg",
   },
   {
-    number: "03",
     title: "CELO",
     label: "Network utility",
     description:
       "The network's native asset, used for transaction fees and governance within the Celo protocol itself. We teach users what it is without positioning it as our primary product.",
     icon: Fuel,
+    logo: "/celo-logo.png",
   },
   {
-    number: "04",
     title: "Valora",
     label: "Mobile wallet",
     description:
@@ -112,7 +108,7 @@ export default function TechnologyPage() {
                   className="absolute -right-10 -top-10 h-28 w-28 rounded-full bg-gold-500/8 blur-2xl transition-opacity duration-300 group-hover:opacity-100"
                   aria-hidden="true"
                 />
-                <div className="relative flex items-start justify-between gap-4">
+                <div className="relative flex items-start gap-4">
                   <div className="flex h-11 w-11 items-center justify-center rounded-xl border border-gold-500/25 bg-gold-500/10 text-gold-300">
                     {card.logo ? (
                       <Image
@@ -126,9 +122,6 @@ export default function TechnologyPage() {
                       <Icon size={21} aria-hidden="true" />
                     )}
                   </div>
-                  <span className="font-mono text-[0.62rem] tracking-[0.16em] text-parchment-100/40">
-                    {<TechnicalPageText text={card.number} />}
-                  </span>
                 </div>
                 <div className="relative mt-7">
                   <p className="font-mono text-[0.62rem] uppercase tracking-[0.18em] text-gold-300">
