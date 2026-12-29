@@ -42,16 +42,16 @@ const partnerPages = htmlFiles(outputRoot).filter(
 );
 assert(partnerPages.length === 1, "partners page was not generated");
 const partnerHtml = readFileSync(partnerPages[0], "utf8");
+const homeHtml = readFileSync(join(outputRoot, "index.html"), "utf8");
 assert(
   partnerHtml.includes(`${basePath}/freclean-logo.jpg`),
   "FreClean URL is missing the expected production path",
 );
 assert(
-  partnerHtml.includes(`${basePath}/celoht-logo.png`),
-  "CeloHT URL is missing the expected production path",
+  homeHtml.includes(`${basePath}/celoht-logo.png`),
+  "CeloHT logo is missing the expected production path",
 );
 
-const homeHtml = readFileSync(join(outputRoot, "index.html"), "utf8");
 const staticAssetUrls = [
   ...homeHtml.matchAll(/(?:href|src)="([^"]*\/_next\/static\/[^"]+)"/g),
 ].map((match) => new URL(match[1], siteUrl));
