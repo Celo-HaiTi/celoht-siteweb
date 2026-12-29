@@ -68,7 +68,9 @@ export default function PartnersPage() {
       </Section>
 
       <Section
-        eyebrow={<LocalizedText>Strategic Ecosystem Partner</LocalizedText>}
+        eyebrow={
+          <LocalizedText>Strategic Collaborator (Prospective)</LocalizedText>
+        }
         title="FreClean"
       >
         <article className="overflow-hidden rounded-[28px] border border-navy-700/15 bg-[linear-gradient(135deg,rgba(255,255,255,0.96),rgba(246,241,234,0.92))] p-4 shadow-[0_18px_45px_rgba(15,23,42,0.06)] dark:border-parchment-100/10 dark:bg-[linear-gradient(135deg,rgba(14,20,30,0.97),rgba(17,27,39,0.96))] sm:p-6">
@@ -85,16 +87,18 @@ export default function PartnersPage() {
             </div>
             <div>
               <p className="font-mono text-[10px] uppercase tracking-[0.22em] text-gold-800 dark:text-gold-300">
-                <LocalizedText>Strategic Ecosystem Partner</LocalizedText>
+                <LocalizedText>Strategic Collaborator (Prospective)</LocalizedText>
               </p>
               <h2 className="mt-3 font-display text-3xl font-semibold tracking-tight text-navy-950 dark:text-parchment-100 sm:text-4xl">
                 FreClean
               </h2>
               <p className="mt-4 max-w-2xl text-sm leading-6 text-ink-soft dark:text-parchment-100/70">
                 <LocalizedText>
-                  FreClean is a Haitian cleaning services and cleaning products
-                  company building reliable, professional, and accessible
-                  cleaning solutions for homes, businesses, and organizations.
+                  FreClean is an independent Haiti-based cleaning services and
+                  household-care products business founded in Léogâne. This
+                  strategic ecosystem collaboration remains prospectively
+                  classified and does not make FreClean a CeloHT subsidiary,
+                  department, or governance entity.
                 </LocalizedText>
               </p>
               <div className="mt-5 flex flex-wrap gap-2">

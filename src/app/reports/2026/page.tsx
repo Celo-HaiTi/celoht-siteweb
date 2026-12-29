@@ -23,7 +23,7 @@ export default function YearEndReport2026() {
     "@type": "Report",
     name: "CeloHT 2026 Year-End Report",
     url: `${SITE_URL}/reports/2026`,
-    inLanguage: ["en", "fr", "ht", "es", "pt"],
+    inLanguage: ["en"],
     publisher: { "@type": "Organization", name: "Celo-HaiTi", url: SITE_URL },
   };
 
