@@ -171,7 +171,15 @@ const navItemLabels: Record<Locale, Record<string, string>> = {
   },
 };
 
-const socialLinks = [
+type SocialLink = {
+  label: string;
+  href: string;
+  icon: string;
+  color?: string;
+  multicolor?: boolean;
+};
+
+const socialLinks: SocialLink[] = [
   {
     label: "GitHub",
     href: GITHUB_ORG_URL,
@@ -195,7 +203,7 @@ const socialLinks = [
     label: "TikTok",
     href: TIKTOK_URL,
     icon: "/social/tiktok.svg",
-    color: "#25f4ee",
+    multicolor: true,
   },
   {
     label: "Medium",
@@ -257,32 +265,49 @@ export function Footer() {
                   {footerLabels[locale]["Connect With Us"]}
                 </h3>
                 <div className="mt-4 flex flex-wrap gap-2.5">
-                  {socialLinks.map(({ label, href, icon, color }) => (
-                    <a
-                      key={label}
-                      href={href}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      aria-label={label}
-                      className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-parchment-100/10 bg-navy-900/80 text-parchment-100/80 transition-all duration-200 hover:-translate-y-0.5 hover:border-gold-400/50 hover:bg-gold-500/10 hover:text-gold-300"
-                    >
-                      <span
-                        aria-hidden="true"
-                        className="h-4 w-4 shrink-0"
-                        style={{
-                          background: color,
-                          maskImage: `url("${assetPath(icon)}")`,
-                          WebkitMaskImage: `url("${assetPath(icon)}")`,
-                          maskRepeat: "no-repeat",
-                          WebkitMaskRepeat: "no-repeat",
-                          maskPosition: "center",
-                          WebkitMaskPosition: "center",
-                          maskSize: "contain",
-                          WebkitMaskSize: "contain",
-                        }}
-                      />
-                    </a>
-                  ))}
+                  {socialLinks.map(
+                    ({ label, href, icon, color, multicolor }) => (
+                      <a
+                        key={label}
+                        href={href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label={label}
+                        className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-parchment-100/10 bg-navy-900/80 text-parchment-100/80 transition-all duration-200 hover:-translate-y-0.5 hover:border-gold-400/50 hover:bg-gold-500/10 hover:text-gold-300"
+                      >
+                        {multicolor ? (
+                          <span
+                            aria-hidden="true"
+                            className="inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-white"
+                          >
+                            <Image
+                              src={assetPath(icon)}
+                              alt=""
+                              width={16}
+                              height={16}
+                              className="h-4 w-4"
+                            />
+                          </span>
+                        ) : (
+                          <span
+                            aria-hidden="true"
+                            className="h-4 w-4 shrink-0"
+                            style={{
+                              background: color,
+                              maskImage: `url("${assetPath(icon)}")`,
+                              WebkitMaskImage: `url("${assetPath(icon)}")`,
+                              maskRepeat: "no-repeat",
+                              WebkitMaskRepeat: "no-repeat",
+                              maskPosition: "center",
+                              WebkitMaskPosition: "center",
+                              maskSize: "contain",
+                              WebkitMaskSize: "contain",
+                            }}
+                          />
+                        )}
+                      </a>
+                    ),
+                  )}
                 </div>
               </div>
             </div>

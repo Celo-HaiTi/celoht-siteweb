@@ -57,7 +57,6 @@ describe("Footer", () => {
           "linear-gradient(45deg, #feda75 0%, #fa7e1e 25%, #d62976 50%, #962fbf 75%, #4f5bd5 100%)",
       },
       { label: "LinkedIn", icon: "linkedin", color: "#0a66c2" },
-      { label: "TikTok", icon: "tiktok", color: "#25f4ee" },
       { label: "Medium", icon: "medium", color: "#ffffff" },
     ];
 
@@ -71,5 +70,15 @@ describe("Footer", () => {
       );
       expect(icon).toHaveStyle({ background: brand.color });
     }
+  });
+
+  it("renders the multicolor TikTok logo asset on a light backdrop", () => {
+    const { container } = render(<Footer />);
+    const tiktokLink = within(container).getByRole("link", { name: "TikTok" });
+    const logo = tiktokLink.querySelector("img");
+
+    expect(logo).toHaveAttribute("src", "/social/tiktok.svg");
+    expect(logo).toHaveAttribute("alt", "");
+    expect(logo?.parentElement?.className).toContain("bg-white");
   });
 });
