@@ -528,7 +528,7 @@ export default function HomePage() {
 
                     <LocalizedNav
                       label="CeloHT preview navigation"
-                      className="sticky bottom-0 z-20 mt-auto grid grid-cols-5 gap-1.5 rounded-t-[1.15rem] border border-white/10 bg-[linear-gradient(180deg,rgba(7,21,37,0.92),rgba(10,27,43,0.98))] p-1.5 shadow-[inset_0_1px_0_rgba(255,255,255,0.06),0_-12px_28px_rgba(2,12,24,0.38)] backdrop-blur-sm"
+                      className="sticky bottom-0 z-20 mt-auto grid min-w-0 grid-cols-5 gap-1 rounded-t-[1.15rem] border border-white/10 bg-[linear-gradient(180deg,rgba(7,21,37,0.92),rgba(10,27,43,0.98))] p-1.5 shadow-[inset_0_1px_0_rgba(255,255,255,0.06),0_-12px_28px_rgba(2,12,24,0.38)] backdrop-blur-sm sm:gap-1.5"
                     >
                       {[
                         { icon: WalletCards, label: "Wallet", href: "/dapp" },
@@ -549,14 +549,16 @@ export default function HomePage() {
                             key={label}
                             href={href}
                             aria-current={index === 0 ? "page" : undefined}
-                            className={`flex min-h-[3.25rem] flex-col items-center justify-center gap-0.5 rounded-[0.95rem] border px-1 text-[0.42rem] font-semibold uppercase tracking-[0.08em] transition-all duration-200 sm:min-h-[3.75rem] sm:text-[0.5rem] ${
+                            className={`flex min-h-[3.25rem] min-w-0 flex-col items-center justify-center gap-0.5 rounded-[0.95rem] border px-0.5 text-center text-[0.38rem] font-semibold uppercase leading-[1.05] tracking-[0.04em] transition-all duration-200 sm:min-h-[3.75rem] sm:px-1 sm:text-[0.45rem] sm:tracking-[0.06em] ${
                               index === 0
                                 ? "border-gold-300/35 bg-[linear-gradient(180deg,rgba(248,211,79,0.18),rgba(17,39,58,0.72))] text-gold-300 shadow-[0_10px_20px_rgba(248,211,79,0.12)]"
                                 : "border-parchment-100/10 bg-[linear-gradient(180deg,rgba(17,39,58,0.44),rgba(9,22,37,0.7))] text-parchment-100/60 hover:border-gold-300/30 hover:bg-[linear-gradient(180deg,rgba(17,39,58,0.68),rgba(9,22,37,0.9))] hover:text-parchment-50"
                             }`}
                           >
                             <NavIcon size={15} aria-hidden="true" />
-                            <LocalizedText>{label}</LocalizedText>
+                            <span className="block w-full whitespace-normal break-words [overflow-wrap:anywhere]">
+                              <LocalizedText>{label}</LocalizedText>
+                            </span>
                           </LocalizedLink>
                         );
                       })}
@@ -564,10 +566,12 @@ export default function HomePage() {
                         href={new URL("/governance/", DAPP_URL).toString()}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="flex min-h-[3.25rem] flex-col items-center justify-center gap-0.5 rounded-[0.95rem] border border-parchment-100/10 bg-[linear-gradient(180deg,rgba(17,39,58,0.44),rgba(9,22,37,0.7))] px-1 text-[0.42rem] font-semibold uppercase tracking-[0.08em] text-parchment-100/60 transition-all duration-200 hover:border-gold-300/30 hover:bg-[linear-gradient(180deg,rgba(17,39,58,0.68),rgba(9,22,37,0.9))] hover:text-parchment-50 sm:min-h-[3.75rem] sm:text-[0.5rem]"
+                        className="flex min-h-[3.25rem] min-w-0 flex-col items-center justify-center gap-0.5 rounded-[0.95rem] border border-parchment-100/10 bg-[linear-gradient(180deg,rgba(17,39,58,0.44),rgba(9,22,37,0.7))] px-0.5 text-center text-[0.38rem] font-semibold uppercase leading-[1.05] tracking-[0.04em] text-parchment-100/60 transition-all duration-200 hover:border-gold-300/30 hover:bg-[linear-gradient(180deg,rgba(17,39,58,0.68),rgba(9,22,37,0.9))] hover:text-parchment-50 sm:min-h-[3.75rem] sm:px-1 sm:text-[0.45rem] sm:tracking-[0.06em]"
                       >
                         <Scale size={15} aria-hidden="true" />
-                        <LocalizedText>Governance</LocalizedText>
+                        <span className="block w-full whitespace-normal break-words [overflow-wrap:anywhere]">
+                          <LocalizedText>Governance</LocalizedText>
+                        </span>
                       </a>
                     </LocalizedNav>
                   </div>

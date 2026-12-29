@@ -1,4 +1,4 @@
-import { render, screen } from "@testing-library/react";
+import { render, screen, within } from "@testing-library/react";
 import { describe, expect, it } from "vitest";
 import HomePage from "@/app/page";
 import { DAPP_URL } from "@/lib/constants";
@@ -22,6 +22,23 @@ describe("HomePage", () => {
     );
     expect(governanceLink).toHaveAttribute("target", "_blank");
     expect(governanceLink).toHaveAttribute("rel", "noopener noreferrer");
+    expect(governanceLink).toHaveClass("min-w-0");
+    expect(governanceLink.querySelector("span")).toHaveClass(
+      "[overflow-wrap:anywhere]",
+    );
+
+    const phoneNavigation = screen.getByRole("navigation", {
+      name: "CeloHT preview navigation",
+    });
+    for (const label of ["Wallet", "Learn", "Agents", "Reforest"]) {
+      const navLink = within(phoneNavigation).getByRole("link", {
+        name: label,
+      });
+      expect(navLink).toHaveClass("min-w-0");
+      expect(navLink.querySelector("span")).toHaveClass(
+        "[overflow-wrap:anywhere]",
+      );
+    }
     expect(
       screen.queryByText(/network not connected/i),
     ).not.toBeInTheDocument();
