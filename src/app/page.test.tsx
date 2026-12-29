@@ -1,6 +1,7 @@
 import { render, screen } from "@testing-library/react";
 import { describe, expect, it } from "vitest";
 import HomePage from "@/app/page";
+import { DAPP_URL } from "@/lib/constants";
 
 describe("HomePage", () => {
   it("positions the real CeloHT product layer as a finance product preview", () => {
@@ -14,6 +15,13 @@ describe("HomePage", () => {
     expect(screen.getByText(/Wallet connected/i)).toBeInTheDocument();
     expect(screen.getByRole("button", { name: "Send" })).toBeInTheDocument();
     expect(screen.getByRole("button", { name: "Receive" })).toBeInTheDocument();
+    const governanceLink = screen.getByRole("link", { name: "Governance" });
+    expect(governanceLink).toHaveAttribute(
+      "href",
+      new URL("/governance/", DAPP_URL).toString(),
+    );
+    expect(governanceLink).toHaveAttribute("target", "_blank");
+    expect(governanceLink).toHaveAttribute("rel", "noopener noreferrer");
     expect(
       screen.queryByText(/network not connected/i),
     ).not.toBeInTheDocument();

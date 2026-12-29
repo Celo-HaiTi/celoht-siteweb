@@ -9,6 +9,7 @@ import {
   Globe2,
   Leaf,
   LockKeyhole,
+  Scale,
   Sprout,
   UsersRound,
   WalletCards,
@@ -527,7 +528,7 @@ export default function HomePage() {
 
                     <LocalizedNav
                       label="CeloHT preview navigation"
-                      className="sticky bottom-0 z-20 mt-auto grid grid-cols-4 gap-1.5 rounded-t-[1.15rem] border border-white/10 bg-[linear-gradient(180deg,rgba(7,21,37,0.92),rgba(10,27,43,0.98))] p-1.5 shadow-[inset_0_1px_0_rgba(255,255,255,0.06),0_-12px_28px_rgba(2,12,24,0.38)] backdrop-blur-sm"
+                      className="sticky bottom-0 z-20 mt-auto grid grid-cols-5 gap-1.5 rounded-t-[1.15rem] border border-white/10 bg-[linear-gradient(180deg,rgba(7,21,37,0.92),rgba(10,27,43,0.98))] p-1.5 shadow-[inset_0_1px_0_rgba(255,255,255,0.06),0_-12px_28px_rgba(2,12,24,0.38)] backdrop-blur-sm"
                     >
                       {[
                         { icon: WalletCards, label: "Wallet", href: "/dapp" },
@@ -559,6 +560,15 @@ export default function HomePage() {
                           </LocalizedLink>
                         );
                       })}
+                      <a
+                        href={new URL("/governance/", DAPP_URL).toString()}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="flex min-h-[3.25rem] flex-col items-center justify-center gap-0.5 rounded-[0.95rem] border border-parchment-100/10 bg-[linear-gradient(180deg,rgba(17,39,58,0.44),rgba(9,22,37,0.7))] px-1 text-[0.42rem] font-semibold uppercase tracking-[0.08em] text-parchment-100/60 transition-all duration-200 hover:border-gold-300/30 hover:bg-[linear-gradient(180deg,rgba(17,39,58,0.68),rgba(9,22,37,0.9))] hover:text-parchment-50 sm:min-h-[3.75rem] sm:text-[0.5rem]"
+                      >
+                        <Scale size={15} aria-hidden="true" />
+                        <LocalizedText>Governance</LocalizedText>
+                      </a>
                     </LocalizedNav>
                   </div>
                 </div>
