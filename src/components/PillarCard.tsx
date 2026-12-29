@@ -17,13 +17,7 @@ const accentClasses: Record<Props["accent"], string> = {
   navy: "border-navy-600/40 hover:border-navy-600",
 };
 
-export function PillarCard({
-  title,
-  description,
-  href,
-  accent,
-  icon,
-}: Props) {
+export function PillarCard({ title, description, href, accent, icon }: Props) {
   return (
     <LocalizedLink
       href={href}

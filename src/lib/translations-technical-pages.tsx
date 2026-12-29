@@ -1283,7 +1283,7 @@ const ht: Record<string, string> = {
   "How the Celo ecosystem fits into digital payments, community services, and responsible everyday access.":
     "Kijan ekosistèm Celo a antre nan peman dijital, sèvis kominotè ak aksè responsab chak jou.",
   "Operational participation": "Patisipasyon nan operasyon yo",
-  "Education": "Edikasyon",
+  Education: "Edikasyon",
   "Understanding comes before access": "Konprann anvan jwenn aksè",
   "Give communities the financial, blockchain, and digital skills they need to use digital financial services with real confidence before they're ever handed a specific tool or workflow.":
     "Bay kominote yo konpetans finansye, blòkchèn ak dijital yo bezwen pou sèvi ak sèvis finansye dijital avèk konfyans toutbon anvan yo ba yo yon zouti oswa yon pwosesis patikilye.",
@@ -2203,7 +2203,7 @@ const es: Record<string, string> = {
   "How the Celo ecosystem fits into digital payments, community services, and responsible everyday access.":
     "Cómo se integra el ecosistema Celo con los pagos digitales, los servicios comunitarios y el acceso cotidiano responsable.",
   "Operational participation": "Participación operativa",
-  "Education": "Educación",
+  Education: "Educación",
   "Understanding comes before access": "Comprender antes de acceder",
   "Give communities the financial, blockchain, and digital skills they need to use digital financial services with real confidence before they're ever handed a specific tool or workflow.":
     "Ofrecer a las comunidades las habilidades financieras, digitales y de blockchain necesarias para usar servicios financieros digitales con confianza, antes de entregarles una herramienta o un proceso específico.",

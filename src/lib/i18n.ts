@@ -330,8 +330,7 @@ const translations: Record<Locale, Record<string, string>> = {
     "Initial cohort and active contribution":
       "Premye gwoup ak kontribisyon aktif",
     "CeloHT Academy": "Akademi CeloHT",
-    "CeloHT Academy learning platform":
-      "Platfòm aprantisaj Akademi CeloHT",
+    "CeloHT Academy learning platform": "Platfòm aprantisaj Akademi CeloHT",
     "Development and responsible community testing":
       "Dvlopman ak tès kominotè responsab",
     "2026 report and ongoing measurement": "Rapò 2026 ak mezi kontinyèl",

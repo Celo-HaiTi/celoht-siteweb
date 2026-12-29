@@ -1500,12 +1500,7 @@ const entries = [
   ],
   ["CeloHT logo", "Logo CeloHT", "Logo CeloHT", "Logotipo de CeloHT"],
   ["Reforestation", "Reboisement", "Rebwazman", "Reforestación"],
-  [
-    "Reforestation",
-    "Reboisement",
-    "Rebwazman",
-    "Reforestación",
-  ],
+  ["Reforestation", "Reboisement", "Rebwazman", "Reforestación"],
   [
     "We treat land as infrastructure, just like financial access",
     "Nous considérons la terre comme l’accès financier : une infrastructure",
