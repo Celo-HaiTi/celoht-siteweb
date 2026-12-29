@@ -18,6 +18,8 @@ const translations: Record<Locale, Record<string, string>> = {
     "Report contents": "Sommaire du rapport",
     Contents: "Sommaire",
     Section: "Section",
+    Date: "Date",
+    "Evidence status": "Statut des preuves",
     "Continue with the 2027 roadmap": "Continuer avec la feuille de route 2027",
     "See completed work, ongoing development, objectives, and conditional plans.":
       "Voir les activités terminées, les développements en cours, les objectifs et les plans conditionnels.",
@@ -31,6 +33,8 @@ const translations: Record<Locale, Record<string, string>> = {
     "Report contents": "Kontni rapò a",
     Contents: "Kontni",
     Section: "Seksyon",
+    Date: "Dat",
+    "Evidence status": "Estati prèv",
     "Continue with the 2027 roadmap": "Kontinye ak fey wout 2027",
     "See completed work, ongoing development, objectives, and conditional plans.":
       "Wè travay ki fini, devlopman k ap kontinye, objektif ak plan kondisyonèl.",
@@ -44,6 +48,8 @@ const translations: Record<Locale, Record<string, string>> = {
     "Report contents": "Contenido del informe",
     Contents: "Contenido",
     Section: "Sección",
+    Date: "Fecha",
+    "Evidence status": "Estado de la evidencia",
     "Continue with the 2027 roadmap": "Continuar con la hoja de ruta 2027",
     "See completed work, ongoing development, objectives, and conditional plans.":
       "Consulte el trabajo completado, el desarrollo en curso, los objetivos y los planes condicionados.",
@@ -59,6 +65,8 @@ const translations: Record<Locale, Record<string, string>> = {
     "Report contents": "Sumário do relatório",
     Contents: "Sumário",
     Section: "Seção",
+    Date: "Data",
+    "Evidence status": "Status da evidência",
     "Continue with the 2027 roadmap": "Continuar com o roteiro de 2027",
     "See completed work, ongoing development, objectives, and conditional plans.":
       "Veja o trabalho concluído, o desenvolvimento em curso, os objetivos e os planos condicionais.",
@@ -84,7 +92,10 @@ export function Report2026() {
       category: string;
       description: string;
       date?: string;
-      evidenceStatus: "Verified public evidence" | "Verified repository evidence" | "Self-reported / internal record";
+      evidenceStatus:
+        | "Verified public evidence"
+        | "Verified repository evidence"
+        | "Self-reported / internal record";
       href?: string;
       linkLabel?: string;
     }>;
@@ -230,28 +241,32 @@ export function Report2026() {
       evidenceItems: [
         {
           category: "1. Official organizational documentation",
-          description: "Canonical identity, mission, pillars, No Token Policy, founder role, governance hierarchy, and the distinction between planned and operational status.",
+          description:
+            "Canonical identity, mission, pillars, No Token Policy, founder role, governance hierarchy, and the distinction between planned and operational status.",
           evidenceStatus: "Verified repository evidence",
           href: "https://github.com/Celo-HaiTi/celoht-siteweb/blob/main/CANONICAL_TRUTH.md",
           linkLabel: "CANONICAL_TRUTH.md",
         },
         {
           category: "1. Official organizational documentation",
-          description: "Published governance model: collective decision-making, proposal and decision distinction, and Founder status without unilateral authority.",
+          description:
+            "Published governance model: collective decision-making, proposal and decision distinction, and Founder status without unilateral authority.",
           evidenceStatus: "Verified repository evidence",
           href: "https://github.com/Celo-HaiTi/celoht-siteweb/blob/main/GOVERNANCE.md",
           linkLabel: "GOVERNANCE.md",
         },
         {
           category: "2. GitHub repositories and source-code records",
-          description: "Official Celo-HaiTi organization, flagship repository, website repository, dApp repository, and smart-contract repository references.",
+          description:
+            "Official Celo-HaiTi organization, flagship repository, website repository, dApp repository, and smart-contract repository references.",
           evidenceStatus: "Verified public evidence",
           href: "https://github.com/Celo-HaiTi",
           linkLabel: "Celo-HaiTi GitHub organization",
         },
         {
           category: "2. GitHub repositories and source-code records",
-          description: "The website source proves static-export implementation and public documentation, while the external dApp repository is the evidence source for dApp and wallet functionality.",
+          description:
+            "The website source proves static-export implementation and public documentation, while the external dApp repository is the evidence source for dApp and wallet functionality.",
           date: "Repository available as of December 28, 2026",
           evidenceStatus: "Verified public evidence",
           href: "https://github.com/Celo-HaiTi/celoht-dapp",
@@ -259,72 +274,84 @@ export function Report2026() {
         },
         {
           category: "3. Technical test and build results",
-          description: "December 19 record: 141 automated tests and 14 browser E2E tests passed; lint and TypeScript passed; custom-domain build passed.",
+          description:
+            "December 19 record: 141 automated tests and 14 browser E2E tests passed; lint and TypeScript passed; custom-domain build passed.",
           date: "December 19, 2026",
           evidenceStatus: "Self-reported / internal record",
         },
         {
           category: "3. Technical test and build results",
-          description: "December 20 Academy completion record: 148 automated tests passed; lint and TypeScript passed; custom-domain build passed; 93 static routes generated.",
+          description:
+            "December 20 Academy completion record: 148 automated tests passed; lint and TypeScript passed; custom-domain build passed; 93 static routes generated.",
           date: "December 20, 2026",
           evidenceStatus: "Self-reported / internal record",
         },
         {
           category: "4. dApp and blockchain verification",
-          description: "Public dApp interface endpoint and Celo Sepolia Testnet configuration; Chain ID 11142220.",
+          description:
+            "Public dApp interface endpoint and Celo Sepolia Testnet configuration; Chain ID 11142220.",
           evidenceStatus: "Verified public evidence",
           href: "https://app.celoht.com/",
           linkLabel: "Official dApp",
         },
         {
           category: "4. dApp and blockchain verification",
-          description: "December 19 read-only network and contract bytecode checks. These do not establish wallet signing or state-changing transactions.",
+          description:
+            "December 19 read-only network and contract bytecode checks. These do not establish wallet signing or state-changing transactions.",
           date: "December 19, 2026",
           evidenceStatus: "Self-reported / internal record",
         },
         {
           category: "5. Community engagement documentation",
-          description: "The 472 guidance/accompaniment figure is a community reporting estimate. It excludes dApp users, verified wallet holders, customers, and transactions.",
+          description:
+            "The 472 guidance/accompaniment figure is a community reporting estimate. It excludes dApp users, verified wallet holders, customers, and transactions.",
           evidenceStatus: "Self-reported / internal record",
         },
         {
           category: "6. Agent Network records",
-          description: "Initial cohort: 38 participants (23 Haiti, 15 diaspora). Year-end active contributors: 9 (1 Haiti, 1 Brazil, 3 Chile, 4 United States). Participation was voluntary and unpaid.",
+          description:
+            "Initial cohort: 38 participants (23 Haiti, 15 diaspora). Year-end active contributors: 9 (1 Haiti, 1 Brazil, 3 Chile, 4 United States). Participation was voluntary and unpaid.",
           evidenceStatus: "Self-reported / internal record",
         },
         {
           category: "7. Reforestation documentation",
-          description: "Public CeloHT Facebook post documenting an existing nursery with seedlings and prepared planting areas.",
+          description:
+            "Public CeloHT Facebook post documenting an existing nursery with seedlings and prepared planting areas.",
           date: "June 11, 2026",
           evidenceStatus: "Verified public evidence",
         },
         {
           category: "7. Reforestation documentation",
-          description: "April 12, 2027 planting activity is a future planned milestone, not a completed 2026 activity.",
+          description:
+            "April 12, 2027 planting activity is a future planned milestone, not a completed 2026 activity.",
           date: "Planned for April 12, 2027",
           evidenceStatus: "Self-reported / internal record",
         },
         {
           category: "8. Academy content and academic-review status",
-          description: "December 20 audit: 60 courses, 12 categories, 3,640 lesson positions per language, and 18,200 language-position entries. None of the 60 courses passed the complete publication audit.",
+          description:
+            "December 20 audit: 60 courses, 12 categories, 3,640 lesson positions per language, and 18,200 language-position entries. None of the 60 courses passed the complete publication audit.",
           date: "December 20, 2026",
           evidenceStatus: "Self-reported / internal record",
         },
         {
           category: "8. Academy content and academic-review status",
-          description: "Five language options are recorded as supported, but the audit recorded no course declaring complete professional translation or professional review and no academically approved and published lesson pages.",
+          description:
+            "Five language options are recorded as supported, but the audit recorded no course declaring complete professional translation or professional review and no academically approved and published lesson pages.",
           evidenceStatus: "Self-reported / internal record",
         },
         {
           category: "9. Partnership documentation",
-          description: "FreClean is identified as Strategic Collaborator (Prospective) in the applicable partnership classification. No public Partnership Registry change is represented as evidence of an upgrade.",
+          description:
+            "FreClean is identified as Strategic Collaborator (Prospective) in the applicable partnership classification. No public Partnership Registry change is represented as evidence of an upgrade.",
           evidenceStatus: "Self-reported / internal record",
           href: "https://freclean.com/",
           linkLabel: "FreClean official website",
         },
         {
           category: "9. Partnership documentation",
-          description: "FreClean is an independent Haiti-based cleaning services and household-care products business founded in Léogâne on April 16, 2025.",
+          description:
+            "FreClean is an independent Haiti-based cleaning services and household-care products business founded in Léogâne on April 16, 2025.",
           date: "Founded April 16, 2025",
           evidenceStatus: "Verified public evidence",
           href: "https://freclean.com/",
@@ -332,14 +359,16 @@ export function Report2026() {
         },
         {
           category: "9. Partnership documentation",
-          description: "Danmante is a separate open-source digital healthcare platform connecting patients with licensed nurses and certified pharmacies. Jurisdiction-aware service status is not represented as fully operational without evidence.",
+          description:
+            "Danmante is a separate open-source digital healthcare platform connecting patients with licensed nurses and certified pharmacies. Jurisdiction-aware service status is not represented as fully operational without evidence.",
           evidenceStatus: "Verified public evidence",
           href: "https://danmmante.com/",
           linkLabel: "Danmante official website",
         },
         {
           category: "10. Planned activities and future milestones",
-          description: "The 2027 roadmap remains conditional: dApp reliability, backend follow-up, Sepolia verification, Academy review, responsible Agent Network development, and Léogâne reforestation work.",
+          description:
+            "The 2027 roadmap remains conditional: dApp reliability, backend follow-up, Sepolia verification, Academy review, responsible Agent Network development, and Léogâne reforestation work.",
           evidenceStatus: "Verified repository evidence",
           href: "https://celoht.com/roadmap",
           linkLabel: "CeloHT roadmap",
@@ -411,22 +440,36 @@ export function Report2026() {
                           <p className="font-mono text-[0.62rem] uppercase tracking-[0.12em] text-gold-800">
                             {item.category}
                           </p>
-                          <p className="mt-2 text-sm leading-6">{item.description}</p>
+                          <p className="mt-2 text-sm leading-6">
+                            {item.description}
+                          </p>
                           <div className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-xs">
                             {item.date && (
                               <span>
-                                <strong>Date:</strong> {item.date}
+                                <strong>{text("Date", locale)}:</strong>{" "}
+                                {item.date}
                               </span>
                             )}
                             <span>
-                              <strong>Evidence status:</strong> {item.evidenceStatus}
+                              <strong>
+                                {text("Evidence status", locale)}:
+                              </strong>{" "}
+                              {item.evidenceStatus}
                             </span>
                             {item.href && (
                               <a
                                 className="font-semibold text-gold-800 underline decoration-gold-800/30 underline-offset-4 hover:text-gold-600"
                                 href={item.href}
-                                target={item.href.startsWith("http") ? "_blank" : undefined}
-                                rel={item.href.startsWith("http") ? "noopener noreferrer" : undefined}
+                                target={
+                                  item.href.startsWith("http")
+                                    ? "_blank"
+                                    : undefined
+                                }
+                                rel={
+                                  item.href.startsWith("http")
+                                    ? "noopener noreferrer"
+                                    : undefined
+                                }
                               >
                                 {item.linkLabel ?? "View source"}
                               </a>

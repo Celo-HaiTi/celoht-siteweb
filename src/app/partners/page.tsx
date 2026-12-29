@@ -87,7 +87,9 @@ export default function PartnersPage() {
             </div>
             <div>
               <p className="font-mono text-[10px] uppercase tracking-[0.22em] text-gold-800 dark:text-gold-300">
-                <LocalizedText>Strategic Collaborator (Prospective)</LocalizedText>
+                <LocalizedText>
+                  Strategic Collaborator (Prospective)
+                </LocalizedText>
               </p>
               <h2 className="mt-3 font-display text-3xl font-semibold tracking-tight text-navy-950 dark:text-parchment-100 sm:text-4xl">
                 FreClean
