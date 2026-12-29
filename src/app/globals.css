@@ -777,6 +777,10 @@ header {
   color: var(--color-primary) !important;
 }
 
+body:not(:has(.celoht-home-page)) main section {
+  background: var(--color-bg) !important;
+}
+
 .rounded-lg.border,
 .rounded-xl.border,
 .rounded-2xl.border,

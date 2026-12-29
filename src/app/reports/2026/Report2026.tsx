@@ -1082,16 +1082,16 @@ export function Report2026() {
           <aside className="lg:sticky lg:top-28 lg:self-start">
             <nav
               aria-label={text("Report contents", locale)}
-              className="rounded-2xl border border-navy-700/15 p-4"
+              className="border-l border-parchment-100/15 pl-4"
             >
-              <p className="font-mono text-[0.62rem] uppercase tracking-[0.16em] text-gold-800">
+              <p className="font-mono text-[0.62rem] uppercase tracking-[0.16em] text-gold-300">
                 {text("Contents", locale)}
               </p>
               <ol className="mt-3 space-y-2 text-sm">
                 {sections.map((section) => (
                   <li key={section.title}>
                     <a
-                      className="block text-ink-soft hover:text-gold-800"
+                      className="block text-parchment-100/70 hover:text-gold-300"
                       href={`#section-${section.eyebrow}`}
                     >
                       {section.eyebrow}. {text(section.title, locale)}
@@ -1101,14 +1101,14 @@ export function Report2026() {
               </ol>
             </nav>
           </aside>
-          <div className="space-y-6">
+          <div className="space-y-12">
             {sections.map((section) => (
               <article
                 id={`section-${section.eyebrow}`}
                 key={section.title}
-                className="scroll-mt-28 rounded-2xl border border-navy-700/12 bg-white p-6 sm:p-8"
+                className="scroll-mt-28 border-b border-parchment-100/15 pb-10 last:border-b-0"
               >
-                <p className="font-mono text-[0.62rem] uppercase tracking-[0.18em] text-gold-800">
+                <p className="font-mono text-[0.62rem] uppercase tracking-[0.18em] text-gold-300">
                   {text("Section", locale)} {section.eyebrow}
                 </p>
                 <h2 className="mt-3 font-display text-2xl font-semibold sm:text-3xl">
@@ -1121,11 +1121,11 @@ export function Report2026() {
                   {section.evidenceItems && (
                     <div className="mt-6 space-y-3">
                       {section.evidenceItems.map((item, index) => (
-                        <article
+                        <div
                           key={`${item.category}-${item.description}-${index}`}
-                          className="rounded-xl border border-navy-700/10 bg-navy-950/[0.018] p-4"
+                          className="border-t border-parchment-100/10 pt-4"
                         >
-                          <p className="font-mono text-[0.62rem] uppercase tracking-[0.12em] text-gold-800">
+                          <p className="font-mono text-[0.62rem] uppercase tracking-[0.12em] text-gold-300">
                             {text(item.category, locale)}
                           </p>
                           <p className="mt-2 text-sm leading-6">
@@ -1146,7 +1146,7 @@ export function Report2026() {
                             </span>
                             {item.href && (
                               <a
-                                className="font-semibold text-gold-800 underline decoration-gold-800/30 underline-offset-4 hover:text-gold-600"
+                                className="font-semibold text-gold-300 underline decoration-gold-300/30 underline-offset-4 hover:text-gold-100"
                                 href={item.href}
                                 target={
                                   item.href.startsWith("http")
@@ -1163,7 +1163,7 @@ export function Report2026() {
                               </a>
                             )}
                           </div>
-                        </article>
+                        </div>
                       ))}
                     </div>
                   )}

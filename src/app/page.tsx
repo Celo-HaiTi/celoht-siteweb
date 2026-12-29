@@ -79,7 +79,7 @@ const ecosystemPaths = [
 
 export default function HomePage() {
   return (
-    <>
+    <div className="celoht-home-page">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
@@ -803,6 +803,6 @@ export default function HomePage() {
           </div>
         </div>
       </section>
-    </>
+    </div>
   );
 }

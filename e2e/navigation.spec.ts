@@ -7,6 +7,33 @@ test.describe("Primary navigation", () => {
     await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
   });
 
+  test("non-home page section backgrounds match the site canvas", async ({
+    page,
+  }) => {
+    await page.goto("/open-source");
+    const openSourceBand = page.locator("main section.bg-forest-700");
+    await expect(openSourceBand).toHaveCount(1);
+    await expect
+      .poll(() =>
+        openSourceBand.evaluate(
+          (element) => getComputedStyle(element).backgroundColor,
+        ),
+      )
+      .toBe("rgb(7, 21, 37)");
+
+    await page.goto("/");
+    const homeBand = page
+      .locator("main > .celoht-home-page section.bg-white")
+      .first();
+    await expect
+      .poll(() =>
+        homeBand.evaluate(
+          (element) => getComputedStyle(element).backgroundColor,
+        ),
+      )
+      .toBe("rgb(13, 33, 55)");
+  });
+
   test("Launch dApp button is visible and points to the dApp", async ({
     page,
   }) => {
