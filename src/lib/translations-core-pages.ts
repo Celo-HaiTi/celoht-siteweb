@@ -627,7 +627,7 @@ export const corePageTranslations: Record<Locale, Dictionary> = {
     "Focus on what’s best for the community as a whole":
       "Konsantre sou sa ki pi bon pou tout kominote a",
     "No harassment, personal attacks, or sexualized language or imagery, in any CeloHT space":
-      "Pa gen arasman, atak pèsonèl, langaj oswa imaj seksyalize nan okenn espas CeloHT",
+      "Pa gen arasman, atak pèsonèl, ni pawòl oswa imaj ki gen karaktè seksyèl nan okenn espas CeloHT",
     Enforcement: "Aplikasyon règ yo",
     "Reports go to": "Voye rapò yo bay",
     "and are reviewed promptly and fairly. The full policy, including our enforcement guideline, is summarized on this page so everyone can review it before de participer.":
@@ -879,7 +879,7 @@ export const corePageTranslations: Record<Locale, Dictionary> = {
     "CeloHT's explicit policy that it has not created, issued, or planned a CeloHT token.":
       "Règleman klè CeloHT ki di li pa kreye, emèt oswa planifye yon token CeloHT.",
     "CeloHT has not created, issued, or planned a native project token of its own. This policy is published separately so the position is easy to find and independently evaluate.":
-      "CeloHT pa kreye, emèt oswa planifye pwòp token natif pwojè pa li. Nou pibliye règleman sa a apa pou pozisyon an fasil pou jwenn epi pou moun ka evalye l poukont yo.",
+      "CeloHT pa kreye, emèt, ni prevwa emèt yon token pa li. Nou pibliye règleman sa a apa pou tout moun ka jwenn li fasil epi verifye pozisyon nou.",
     "What the policy means": "Sa règleman an vle di",
     "CeloHT is not a blockchain, Layer 1 network, token project, speculative investment product, or native-coin issuer.":
       "CeloHT pa yon blokchèn, yon rezo Layer 1, yon pwojè token, yon pwodui envestisman espekilatif oswa yon moun k ap emèt pyès natif.",
@@ -913,11 +913,11 @@ export const corePageTranslations: Record<Locale, Dictionary> = {
       "Rebwazman vini twazyèm, se pa paske li gen mwens enpòtans, men paske se poto ki pi konekte dirèkteman ak sekirite ekonomik alontèm menm kominote de premye poto yo sèvi yo.",
     "A community initiative, not a company":
       "Yon inisyativ kominote, pa yon konpayi",
-    "Clarity first": "Klate an premye",
+    "Clarity first": "Klète anvan tout bagay",
     "What CeloHT is not": "Sa CeloHT pa ye",
-    "From Léogâne outward": "Soti Leogàn pou gaye",
+    "From Léogâne outward": "Soti Leyogàn pou rive pi lwen",
     "CeloHT is a community-driven, open-source initiative built on top of the Celo ecosystem. It exists to expand financial inclusion through three permanent pillars: education, a decentralized network of community agents, and reforestation. This website is the public place to understand the mission, programs, safeguards, and progress. CeloHT is rooted in Haiti, with Haiti as its starting point and real-world context, while its open-source infrastructure is designed for broader applicability as the ecosystem develops.":
-      "CeloHT se yon inisyativ kominote ak sous louvri ki bati sou ekosistèm Celo. Li egziste pou elaji enklizyon finansye a atravè twa poto pèmanan: edikasyon, yon rezo ajan kominote desantralize, ak rebwazman. Sit sa a se kote piblik la pou konprann misyon an, pwogram yo, pwoteksyon yo ak pwogrè yo. CeloHT rasin li an Ayiti, Ayiti se pwen depa ak kontèks lavi reyèl li, pandan enfrastrikti sous louvri li fèt pou ka sèvi pi lwen pandan ekosistèm nan ap grandi.",
+      "CeloHT se yon inisyativ sous louvri ki soti nan kominote a epi ki bati sou ekosistèm Celo. Nou travay pou elaji enklizyon finansye atravè twa poto mitan: edikasyon, yon rezo ajan kominotè desantralize, ak rebwazman. Sit sa a se espas piblik kote moun ka dekouvri misyon nou, pwogram nou yo, mezi pwoteksyon nou yo ak pwogrè nou fè. CeloHT pran rasin li ann Ayiti; peyi a se pwen depa ak reyalite inisyativ la chita sou li. Pandan ekosistèm nan ap devlope, enfrastrikti sous louvri nou an fèt pou sèvi pi lwen pase yon sèl peyi.",
     "This website does not use tracking cookies or third-party analytics - see our":
       "Sit entènèt sa a pa itilize bonbon pou swiv moun ni zouti analiz twazyèm pati, gade règleman nou an",
     "View the roadmap": "Gade plan travay la",

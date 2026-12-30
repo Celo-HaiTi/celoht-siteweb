@@ -24,7 +24,7 @@ export const portugueseTranslations: Record<string, string> = {
   "A community initiative, not a company":
     "Uma iniciativa comunitária, não uma empresa",
   "CeloHT is a community-driven, open-source initiative built on top of the Celo ecosystem. It exists to expand financial inclusion through three permanent pillars: education, a decentralized network of community agents, and reforestation. This website is the public place to understand the mission, programs, safeguards, and progress. CeloHT is rooted in Haiti, with Haiti as its starting point and real-world context, while its open-source infrastructure is designed for broader applicability as the ecosystem develops.":
-    "CeloHT é uma iniciativa de código aberto voltada para a comunidade, construída sobre o ecossistema Celo. Existe para ampliar a inclusão financeira por meio de três pilares permanentes: educação, rede descentralizada de agentes comunitários e reflorestamento. Este site é o local público para compreender a missão, os programas, as salvaguardas e o progresso. CeloHT está enraizado no Haiti, tendo o Haiti como ponto de partida e contexto do mundo real, enquanto a sua infraestrutura de código aberto é projetada para uma aplicabilidade mais ampla à medida que o ecossistema se desenvolve.",
+    "A CeloHT é uma iniciativa de código aberto, construída com a comunidade sobre o ecossistema Celo. Seu objetivo é ampliar a inclusão financeira por meio de três pilares permanentes: educação, uma rede descentralizada de agentes comunitários e reflorestamento. Este site é o espaço público para conhecer nossa missão, nossos programas, nossas medidas de proteção e nosso progresso. A CeloHT tem raízes no Haiti, que é seu ponto de partida e contexto real. Sua infraestrutura de código aberto foi pensada para ser útil em outros lugares à medida que o ecossistema se desenvolve.",
   "We’re explicit about what CeloHT is not, because the distinction matters, both legally and to the communities we serve, many of whom have seen fintech and crypto projects overpromise before.":
     "Somos explícitos sobre o que CeloHT não é, porque a distinção é importante, tanto legalmente quanto para as comunidades que atendemos, muitas das quais já viram projetos de fintech e criptografia prometerem demais antes.",
   "Clarity first": "Clareza em primeiro lugar",
@@ -75,7 +75,7 @@ export const portugueseTranslations: Record<string, string> = {
     "A auditoria automatizada de acessibilidade (por exemplo, axe-core em CI) ainda não está conectada ao nosso pipeline. Acompanhamos esse ponto no roteiro técnico do site.",
   "Reporting an issue": "Relatando um problema",
   "Have you encountered an accessibility barrier? Contact us through the":
-    "Você encontrou uma barreira de acessibilidade? Contate-nos através do",
+    "Encontrou alguma barreira de acessibilidade? Fale conosco pelo",
   Support: "Suporte",
   "Support community action and local entrepreneurship.":
     "Apoiar a ação comunitária e o empreendedorismo local.",
@@ -87,7 +87,7 @@ export const portugueseTranslations: Record<string, string> = {
   "Trust is a human problem, not just a design problem":
     "A confiança é um problema humano, não apenas um problema de design",
   "An app alone doesn't build confidence in a new financial tool. A trained person in the community can. That's the purpose of CeloHT's agent network. Current Agent Network work remains planned and in development, with operational status reported only when supported by clear public evidence.":
-    "Um aplicativo por si só não cria confiança em uma nova ferramenta financeira. Uma pessoa treinada na comunidade pode. Esse é o propósito da rede de agentes da CeloHT. O trabalho actual da Rede de Agentes continua planeado e em desenvolvimento, sendo o estado operacional comunicado apenas quando apoiado por provas públicas claras.",
+    "Um aplicativo, por si só, não gera confiança em uma nova ferramenta financeira. Uma pessoa capacitada da própria comunidade pode fazer isso. Esse é o propósito da Rede de Agentes da CeloHT. O trabalho ainda está em fase de planejamento e desenvolvimento; só divulgamos seu status operacional quando há evidências públicas claras.",
   "2026 participation": "Participação em 2026",
   "Initial cohort and active contribution":
     "Coorte inicial e contribuição ativa",
@@ -118,10 +118,10 @@ export const portugueseTranslations: Record<string, string> = {
     "Padrões específicos projetados para proteger os usuários da exploração.",
   "Becoming an agent": "Tornando-se um agente",
   "Four steps": "Quatro etapas",
-  "Connection to Reforestation": "Conexão com o Reflorestamento",
+  "Connection to Reforestation": "Relação com o reflorestamento",
   "Many agents wear two hats": "Muitos agentes usam dois chapéus",
   "Some community agents also take on responsibility for coordinating local reforestation activity, creating a direct operational link between financial inclusion and environmental sustainability.":
-    "Alguns agentes comunitários também assumem a responsabilidade pela coordenação da actividade local de reflorestação, criando uma ligação operacional directa entre a inclusão financeira e a sustentabilidade ambiental.",
+    "Alguns agentes comunitários também ajudam a coordenar o reflorestamento local, conectando diretamente a inclusão financeira à sustentabilidade ambiental.",
   "Interested in becoming an agent?": "Interessado em se tornar um agente?",
   "Reach out through our community channels to learn about the current education cohort in your area.":
     "Entre em contato por meio de nossos canais comunitários para saber mais sobre o atual grupo educacional em sua área.",
@@ -232,7 +232,7 @@ export const portugueseTranslations: Record<string, string> = {
   "DApp technical documentation": "Documentação técnica do DApp",
   "Deployment and Availability": "Implantação e Disponibilidade",
   "CeloHT separates a public product entry point from claims about deployment status. This page explains what users can verify and where availability may still be limited.":
-    "CeloHT separa um ponto de entrada de produto público de declarações sobre o status de implantação. Esta página explica o que os usuários podem verificar e onde a disponibilidade ainda pode ser limitada.",
+    "A CeloHT diferencia o acesso público ao produto de afirmações sobre seu estágio de implantação. Esta página explica o que as pessoas podem verificar e em que pontos a disponibilidade ainda pode ser limitada.",
   "The current website provides a single Launch CeloHT DApp destination. Use it to open the product and review the wallet, network, and safety context before taking action.":
     "O site atual fornece um único destino Launch CeloHT DApp. Use-o para abrir o produto e revisar a carteira, a rede e o contexto de segurança antes de agir.",
   "The current DApp and contract deployment path is documented as Celo Sepolia, chain ID 11142220. Consult the official smart-contract repository for the current deployment manifest and verification evidence. Mainnet is not enabled or claimed; any future deployment requires independent audit and operational approval.":
@@ -384,30 +384,30 @@ export const portugueseTranslations: Record<string, string> = {
   "Published policy identifies education material, agent-network operations, and reforestation as core uses. The long-term direction is to reduce dependence on grants through reasonable, transparent service fees within the agent network while keeping claims tied to verified reporting.":
     "A política publicada identifica material educativo, operações de rede de agentes e reflorestamento como usos principais. A direção a longo prazo é reduzir a dependência de subvenções através de taxas de serviço razoáveis ​​e transparentes dentro da rede de agentes, mantendo ao mesmo tempo as reclamações vinculadas a relatórios verificados.",
   "Financial transparency is connected to governance and public reporting. See":
-    "A transparência financeira está ligada à governação e aos relatórios públicos. Veja",
+    "A transparência financeira está ligada à governança e à prestação de contas ao público. Consulte",
   "Financial Transparency": "Transparência Financeira",
   "for the public reporting model and": "para o modelo de relatório público e",
   "for decision responsibilities.": "para responsabilidades de decisão.",
   "Clear accountability today, a path to decentralization":
     "Responsabilidade clara hoje, um caminho para a descentralização",
   "CeloHT is meant to be governed by its community, not run top-down. This model keeps decisions transparent, accountable, and aligned with our three founding pillars.":
-    "CeloHT foi criado para ser governado por sua comunidade, e não administrado de cima para baixo. Este modelo mantém as decisões transparentes, responsáveis ​​e alinhadas com os nossos três pilares fundadores.",
+    "A CeloHT deve ser governada por sua comunidade, não de cima para baixo. Esse modelo mantém as decisões transparentes, sujeitas à prestação de contas e alinhadas aos três pilares que deram origem à iniciativa.",
   Structure: "Estrutura",
   "Core governance model": "Modelo central de governança",
   Founder: "Fundador",
   "Johnny Dubic is CeloHT's Founder. Founder status is historical and institutional recognition. It does not create automatic voting rights, governance-council membership, treasury authority, veto power, or unilateral decision-making authority.":
-    "Johnny Dubic é o fundador da CeloHT. O status de fundador é um reconhecimento histórico e institucional. Não cria direitos de voto automáticos, adesão ao conselho de governação, autoridade do tesouro, poder de veto ou autoridade de tomada de decisão unilateral.",
+    "Johnny Dubic é o fundador da CeloHT. Esse título é um reconhecimento histórico e institucional. Não lhe confere automaticamente direito a voto, assento no Conselho de Governança, autoridade sobre o tesouro, poder de veto nem poder para tomar decisões unilateralmente.",
   "Proposal authors": "Autores da proposta",
   "Individuals may propose ideas or initiate proposals in a public, reviewable process. A proposal remains a proposal until the documented collective process reaches a decision.":
     "Os indivíduos podem propor ideias ou iniciar propostas num processo público e passível de revisão. Uma proposta permanece uma proposta até que o processo coletivo documentado chegue a uma decisão.",
   "Community participants": "Participantes da comunidade",
   "Community members, contributors, maintainers, and working-group participants review proposals, deliberate publicly, and help shape the final governance outcome.":
-    "Os membros da comunidade, os contribuidores, os mantenedores e os participantes dos grupos de trabalho analisam as propostas, deliberam publicamente e ajudam a moldar o resultado final da governação.",
+    "As pessoas da comunidade, quem contribui e mantém o projeto e os participantes dos grupos de trabalho analisam as propostas, debatem-nas publicamente e ajudam a definir as decisões de governança.",
   "Governance Council": "Conselho de Governança",
   "Highest ongoing collective decision-making body":
     "Órgão máximo de decisão coletiva permanente",
   "The Governance Council is the highest ongoing collective decision-making body in the current public governance model. Authority is exercised through documented process, review, and accountability, not unilateral founder control.":
-    "O Conselho de Governação é o mais alto órgão de decisão colectiva no actual modelo de governação pública. A autoridade é exercida por meio de processos documentados, revisão e responsabilização, e não por controle unilateral do fundador.",
+    "No modelo público de governança atual, o Conselho de Governança é a instância permanente mais alta de decisão coletiva. A autoridade é exercida por meio de processos documentados, análise e prestação de contas, não pelo controle unilateral do fundador.",
   "Decision-making": "Tomada de decisão",
   "Proposal, review, and collective decision":
     "Proposta, revisão e decisão coletiva",
@@ -418,10 +418,10 @@ export const portugueseTranslations: Record<string, string> = {
     "Uma submissão pública e passível de revisão que ainda não é uma decisão oficial.",
   Deliberation: "Deliberação",
   "Public discussion, review, and refinement under the documented governance process.":
-    "Discussão pública, revisão e refinamento no âmbito do processo de governação documentado.",
+    "Debate público, análise e aprimoramento conforme o processo de governança documentado.",
   Decision: "Decisão",
   "A documented outcome reached through the collective governance process; no single person may declare it unilaterally.":
-    "Um resultado documentado alcançado através do processo de governação colectiva; nenhuma pessoa pode declará-lo unilateralmente.",
+    "Uma decisão documentada, alcançada pelo processo coletivo de governança. Ninguém pode declará-la unilateralmente.",
   "No governance token": "Nenhum token de governança",
   "Role-based, not token-weighted":
     "Baseado em função, não ponderado por token",
@@ -518,7 +518,7 @@ export const portugueseTranslations: Record<string, string> = {
   "The agent network comes second because trust is a human problem, not just a design problem. An app alone doesn’t build confidence in a new financial tool; a trained person from the community does.":
     "A rede de agentes vem em segundo lugar porque a confiança é um problema humano, não apenas um problema de design. Um aplicativo por si só não cria confiança em uma nova ferramenta financeira; uma pessoa treinada da comunidade faz.",
   "Reforestation is third, not because it matters less, but because it’s the pillar most directly tied to the long-term economic security of the same communities the first two pillars serve.":
-    "A reflorestação vem em terceiro lugar, não porque tenha menos importância, mas porque é o pilar mais diretamente ligado à segurança económica a longo prazo das mesmas comunidades que os dois primeiros pilares servem.",
+    "O reflorestamento vem em terceiro lugar, não por ser menos importante, mas por estar mais diretamente ligado à segurança econômica de longo prazo das mesmas comunidades atendidas pelos outros dois pilares.",
   "Mission in practice": "Missão na prática",
   "Creole-language curriculum on financial literacy, blockchain and Web3 fundamentals, and hands-on Valora/USDm use.":
     "Currículo em língua crioula sobre alfabetização financeira, fundamentos de blockchain e Web3 e uso prático de Valora/USDm.",
@@ -547,7 +547,7 @@ export const portugueseTranslations: Record<string, string> = {
   "CeloHT governance is role-based and is not token-weighted.":
     "A governança CeloHT é baseada em funções e não é ponderada por tokens.",
   "Projects in the crypto and fintech space can change direction without making that change easy to find. A standalone policy makes any future departure visible, deliberate, and subject to the published governance process.":
-    "Projetos no espaço criptográfico e fintech podem mudar de direção sem tornar essa mudança fácil de encontrar. Uma política autónoma torna qualquer desvio futuro visível, deliberado e sujeito ao processo de governação publicado.",
+    "Projetos de cripto e fintech podem mudar de rumo sem deixar essa mudança clara. Uma política própria torna qualquer alteração futura visível e deliberada, além de sujeita ao processo de governança publicado.",
   "Any change would require the governance process, public discussion, and the applicable comment period. Until an official public change is documented, this no-token policy remains the CeloHT position.":
     "Qualquer mudança exigiria o processo de governança, discussão pública e o período de comentários aplicável. Até que uma mudança pública oficial seja documentada, esta política de não token continua sendo a posição da CeloHT.",
   "This page hasn’t taken root yet": "Esta página ainda não criou raízes",
@@ -559,7 +559,7 @@ export const portugueseTranslations: Record<string, string> = {
   "Open by design. Documented for transparency. Built for long-term public value.":
     "Aberto por design. Documentado para transparência. Construído para valor público de longo prazo.",
   "CeloHT develops and documents its public infrastructure, research, policies and ecosystem resources through an open and transparent model designed to make the project understandable, inspectable and accountable.":
-    "A CeloHT desenvolve e documenta a sua infraestrutura pública, investigação, políticas e recursos ecossistémicos através de um modelo aberto e transparente concebido para tornar o projeto compreensível, inspecionável e responsável.",
+    "A CeloHT desenvolve e documenta sua infraestrutura pública, suas pesquisas, políticas e recursos do ecossistema de forma aberta e transparente, para que o projeto seja compreensível, possa ser examinado e preste contas ao público.",
   "Explore Public Resources →": "Explore recursos públicos →",
   "Read the Documentation": "Leia a documentação",
   "Our Open Source Principles": "Nossos princípios de código aberto",
@@ -725,7 +725,7 @@ export const portugueseTranslations: Record<string, string> = {
   "Reforestation work that is measured and reported rather than presented as an unverified claim.":
     "Trabalho de reflorestamento que é medido e relatado em vez de apresentado como uma afirmação não verificada.",
   "A governance model that becomes more decentralized as the community and operating evidence mature.":
-    "Um modelo de governação que se torna mais descentralizado à medida que a comunidade e as evidências operacionais amadurecem.",
+    "Um modelo de governança que se torna mais descentralizado conforme a comunidade cresce e há mais evidências sobre seu funcionamento.",
   "The roadmap is phased because later expansion depends on earlier validation. CeloHT publishes ambition separately from completed results so visitors can understand both the direction and the current limits.":
     "O roteiro é faseado porque a expansão posterior depende da validação anterior. CeloHT publica a ambição separadamente dos resultados concluídos para que os visitantes possam compreender tanto a direção quanto os limites atuais.",
   "CeloHT is more than a website or a dApp.":
@@ -745,11 +745,11 @@ export const portugueseTranslations: Record<string, string> = {
   "We treat land as infrastructure, just like financial access":
     "Tratamos a terra como infraestrutura, assim como o acesso financeiro",
   "Reforestation is a permanent pillar, not a side initiative funded when convenient. The same communities we serve financially are often the ones most exposed to the economic consequences of deforestation. Current reforestation work is framed as evidence-based restoration, with public reporting only when supported by clear records and official reporting periods.":
-    "O reflorestamento é um pilar permanente e não uma iniciativa paralela financiada quando conveniente. As mesmas comunidades que servimos financeiramente são muitas vezes as mais expostas às consequências económicas do desmatamento. O trabalho actual de reflorestação é enquadrado como uma restauração baseada em evidências, com relatórios públicos apenas quando apoiados por registos claros e períodos de relatórios oficiais.",
+    "O reflorestamento é um pilar permanente, não uma iniciativa secundária financiada apenas quando convém. Muitas vezes, as comunidades que apoiamos no acesso financeiro também são as mais expostas às consequências econômicas do desmatamento. Nosso trabalho atual de reflorestamento busca apoiar a recuperação ambiental com base em evidências; só publicamos resultados quando há registros claros e períodos oficiais de prestação de contas.",
   "Why this belongs in a financial initiative":
     "Por que isso pertence a uma iniciativa financeira",
   "Haiti faces serious environmental challenges, including significant deforestation. Communities that depend on agriculture and natural resources feel that impact directly in their economic security. We see environmental health and financial health as connected, not as separate goals competing for attention.":
-    "O Haiti enfrenta sérios desafios ambientais, incluindo uma desflorestação significativa. As comunidades que dependem da agricultura e dos recursos naturais sentem esse impacto directo na sua segurança económica. Vemos a saúde ambiental e a saúde financeira como algo interligado e não como objectivos separados que competem pela atenção.",
+    "O Haiti enfrenta sérios desafios ambientais, entre eles o desmatamento. As comunidades que dependem da agricultura e dos recursos naturais sentem seus efeitos diretamente na própria segurança econômica. Para nós, saúde ambiental e saúde financeira estão conectadas; não são objetivos separados que disputam atenção.",
   "Evidence-based workflow": "Fluxo de trabalho baseado em evidências",
   "Planting activity": "Atividade de plantio",
   "Community-led environmental restoration begins with local planting activity and participation.":
@@ -792,7 +792,7 @@ export const portugueseTranslations: Record<string, string> = {
   "Research as a tool for practical action":
     "A pesquisa como ferramenta para ação prática",
   "Research is used to shape program decisions, not just to document them afterward. That means studying wallets, incentives, trust, training flow, and environmental application in the social contexts that matter.":
-    "A investigação é utilizada para moldar decisões sobre programas e não apenas para as documentar posteriormente. Isso significa estudar carteiras, incentivos, confiança, fluxo de formação e aplicação ambiental nos contextos sociais que importam.",
+    "Usamos a pesquisa para orientar as decisões dos programas, não apenas para registrá-las depois. Isso inclui estudar carteiras digitais, incentivos, confiança, processos de formação e aplicações ambientais nos contextos sociais relevantes.",
   "Where formal publications are not yet complete, CeloHT distinguishes between published work, in-progress studies, and future research priorities. This keeps the website honest and avoids claiming a level of formalization the project has not yet reached.":
     "Onde as publicações formais ainda não estão completas, CeloHT distingue entre trabalhos publicados, estudos em andamento e prioridades de pesquisa futuras. Isso mantém o site honesto e evita reivindicar um nível de formalização que o projeto ainda não atingiu.",
   "In practice, the research layer complements the website’s public documentation: the site explains the mission, the DApp and architecture show the technical system, and the research layer explains the evidence and assumptions behind the model.":
@@ -814,9 +814,9 @@ export const portugueseTranslations: Record<string, string> = {
     "documenta atividades concluídas, infraestrutura existente, envolvimento da comunidade, desenvolvimento de testnet, desafios e trabalho planejado.",
   "Follow progress with context": "Acompanhe o progresso com contexto",
   "Monthly updates and public evidence should distinguish activity from verified outcomes.":
-    "As actualizações mensais e as evidências públicas devem distinguir a actividade dos resultados verificados.",
+    "As atualizações mensais e as evidências públicas devem diferenciar atividades de resultados verificados.",
   "Report privately, never in a public issue":
-    "Reportar de forma privada, nunca em um assunto público",
+    "Faça seu relato em particular, nunca em uma plataforma pública",
   "These are the website's main protections and the confidential way to report a problem.":
     "Estas são as principais proteções do site e a forma confidencial de relatar um problema.",
   Reporting: "Relatórios",
@@ -830,7 +830,7 @@ export const portugueseTranslations: Record<string, string> = {
   Practices: "Práticas",
   "Security headers are configured for supported hosts; static hosting uses the public host policy in":
     "Os cabeçalhos de segurança são configurados para hosts suportados; hospedagem estática usa a política de host público em",
-  "public/_headers": "público/_headers",
+  "public/_headers": "public/_headers",
   "No secrets committed. Environment variables only.":
     "Nenhum segredo cometido. Somente variáveis ​​de ambiente.",
   "Dependency and repository security practices are documented in the public GitHub organization and repository policies.":
@@ -907,7 +907,7 @@ export const portugueseTranslations: Record<string, string> = {
     "Agentes e participantes locais transformam o acesso técnico em alfabetização prática e confiança local. É aqui que o sistema se torna útil em comunidades reais.",
   "Impact and verification layer": "Camada de impacto e verificação",
   "Public data, verifiable records, and a transparent reporting model help distinguish action from aspiration. The architecture is designed so evidence can be checked by participants and observers.":
-    "Dados públicos, registos verificáveis ​​e um modelo de relatórios transparente ajudam a distinguir a acção da aspiração. A arquitetura é projetada para que as evidências possam ser verificadas pelos participantes e observadores.",
+    "Dados públicos, registros verificáveis e uma forma transparente de prestar contas ajudam a diferenciar ações de intenções. A arquitetura permite que participantes e observadores confiram as evidências.",
   "Go deeper into the technical stack": "Aprofunde-se na pilha técnica",
   "Learn how the smart contracts and DApp fit into the design and governance model.":
     "Saiba como os contratos inteligentes e o DApp se enquadram no modelo de design e governança.",
@@ -919,16 +919,16 @@ export const portugueseTranslations: Record<string, string> = {
   "Celo Sepolia testnet, not a mainnet product":
     "Testnet Celo Sepolia, não um produto mainnet",
   "The dApp is undergoing testing on Celo Sepolia (Chain ID 11142220). A December 19, 2026 audit reported 141 automated tests passed, 14 browser end-to-end tests passed, lint and TypeScript checks passed, a custom-domain build passed, and the public endpoint returned HTTP 200. Read-only checks confirmed the configured network and deployed contract code.":
-    "O dApp está em testes no Celo Sepolia (Chain ID 11142220). Uma auditoria de 19 de dezembro de 2026 relatou 141 testes automatizados aprovados, 14 testes ponta a ponta do navegador aprovados, verificações de lint e TypeScript aprovadas, uma construção de domínio personalizado aprovada e o endpoint público retornou HTTP 200. As verificações somente leitura confirmaram a rede configurada e o código do contrato implantado.",
+    "Estamos testando o dApp na Celo Sepolia (Chain ID 11142220). A auditoria de 19 de dezembro de 2026 registrou 141 testes automatizados e 14 testes de ponta a ponta no navegador aprovados. As verificações de lint e TypeScript e o build para o domínio personalizado também foram aprovados, e o endpoint público respondeu com HTTP 200. Verificações somente de leitura confirmaram a rede configurada e o código do contrato implantado.",
   "Backend health returned HTTP 503 because the rate-limit store was unavailable. These checks do not verify successful real wallet-signing operations or state-changing blockchain transactions. The dApp remains in testnet development, not a fully operational mainnet product.":
-    "A integridade do back-end retornou HTTP 503 porque o armazenamento com limite de taxa não estava disponível. Essas verificações não verificam operações reais de assinatura de carteira bem-sucedidas ou transações de blockchain que alteram o estado. O dApp permanece em desenvolvimento de rede de teste, não como um produto de rede principal totalmente operacional.",
+    "A verificação de integridade do backend retornou HTTP 503 porque o armazenamento usado para limitar as requisições estava indisponível. Esses testes não confirmam que assinaturas reais de transações pela carteira funcionem, nem que transações que alteram o estado da blockchain sejam bem-sucedidas. O dApp continua em desenvolvimento na rede de testes; ainda não é um produto plenamente operacional na rede principal.",
   "Core infrastructure": "Infraestrutura central",
   "The infrastructure layer": "A camada de infraestrutura",
   "Not a permanent, exclusive choice":
     "Não é uma escolha permanente e exclusiva",
   "Governed, not assumed": "Governado, não assumido",
   "Celo and Valora are our current standard, but we’re aware the crypto ecosystem keeps evolving. Any change to this foundational technology has to go through our governance process and be documented publicly.":
-    "Celo e Valora são nosso padrão atual, mas sabemos que o ecossistema criptográfico continua evoluindo. Qualquer alteração a esta tecnologia fundamental tem de passar pelo nosso processo de governação e ser documentada publicamente.",
+    "Celo e Valora são nossas referências atuais, mas sabemos que o ecossistema cripto continua evoluindo. Qualquer mudança nessa base tecnológica deve passar pelo nosso processo de governança e ser documentada publicamente.",
   "See the architecture behind it": "Veja a arquitetura por trás disso",
   "Our public documentation covers the technical layers of the CeloHT ecosystem in full detail.":
     "Nossa documentação pública cobre detalhadamente as camadas técnicas do ecossistema CeloHT.",
@@ -941,7 +941,7 @@ export const portugueseTranslations: Record<string, string> = {
   "Programmable infrastructure for transparent digital payments, community services, education, and measurable impact across the Celo ecosystem.":
     "Infraestrutura programável para pagamentos digitais transparentes, serviços comunitários, educação e impacto mensurável em todo o ecossistema Celo.",
   "CeloHT uses smart contracts as a programmable infrastructure layer for coordinating digital payments, agent-based services, education initiatives, donations, and impact-oriented activities. The architecture is designed to provide transparent, verifiable, and permission-aware interactions onchain.":
-    "CeloHT usa contratos inteligentes como uma camada de infraestrutura programável para coordenar pagamentos digitais, serviços baseados em agentes, iniciativas educacionais, doações e atividades orientadas para o impacto. A arquitetura foi projetada para fornecer interações transparentes, verificáveis ​​e com reconhecimento de permissão na cadeia.",
+    "A CeloHT usa contratos inteligentes como uma camada de infraestrutura programável para coordenar pagamentos digitais, serviços de agentes, iniciativas educacionais, doações e ações de impacto. A arquitetura foi concebida para permitir interações na blockchain transparentes, verificáveis e controladas por permissões.",
   "Modular by design": "Modular por design",
   "Permission-aware": "Consciente de permissão",
   "Core components": "Componentes principais",
@@ -1032,18 +1032,18 @@ export const portugueseTranslations: Record<string, string> = {
   "Clear public reporting without sharing sensitive private detail":
     "Relatórios públicos claros sem compartilhar detalhes privados confidenciais",
   "CeloHT is not a token project and does not promise financial returns. This page explains how the organization addresses funding, donations, and allocation in a way that is understandable and accountable.":
-    "CeloHT não é um projeto simbólico e não promete retorno financeiro. Esta página explica como a organização aborda o financiamento, as doações e a alocação de uma forma compreensível e responsável.",
+    "A CeloHT não é um projeto de token nem promete retorno financeiro. Esta página explica como a organização trata de financiamento, doações e destinação de recursos de forma clara e responsável.",
   "What this includes": "O que isso inclui",
   "The public-facing model": "O modelo voltado para o público",
   "Key principle": "Princípio-chave",
   "No hidden allocation": "Nenhuma alocação oculta",
   "Transparency is more important than perfect reporting in one moment. The goal is to make the logic of funding and allocation understandable to ordinary users, even when a project does not publish every internal financial detail in public.":
-    "A transparência é mais importante do que relatórios perfeitos num só momento. O objetivo é tornar a lógica de financiamento e alocação compreensível para os utilizadores comuns, mesmo quando um projeto não publica todos os detalhes financeiros internos em público.",
+    "A transparência importa mais do que um relatório pontual perfeito. Queremos que qualquer pessoa entenda como os recursos são obtidos e destinados, mesmo quando um projeto não divulga todos os detalhes financeiros internos.",
   "That means distinguishing between genuinely public information, operationally sensitive information, and future reporting priorities. CeloHT does not invent revenue, user growth, or treasury figures it cannot verify.":
     "Isso significa distinguir entre informações genuinamente públicas, informações operacionalmente sensíveis e prioridades futuras de relatórios. CeloHT não inventa receitas, crescimento de usuários ou números de tesouraria que não possa verificar.",
   "Need the governance context?": "Precisa do contexto de governança?",
   "Budgeting, decision-making, and public accountability are tied directly to the project’s governance model.":
-    "A orçamentação, a tomada de decisões e a responsabilização pública estão directamente ligadas ao modelo de governação do projecto.",
+    "O orçamento, as decisões e a prestação de contas ao público estão diretamente ligados ao modelo de governança do projeto.",
   "On-chain transparency": "Transparência na cadeia",
   "Public records, when the data is genuinely public":
     "Registros públicos, quando os dados são genuinamente públicos",
@@ -1061,7 +1061,7 @@ export const portugueseTranslations: Record<string, string> = {
   "Need the broader accountability framework?":
     "Precisa de um quadro de responsabilização mais amplo?",
   "Financial transparency, governance, and security practices are all part of the same public accountability model.":
-    "A transparência financeira, a governação e as práticas de segurança fazem parte do mesmo modelo de responsabilização pública.",
+    "A transparência financeira, a governança e as práticas de segurança fazem parte do mesmo modelo de prestação de contas ao público.",
   "Radical transparency is a mechanism, not a slogan":
     "A transparência radical é um mecanismo, não um slogan",
   "An organization asking communities to trust it with financial education should be auditable, not opaque. Here's specifically how we keep it that way.":
@@ -1126,7 +1126,7 @@ export const portugueseTranslations: Record<string, string> = {
   "Access without understanding is a liability, not a benefit. A tool handed over without education creates new risks instead of solving old ones.":
     "O acesso sem compreensão é uma desvantagem, não um benefício. Uma ferramenta entregue sem educação cria novos riscos em vez de resolver os antigos.",
   "Financial development and environmental health aren’t separate tracks. Communities whose security depends on land can’t be served by an initiative that ignores deforestation.":
-    "O desenvolvimento financeiro e a saúde ambiental não são caminhos separados. As comunidades cuja segurança depende da terra não podem ser servidas por uma iniciativa que ignore a desflorestação.",
+    "O desenvolvimento financeiro e a saúde ambiental caminham juntos. Uma iniciativa que ignora o desmatamento não atende às comunidades cuja segurança depende da terra.",
   "By 2030": "Até 2030",
   "What success looks like": "Como é o sucesso",
   "Thousands of people who’ve completed financial and Web3 training in Haitian Creole":
@@ -1136,7 +1136,7 @@ export const portugueseTranslations: Record<string, string> = {
   "Thousands of trees planted and tracked through community-led reforestation work":
     "Milhares de árvores plantadas e rastreadas através de trabalho de reflorestamento liderado pela comunidade",
   "A governance model mature enough that other community initiatives look to it as a reference":
-    "Um modelo de governação suficientemente maduro para que outras iniciativas comunitárias o considerem como referência",
+    "Um modelo de governança sólido o bastante para servir de referência a outras iniciativas comunitárias",
   "From vision to phases": "Da visão às fases",
   "Our roadmap turns this vision into concrete, dated milestones across four phases.":
     "Nosso roteiro transforma essa visão em marcos concretos e datados em quatro fases.",

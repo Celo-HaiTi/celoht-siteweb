@@ -830,7 +830,7 @@ const entries = [
   [
     "CeloHT combines Haitian context, open-source technology, and institutional clarity. This page gives the public language and visual basics needed to represent the project accurately.",
     "CeloHT associe le contexte haïtien, la technologie open source et la clarté institutionnelle. Cette page présente les éléments de langage et les bases visuelles nécessaires pour représenter fidèlement le projet.",
-    "CeloHT mete ansanm kontèks ayisyen an, teknoloji sous ouvè ak klète enstitisyonèl. Paj sa a bay langaj piblik ak baz vizyèl ki nesesè pou prezante pwojè a avèk presizyon.",
+    "CeloHT mete ansanm kontèks ayisyen an, teknoloji sous ouvè ak klète enstitisyonèl. Paj sa a esplike kijan nou prezante pwojè a an piblik epi li bay baz vizyèl pou moun dekri l avèk presizyon.",
     "CeloHT combina el contexto haitiano, la tecnología de código abierto y la claridad institucional. Esta página presenta el lenguaje público y los elementos visuales básicos para representar el proyecto con precisión.",
   ],
   ["The mark", "Le logo", "Mak la", "El logotipo"],
@@ -1206,7 +1206,7 @@ const entries = [
   [
     "Financial inclusion efforts often fail at the last mile. Not because the technology doesn't work, but because it arrives without the trust, language, and understanding a community needs to use it safely. We've seen this pattern play out in Haiti before - projects built by outsiders, rarely explained in Haitian Creole, and almost never accompanied by a real, sustained education effort.",
     "Les initiatives d’inclusion financière échouent souvent au dernier maillon. Non pas parce que la technologie ne fonctionne pas, mais parce qu’elle arrive sans la confiance, la langue ni la compréhension dont une communauté a besoin pour l’utiliser sans risque. Nous avons déjà observé ce phénomène en Haïti : des projets conçus par des personnes extérieures, rarement expliqués en créole haïtien et presque jamais accompagnés d’un véritable effort de formation durable.",
-    "Souvan, efò pou enklizyon finansye yo echwe nan dènye etap la. Se pa paske teknoloji a pa mache, men paske li rive san konfyans, san langaj ak san konpreyansyon yon kominote bezwen pou itilize l san danje. Nou deja wè sa ann Ayiti: moun deyò bati pwojè yo, yo raman esplike yo an kreyòl ayisyen, epi prèske pa janm gen yon vrè efò edikasyon ki dire lontan ki mache avè yo.",
+    "Souvan, efò pou enklizyon finansye yo echwe nan dènye etap la. Se pa paske teknoloji a pa mache, men paske li rive san konfyans, san eksplikasyon nan lang kominote a, ni san konesans moun yo bezwen pou sèvi avè l san danje. Nou deja wè sa ann Ayiti: moun ki soti deyò bati pwojè yo, men yo raman esplike yo an kreyòl ayisyen, epi prèske pa janm gen yon bonjan efò edikasyon ki dire lontan ki mache avè yo.",
     "Las iniciativas de inclusión financiera suelen fallar en el último tramo. No porque la tecnología no funcione, sino porque llega sin la confianza, el idioma y la comprensión que una comunidad necesita para usarla de forma segura. Ya hemos visto este patrón en Haití: proyectos creados por personas externas, rara vez explicados en criollo haitiano y casi nunca acompañados de una labor educativa real y sostenida.",
   ],
   [
@@ -1218,25 +1218,25 @@ const entries = [
   [
     "No one gets a Valora wallet demo before completing our basic financial literacy module.",
     "Personne ne reçoit de démonstration du portefeuille Valora avant d’avoir terminé notre module de base sur la littératie financière.",
-    "Pèsonn pa fè demonstrasyon bous Valora anvan li fin konplete modil debaz nou an sou konesans finansye.",
+    "Pèsonn pa resevwa yon demonstrasyon sou fason pou sèvi ak bous Valora anvan li fin suiv modil debaz nou an sou edikasyon finansye.",
     "Nadie recibe una demostración de la billetera Valora antes de completar nuestro módulo básico de educación financiera.",
   ],
   [
     "Blockchain and Web3 fundamentals are taught in plain language, without unexplained jargon.",
     "Les principes fondamentaux de la blockchain et du Web3 sont enseignés dans un langage simple, sans jargon inexpliqué.",
-    "Yo anseye prensip blockchain ak Web3 yo nan langaj senp, san jagon yo pa esplike.",
+    "Nou anseye baz blokchèn ak Web3 yo nan yon langaj senp, epi nou esplike chak tèm teknik.",
     "Los fundamentos de blockchain y Web3 se enseñan con un lenguaje sencillo y sin tecnicismos sin explicar.",
   ],
   [
     "Seed-phrase security is covered explicitly, before a participant's first live transaction, not after.",
     "La sécurité de la phrase de récupération est abordée explicitement avant la première transaction réelle d’un participant, et non après.",
-    "Yo esplike sekirite fraz rekiperasyon an aklè anvan premye tranzaksyon reyèl yon patisipan, pa apre.",
+    "Nou pale klè sou fason pou pwoteje fraz rekiperasyon an anvan yon patisipan fè premye tranzaksyon reyèl li, pa apre.",
     "La seguridad de la frase semilla se aborda explícitamente antes de la primera transacción real de cada participante, no después.",
   ],
   [
     "Risk awareness - volatility, common scams - is reinforced on an ongoing basis, not a one-time warning.",
     "La sensibilisation aux risques (volatilité et escroqueries courantes) est renforcée en continu, et non par un avertissement donné une seule fois.",
-    "Yo kontinye ranfòse konsyantizasyon sou risk yo (volatilite ak magouy ki kouran), olye yo bay yon avètisman yon sèl fwa.",
+    "Nou kontinye pale sou risk tankou volatilite ak magouy ki pi kouran; se pa yon sèl avètisman nou bay.",
     "La conciencia sobre los riesgos (volatilidad y estafas comunes) se refuerza continuamente, no con una advertencia única.",
   ],
   [
@@ -1248,14 +1248,14 @@ const entries = [
   [
     'Education-first is a slower rollout than "download the app and go." We think that trade-off is correct. A participant who understands',
     "Une approche où l’éducation passe avant tout se déploie plus lentement que « téléchargez l’application et c’est parti ». Nous estimons que ce compromis est le bon. Un participant qui comprend",
-    "Yon apwòch kote edikasyon vini an premye pran plis tan pase «telechaje aplikasyon an epi ann ale». Nou panse se bon chwa a. Yon patisipan ki konprann",
+    "Lè edikasyon vini an premye, lansman pwogram nan pran plis tan pase «telechaje aplikasyon an epi ann ale». Nou kwè se bon chwa a. Yon patisipan ki konprann",
     "La educación primero implica un despliegue más lento que «descarga la aplicación y listo». Creemos que ese intercambio vale la pena. Una persona participante que entiende",
   ],
   ["why", "pourquoi", "poukisa", "por qué"],
   [
     "they're protecting a seed phrase is safer than one who was just told to.",
     "qu’elle protège une phrase de récupération est plus en sécurité qu’une personne à qui on a simplement dit de le faire.",
-    "pouki l ap pwoteje yon fraz rekiperasyon an pi an sekirite pase yon moun yo te sèlman di fè sa.",
+    "li dwe pwoteje fraz rekiperasyon li a pi an sekirite pase yon lòt moun yo sèlman di pou fè sa.",
     "por qué protege una frase semilla está más segura que alguien a quien solo se lo dijeron.",
   ],
   [

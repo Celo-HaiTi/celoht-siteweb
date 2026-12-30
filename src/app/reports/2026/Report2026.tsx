@@ -132,6 +132,399 @@ const academyCatalog = [
   },
 ] as const;
 
+type AcademyCourseTitle = (typeof academyCatalog)[number]["courses"][number];
+
+const localizedCourseTitles = {
+  fr: {
+    "Market Foundations and Structure": "Fondamentaux et structure des marchés",
+    "Technical Analysis": "Analyse technique",
+    "Candlestick and Price Action": "Chandeliers japonais et action des prix",
+    "Trading Risk and Position Sizing":
+      "Gestion du risque et dimensionnement des positions",
+    "Trading Psychology and Decision Discipline":
+      "Psychologie du trading et discipline de décision",
+    "Foreign Exchange Trading": "Trading sur le marché des changes",
+    "Indices and Commodities": "Indices et matières premières",
+    "Fundamental Market Analysis": "Analyse fondamentale des marchés",
+    "System Backtesting and Validation": "Backtest et validation de stratégies",
+    "Professional Trading Journal and Operations":
+      "Journal professionnel de trading et gestion des opérations",
+    "Blockchain and Cryptocurrency Foundations":
+      "Fondamentaux de la blockchain et des cryptomonnaies",
+    "Bitcoin: Protocol and Use": "Bitcoin : protocole et usages",
+    "Ethereum and Smart Contracts": "Ethereum et contrats intelligents",
+    "Celo Blockchain and Mobile Finance": "Blockchain Celo et finance mobile",
+    "Altcoin and Token Analysis": "Analyse des altcoins et des jetons",
+    "Stablecoins and Digital Money": "Stablecoins et monnaie numérique",
+    "Token Standards and Digital Assets":
+      "Normes de jetons et actifs numériques",
+    "Crypto Exchanges and Market Infrastructure":
+      "Plateformes d’échange crypto et infrastructure de marché",
+    "Blockchain Bridges and Interoperability":
+      "Ponts blockchain et interopérabilité",
+    "Cryptocurrency Research and Due Diligence":
+      "Recherche et diligence raisonnable en cryptomonnaies",
+    "Digital Banking and Electronic Money":
+      "Banque numérique et monnaie électronique",
+    "Mobile Payments and Payment Rails":
+      "Paiements mobiles et infrastructures de paiement",
+    "Payment Processors and Acquiring":
+      "Processeurs de paiement et acquisition",
+    "FinTech API and Transaction Security":
+      "API FinTech et sécurité des transactions",
+    "Regulatory Technology and Compliance":
+      "Technologies réglementaires et conformité",
+    "Digital Finance Product Architecture":
+      "Architecture des produits de finance numérique",
+    "Card Networks and Issuing Fundamentals":
+      "Réseaux de cartes et fondamentaux de l’émission",
+    "Virtual Card Operations": "Gestion des cartes virtuelles",
+    "Payment Transaction Security": "Sécurité des transactions de paiement",
+    "Payment Reconciliation and Treasury":
+      "Rapprochement des paiements et trésorerie",
+    "Ponzi Schemes and Pyramid Models":
+      "Systèmes de Ponzi et modèles pyramidaux",
+    "Fraudulent Platform Verification":
+      "Vérification des plateformes frauduleuses",
+    "Rug Pulls and Fake Token Projects": "Rug pulls et faux projets de jetons",
+    "Phishing and Social Engineering": "Hameçonnage et ingénierie sociale",
+    "Fraud Investigation and Evidence Review":
+      "Enquête sur les fraudes et examen des preuves",
+    "Freelancing and Remote Professional Services":
+      "Travail indépendant et services professionnels à distance",
+    "Digital Commerce and E-Commerce":
+      "Commerce numérique et commerce en ligne",
+    "Affiliate and Content Monetization":
+      "Affiliation et monétisation de contenu",
+    "Digital Products and Knowledge Businesses":
+      "Produits numériques et entreprises du savoir",
+    "Online Business Planning and Sustainability":
+      "Planification et pérennité des activités en ligne",
+    "Stock Market and Securities Fundamentals":
+      "Fondamentaux des marchés boursiers et des valeurs mobilières",
+    "ETFs and Diversified Funds": "FNB et fonds diversifiés",
+    "Bonds and Fixed-Income Investing":
+      "Obligations et placements à revenu fixe",
+    "Fundamental Valuation and Financial Statements":
+      "Évaluation fondamentale et états financiers",
+    "Portfolio Construction and Long-Term Planning":
+      "Construction de portefeuille et planification à long terme",
+    "Private Keys and Seed Phrases": "Clés privées et phrases de récupération",
+    "Wallet Security and Hardware Devices":
+      "Sécurité des portefeuilles et dispositifs matériels",
+    "Smart Contract and dApp Risk":
+      "Risques liés aux contrats intelligents et aux dApps",
+    "Crypto Incident Response and Recovery":
+      "Gestion et récupération après un incident crypto",
+    "Household Budget Design": "Établissement d’un budget familial",
+    "Debt, Credit, and Financial Health": "Dette, crédit et santé financière",
+    "Family Financial Resilience": "Résilience financière des familles",
+    "Decentralized Finance Foundations":
+      "Fondamentaux de la finance décentralisée",
+    "DeFi Lending and Borrowing": "Prêts et emprunts en DeFi",
+    "DeFi Governance and DAO Operations":
+      "Gouvernance DeFi et fonctionnement des DAO",
+    "DeFi Risk Engineering": "Gestion technique des risques en DeFi",
+    "Financial Regulation and Compliance Fundamentals":
+      "Fondamentaux de la réglementation financière et de la conformité",
+    "Compliance Risk and Audit Programs":
+      "Gestion des risques de conformité et programmes d’audit",
+    "Advanced Financial Statement Analysis":
+      "Analyse avancée des états financiers",
+    "Advanced Capital Markets and Risk Analysis":
+      "Marchés des capitaux et analyse des risques : niveau avancé",
+  },
+  ht: {
+    "Market Foundations and Structure": "Fondman ak estrikti mache finansye yo",
+    "Technical Analysis": "Analiz teknik",
+    "Candlestick and Price Action": "Bouji ak mouvman pri yo",
+    "Trading Risk and Position Sizing":
+      "Jesyon risk nan komès ak detèminasyon gwosè pozisyon",
+    "Trading Psychology and Decision Discipline":
+      "Sikoloji komès ak disiplin nan pran desizyon",
+    "Foreign Exchange Trading": "Komès sou mache echanj lajan (forex)",
+    "Indices and Commodities": "Endis ak matyè premyè",
+    "Fundamental Market Analysis": "Analiz fondamantal mache finansye yo",
+    "System Backtesting and Validation":
+      "Tès estrateji ak verifikasyon sou done istorik",
+    "Professional Trading Journal and Operations":
+      "Jounal komès pwofesyonèl ak jesyon operasyon yo",
+    "Blockchain and Cryptocurrency Foundations":
+      "Fondman blockchain ak lajan kript",
+    "Bitcoin: Protocol and Use": "Bitcoin: Pwotokòl ak itilizasyon",
+    "Ethereum and Smart Contracts": "Ethereum ak kontra entelijan",
+    "Celo Blockchain and Mobile Finance": "Blockchain Celo ak finans mobil",
+    "Altcoin and Token Analysis": "Analiz altcoin ak token",
+    "Stablecoins and Digital Money": "Stablecoin ak lajan dijital",
+    "Token Standards and Digital Assets": "Nòm token ak byen dijital",
+    "Crypto Exchanges and Market Infrastructure":
+      "Platfòm echanj kripto ak enfrastrikti mache",
+    "Blockchain Bridges and Interoperability":
+      "Pon blockchain ak entèoperabilite",
+    "Cryptocurrency Research and Due Diligence":
+      "Rechèch ak verifikasyon sou lajan kript",
+    "Digital Banking and Electronic Money": "Bank dijital ak lajan elektwonik",
+    "Mobile Payments and Payment Rails": "Peman mobil ak rezo peman",
+    "Payment Processors and Acquiring":
+      "Konpayi ki trete peman ak sèvis akizisyon peman",
+    "FinTech API and Transaction Security":
+      "API fintech ak sekirite tranzaksyon yo",
+    "Regulatory Technology and Compliance":
+      "Teknoloji pou règleman ak konfòmite",
+    "Digital Finance Product Architecture": "Achitekti pwodui finans dijital",
+    "Card Networks and Issuing Fundamentals": "Rezo kat ak baz emisyon kat",
+    "Virtual Card Operations": "Jesyon kat vityèl",
+    "Payment Transaction Security": "Sekirite tranzaksyon peman",
+    "Payment Reconciliation and Treasury":
+      "Rekonsilyasyon peman ak jesyon trezò",
+    "Ponzi Schemes and Pyramid Models": "Konplo Ponzi ak modèl piramid",
+    "Fraudulent Platform Verification": "Verifikasyon platfòm fwod",
+    "Rug Pulls and Fake Token Projects": "Rug pull ak fo pwojè token",
+    "Phishing and Social Engineering": "Vòl enfòmasyon ak manipilasyon sosyal",
+    "Fraud Investigation and Evidence Review": "Ankèt sou fwod ak egzamen prèv",
+    "Freelancing and Remote Professional Services":
+      "Travay endepandan ak sèvis pwofesyonèl a distans",
+    "Digital Commerce and E-Commerce": "Komès dijital ak komès sou entènèt",
+    "Affiliate and Content Monetization":
+      "Maketing afilye ak fason pou fè revni ak kontni",
+    "Digital Products and Knowledge Businesses":
+      "Pwodui dijital ak biznis ki vann konesans",
+    "Online Business Planning and Sustainability":
+      "Planifikasyon ak dirabilite biznis sou entènèt",
+    "Stock Market and Securities Fundamentals":
+      "Baz mache aksyon ak tit finansye",
+    "ETFs and Diversified Funds": "ETF ak fon divèsifye",
+    "Bonds and Fixed-Income Investing":
+      "Obligasyon ak envestisman ki bay revni fiks",
+    "Fundamental Valuation and Financial Statements":
+      "Evalyasyon fondamantal ak deklarasyon finansye",
+    "Portfolio Construction and Long-Term Planning":
+      "Konstwi pòtfolyo epi planifye pou lontèm",
+    "Private Keys and Seed Phrases": "Kle prive ak fraz rekiperasyon",
+    "Wallet Security and Hardware Devices":
+      "Sekirite bous dijital ak aparèy fizik",
+    "Smart Contract and dApp Risk":
+      "Risk kontra entelijan ak aplikasyon desantralize (dApp)",
+    "Crypto Incident Response and Recovery":
+      "Repons ak rekiperasyon apre yon ensidan kripto",
+    "Household Budget Design": "Planifikasyon bidjè fanmi",
+    "Debt, Credit, and Financial Health": "Dèt, kredi ak sante finansye",
+    "Family Financial Resilience": "Rezilyans finansye fanmi",
+    "Decentralized Finance Foundations": "Baz finans desantralize",
+    "DeFi Lending and Borrowing": "Prete ak prete lajan nan DeFi",
+    "DeFi Governance and DAO Operations": "Gouvènans DeFi ak fonksyònman DAO",
+    "DeFi Risk Engineering": "Jesyon teknik risk nan DeFi",
+    "Financial Regulation and Compliance Fundamentals":
+      "Baz règleman finansye ak konfòmite",
+    "Compliance Risk and Audit Programs":
+      "Jesyon risk konfòmite ak pwogram odit",
+    "Advanced Financial Statement Analysis":
+      "Analiz avanse deklarasyon finansye",
+    "Advanced Capital Markets and Risk Analysis":
+      "Mache kapital ak analiz risk nan nivo avanse",
+  },
+  es: {
+    "Market Foundations and Structure":
+      "Fundamentos y estructura de los mercados",
+    "Technical Analysis": "Análisis técnico",
+    "Candlestick and Price Action": "Velas japonesas y acción del precio",
+    "Trading Risk and Position Sizing":
+      "Gestión del riesgo y tamaño de las posiciones",
+    "Trading Psychology and Decision Discipline":
+      "Psicología del trading y disciplina en la toma de decisiones",
+    "Foreign Exchange Trading": "Operaciones en el mercado de divisas",
+    "Indices and Commodities": "Índices y materias primas",
+    "Fundamental Market Analysis": "Análisis fundamental de los mercados",
+    "System Backtesting and Validation":
+      "Pruebas retrospectivas y validación de estrategias",
+    "Professional Trading Journal and Operations":
+      "Registro profesional de operaciones y gestión del trading",
+    "Blockchain and Cryptocurrency Foundations":
+      "Fundamentos de blockchain y criptomonedas",
+    "Bitcoin: Protocol and Use": "Bitcoin: protocolo y usos",
+    "Ethereum and Smart Contracts": "Ethereum y contratos inteligentes",
+    "Celo Blockchain and Mobile Finance":
+      "Blockchain de Celo y finanzas móviles",
+    "Altcoin and Token Analysis": "Análisis de altcoins y tokens",
+    "Stablecoins and Digital Money": "Stablecoins y dinero digital",
+    "Token Standards and Digital Assets":
+      "Estándares de tokens y activos digitales",
+    "Crypto Exchanges and Market Infrastructure":
+      "Plataformas de intercambio de criptomonedas e infraestructura de mercado",
+    "Blockchain Bridges and Interoperability":
+      "Puentes blockchain e interoperabilidad",
+    "Cryptocurrency Research and Due Diligence":
+      "Investigación y diligencia debida sobre criptomonedas",
+    "Digital Banking and Electronic Money":
+      "Banca digital y dinero electrónico",
+    "Mobile Payments and Payment Rails":
+      "Pagos móviles e infraestructuras de pago",
+    "Payment Processors and Acquiring": "Procesadores de pago y adquisición",
+    "FinTech API and Transaction Security":
+      "API fintech y seguridad de las transacciones",
+    "Regulatory Technology and Compliance":
+      "Tecnología regulatoria y cumplimiento",
+    "Digital Finance Product Architecture":
+      "Arquitectura de productos de finanzas digitales",
+    "Card Networks and Issuing Fundamentals":
+      "Redes de tarjetas y fundamentos de emisión",
+    "Virtual Card Operations": "Operaciones con tarjetas virtuales",
+    "Payment Transaction Security": "Seguridad de las transacciones de pago",
+    "Payment Reconciliation and Treasury": "Conciliación de pagos y tesorería",
+    "Ponzi Schemes and Pyramid Models": "Esquemas Ponzi y modelos piramidales",
+    "Fraudulent Platform Verification":
+      "Verificación de plataformas fraudulentas",
+    "Rug Pulls and Fake Token Projects":
+      "Rug pulls y proyectos de tokens falsos",
+    "Phishing and Social Engineering":
+      "Suplantación de identidad e ingeniería social",
+    "Fraud Investigation and Evidence Review":
+      "Investigación de fraudes y revisión de pruebas",
+    "Freelancing and Remote Professional Services":
+      "Trabajo independiente y servicios profesionales a distancia",
+    "Digital Commerce and E-Commerce":
+      "Comercio digital y comercio electrónico",
+    "Affiliate and Content Monetization":
+      "Afiliación y monetización de contenidos",
+    "Digital Products and Knowledge Businesses":
+      "Productos digitales y negocios basados en el conocimiento",
+    "Online Business Planning and Sustainability":
+      "Planificación y sostenibilidad de negocios en línea",
+    "Stock Market and Securities Fundamentals":
+      "Fundamentos del mercado bursátil y los valores",
+    "ETFs and Diversified Funds": "ETF y fondos diversificados",
+    "Bonds and Fixed-Income Investing": "Bonos e inversión en renta fija",
+    "Fundamental Valuation and Financial Statements":
+      "Valoración fundamental y estados financieros",
+    "Portfolio Construction and Long-Term Planning":
+      "Construcción de carteras y planificación a largo plazo",
+    "Private Keys and Seed Phrases": "Claves privadas y frases semilla",
+    "Wallet Security and Hardware Devices":
+      "Seguridad de billeteras y dispositivos físicos",
+    "Smart Contract and dApp Risk":
+      "Riesgos de los contratos inteligentes y las dApps",
+    "Crypto Incident Response and Recovery":
+      "Respuesta y recuperación ante incidentes cripto",
+    "Household Budget Design": "Diseño del presupuesto familiar",
+    "Debt, Credit, and Financial Health": "Deuda, crédito y salud financiera",
+    "Family Financial Resilience": "Resiliencia financiera familiar",
+    "Decentralized Finance Foundations":
+      "Fundamentos de las finanzas descentralizadas",
+    "DeFi Lending and Borrowing": "Préstamos y créditos en DeFi",
+    "DeFi Governance and DAO Operations":
+      "Gobernanza DeFi y operaciones de DAO",
+    "DeFi Risk Engineering": "Gestión técnica de riesgos en DeFi",
+    "Financial Regulation and Compliance Fundamentals":
+      "Fundamentos de regulación financiera y cumplimiento",
+    "Compliance Risk and Audit Programs":
+      "Gestión de riesgos de cumplimiento y programas de auditoría",
+    "Advanced Financial Statement Analysis":
+      "Análisis avanzado de estados financieros",
+    "Advanced Capital Markets and Risk Analysis":
+      "Mercados de capitales y análisis de riesgos avanzados",
+  },
+  pt: {
+    "Market Foundations and Structure": "Fundamentos e estrutura dos mercados",
+    "Technical Analysis": "Análise técnica",
+    "Candlestick and Price Action": "Candles e ação do preço",
+    "Trading Risk and Position Sizing":
+      "Gestão de risco e dimensionamento de posições",
+    "Trading Psychology and Decision Discipline":
+      "Psicologia do trading e disciplina na tomada de decisões",
+    "Foreign Exchange Trading": "Operações no mercado de câmbio",
+    "Indices and Commodities": "Índices e commodities",
+    "Fundamental Market Analysis": "Análise fundamentalista de mercado",
+    "System Backtesting and Validation":
+      "Backtesting e validação de estratégias",
+    "Professional Trading Journal and Operations":
+      "Diário profissional de operações e gestão do trading",
+    "Blockchain and Cryptocurrency Foundations":
+      "Fundamentos de blockchain e criptomoedas",
+    "Bitcoin: Protocol and Use": "Bitcoin: protocolo e uso",
+    "Ethereum and Smart Contracts": "Ethereum e contratos inteligentes",
+    "Celo Blockchain and Mobile Finance": "Blockchain Celo e finanças móveis",
+    "Altcoin and Token Analysis": "Análise de altcoins e tokens",
+    "Stablecoins and Digital Money": "Stablecoins e dinheiro digital",
+    "Token Standards and Digital Assets": "Padrões de tokens e ativos digitais",
+    "Crypto Exchanges and Market Infrastructure":
+      "Corretoras de criptoativos e infraestrutura de mercado",
+    "Blockchain Bridges and Interoperability":
+      "Pontes blockchain e interoperabilidade",
+    "Cryptocurrency Research and Due Diligence":
+      "Pesquisa e diligência prévia em criptomoedas",
+    "Digital Banking and Electronic Money":
+      "Bancos digitais e dinheiro eletrônico",
+    "Mobile Payments and Payment Rails":
+      "Pagamentos móveis e infraestrutura de pagamentos",
+    "Payment Processors and Acquiring":
+      "Processadores de pagamento e adquirência",
+    "FinTech API and Transaction Security":
+      "APIs fintech e segurança de transações",
+    "Regulatory Technology and Compliance":
+      "Tecnologia regulatória e conformidade",
+    "Digital Finance Product Architecture":
+      "Arquitetura de produtos de finanças digitais",
+    "Card Networks and Issuing Fundamentals":
+      "Redes de cartões e fundamentos de emissão",
+    "Virtual Card Operations": "Operações com cartões virtuais",
+    "Payment Transaction Security": "Segurança de transações de pagamento",
+    "Payment Reconciliation and Treasury":
+      "Conciliação de pagamentos e tesouraria",
+    "Ponzi Schemes and Pyramid Models": "Esquemas Ponzi e modelos de pirâmide",
+    "Fraudulent Platform Verification":
+      "Verificação de plataformas fraudulentas",
+    "Rug Pulls and Fake Token Projects":
+      "Rug pulls e projetos falsos de tokens",
+    "Phishing and Social Engineering": "Phishing e engenharia social",
+    "Fraud Investigation and Evidence Review":
+      "Investigação de fraudes e análise de evidências",
+    "Freelancing and Remote Professional Services":
+      "Trabalho freelancer e serviços profissionais remotos",
+    "Digital Commerce and E-Commerce": "Comércio digital e comércio eletrônico",
+    "Affiliate and Content Monetization":
+      "Marketing de afiliados e monetização de conteúdo",
+    "Digital Products and Knowledge Businesses":
+      "Produtos digitais e negócios baseados em conhecimento",
+    "Online Business Planning and Sustainability":
+      "Planejamento e sustentabilidade de negócios online",
+    "Stock Market and Securities Fundamentals":
+      "Fundamentos do mercado de ações e valores mobiliários",
+    "ETFs and Diversified Funds": "ETFs e fundos diversificados",
+    "Bonds and Fixed-Income Investing":
+      "Títulos de dívida e investimentos em renda fixa",
+    "Fundamental Valuation and Financial Statements":
+      "Avaliação fundamentalista e demonstrações financeiras",
+    "Portfolio Construction and Long-Term Planning":
+      "Construção de carteiras e planejamento de longo prazo",
+    "Private Keys and Seed Phrases": "Chaves privadas e frases-semente",
+    "Wallet Security and Hardware Devices":
+      "Segurança de carteiras e dispositivos físicos",
+    "Smart Contract and dApp Risk": "Riscos de contratos inteligentes e dApps",
+    "Crypto Incident Response and Recovery":
+      "Resposta e recuperação após incidentes com criptoativos",
+    "Household Budget Design": "Planejamento do orçamento familiar",
+    "Debt, Credit, and Financial Health": "Dívidas, crédito e saúde financeira",
+    "Family Financial Resilience": "Resiliência financeira familiar",
+    "Decentralized Finance Foundations":
+      "Fundamentos das finanças descentralizadas",
+    "DeFi Lending and Borrowing": "Empréstimos e financiamentos em DeFi",
+    "DeFi Governance and DAO Operations": "Governança DeFi e operações de DAOs",
+    "DeFi Risk Engineering": "Gestão técnica de riscos em DeFi",
+    "Financial Regulation and Compliance Fundamentals":
+      "Fundamentos de regulação financeira e conformidade",
+    "Compliance Risk and Audit Programs":
+      "Gestão de riscos de conformidade e programas de auditoria",
+    "Advanced Financial Statement Analysis":
+      "Análise avançada de demonstrações financeiras",
+    "Advanced Capital Markets and Risk Analysis":
+      "Mercados de capitais e análise avançada de riscos",
+  },
+} satisfies Record<Exclude<Locale, "en">, Record<AcademyCourseTitle, string>>;
+
+function localizedCourseTitle(course: AcademyCourseTitle, locale: Locale) {
+  return locale === "en" ? course : localizedCourseTitles[locale][course];
+}
+
 const translations: Record<Locale, Record<string, string>> = {
   en: {},
   fr: {
@@ -165,6 +558,30 @@ const translations: Record<Locale, Record<string, string>> = {
       "Le contrôle de santé du backend a retourné HTTP 503 le 19 décembre, car rateLimitStore était indisponible, ce qui a empêché de vérifier les parcours dépendant du backend. Aucun déploiement sur le réseau principal n’est vérifié. Ces audits n’ont pas vérifié indépendamment la signature par portefeuille, les transactions modifiant l’état, l’émission de certificats ni la persistance des dossiers étudiants.",
     "Our catalog lists 60 courses across 12 categories, from financial literacy and digital payments to trading, blockchain, security, and entrepreneurship. The linked Academy provides the official course titles and descriptions.":
       "Notre catalogue comprend 60 cours répartis en 12 catégories, de la littératie financière et des paiements numériques au trading, à la blockchain, à la sécurité et à l’entrepreneuriat. L’Académie liée présente les titres et descriptions officiels des cours.",
+    "View CeloHT Academy": "Découvrir l’Académie CeloHT",
+    "Course catalog: 60 entries in 12 categories":
+      "Catalogue des cours : 60 cours répartis en 12 catégories",
+    "We translate the course titles below for readers. The Academy's official source catalog remains in English; these translations do not mean the course content is complete, professionally reviewed, or academically approved.":
+      "Nous traduisons ci-dessous les titres des cours pour faciliter la lecture. Les titres officiels du catalogue source de l’Académie restent en anglais. Ces traductions ne signifient pas que le contenu des cours est achevé, révisé professionnellement ou approuvé sur le plan académique.",
+    "Trading Academy": "Académie de trading",
+    "Cryptocurrency Academy": "Académie des cryptomonnaies",
+    "Digital Finance and FinTech Academy":
+      "Académie de la finance numérique et des technologies financières",
+    "Virtual Cards and Digital Payments Academy":
+      "Académie des cartes virtuelles et des paiements numériques",
+    "Financial Fraud and Ponzi Prevention Academy":
+      "Académie de prévention des fraudes financières et des systèmes Ponzi",
+    "Online Income and Digital Entrepreneurship Academy":
+      "Académie des revenus en ligne et de l’entrepreneuriat numérique",
+    "Stock Market and Investment Academy":
+      "Académie des marchés boursiers et de l’investissement",
+    "Crypto Security Academy": "Académie de la sécurité crypto",
+    "Financial Literacy Academy": "Académie de littératie financière",
+    "DeFi and Blockchain Academy": "Académie DeFi et blockchain",
+    "Financial Regulation and Compliance Academy":
+      "Académie de la réglementation financière et de la conformité",
+    "Advanced Financial Analysis Academy":
+      "Académie d’analyse financière avancée",
     "The December 20 audit recorded 3,640 lesson positions in each of five interface languages, Haitian Creole, English, Spanish, French, and Brazilian Portuguese, or 18,200 language-specific positions. These are catalog positions, not completed lessons. No course passed the complete content publication audit; no course declared complete professional translation or professional review; and no lesson page was academically approved and published. Generated or fallback content was also present.":
       "L’audit du 20 décembre a recensé 3 640 emplacements de leçons dans chacune des cinq langues de l’interface, le créole haïtien, l’anglais, l’espagnol, le français et le portugais brésilien, soit 18 200 emplacements liés aux langues. Il s’agit d’emplacements du catalogue, et non de leçons achevées. Aucun cours n’a satisfait l’audit complet de publication du contenu; aucun n’a déclaré une traduction professionnelle complète ou une révision professionnelle; aucune page de leçon n’a été approuvée sur le plan académique et publiée. Du contenu généré ou de remplacement était également présent.",
     "Our educational vision is a structured pathway through beginner, intermediate, advanced, and professional levels, supported by practical lessons, exercises, and assessments. We intend certificate eligibility to follow completion of all required levels. This is not yet a live credential: the catalog marks courses in_review and not_reviewed, marks certificates ineligible, and the audit did not verify end-to-end eligibility or issuance. Human content review and professional translation remain essential work.":
@@ -175,8 +592,8 @@ const translations: Record<Locale, Record<string, string>> = {
       "Nous distinguons ce qui existe, ce que nous avons testé, ce qui reste en développement et ce que nous prévoyons. Nos affirmations s’appuient sur des sources publiques et des dossiers internes identifiés.",
     "Our governance framework separates proposals from collective decisions. Johnny Dubic is recognized as Founder, a historical and institutional role that does not confer ownership or unilateral authority. We do not present a Governance Council as formally constituted without a public record confirming it.":
       "Notre cadre de gouvernance distingue les propositions des décisions collectives. Johnny Dubic est reconnu comme Fondateur, un rôle historique et institutionnel qui ne confère ni propriété ni autorité unilatérale. Nous ne présentons pas un Conseil de gouvernance comme officiellement constitué sans document public qui le confirme.",
-    "We publish this report in English, French, Haitian Creole, Spanish, and Brazilian Portuguese. Course titles remain in English while professional translation review is pending.":
-      "Nous publions ce rapport en anglais, français, créole haïtien, espagnol et portugais brésilien. Les titres des cours restent en anglais dans l’attente d’une révision professionnelle de leur traduction.",
+    "We publish this report in English, French, Haitian Creole, Spanish, and Brazilian Portuguese. We translate Academy course titles here for readers; the official source catalog remains in English.":
+      "Nous publions ce rapport en anglais, français, créole haïtien, espagnol et portugais brésilien. Nous traduisons ici les titres des cours pour faciliter la lecture; le catalogue source officiel reste en anglais.",
     "In 2027, we intend to improve dApp reliability, verify backend status, and advance Celo Sepolia checks. For the Academy, we plan to strengthen content and complete professional language and academic review before treating lessons as ready.":
       "En 2027, nous voulons améliorer la fiabilité de la dApp, vérifier l’état du backend et poursuivre les contrôles sur Celo Sepolia. Pour l’Académie, nous prévoyons de renforcer le contenu et d’achever les révisions linguistique professionnelle et académique avant de considérer les leçons comme prêtes.",
     "We also plan to support safer Agent Network activity, seek irrigation funding for the Palmiste-à-Vin pilot, and continue planting activity, beginning with the planned April 12 milestone. These priorities depend on security conditions and practical resources.":
@@ -540,15 +957,15 @@ const translations: Record<Locale, Record<string, string>> = {
   },
   ht: {
     "CeloHT 2026 Year-End Report: Building Digital Access, Education and Environmental Resilience from Haiti":
-      "Rapò Fen Ane CeloHT 2026: Bati Aksè Dijital, Edikasyon ak Rezilyans Anviwònmantal depi Ayiti",
+      "Rapò CeloHT pou Fen Ane 2026: Devlopman Aksè Dijital, Edikasyon ak Rezilyans Anviwònmantal ann Ayiti",
     "Our 2026 account of the work we carried forward across education, community support, digital access, and reforestation, including the constraints we faced and the work ahead.":
-      "Men sa nou te fè an 2026 nan edikasyon, sipò kominotè, aksè dijital ak rebwazman, ansanm ak kontrent nou te rankontre ak travay ki rete pou nou fè.",
+      "Men travay nou te mennen an 2026 nan edikasyon, sipò kominotè, aksè dijital ak rebwazman, ansanm ak difikilte nou te rankontre ak sa ki rete pou fèt.",
     "As of December 28, 2026, we are reporting completed and documented activities separately from work in progress, technical testing, and future plans.":
       "Nan dat 28 desanm 2026, n ap prezante aktivite ki fini epi dokimante yo apa ak travay k ap kontinye, tès teknik yo ak plan pou lavni.",
     "In 2026, we worked across our three pillars: Education, Agent Network, and Reforestation. We developed our Academy catalog, provided community guidance, maintained our existing tree nursery in Léogâne, and continued dApp development and testing. This work does not establish fully scaled operations or independently measured impact.":
-      "An 2026, nou te travay sou twa poto nou yo: Edikasyon, Rezo Ajan ak Rebwazman. Nou te devlope katalòg Akademi nou an, bay kominote a konsèy, kenbe pepinyè ki deja egziste nou an nan Leyogàn, epi kontinye devlopman ak tès dApp la. Travay sa a pa vle di operasyon nou yo deja fèt sou gwo echèl oswa gen yon enpak ki mezire endepandamman.",
+      "An 2026, nou te travay sou twa poto mitan nou yo: Edikasyon, Rezo Ajan ak Rebwazman. Nou te devlope katalòg Akademi nou an, bay kominote a konsèy, etabli epi dokimante pepinyè nou an nan Leyogàn, epi kontinye devlope ak teste dApp la. Sa pa vle di nou te deja rive opere sou gwo echèl oswa nou te mezire enpak la endepandamman.",
     "Our three pillars, Education, Agent Network, and Reforestation, continue to guide our work. We distinguish documented results from ongoing work and future objectives.":
-      "Twa poto nou yo, Edikasyon, Rezo Ajan ak Rebwazman, kontinye gide travay nou. Nou fè diferans ant rezilta ki dokimante, travay k ap kontinye ak objektif pou lavni.",
+      "Twa poto mitan nou yo, Edikasyon, Rezo Ajan ak Rebwazman, kontinye gide travay nou. Nou fè diferans ant rezilta ki dokimante, travay k ap kontinye ak objektif pou lavni.",
     "Celo-HaiTi is our official organization name, and CeloHT is our project. We are an open-source, Haiti-rooted initiative in the Celo ecosystem.":
       "Celo-HaiTi se non òganizasyon ofisyèl nou an, epi CeloHT se pwojè nou an. Nou se yon inisyativ sous louvri ki anrasinen an Ayiti, nan ekosistèm Celo a.",
     "Our work brings together blockchain education and digital literacy, financial inclusion and digital payment access, community support through our Agent Network, entrepreneurship, and environmental sustainability and reforestation.":
@@ -564,28 +981,28 @@ const translations: Record<Locale, Record<string, string>> = {
     "Our community education is not academic accreditation. We have developed the Academy catalog, while course content, professional translation, and academic review still require substantial work.":
       "Edikasyon kominotè nou an pa yon akreditasyon akademik. Nou te devlope katalòg Akademi an, men kontni kou yo, tradiksyon pwofesyonèl ak revizyon akademik toujou mande anpil travay.",
     "Initial participation and year-end active contribution are separate measures. The initial cohort is not the year-end active group. Insecurity, violence, and displacement in Haiti significantly constrained our planned activities and consistent community engagement. Risks associated with movement limited safe travel, field coordination, agent coverage, and our ability to recruit and support contributors. These external conditions slowed progress but did not mean we abandoned the initiative.":
-      "Patisipasyon nan premye gwoup la ak kontribisyon aktif nan fen ane a se de mezi ki koresponn ak moman diferan. Premye gwoup la pa menm ak gwoup ki te aktif nan fen ane a. Ensekirite, vyolans ak deplasman an Ayiti te limite anpil aktivite nou te planifye ak kontak regilye nou ak kominote yo. Risk deplasman te limite vwayaj san danje, kowòdinasyon sou teren, kouvèti ajan yo, ak kapasite nou pou rekrite epi sipòte kontribitè yo. Kondisyon sa yo te ralanti pwogrè nou, men yo pa t vle di nou abandone inisyativ la.",
+      "Patisipasyon nan premye gwoup la ak kontribisyon aktif nan fen ane a dekri de sitiyasyon diferan. Premye gwoup la pa menm ak gwoup ki te aktif nan fen ane a. Ensekirite, vyolans ak deplasman an Ayiti te limite anpil aktivite nou te planifye ak kontak regilye nou ak kominote yo. Risk ki genyen lè moun ap deplase te limite vwayaj an sekirite, kowòdinasyon sou teren, kouvèti ajan yo ak kapasite nou pou rekrite epi sipòte kontribitè yo. Kondisyon sa yo te ralanti pwogrè nou, men yo pa t vle di nou te abandone inisyativ la.",
     "This community engagement should not be mistaken for nationwide coverage or an operationally scaled Agent Network. We intend to keep developing the network when safer conditions and practical resources allow.":
       "Angajman sa a pa vle di nou gen kouvèti nan tout peyi a oswa yon Rezo Ajan ki fonksyone sou gwo echèl. Nou gen entansyon kontinye devlope rezo a lè kondisyon yo pi an sekirite epi resous pratik yo pèmèt sa.",
-    "Tree Nursery": "Pepinyè Pyebwa",
+    "Tree Nursery": "Pepinyè Pye Bwa",
     "Our nursery in Léogâne was already established and documented in June 2026. The photographs show seedlings and prepared planting areas. It provides an existing foundation for our reforestation pilot, which involves local communities and agricultural stakeholders.":
-      "Pepinyè nou an nan Leyogàn te deja etabli epi dokimante nan mwa jen 2026. Foto yo montre plant ak zòn ki te prepare pou plante. Li se yon fondasyon ki deja egziste pou pwojè pilòt rebwazman nou an, kote kominote lokal yo ak aktè nan agrikilti patisipe.",
+      "Nou te deja mete pepinyè nou an nan Leyogàn kanpe epi dokimante li nan mwa jen 2026. Foto yo montre jèn plant ak zòn ki te prepare pou plante. Pepinyè sa a se baz pwojè pilòt rebwazman nou an, kote kominote lokal yo ak moun k ap travay nan agrikilti patisipe.",
     "Palmiste-à-Vin Pilot Project": "Pwojè Pilòt Palmiste-à-Vin",
     "Our reforestation pilot is located in the Fifth Section of Palmiste-à-Vin, Léogâne, Haiti. Through this pilot, we are working toward environmental sustainability and local community development; we do not claim that the entire area has been restored.":
-      "Pwojè pilòt rebwazman nou an sitiye nan Senkyèm Seksyon Palmiste-à-Vin, Leyogàn, Ayiti. Atravè pwojè pilòt sa a, n ap travay pou dirabilite anviwònman ak devlopman kominotè lokal; nou pa deklare tout zòn nan deja retabli.",
+      "Pwojè pilòt rebwazman nou an nan Senkyèm Seksyon Kominal Palmiste-à-Vin, Leyogàn, Ayiti. Atravè pwojè sa a, n ap travay pou pwoteje anviwònman an epi soutni devlopman kominote lokal la. Nou pa deklare tout zòn nan deja retabli.",
     "Irrigation and Support for Local Farmers":
       "Irigasyon ak Sipò pou Kiltivatè Lokal",
     "We are seeking financial support to develop an irrigation project connected to our reforestation initiative. We intend for it to facilitate planting, help maintain planted areas, improve water access, and support local farmers in Palmiste-à-Vin, linking reforestation, agriculture, and community development. Irrigation infrastructure is not yet installed or operational.":
       "N ap chèche sipò finansye pou devlope yon pwojè irigasyon ki konekte ak inisyativ rebwazman nou an. Nou vle pwojè sa a fasilite plantasyon, ede kenbe zòn ki plante yo, amelyore aksè ak dlo, epi sipòte kiltivatè lokal yo nan Palmiste-à-Vin, pou konekte rebwazman, agrikilti ak devlopman kominotè. Enfrastrikti irigasyon an poko enstale ni fonksyone.",
     "2027 Planting Plans": "Plan Plantasyon pou 2027",
     "We plan a planting activity for April 12, 2027. Our objective throughout 2027 is to continue planting activities; these are plans, not completed achievements.":
-      "Nou planifye yon aktivite plantasyon pou 12 avril 2027. Objektif nou pou tout ane 2027 la se kontinye aktivite plantasyon yo; se plan sa yo ye, se pa reyalizasyon ki deja fini.",
+      "Nou planifye yon aktivite plantasyon pou 12 avril 2027. Nou vle kontinye plante pandan tout ane 2027 la. Sa yo se plan pou lavni, se pa aktivite nou te deja reyalize.",
     "We will report environmental totals and outcomes when records are available to support them.":
       "N ap rapòte total ak rezilta anviwònmantal lè gen dosye ki ka sipòte yo.",
     "In our community reporting, we estimate that approximately 472 people received guidance or assistance related to Valora and MiniPay, digital wallets, peer-to-peer transfers, family remittances, digital payment access, and informal local cash-reception practices.":
       "Nan rapò kominotè nou an, nou estime anviwon 472 moun te resevwa konsèy oswa asistans sou Valora ak MiniPay, bous dijital, transfè moun-an-moun, transfè lajan pou fanmi, aksè peman dijital, ak pratik enfòmèl resepsyon lajan kach lokal.",
     "We use this approximate figure to describe educational support and practical guidance, not CeloHT dApp users, verified wallet holders, customers, or blockchain transactions.":
-      "Nou sèvi ak chif apwoksimatif sa a pou dekri sipò edikatif ak konsèy pratik, se pa itilizatè dApp CeloHT, moun ki gen bous verifye, kliyan, oswa tranzaksyon blockchain.",
+      "Chif apwoksimatif sa a montre konbyen moun nou te ede oswa konseye. Li pa reprezante itilizatè dApp CeloHT, moun ki gen bous verifye, kliyan oswa tranzaksyon blockchain.",
     "Informal cash reception involved participating community members and local conditions. We did not operate it as an official cash-out service, and we do not describe it as guaranteed or independently verified.":
       "Resepsyon lajan kach enfòmèl la te depann de manm kominote ki te patisipe yo ak kondisyon lokal yo. Nou pa t opere li kòm yon sèvis retrè ofisyèl, epi nou pa dekri li kòm yon sèvis garanti oswa verifye endepandamman.",
     "We moved our primary dApp development directly toward Celo Sepolia Testnet, the only network currently configured in the application. Our public dApp is https://app.celoht.com/; the configured network is Celo Sepolia Testnet, Chain ID 11142220. A reachable interface and network selection do not establish that every user workflow is operational.":
@@ -593,24 +1010,24 @@ const translations: Record<Locale, Record<string, string>> = {
     "Our December 19, 2026 technical audit recorded 141 automated tests and 14 browser E2E tests passed, lint and TypeScript checks passed, a custom-domain build passed, an HTTP 200 response from the dApp endpoint, Celo Sepolia Chain ID verification, and deployed contract bytecode checks.":
       "Odit teknik nou te fè 19 desanm 2026 la te anrejistre 141 tès otomatik ak 14 tès E2E navigatè ki pase, kontwòl lint ak TypeScript ki pase, yon build domèn pèsonalize ki pase, yon repons HTTP 200 nan pwen aksè dApp la, verifikasyon Chain ID Celo Sepolia, ak kontwòl bytecode kontra ki deplwaye yo.",
     "Our separate December 20, 2026 Academy completion record recorded 148 automated tests passed, lint and TypeScript checks passed, a custom-domain build passed, and 93 static routes generated. The 141- and 148-test records are separate, not one combined suite.":
-      "Dosye avansman Akademi nou an nan dat 20 desanm 2026 te anrejistre 148 tès otomatik ki pase, kontwòl lint ak TypeScript ki pase, yon build domèn pèsonalize ki pase, ak 93 wout estatik ki pwodui. Dosye 141 ak 148 tès yo separe; yo pa fòme yon sèl seri tès.",
+      "Dosye avansman Akademi nou an nan dat 20 desanm 2026 te anrejistre 148 tès otomatik ki reyisi, verifikasyon lint ak TypeScript ki reyisi, yon konstriksyon pou domèn pèsonalize ki reyisi, ak 93 paj estatik ki te pwodwi. Dosye 141 ak 148 tès yo separe; yo pa fòme yon sèl seri tès.",
     "These checks establish interface availability and selected build, test, network-read, or bytecode results only. They do not independently prove wallet signing, state-changing transactions, live database persistence, complete RLS verification, backend reliability, certificate issuance, or mainnet readiness. CeloHT has no verified Mainnet deployment; any future deployment depends on verified deployment metadata, security review, and required operational approvals.":
-      "Kontwòl sa yo verifye sèlman disponiblite entèfas la ak kèk rezilta build, tès, lekti rezo oswa bytecode. Yo pa pwouve siyati bous, tranzaksyon ki chanje eta, pèsistans done, fyab backend konplè oswa emisyon sètifika. Pa gen okenn deplwaman CeloHT sou Mainnet ki verifye; nenpòt deplwaman alavni depann de metadone deplwaman verifye, revizyon sekirite ak apwobasyon operasyonèl ki nesesè.",
+      "Kontwòl sa yo montre sèlman si entèfas la disponib ak kèk rezilta konstriksyon, tès, lekti rezo oswa verifikasyon bytecode. Yo pa pwouve itilizatè yo siyen tranzaksyon ak bous yo, tranzaksyon yo chanje done sou rezo a, done yo rete anrejistre, backend la fyab nèt oswa sistèm nan bay sètifika. Pa gen prèv ki verifye yon deplwaman CeloHT sou Mainnet. Nenpòt deplwaman alavni ap bezwen metadone deplwaman verifye, revizyon sekirite ak apwobasyon operasyonèl ki nesesè yo.",
     "A Backend/API HTTP 503 was recorded on December 19 because rateLimitStore was unavailable. Without current live-service or repository evidence, we do not claim that the issue remains unresolved or was fixed by December 28.":
       "Yo te anrejistre yon Backend/API HTTP 503 nan dat 19 desanm paske rateLimitStore pa t disponib. San prèv aktyèl ki soti nan sèvis la oswa depo a, nou pa deklare pwoblèm nan toujou pa rezoud oswa li te repare anvan 28 desanm.",
     "Our Academy interface offers five language options: Haitian Creole, English, Spanish, French, and Brazilian Portuguese. Interface language availability does not mean that course content has been professionally translated.":
-      "Entèfas Akademi nou an ofri senk opsyon lang: Kreyòl ayisyen, angle, panyòl, franse ak pòtigè brezilyen. Disponibilite lang nan entèfas la pa vle di yo tradui kontni kou yo pwofesyonèlman.",
+      "Entèfas Akademi nou an ofri senk opsyon lang: kreyòl ayisyen, anglè, panyòl, franse ak pòtigè brezilyen. Lefèt ke lang sa yo parèt nan entèfas la pa vle di yo tradui kontni kou yo pwofesyonèlman.",
     "Our catalog contains 60 course entries across 12 educational categories. The audit recorded 3,640 lesson positions per language and 18,200 language-position entries across five languages; these are positions, not completed lessons.":
-      "Katalòg nou an gen 60 antre kou nan 12 kategori edikatif. Odit la te anrejistre 3,640 pozisyon leson pou chak lang ak 18,200 antre lang-pozisyon nan senk lang; sa yo se pozisyon, se pa leson ki fini.",
+      "Katalòg nou an gen 60 kou nan 12 kategori edikatif. Odit la te konte 3,640 espas leson pou chak lang, sa vle di 18,200 espas lè nou konte senk lang yo. Sa yo se plas ki rezève nan katalòg la, se pa leson ki fini.",
     "The audit found 0 of 60 courses passing the complete content publication audit, 0 courses declaring complete professional translation, 0 courses declaring professional review, and 0 academically approved and published lesson pages. Generated or fallback content was present; all course records remain in_review and not_reviewed.":
-      "Odit la te jwenn 0 sou 60 kou ki pase odit konplè pou pibliye kontni, 0 kou ki deklare tradiksyon pwofesyonèl konplè, 0 kou ki deklare revizyon pwofesyonèl, ak 0 paj leson apwouve akademikman epi pibliye. Te gen kontni pwodui oswa kontni ranplasman; tout dosye kou yo toujou make in_review ak not_reviewed.",
+      "Okenn nan 60 kou yo pa te pase tout etap odit ki nesesè pou pibliye kontni. Okenn kou pa te make kòm gen tradiksyon pwofesyonèl konplè oswa revizyon pwofesyonèl, epi pa t gen okenn paj leson ki te apwouve akademikman epi pibliye. Gen kèk kontni ki te pwodwi otomatikman oswa ki te sèvi kòm ranplasman. Tout dosye kou yo toujou make in_review ak not_reviewed.",
     "Technical development and academic/content readiness are separate dimensions. Draft lesson outlines and generated or fallback material are not completed academic content. Content validation, professional translation, and academic review remain ahead; we do not claim certificate issuance or an operational certificate system.":
-      "Devlopman teknik ak preparasyon akademik oswa kontni se de bagay diferan. Plan leson bouyon ak kontni pwodui oswa ranplasman pa kontni akademik ki fini. Validasyon kontni, tradiksyon pwofesyonèl ak revizyon akademik toujou rete pou fèt; nou pa deklare n ap bay sètifika oswa nou gen yon sistèm sètifika ki operasyonèl.",
+      "Devlopman teknik ak preparasyon kontni pou etid se de bagay diferan. Plan leson an bouyon ak kontni ki pwodui otomatikman oswa ki sèvi kòm ranplasman pa kontni akademik ki fini. Nou poko valide kontni an nèt, ni fini tradiksyon pwofesyonèl ak revizyon akademik la. Nou pa deklare n ap bay sètifika oswa sistèm sètifika nou an deja fonksyone.",
     "View CeloHT Academy": "Vizite Akademi CeloHT",
     "Course catalog: 60 entries in 12 categories":
-      "Katalòg kou: 60 antre nan 12 kategori",
-    "Course titles are shown in English as listed in our catalog; they are not claims of completed or approved course content.":
-      "Tit kou yo parèt an angle jan yo nan katalòg nou an; sa pa vle di kontni kou yo fini oswa apwouve.",
+      "Katalòg kou: 60 kou nan 12 kategori",
+    "We translate the course titles below for readers. The Academy's official source catalog remains in English; these translations do not mean the course content is complete, professionally reviewed, or academically approved.":
+      "Nou tradui tit kou ki anba yo pou ede moun k ap li rapò a. Nan katalòg ofisyèl Akademi an, tit yo rete an anglè. Tradiksyon sa yo pa vle di kontni kou yo fini, yo pase nan revizyon pwofesyonèl oswa yo apwouve akademikman.",
     "Trading Academy": "Akademi Komès",
     "Cryptocurrency Academy": "Akademi Kriptomonnen",
     "Digital Finance and FinTech Academy": "Akademi Finans Dijital ak FinTech",
@@ -661,7 +1078,7 @@ const translations: Record<Locale, Record<string, string>> = {
     "If an item is absent from this register, we are not claiming it as independently verified; that absence does not prove that the activity or capability does not exist.":
       "Si yon bagay pa nan rejis sa a, nou pa deklare li verifye endepandamman; absans li pa pwouve aktivite oswa kapasite a pa egziste.",
     "Our December 20 technical record lists 148 automated tests passed and 93 static routes generated. This is separate from our December 19 dApp verification record.":
-      "Dosye teknik nou nan dat 20 desanm lan bay 148 tès otomatik ki pase ak 93 wout estatik ki pwodui. Sa separe ak dosye verifikasyon dApp nou nan dat 19 desanm lan.",
+      "Dosye teknik nou nan dat 20 desanm lan montre 148 tès otomatik ki reyisi ak 93 paj estatik ki te pwodwi. Sa pa menm ak dosye verifikasyon dApp nou nan dat 19 desanm lan.",
     "FreClean is identified as Strategic Collaborator (Prospective) in the applicable partnership classification. No public Partnership Registry change is represented as evidence of an upgrade, and we report no executed agreement or committed funding.":
       "FreClean klase kòm yon kolaboratè estratejik potansyèl. Pa gen okenn chanjman nan Rejis Piblik Patenarya a ki montre estati a chanje, epi nou pa deklare okenn akò ki siyen oswa finansman ki angaje.",
     "Our existing Léogâne nursery and original photographs of nursery beds, seedlings, and prepared planting areas.":
@@ -671,7 +1088,7 @@ const translations: Record<Locale, Record<string, string>> = {
     "We plan a planting activity on April 12, 2027 and aim to continue planting throughout 2027; these plans are not completed 2026 activities.":
       "Nou planifye yon aktivite plantasyon nan dat 12 avril 2027 epi nou vize kontinye plante pandan tout ane 2027 la; plan sa yo pa aktivite ki te fini an 2026.",
     "Our source catalog contains 60 course entries across 12 categories. The audit recorded 3,640 lesson positions per language and 18,200 language-position entries across five languages; no course passed the complete content publication audit.":
-      "Katalòg sous nou an gen 60 antre kou nan 12 kategori. Odit la te anrejistre 3,640 pozisyon leson pou chak lang ak 18,200 antre lang-pozisyon nan senk lang; okenn kou pa pase odit konplè pou pibliye kontni.",
+      "Katalòg sous nou an gen 60 kou nan 12 kategori. Odit la te konte 3,640 espas leson pou chak lang ak 18,200 espas leson pou senk lang yo ansanm. Okenn kou pa pase tout etap odit ki nesesè pou pibliye kontni.",
     "All 60 catalog entries are in_review and not_reviewed. The audit recorded no complete professional translations, professional reviews, or academically approved and published lesson pages.":
       "Tout 60 antre katalòg yo nan estati in_review ak not_reviewed. Odit la pa anrejistre okenn tradiksyon pwofesyonèl konplè, revizyon pwofesyonèl, oswa paj leson apwouve akademikman epi pibliye.",
     "In 2026, we assembled a 60-entry Academy catalog, offered guidance on digital financial tools to an estimated 472 people, advanced our primary dApp toward Celo Sepolia, and built on a tree nursery documented in Léogâne on June 11. Insecurity in Haiti and unfinished content and backend work shaped what we could deliver. In 2027, we intend to strengthen the Academy, support safer community activity, and seek resources for irrigation and planting in Palmiste-à-Vin.":
@@ -699,13 +1116,13 @@ const translations: Record<Locale, Record<string, string>> = {
     "We directed the primary dApp toward Celo Sepolia Testnet, the only network configured in the application. On December 19, read-only checks returned Chain ID 11142220 and found bytecode for five configured contracts, while the public endpoint returned HTTP 200. These results confirm network selection, endpoint availability, and contract code, not wallet signing or transaction execution.":
       "Nou te oryante dApp prensipal la sou Celo Sepolia Testnet, sèl rezo ki konfigire nan aplikasyon an. Nan dat 19 desanm, verifikasyon lekti sèlman yo te retounen Chain ID 11142220 epi jwenn bytecode pou senk kontra ki konfigire yo; pwen aksè piblik la te reponn HTTP 200. Rezilta sa yo konfime seleksyon rezo a, disponiblite pwen aksè a ak kòd kontra yo, men yo pa konfime siyati bous oswa egzekisyon tranzaksyon.",
     "The December 19 source validation passed 141 automated tests and 14 browser E2E tests, alongside lint, TypeScript, and custom-domain build checks. The separate December 20 Academy run passed 148 automated tests and 14 E2E tests and generated 93 static routes. These are results from two distinct runs, not a combined count.":
-      "Validasyon kòd sous 19 desanm nan pase 141 tès otomatik ak 14 tès E2E nan navigatè, ansanm ak lint, TypeScript ak build pou domèn pèsonalize. Tès Akademi 20 desanm nan te pase 148 tès otomatik ak 14 tès E2E epi li te pwodui 93 wout estatik. Se rezilta de tès apa, se pa yon sèl total konbine.",
+      "Validasyon kòd sous 19 desanm nan te reyisi 141 tès otomatik ak 14 tès E2E nan navigatè, ansanm ak verifikasyon lint, TypeScript ak konstriksyon pou domèn pèsonalize. Tès Akademi 20 desanm nan te reyisi 148 tès otomatik ak 14 tès E2E epi li te pwodui 93 paj estatik. Se rezilta de tès apa, se pa yon sèl total konbine.",
     "The backend health check returned HTTP 503 on December 19 because rateLimitStore was unavailable, blocking verification of backend-dependent flows. We have no verified mainnet deployment. Wallet signing, state-changing transactions, certificate issuance, and persistent student records were not independently verified in these audits.":
       "Tès sante backend lan te retounen HTTP 503 nan dat 19 desanm paske rateLimitStore pa t disponib; sa te anpeche verifikasyon fonksyon ki depann de backend lan. Nou pa gen okenn deplwaman mainnet ki verifye. Odit sa yo pa t verifye endepandamman siyati bous, tranzaksyon ki chanje eta, emisyon sètifika oswa dosye etidyan ki konsève.",
     "Our catalog lists 60 courses across 12 categories, from financial literacy and digital payments to trading, blockchain, security, and entrepreneurship. The linked Academy provides the official course titles and descriptions.":
-      "Katalòg nou an gen 60 kou nan 12 kategori, soti nan alfabetizasyon finansye ak peman dijital rive nan trading, blockchain, sekirite ak antreprenarya. Akademi ki lye a bay tit ak deskripsyon ofisyèl kou yo.",
+      "Katalòg nou an gen 60 kou nan 12 kategori, soti nan konesans finansye ak peman dijital rive nan komès, blockchain, sekirite ak antreprenarya. Paj Akademi an prezante tit ak deskripsyon ofisyèl kou yo.",
     "The December 20 audit recorded 3,640 lesson positions in each of five interface languages, Haitian Creole, English, Spanish, French, and Brazilian Portuguese, or 18,200 language-specific positions. These are catalog positions, not completed lessons. No course passed the complete content publication audit; no course declared complete professional translation or professional review; and no lesson page was academically approved and published. Generated or fallback content was also present.":
-      "Odit 20 desanm nan te konte 3,640 pozisyon leson pou chak nan senk lang koòdone yo, kreyòl ayisyen, anglè, panyòl, franse ak pòtigè brezilyen, sa vle di 18,200 pozisyon ki asosye ak lang. Sa yo se pozisyon nan katalòg, se pa leson ki fini. Okenn kou pa pase odit konplè pou pibliye kontni; okenn kou pa deklare tradiksyon pwofesyonèl oswa revizyon pwofesyonèl fini; epi okenn paj leson pa t apwouve akademikman epi pibliye. Te gen kontni otomatik oswa kontni ranplasman tou.",
+      "Odit 20 desanm nan te konte 3,640 espas leson pou chak nan senk lang koòdone yo: kreyòl ayisyen, anglè, panyòl, franse ak pòtigè brezilyen. Sa bay 18,200 espas leson pou senk lang yo ansanm. Sa yo se plas nan katalòg la, se pa leson ki fini. Okenn kou pa t pase tout etap odit ki nesesè pou pibliye kontni. Okenn kou pa t make kòm gen tradiksyon pwofesyonèl konplè oswa revizyon pwofesyonèl, epi okenn paj leson pa t apwouve akademikman epi pibliye. Gen kèk kontni ki te pwodwi otomatikman oswa ki te sèvi kòm ranplasman.",
     "Our educational vision is a structured pathway through beginner, intermediate, advanced, and professional levels, supported by practical lessons, exercises, and assessments. We intend certificate eligibility to follow completion of all required levels. This is not yet a live credential: the catalog marks courses in_review and not_reviewed, marks certificates ineligible, and the audit did not verify end-to-end eligibility or issuance. Human content review and professional translation remain essential work.":
       "Vizyon edikatif nou se yon chemen estriktire atravè nivo debutan, entèmedyè, avanse ak pwofesyonèl, avèk leson pratik, egzèsis ak evalyasyon. Nou prevwa elijiblite pou sètifika apre moun fin konplete tout nivo ki obligatwa yo. Sètifika sa a poko fonksyone: katalòg la make kou yo in_review ak not_reviewed, li make sètifika yo kòm pa elijib, epi odit la pa t verifye elijiblite depi nan kòmansman rive nan fen ni emisyon sètifika. Revizyon kontni pa moun ak tradiksyon pwofesyonèl rete travay esansyèl.",
     "Insecurity, violence, and displacement in Haiti affected our ability to work consistently on the ground. We also learned that an accessible interface and passing automated checks cannot replace safe field operations, reliable backend services, or human review of educational content.":
@@ -714,8 +1131,8 @@ const translations: Record<Locale, Record<string, string>> = {
       "Nou fè diferans ant sa ki egziste, sa nou te teste, sa ki toujou ap devlope ak sa nou prevwa fè. Afimasyon nou yo chita sou sous piblik ak dosye entèn nou idantifye.",
     "Our governance framework separates proposals from collective decisions. Johnny Dubic is recognized as Founder, a historical and institutional role that does not confer ownership or unilateral authority. We do not present a Governance Council as formally constituted without a public record confirming it.":
       "Kad gouvènans nou an fè diferans ant pwopozisyon ak desizyon kolektif. Nou rekonèt Johnny Dubic kòm Fondatè, yon wòl istorik ak enstitisyonèl ki pa bay dwa pwopriyetè oswa otorite pou deside poukont li. Nou pa prezante yon Konsèy Gouvènans kòm fòme ofisyèlman san yon dokiman piblik ki konfime sa.",
-    "We publish this report in English, French, Haitian Creole, Spanish, and Brazilian Portuguese. Course titles remain in English while professional translation review is pending.":
-      "Nou pibliye rapò sa a an anglè, franse, kreyòl ayisyen, panyòl ak pòtigè brezilyen. Tit kou yo rete an anglè pandan n ap tann revizyon tradiksyon pwofesyonèl.",
+    "We publish this report in English, French, Haitian Creole, Spanish, and Brazilian Portuguese. We translate Academy course titles here for readers; the official source catalog remains in English.":
+      "Nou pibliye rapò sa a an anglè, franse, kreyòl ayisyen, panyòl ak pòtigè brezilyen. Nou tradui tit kou Akademi an nan rapò sa a pou ede moun k ap li l; nan katalòg ofisyèl la, tit yo rete an anglè.",
     "In 2027, we intend to improve dApp reliability, verify backend status, and advance Celo Sepolia checks. For the Academy, we plan to strengthen content and complete professional language and academic review before treating lessons as ready.":
       "An 2027, nou vle amelyore fyabilite dApp la, verifye eta backend lan epi kontinye verifikasyon Celo Sepolia. Pou Akademi an, nou planifye ranfòse kontni an epi fini revizyon lengwistik pwofesyonèl ak revizyon akademik anvan nou konsidere leson yo pare.",
     "We also plan to support safer Agent Network activity, seek irrigation funding for the Palmiste-à-Vin pilot, and continue planting activity, beginning with the planned April 12 milestone. These priorities depend on security conditions and practical resources.":
@@ -795,7 +1212,7 @@ const translations: Record<Locale, Record<string, string>> = {
     "December 19, 2026": "19 desanm 2026",
     "December 20, 2026": "20 desanm 2026",
     "December 20 Academy run: 148 automated tests and 14 E2E tests passed; lint and TypeScript passed; custom-domain build passed; 93 static routes generated.":
-      "Tès Akademi 20 desanm nan: 148 tès otomatik ak 14 tès E2E pase; lint ak TypeScript pase; build domèn pèsonalize pase; 93 wout estatik pwodui.",
+      "Tès Akademi 20 desanm nan: 148 tès otomatik ak 14 tès E2E reyisi; verifikasyon lint ak TypeScript yo reyisi; konstriksyon pou domèn pèsonalize a reyisi; 93 paj estatik te pwodwi.",
     "Our internal project records place the pilot in Palmiste-à-Vin and identify irrigation as a need. Public pillar documentation describes the reforestation program as being in the design and pilot phase.":
       "Dosye entèn pwojè nou an mete pwojè pilòt la nan Palmiste-à-Vin epi idantifye irigasyon kòm yon bezwen. Dokimantasyon piblik la dekri pwogram rebwazman an kòm yon pwogram ki nan faz konsepsyon ak faz pilòt.",
     "FreClean's official website describes its cleaning and household-care business and its roots in Léogâne. The April 16, 2025 founding date comes from CeloHT's internal record.":
@@ -810,15 +1227,15 @@ const translations: Record<Locale, Record<string, string>> = {
     Contents: "Kontni",
     Date: "Dat",
     "Evidence status": "Estati prèv",
-    "Continue with the 2027 roadmap": "Kontinye ak fey wout 2027",
+    "Continue with the 2027 roadmap": "Kontinye ak plan devlopman 2027 la",
     "See completed work, ongoing development, objectives, and conditional plans.":
       "Wè travay ki fini, devlopman k ap kontinye, objektif ak plan kondisyonèl.",
-    "View roadmap": "Wè fey wout la",
+    "View roadmap": "Gade plan devlopman an",
     "Review transparency": "Revize transparans",
     "View source": "Gade sous la",
     "Verified public evidence": "Prèv piblik verifye",
-    "Verified repository evidence": "Prèv depot verifye",
-    "Self-reported / internal record": "Rapò pwòp tèt ou / dosye entèn",
+    "Verified repository evidence": "Prèv ki verifye nan depo a",
+    "Self-reported / internal record": "Rapò entèn / dosye entèn",
     "1. Official organizational documentation":
       "1. Dokimantasyon òganizasyonèl ofisyèl",
     "2. GitHub repositories and source-code records":
@@ -831,7 +1248,7 @@ const translations: Record<Locale, Record<string, string>> = {
     "7. Reforestation documentation": "7. Dokimantasyon rebwazman",
     "8. Academy content and academic-review status":
       "8. Kontni Akademi ak sitiyasyon revizyon akademik",
-    "9. Partnership documentation": "9. Dokimantasyon patènarya",
+    "9. Partnership documentation": "9. Dokimantasyon patenarya",
     "10. Planned activities and future milestones":
       "10. Aktivite planifye ak etap pwochen",
     "Executive Summary": "Rezime Egzekitif",
@@ -839,7 +1256,7 @@ const translations: Record<Locale, Record<string, string>> = {
     "Mission and Strategic Priorities": "Misyon ak Priyorite Estratejik",
     Education: "Edikasyon",
     "Agent Network": "Rezo Ajan",
-    Reforestation: "Rebwasman",
+    Reforestation: "Rebwazman",
     "Community Engagement and Digital Financial Access":
       "Angajman Kominotè ak Aksè Finansye Dijital",
     "dApp Development and Technical Progress":
@@ -856,13 +1273,13 @@ const translations: Record<Locale, Record<string, string>> = {
     "CeloHT documented community guidance and Agent Network participation, maintained its Léogâne reforestation foundation, developed CeloHT Academy, and advanced dApp work toward Celo Sepolia Testnet. These activities do not establish fully established operations, a mainnet product, or independently measured impact.":
       "CeloHT te dokimante konsèy kominotè ak patisipasyon nan Rezo Ajan an, kenbe fondasyon rebwazman Leyogàn nan, devlope Akademi CeloHT, epi avanse travay dApp la nan direksyon Celo Sepolia Testnet. Aktivite sa yo pa pwouve operasyon konplètman etabli, yon pwodwi mainnet, oswa yon enpak ki mezire endepandamman.",
     "The pillars of Education, Agent Network, and Reforestation continue to guide the work. Quantitative claims are limited to figures with a documented source or identified internal record.":
-      "Poto Edikasyon, Rezo Ajan ak Rebwasman yo kontinye gide travay la. Chif yo limite ak figi ki gen yon sous dokimante oswa yon dosye entèn idantifye.",
+      "Twa poto mitan yo, Edikasyon, Rezo Ajan ak Rebwazman, kontinye gide travay nou. Nou bay chif sèlman lè gen yon sous dokimante oswa yon dosye entèn ki idantifye yo.",
     "Celo-HaiTi is the official organization name and CeloHT is the project name. CeloHT is an open-source, Haiti-rooted initiative within the Celo ecosystem.":
       "Celo-HaiTi se non òganizasyon ofisyèl la epi CeloHT se non pwojè a. CeloHT se yon inisyativ sous louvri ki anrasinen an Ayiti, nan ekosistèm Celo.",
     "Its focus includes blockchain education and digital literacy, financial inclusion and digital payment access, Community and Agent Network development, entrepreneurship and practical technology adoption, and environmental sustainability and reforestation.":
-      "Objektif li yo gen ladan edikasyon blockchain ak alfabetizasyon dijital, enklizyon finansye ak aksè peman dijital, devlopman kominote ak Rezo Ajan, antreprenarya ak adopte teknoloji pratik, ansanm ak dirabilite anviwònman ak rebwazman.",
+      "Travay la konsantre sou edikasyon blockchain ak alfabetizasyon dijital, enklizyon finansye ak aksè peman dijital, devlopman kominote ak Rezo Ajan, antreprenarya ak itilizasyon teknoloji pratik, ansanm ak dirabilite anviwònman ak rebwazman.",
     "CeloHT is not an investment platform, token project, or speculative financial product. It follows the official No Token Policy.":
-      "CeloHT pa yon platfòm envestisman, pa yon pwojè token, epi pa yon pwodwi finansye spekilatif. Li respekte Politik No Token ofisyèl la.",
+      "CeloHT pa yon platfòm envestisman, yon pwojè token oswa yon pwodui finansye espekilatif. Nou suiv Politik ofisyèl San Token an.",
     "Official links: Website https://celoht.com/; dApp https://app.celoht.com/; GitHub https://github.com/Celo-HaiTi; Medium https://medium.com/@celoht3/; Contact hello@celoht.com.":
       "Lyen ofisyèl: Sitwèb https://celoht.com/ ; dApp https://app.celoht.com/ ; GitHub https://github.com/Celo-HaiTi ; Medium https://medium.com/@celoht3/ ; Kontak hello@celoht.com.",
     "CeloHT prioritizes practical, community-centered access to financial knowledge and digital tools while preserving clear boundaries between education, participation, testing, and verified impact.":
@@ -870,7 +1287,7 @@ const translations: Record<Locale, Record<string, string>> = {
     "Strategic priorities include responsible community education and digital-literacy support, development of a voluntary community support network, a credible Léogâne reforestation pilot, transparent technical testing, and evidence-based reporting.":
       "Priyorite estratejik yo gen ladan edikasyon kominote responsab, sipò alfabetizasyon dijital, devlopman yon rezo sipò kominotè volontè, yon pwojè pilòt rebwazman serye nan Leyogàn, tès teknik transparan, ak rapò ki baze sou prèv.",
     "Education remained the entry point to CeloHT’s community work. Guidance covered financial literacy, digital-wallet understanding, wallet security, peer-to-peer transfers, family remittance practices, and responsible use of digital payment tools.":
-      "Edikasyon te rete premye pwen antre nan travay kominote CeloHT. Konsèy yo te gen ladan litere finansye, konprann bous dijital, sekirite bous, transfè moun-an-moun, pratik transfè fanmi ak itilizasyon responsab zouti peman dijital.",
+      "Edikasyon te rete yon premye etap nan travay nou ak kominote a. Nou te bay konsèy sou konesans finansye, itilizasyon ak sekirite bous dijital, transfè moun bay moun, transfè lajan pou fanmi ak itilizasyon responsab zouti peman dijital.",
     "The education program is community-oriented and distinct from academic accreditation. Course structures and learning materials may continue to improve through professional linguistic and academic review.":
       "Pwogram edikasyon an oryante pou kominote a epi li diferan ak akreditasyon akademik. Estrikti kou yo ak materyèl aprantisaj yo ka kontinye amelyore atravè revizyon lengwistik ak akademik pwofesyonèl.",
     "The initial Agent Network cohort included 38 participants: 23 in Haiti and 15 in the diaspora. Year-end internal participation tracking identified 9 active contributors: 1 in Haiti, 1 in Brazil, 3 in Chile, and 4 in the United States.":
@@ -888,17 +1305,17 @@ const translations: Record<Locale, Record<string, string>> = {
     "This approximate figure represents educational support and practical guidance. It does not represent CeloHT dApp users, verified wallet holders, customers, or blockchain transactions.":
       "Chif apwoksimat sa a reprezante sipò edikatif ak konsèy pratik. Li pa reprezante itilizatè dApp CeloHT, moun ki gen bous verifye, kliyan, oswa tranzaksyon blockchain.",
     "Informal cash reception was an arrangement involving participating community members and local conditions. It was not an official cash-out service operated by CeloHT, Valora, or MiniPay. It should not be described as guaranteed, institutionally operated, or independently verified.":
-      "Resepsyon lajan kach enfòmèl te yon aranjman ki te enplike manm kominote yo ak kondisyon lokal yo. Se pa yon sèvis retrè ofisyèl CeloHT, Valora oswa MiniPay te opere. Yo pa dwe dekri li kòm garanti, opère pa yon enstitisyon, oswa verifye endepandamman.",
+      "Resepsyon lajan kach enfòmèl la te depann de manm kominote ki te patisipe yo ak kondisyon lokal yo. CeloHT, Valora ak MiniPay pa t opere yon sèvis ofisyèl pou resevwa lajan kach. Nou pa prezante aranjman sa a kòm yon sèvis garanti oswa kòm yon bagay ki te verifye endepandamman.",
     "The official dApp is https://app.celoht.com/. The target network is Celo Sepolia Testnet, Chain ID 11142220.":
       "dApp ofisyèl la se https://app.celoht.com/. Rezo sib la se Celo Sepolia Testnet, Chain ID 11142220.",
     "CeloHT Academy supports five language options: Haitian Creole, English, Spanish, French, and Brazilian Portuguese. Language-selector availability does not establish professional translation or academic approval.":
-      "Akademi CeloHT sipòte senk opsyon lang: Kreyòl ayisyen, angle, panyòl, franse ak panyòl brezilyen. Disponibilite seleksyonè lang la pa pwouve yon tradiksyon pwofesyonèl oswa yon apwobasyon akademik.",
+      "Akademi CeloHT sipòte senk opsyon lang: kreyòl ayisyen, anglè, panyòl, franse ak pòtigè brezilyen. Lefèt ke lang sa yo parèt nan meni an pa pwouve yo fin revize tradiksyon yo pwofesyonèlman oswa apwouve kontni an akademikman.",
     "Difficult operating conditions, insecurity, and displacement affected community participation. Backend reliability and the reported unavailable rateLimitStore require evidence-based follow-up before broader testing.":
       "Kondisyon operasyon ki difisil, ensekirite ak deplasman te afekte patisipasyon kominote a. Fyab backend la ak rateLimitStore yo te rapòte kòm pa disponib mande yon swivi ki baze sou prèv anvan pi gwo tès.",
     "The report body is available in English, French, Haitian Creole, Spanish, and Brazilian Portuguese. Technical terms and official names are preserved consistently across the supported languages.":
-      "Kò rapò a disponib an angle, franse, kreyòl ayisyen, panyòl ak panyòl brezilyen. Yo konsève tèm teknik ak non ofisyèl yo menm jan nan tout lang yo sipòte.",
+      "Tèks rapò a disponib an anglè, franse, kreyòl ayisyen, panyòl ak pòtigè brezilyen. Nou konsève tèm teknik yo ak non ofisyèl yo menm jan nan tout lang yo.",
     "Canonical identity, mission, pillars, No Token Policy, founder role, governance hierarchy, and the distinction between planned and operational status.":
-      "Idantite kanonik, misyon, poto, Politik No Token, wòl fondatè, yerachi gouvènans ak distenksyon ant estati planifye ak operasyonèl.",
+      "Idantite ofisyèl, misyon, poto mitan yo, politik san token, wòl Fondatè, estrikti gouvènans ak distenksyon ant plan ak aktivite ki deja an fonksyon.",
     "Published governance model: collective decision-making, proposal and decision distinction, and Founder status without unilateral authority.":
       "Modèl gouvènans piblik: desizyon kolektif, distenksyon ant pwopozisyon ak desizyon, ak estati Fondatè san otorite inilateral.",
     "Official Celo-HaiTi organization, flagship repository, website repository, dApp repository, and smart-contract repository references.":
@@ -908,7 +1325,7 @@ const translations: Record<Locale, Record<string, string>> = {
     "December 19 record: 141 automated tests and 14 browser E2E tests passed; lint and TypeScript passed; custom-domain build passed.":
       "Dosye 19 desanm: 141 tès otomatik ak 14 tès E2E navigatè te pase; lint ak TypeScript te pase; build domèn pèsonalize a te pase.",
     "December 20 Academy completion record: 148 automated tests passed; lint and TypeScript passed; custom-domain build passed; 93 static routes generated.":
-      "Dosye avanse Akademi 20 desanm: 148 tès otomatik te pase; lint ak TypeScript te pase; build domèn pèsonalize a te pase; 93 wout estatik te pwodwi.",
+      "Dosye avansman Akademi 20 desanm: 148 tès otomatik te reyisi; verifikasyon lint ak TypeScript yo te reyisi; konstriksyon pou domèn pèsonalize a te reyisi; 93 paj estatik te pwodwi.",
     "Public dApp interface endpoint and Celo Sepolia Testnet configuration; Chain ID 11142220.":
       "Pwen aksè entèfas dApp piblik ak konfigirasyon Celo Sepolia Testnet; Chain ID 11142220.",
     "December 19 read-only network and contract bytecode checks. These do not establish wallet signing or state-changing transactions.":
@@ -920,29 +1337,29 @@ const translations: Record<Locale, Record<string, string>> = {
     "April 12, 2027 planting activity is a future planned milestone, not a completed 2026 activity.":
       "Aktivite plantasyon 12 avril 2027 la se yon etap pwochen planifye, pa yon aktivite ki te fini an 2026.",
     "December 20 audit: 60 courses, 12 categories, 3,640 lesson positions per language, and 18,200 language-position entries. None of the 60 courses passed the complete publication audit.":
-      "Odit 20 desanm: 60 kou, 12 kategori, 3,640 pozisyon leson pou chak lang ak 18,200 antre lang-pozisyon. Okenn nan 60 kou yo pa pase odit piblikasyon konplè a.",
+      "Odit 20 desanm: 60 kou, 12 kategori, 3,640 espas leson pou chak lang ak 18,200 espas leson pou senk lang yo ansanm. Okenn nan 60 kou yo pa pase tout etap odit ki nesesè pou pibliye kontni.",
     "Five language options are recorded as supported, but the audit recorded no course declaring complete professional translation or professional review and no academically approved and published lesson pages.":
       "Yo anrejistre senk lang kòm sipòte, men odit la pa anrejistre okenn kou ki deklare tradiksyon pwofesyonèl konplè oswa revizyon pwofesyonèl, ni paj leson apwouve akademikman ak pibliye.",
     "FreClean is identified as Strategic Collaborator (Prospective) in the applicable partnership classification. No public Partnership Registry change is represented as evidence of an upgrade.":
-      "Yo idantifye FreClean kòm Kolaboratè Estratejik (Potansyèl) nan klasifikasyon patènarya ki aplike. Okenn chanjman piblik nan Rejis Patènarya a pa pwouve yon amelyorasyon nan estati a.",
+      "Nou klase FreClean kòm Kolaboratè Estratejik (Potansyèl). Okenn chanjman nan rejis patenarya piblik la pa konfime estati sa a chanje.",
     "FreClean is an independent Haiti-based cleaning services and household-care products business founded in Léogâne on April 16, 2025.":
-      "FreClean se yon biznis ayisyen endepandan ki bay sèvis netwayaj ak pwodui pou antretyen kay, fondè nan Leyogàn 16 avril 2025.",
+      "FreClean se yon biznis ayisyen endepandan ki bay sèvis netwayaj ak pwodui pou antretyen kay. Li te fonde nan Leyogàn nan dat 16 avril 2025.",
     "The 2027 roadmap remains conditional: dApp reliability, backend follow-up, Sepolia verification, Academy review, responsible Agent Network development, and Léogâne reforestation work.":
-      "Fey wout 2027 la rete kondisyonèl: fyab dApp, swivi backend, verifikasyon Sepolia, revizyon Akademi, devlopman responsab Rezo Ajan, ak travay rebwazman Leyogàn.",
+      "Plan devlopman 2027 la depann de kondisyon ki nesesè yo: amelyore fyab dApp la, suiv travay backend lan, verifye Sepolia, revize Akademi an, devlope Rezo Ajan an yon fason responsab epi kontinye travay rebwazman nan Leyogàn.",
     "The December 19, 2026 technical audit separately recorded 141 automated tests passed, 14 browser E2E tests passed, lint and TypeScript checks passed, a custom-domain build passed, the dApp endpoint returned HTTP 200, Celo Sepolia Chain ID verification, and deployed contract bytecode checks.":
       "Odit teknik 19 desanm 2026 la te anrejistre separeman 141 tès otomatik ki pase, 14 tès E2E navigatè ki pase, kontwòl lint ak TypeScript ki pase, yon build domèn pèsonalize ki pase, dApp la te retounen HTTP 200, verifikasyon Chain ID Celo Sepolia ak kontwòl bytecode kontra yo.",
     "The December 20, 2026 Academy completion record separately recorded 148 automated tests passed, lint and TypeScript checks passed, a custom-domain build passed, and 93 static routes generated. The 141 and 148-test records are not one combined suite.":
-      "Dosye avanse Akademi 20 desanm 2026 la te anrejistre separeman 148 tès otomatik ki pase, kontwòl lint ak TypeScript ki pase, yon build domèn pèsonalize ki pase ak 93 wout estatik ki te pwodwi. Dosye 141 ak 148 tès yo pa fè yon sèl suite.",
+      "Dosye avansman Akademi 20 desanm 2026 la te anrejistre separeman 148 tès otomatik ki reyisi, verifikasyon lint ak TypeScript ki reyisi, yon konstriksyon pou domèn pèsonalize ki reyisi ak 93 paj estatik ki te pwodwi. Dosye 141 ak 148 tès yo pa fè yon sèl seri tès.",
     "Backend/API HTTP 503 was reported on December 19 due to an unavailable rateLimitStore. This report does not claim that the issue remains unresolved or was fixed on December 28 without current live-service or repository evidence.":
       "Yo te rapòte Backend/API HTTP 503 nan dat 19 desanm paske rateLimitStore la pa te disponib. Rapò sa a pa deklare pwoblèm nan rete pa rezoud oswa li te repare nan 28 desanm san prèv aktyèl sèvis ap viv oswa depo.",
     "The December 20 audit recorded 60 courses, 12 categories, 3,640 lesson positions per language, and 18,200 language-position entries across five languages. These are course and lesson positions, not 18,200 completed, reviewed, or published lessons.":
-      "Odit 20 desanm la te anrejistre 60 kou, 12 kategori, 3,640 pozisyon leson pou chak lang ak 18,200 antre lang-pozisyon sou senk lang. Sa yo se pozisyon kou ak leson, pa 18,200 leson fini, revize oswa pibliye.",
+      "Odit 20 desanm nan te anrejistre 60 kou, 12 kategori, 3,640 espas leson pou chak lang ak 18,200 espas leson pou senk lang yo ansanm. Sa yo se espas ki prevwa nan katalòg la, se pa 18,200 leson ki fini, revize oswa pibliye.",
     "The audit found 0 of 60 courses passing the complete content publication audit, 0 courses declaring complete professional translation, 0 courses declaring professional review, and 0 academically approved and published lesson pages. Generated or fallback content was present.":
       "Odit la te jwenn 0 sou 60 kou ki pase odit piblikasyon kontni konplè a, 0 kou ki deklare tradiksyon pwofesyonèl konplè, 0 kou ki deklare revizyon pwofesyonèl, ak 0 paj leson apwouve akademikman ak pibliye. Kontni pwodui oswa kontni pwoteksyon te prezan.",
     "Technical development and academic/content readiness are separate dimensions. Draft or generated lesson positions should not be marketed as completed academic content. No certificate issuance or operational certificate system is claimed.":
       "Devlopman teknik ak preparasyon akademik oswa kontni yo se de domèn diferan. Yo pa dwe vann pozisyon leson bouyon oswa pwodwi kòm kontni akademik fini. Nou pa reklame okenn sistèm emisyon oswa operasyonèl pou sètifika.",
     "Technical records show 148 automated tests passed and 93 static routes generated on December 20. This is separate from the December 19 dApp verification record.":
-      "Dosye teknik yo montre 148 tès otomatik ki pase ak 93 wout estatik ki te pwodwi nan 20 desanm. Sa separe ak dosye verifikasyon dApp 19 desanm lan.",
+      "Dosye teknik yo montre 148 tès otomatik ki reyisi ak 93 paj estatik ki te pwodwi nan dat 20 desanm. Sa pa menm ak dosye verifikasyon dApp 19 desanm lan.",
     "The year reinforced the need to distinguish informal community accompaniment from formal financial or infrastructure operations, and to avoid treating testnet interface checks or automated tests as proof of database persistence, signing, transactions, or mainnet readiness.":
       "Ane a te konfime nesesite pou separe akonpayman kominote enfòmèl ak operasyon finansye oswa enfrastrikti fòmèl, epi evite trete kontwòl entèfas testnet oswa tès otomatik kòm prèv pou pèsistans baz done, siyati, tranzaksyon oswa preparasyon mainnet.",
     "CeloHT reports completed activity, existing infrastructure, community engagement, technical testing, ongoing development, and future objectives separately. Public claims identify evidence and status.":
@@ -952,11 +1369,11 @@ const translations: Record<Locale, Record<string, string>> = {
     "The Governance Council is not assumed to be formally constituted from this report alone. Any council or other governance authority must derive from the published collective process.":
       "Yo pa sipoze Konsèy Gouvènans la deja konstitye fòmèlman sèlman ak rapò sa a. Nenpòt konsèy oswa otorite dwe soti nan pwosesis kolektif piblik la.",
     "CeloHT plans to continue developing the Agent Network, supporting the Léogâne reforestation pilot, addressing irrigation and water access, seeking institutional and financial partnerships, and improving transparency and impact measurement.":
-      "CeloHT planifye kontinye devlope Rezo Ajan an, sipòte pilòt rebwazman Leyogàn nan, amelyore irigasyon ak aksè dlo, chèche patènarya enstitisyonèl ak finansye, epi amelyore transparans ak mezi enpak.",
+      "Nou prevwa kontinye devlope Rezo Ajan an lè kondisyon yo pèmèt sa, soutni pwojè pilòt rebwazman nan Leyogàn, chèche resous pou irigasyon ak aksè ak dlo, epi amelyore transparans ak fason nou mezire enpak la.",
     "These priorities are planned activities, not completed 2026 achievements.":
       "Priyorite sa yo se aktivite planifye, pa reyalizasyon 2026 ki deja fini.",
     "No partnership or funding is inferred from an opportunity. Existing or future collaboration is identified only where supported by documented approval and public registry evidence.":
-      "Nou pa dedwi okenn patènarya oswa finansman soti nan yon opòtinite. Kolaborasyon ki egziste oswa ki vin nan lavni yo idantifye sèlman lè yo gen apwobasyon dokimante ak prèv rejis piblik.",
+      "Nou pa konsidere yon opòtinite kòm patenarya oswa finansman ki angaje. Nou idantifye kolaborasyon kòm ofisyèl sèlman lè gen apwobasyon dokimante ak prèv nan rejis piblik la.",
     "The relationship between CeloHT and FreClean represents an opportunity to connect open-source digital infrastructure with practical commercial activity, including digital payment access, technology integration, and entrepreneurship. FreClean maintains its own business identity, operations, and roadmap; it is not our subsidiary or department.":
       "N ap egzamine yon posibilite pou konekte enfrastrikti dijital sous louvri ak aktivite komèsyal pratik, tankou aksè peman dijital, entegrasyon teknoloji ak antreprenarya. Posiblite sa a toujou sou etid; FreClean rete yon biznis endepandan ki gen pwòp idantite, operasyon ak plan devlopman li. Li pa filyal ni depatman nou.",
     "In 2026, we expanded our course catalog, maintained our Léogâne reforestation foundation, supported community access to digital tools, and advanced dApp development toward Sepolia. We enter 2027 with the work ahead clearly in view.":
@@ -964,7 +1381,7 @@ const translations: Record<Locale, Record<string, string>> = {
     "The 2027 objective is to improve the quality and verifiability of our work while strengthening local trust and institutional relationships, not to imply immediate scale or operational maturity.":
       "Objektif nou pou 2027 se amelyore kalite ak posiblite pou verifye travay nou, pandan n ap ranfòse konfyans lokal ak relasyon enstitisyonèl; se pa fè konprann nou deja rive nan gwo echèl oswa matirite operasyonèl.",
     "This register identifies the public or repository evidence available for the report as of December 28, 2026. “Verified public evidence” means a public source can support the statement; “verified repository evidence” means it is supported by this repository or its cited source; “self-reported / internal record” means the report is based on a statement or record that has not been independently published through a public audit source.":
-      "Rejis sa a idantifye prèv piblik oswa prèv ki nan depo a ki disponib pou rapò a nan 28 desanm 2026. “Prèv piblik verifye” vle di yon sous piblik ka sipòte afimasyon an; “prèv depo verifye” vle di repozitwa sa a oswa sous li sit la sipòte li; “rapò pwòp tèt ou / dosye entèn” vle di rapò a baze sou yon afimasyon oswa dosye ki pa te pibliye endepandamman nan yon sous odit piblik.",
+      "Rejis sa a idantifye prèv piblik oswa prèv ki nan depo a ki disponib pou rapò a nan dat 28 desanm 2026. “Prèv piblik verifye” vle di yon sous piblik kapab sipòte deklarasyon an; “prèv ki verifye nan depo a” vle di repozitwa sa a oswa sous li site a sipòte deklarasyon an; “rapò entèn / dosye entèn” vle di rapò a baze sou yon deklarasyon oswa dosye ki poko pibliye nan yon sous odit piblik endepandan.",
     "Absence from this register does not prove that an activity or capability does not exist. It means the report does not claim it as independently verified.":
       "Absans yon bagay nan rejis sa a pa pwouve aktivite oswa kapasite a pa egziste. Sa vle di rapò a pa deklare li kòm verifye endepandamman.",
     "CANONICAL_TRUTH.md": "CANONICAL_TRUTH.md",
@@ -980,7 +1397,7 @@ const translations: Record<Locale, Record<string, string>> = {
       "FreClean se yon biznis endepandan ak yon kolaboratè estratejik potansyèl. Nou pa deklare okenn akò patenarya ki siyen ni finansman ki angaje.",
     "CeloHT partnerships policy": "Règleman patenarya CeloHT",
     "FreClean official website": "Sit ofisyèl FreClean",
-    "CeloHT roadmap": "Fèy wout CeloHT",
+    "CeloHT roadmap": "Plan devlopman CeloHT",
   },
   es: {
     "In 2026, we assembled a 60-entry Academy catalog, offered guidance on digital financial tools to an estimated 472 people, advanced our primary dApp toward Celo Sepolia, and built on a tree nursery documented in Léogâne on June 11. Insecurity in Haiti and unfinished content and backend work shaped what we could deliver. In 2027, we intend to strengthen the Academy, support safer community activity, and seek resources for irrigation and planting in Palmiste-à-Vin.":
@@ -1013,6 +1430,30 @@ const translations: Record<Locale, Record<string, string>> = {
       "La comprobación de salud del backend devolvió HTTP 503 el 19 de diciembre porque rateLimitStore no estaba disponible, lo que impidió verificar los flujos que dependen del backend. No tenemos un despliegue de mainnet verificado. Estas auditorías no verificaron de forma independiente la firma de billeteras, transacciones que cambian el estado, la emisión de certificados ni la persistencia de registros estudiantiles.",
     "Our catalog lists 60 courses across 12 categories, from financial literacy and digital payments to trading, blockchain, security, and entrepreneurship. The linked Academy provides the official course titles and descriptions.":
       "Nuestro catálogo incluye 60 cursos en 12 categorías, desde educación financiera y pagos digitales hasta trading, blockchain, seguridad y emprendimiento. La Academia enlazada presenta los títulos y descripciones oficiales de los cursos.",
+    "View CeloHT Academy": "Explorar la Academia CeloHT",
+    "Course catalog: 60 entries in 12 categories":
+      "Catálogo de cursos: 60 cursos en 12 categorías",
+    "We translate the course titles below for readers. The Academy's official source catalog remains in English; these translations do not mean the course content is complete, professionally reviewed, or academically approved.":
+      "Traducimos los títulos de los cursos para facilitar la lectura. Los títulos oficiales del catálogo de origen de la Academia siguen en inglés. Estas traducciones no significan que el contenido de los cursos esté completo, revisado profesionalmente o aprobado académicamente.",
+    "Trading Academy": "Academia de trading",
+    "Cryptocurrency Academy": "Academia de criptomonedas",
+    "Digital Finance and FinTech Academy":
+      "Academia de finanzas digitales y tecnología financiera",
+    "Virtual Cards and Digital Payments Academy":
+      "Academia de tarjetas virtuales y pagos digitales",
+    "Financial Fraud and Ponzi Prevention Academy":
+      "Academia de prevención del fraude financiero y los esquemas Ponzi",
+    "Online Income and Digital Entrepreneurship Academy":
+      "Academia de ingresos en línea y emprendimiento digital",
+    "Stock Market and Investment Academy":
+      "Academia del mercado bursátil y las inversiones",
+    "Crypto Security Academy": "Academia de seguridad cripto",
+    "Financial Literacy Academy": "Academia de educación financiera",
+    "DeFi and Blockchain Academy": "Academia de DeFi y blockchain",
+    "Financial Regulation and Compliance Academy":
+      "Academia de regulación financiera y cumplimiento",
+    "Advanced Financial Analysis Academy":
+      "Academia de análisis financiero avanzado",
     "The December 20 audit recorded 3,640 lesson positions in each of five interface languages, Haitian Creole, English, Spanish, French, and Brazilian Portuguese, or 18,200 language-specific positions. These are catalog positions, not completed lessons. No course passed the complete content publication audit; no course declared complete professional translation or professional review; and no lesson page was academically approved and published. Generated or fallback content was also present.":
       "La auditoría del 20 de diciembre registró 3.640 posiciones de lecciones en cada uno de los cinco idiomas de la interfaz, criollo haitiano, inglés, español, francés y portugués brasileño, es decir, 18.200 posiciones específicas por idioma. Son posiciones del catálogo, no lecciones terminadas. Ningún curso superó la auditoría completa de publicación de contenido; ningún curso declaró tener traducción profesional completa o revisión profesional; y ninguna página de lección fue aprobada académicamente y publicada. También había contenido generado o de respaldo.",
     "Our educational vision is a structured pathway through beginner, intermediate, advanced, and professional levels, supported by practical lessons, exercises, and assessments. We intend certificate eligibility to follow completion of all required levels. This is not yet a live credential: the catalog marks courses in_review and not_reviewed, marks certificates ineligible, and the audit did not verify end-to-end eligibility or issuance. Human content review and professional translation remain essential work.":
@@ -1023,8 +1464,8 @@ const translations: Record<Locale, Record<string, string>> = {
       "Distinguimos lo que existe, lo que probamos, lo que sigue en desarrollo y lo que planeamos hacer. Nuestras afirmaciones se basan en fuentes públicas y registros internos identificados.",
     "Our governance framework separates proposals from collective decisions. Johnny Dubic is recognized as Founder, a historical and institutional role that does not confer ownership or unilateral authority. We do not present a Governance Council as formally constituted without a public record confirming it.":
       "Nuestro marco de gobernanza distingue las propuestas de las decisiones colectivas. Johnny Dubic es reconocido como Fundador, una función histórica e institucional que no otorga propiedad ni autoridad unilateral. No presentamos un Consejo de Gobernanza como formalmente constituido sin un registro público que lo confirme.",
-    "We publish this report in English, French, Haitian Creole, Spanish, and Brazilian Portuguese. Course titles remain in English while professional translation review is pending.":
-      "Publicamos este informe en inglés, francés, criollo haitiano, español y portugués brasileño. Los títulos de los cursos permanecen en inglés mientras esperan una revisión profesional de la traducción.",
+    "We publish this report in English, French, Haitian Creole, Spanish, and Brazilian Portuguese. We translate Academy course titles here for readers; the official source catalog remains in English.":
+      "Publicamos este informe en inglés, francés, criollo haitiano, español y portugués brasileño. Aquí traducimos los títulos de los cursos de la Academia para facilitar la lectura; el catálogo oficial de origen sigue en inglés.",
     "In 2027, we intend to improve dApp reliability, verify backend status, and advance Celo Sepolia checks. For the Academy, we plan to strengthen content and complete professional language and academic review before treating lessons as ready.":
       "En 2027 queremos mejorar la fiabilidad de la dApp, verificar el estado del backend y avanzar las comprobaciones de Celo Sepolia. Para la Academia, planeamos fortalecer el contenido y completar la revisión lingüística profesional y académica antes de considerar que las lecciones están listas.",
     "We also plan to support safer Agent Network activity, seek irrigation funding for the Palmiste-à-Vin pilot, and continue planting activity, beginning with the planned April 12 milestone. These priorities depend on security conditions and practical resources.":
@@ -1413,6 +1854,30 @@ const translations: Record<Locale, Record<string, string>> = {
       "A verificação de saúde do backend retornou HTTP 503 em 19 de dezembro porque rateLimitStore estava indisponível, impedindo a verificação de fluxos dependentes do backend. Não temos um deploy na mainnet verificado. Essas auditorias não verificaram de forma independente a assinatura de carteiras, transações que alteram o estado, emissão de certificados nem registros persistentes de estudantes.",
     "Our catalog lists 60 courses across 12 categories, from financial literacy and digital payments to trading, blockchain, security, and entrepreneurship. The linked Academy provides the official course titles and descriptions.":
       "Nosso catálogo lista 60 cursos em 12 categorias, de educação financeira e pagamentos digitais a trading, blockchain, segurança e empreendedorismo. A Academia vinculada apresenta os títulos e as descrições oficiais dos cursos.",
+    "View CeloHT Academy": "Conheça a Academia CeloHT",
+    "Course catalog: 60 entries in 12 categories":
+      "Catálogo de cursos: 60 cursos em 12 categorias",
+    "We translate the course titles below for readers. The Academy's official source catalog remains in English; these translations do not mean the course content is complete, professionally reviewed, or academically approved.":
+      "Traduzimos os títulos dos cursos abaixo para facilitar a leitura. Os títulos oficiais do catálogo de origem da Academia continuam em inglês. Essas traduções não significam que o conteúdo dos cursos esteja concluído, tenha passado por revisão profissional ou tenha sido aprovado academicamente.",
+    "Trading Academy": "Academia de trading",
+    "Cryptocurrency Academy": "Academia de criptomoedas",
+    "Digital Finance and FinTech Academy":
+      "Academia de finanças digitais e fintech",
+    "Virtual Cards and Digital Payments Academy":
+      "Academia de cartões virtuais e pagamentos digitais",
+    "Financial Fraud and Ponzi Prevention Academy":
+      "Academia de prevenção a fraudes financeiras e esquemas Ponzi",
+    "Online Income and Digital Entrepreneurship Academy":
+      "Academia de renda online e empreendedorismo digital",
+    "Stock Market and Investment Academy":
+      "Academia do mercado de ações e investimentos",
+    "Crypto Security Academy": "Academia de segurança cripto",
+    "Financial Literacy Academy": "Academia de educação financeira",
+    "DeFi and Blockchain Academy": "Academia de DeFi e blockchain",
+    "Financial Regulation and Compliance Academy":
+      "Academia de regulação financeira e conformidade",
+    "Advanced Financial Analysis Academy":
+      "Academia de análise financeira avançada",
     "The December 20 audit recorded 3,640 lesson positions in each of five interface languages, Haitian Creole, English, Spanish, French, and Brazilian Portuguese, or 18,200 language-specific positions. These are catalog positions, not completed lessons. No course passed the complete content publication audit; no course declared complete professional translation or professional review; and no lesson page was academically approved and published. Generated or fallback content was also present.":
       "A auditoria de 20 de dezembro registrou 3.640 posições de aulas em cada um dos cinco idiomas da interface, crioulo haitiano, inglês, espanhol, francês e português brasileiro, totalizando 18.200 posições específicas por idioma. São posições do catálogo, não aulas concluídas. Nenhum curso passou pela auditoria completa de publicação de conteúdo; nenhum declarou tradução profissional completa ou revisão profissional; e nenhuma página de aula foi aprovada academicamente e publicada. Também havia conteúdo gerado ou de fallback.",
     "Our educational vision is a structured pathway through beginner, intermediate, advanced, and professional levels, supported by practical lessons, exercises, and assessments. We intend certificate eligibility to follow completion of all required levels. This is not yet a live credential: the catalog marks courses in_review and not_reviewed, marks certificates ineligible, and the audit did not verify end-to-end eligibility or issuance. Human content review and professional translation remain essential work.":
@@ -1423,8 +1888,8 @@ const translations: Record<Locale, Record<string, string>> = {
       "Distinguimos o que existe, o que testamos, o que continua em desenvolvimento e o que planejamos fazer. Nossas afirmações se baseiam em fontes públicas e registros internos identificados.",
     "Our governance framework separates proposals from collective decisions. Johnny Dubic is recognized as Founder, a historical and institutional role that does not confer ownership or unilateral authority. We do not present a Governance Council as formally constituted without a public record confirming it.":
       "Nossa estrutura de governança distingue propostas de decisões coletivas. Johnny Dubic é reconhecido como Fundador, uma função histórica e institucional que não concede propriedade nem autoridade unilateral. Não apresentamos um Conselho de Governança como formalmente constituído sem um registro público que confirme isso.",
-    "We publish this report in English, French, Haitian Creole, Spanish, and Brazilian Portuguese. Course titles remain in English while professional translation review is pending.":
-      "Publicamos este relatório em inglês, francês, crioulo haitiano, espanhol e português brasileiro. Os títulos dos cursos permanecem em inglês enquanto aguardam revisão profissional da tradução.",
+    "We publish this report in English, French, Haitian Creole, Spanish, and Brazilian Portuguese. We translate Academy course titles here for readers; the official source catalog remains in English.":
+      "Publicamos este relatório em inglês, francês, crioulo haitiano, espanhol e português brasileiro. Traduzimos aqui os títulos dos cursos da Academia para facilitar a leitura; o catálogo oficial de origem continua em inglês.",
     "In 2027, we intend to improve dApp reliability, verify backend status, and advance Celo Sepolia checks. For the Academy, we plan to strengthen content and complete professional language and academic review before treating lessons as ready.":
       "Em 2027, queremos melhorar a confiabilidade da dApp, verificar o estado do backend e avançar nas verificações da Celo Sepolia. Para a Academia, planejamos fortalecer o conteúdo e concluir a revisão linguística profissional e acadêmica antes de considerar as aulas prontas.",
     "We also plan to support safer Agent Network activity, seek irrigation funding for the Palmiste-à-Vin pilot, and continue planting activity, beginning with the planned April 12 milestone. These priorities depend on security conditions and practical resources.":
@@ -1938,7 +2403,7 @@ export function Report2026() {
       paragraphs: [
         "We distinguish what exists, what we tested, what remains in development, and what we plan to do. Our claims draw on public sources and identified internal records.",
         "Our governance framework separates proposals from collective decisions. Johnny Dubic is recognized as Founder, a historical and institutional role that does not confer ownership or unilateral authority. We do not present a Governance Council as formally constituted without a public record confirming it.",
-        "We publish this report in English, French, Haitian Creole, Spanish, and Brazilian Portuguese. Course titles remain in English while professional translation review is pending.",
+        "We publish this report in English, French, Haitian Creole, Spanish, and Brazilian Portuguese. We translate Academy course titles here for readers; the official source catalog remains in English.",
       ],
     },
     {
@@ -2283,7 +2748,7 @@ export function Report2026() {
                       </h3>
                       <p className="mt-2 text-sm leading-6">
                         {text(
-                          "Course titles are shown in English as listed in our catalog; they are not claims of completed or approved course content.",
+                          "We translate the course titles below for readers. The Academy's official source catalog remains in English; these translations do not mean the course content is complete, professionally reviewed, or academically approved.",
                           locale,
                         )}
                       </p>
@@ -2296,7 +2761,7 @@ export function Report2026() {
                             <ol className="mt-3 list-decimal space-y-2 pl-5 text-sm leading-6">
                               {group.courses.map((course) => (
                                 <li className="pl-1" key={course}>
-                                  {course}
+                                  {localizedCourseTitle(course, locale)}
                                 </li>
                               ))}
                             </ol>

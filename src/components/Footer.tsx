@@ -119,7 +119,7 @@ const navItemLabels: Record<Locale, Record<string, string>> = {
     Vision: "Vizyon",
     Governance: "Gouvènans",
     Transparency: "Transparans",
-    Roadmap: "Fèy wout",
+    Roadmap: "Plan devlopman",
     Education: "Edukasyon",
     "Agent Network": "Rezo ajan",
     Reforestation: "Rebwa",

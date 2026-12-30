@@ -5,6 +5,8 @@ import { describe, expect, it } from "vitest";
 import {
   getLocalizedRouteKey,
   hasTranslation,
+  localeHtml,
+  localeNames,
   localizedHref,
   routeSlugs,
   switchLocalePath,
@@ -328,7 +330,35 @@ function collectUnlocalizedJsxText(): TranslationSource[] {
   return untranslated;
 }
 
+function collectLocalizedMdxText(): TranslationSource[] {
+  const blogDirectory = path.resolve(process.cwd(), "src/app/blog");
+  return readdirSync(blogDirectory, { withFileTypes: true })
+    .filter((entry) => entry.isFile() && entry.name.endsWith(".mdx"))
+    .flatMap((entry) => {
+      const file = path.join(blogDirectory, entry.name);
+      const content = readFileSync(file, "utf8");
+      return [
+        ...content.matchAll(/<LocalizedText>([\s\S]*?)<\/LocalizedText>/g),
+      ]
+        .map(([, text]) =>
+          normalizeJsxText(
+            text
+              .replace(/<[^>]+>/g, "")
+              .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
+              .replace(/[*_`]/g, ""),
+          ),
+        )
+        .filter((text) => /[A-Za-z]/.test(text))
+        .map((text) => ({ file, text }));
+    });
+}
+
 describe("localized routes", () => {
+  it("identifies Brazilian Portuguese in the language selector and document locale", () => {
+    expect(localeNames.pt).toBe("Português (Brasil)");
+    expect(localeHtml.pt).toBe("pt-BR");
+  });
+
   it("translates page slugs into the selected language", () => {
     expect(localizedHref("/about", "fr")).toBe("/fr/a-propos");
     expect(localizedHref("/about", "ht")).toBe("/ht/sou-nou");
@@ -452,5 +482,22 @@ describe("localized routes", () => {
     );
 
     expect(untranslated).toEqual([]);
+  });
+
+  it("translates all localized text in the MDX blog articles", () => {
+    const missing = collectLocalizedMdxText().flatMap(({ file, text }) =>
+      (["fr", "ht", "es", "pt"] as const)
+        .filter(
+          (locale) =>
+            !hasTranslation(text, locale) ||
+            translateText(text, locale) === text,
+        )
+        .map(
+          (locale) =>
+            `${locale}: ${path.relative(process.cwd(), file)}: ${text} -> ${translateText(text, locale)}`,
+        ),
+    );
+
+    expect(missing).toEqual([]);
   });
 });

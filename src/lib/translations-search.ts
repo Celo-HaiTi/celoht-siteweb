@@ -41,7 +41,7 @@ export const searchTranslations: Record<string, Record<string, string>> = {
     FAQ: "Kesyon yo poze souvan",
     Blog: "Blog",
     Contact: "Kontak",
-    Roadmap: "Fèy wout",
+    Roadmap: "Plan devlopman",
     News: "Nouvèl",
     Support: "Sipò",
     Donate: "Fè don",

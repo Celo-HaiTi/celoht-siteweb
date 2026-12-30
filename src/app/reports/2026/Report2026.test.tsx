@@ -46,7 +46,7 @@ describe("Report2026", () => {
     );
 
     const catalogTitle = screen.getByRole("heading", {
-      name: "Katalòg kou: 60 antre nan 12 kategori",
+      name: "Katalòg kou: 60 kou nan 12 kategori",
     });
     const catalog = catalogTitle.parentElement;
     const educationSection = screen
@@ -80,10 +80,10 @@ describe("Report2026", () => {
       12,
     );
     expect(
-      within(catalog).getByText("Market Foundations and Structure"),
+      within(catalog).getByText("Fondman ak estrikti mache finansye yo"),
     ).toBeInTheDocument();
     expect(
-      within(catalog).getByText("Advanced Capital Markets and Risk Analysis"),
+      within(catalog).getByText("Mache kapital ak analiz risk nan nivo avanse"),
     ).toBeInTheDocument();
     expect(
       screen.getByRole("link", { name: "Vizite Akademi CeloHT" }),
@@ -150,7 +150,7 @@ describe("Report2026", () => {
       ],
       [
         "/ht/rapo/2026",
-        "Rapò Fen Ane CeloHT 2026: Bati Aksè Dijital, Edikasyon ak Rezilyans Anviwònmantal depi Ayiti",
+        "Rapò CeloHT pou Fen Ane 2026: Devlopman Aksè Dijital, Edikasyon ak Rezilyans Anviwònmantal ann Ayiti",
       ],
       [
         "/es/reports/2026",
@@ -169,6 +169,54 @@ describe("Report2026", () => {
       expect(
         within(container).getByRole("heading", { level: 1, name: heading }),
       ).toBeInTheDocument();
+      unmount();
+    }
+  });
+
+  it("renders the 60 course titles in the selected report language", () => {
+    const localizedCourseTitles = [
+      [
+        "/reports/2026",
+        "Market Foundations and Structure",
+        "Advanced Capital Markets and Risk Analysis",
+      ],
+      [
+        "/fr/reports/2026",
+        "Fondamentaux et structure des marchés",
+        "Marchés des capitaux et analyse des risques : niveau avancé",
+      ],
+      [
+        "/ht/rapo/2026",
+        "Fondman ak estrikti mache finansye yo",
+        "Mache kapital ak analiz risk nan nivo avanse",
+      ],
+      [
+        "/es/reports/2026",
+        "Fundamentos y estructura de los mercados",
+        "Mercados de capitales y análisis de riesgos avanzados",
+      ],
+      [
+        "/pt/reports/2026",
+        "Fundamentos e estrutura dos mercados",
+        "Mercados de capitais e análise avançada de riscos",
+      ],
+    ];
+
+    for (const [pathname, firstTitle, lastTitle] of localizedCourseTitles) {
+      vi.mocked(usePathname).mockReturnValue(pathname);
+      const { container, unmount } = render(<Report2026 />);
+      const catalog = within(container).getByRole("heading", {
+        level: 3,
+        name: /60 .*12/,
+      }).parentElement;
+
+      if (!catalog) {
+        throw new Error("Course catalog container was not rendered.");
+      }
+
+      expect(catalog.querySelectorAll("ol li")).toHaveLength(60);
+      expect(within(catalog).getByText(firstTitle)).toBeInTheDocument();
+      expect(within(catalog).getByText(lastTitle)).toBeInTheDocument();
       unmount();
     }
   });

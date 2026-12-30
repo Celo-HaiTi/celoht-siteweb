@@ -36,7 +36,7 @@ export const localeNames: Record<Locale, string> = {
   fr: "Français",
   ht: "Kreyòl Ayisyen",
   es: "Español",
-  pt: "Português",
+  pt: "Português (Brasil)",
 };
 
 export const localeHtml: Record<Locale, string> = {
@@ -44,7 +44,7 @@ export const localeHtml: Record<Locale, string> = {
   fr: "fr",
   ht: "ht",
   es: "es",
-  pt: "pt",
+  pt: "pt-BR",
 };
 
 export function isLocale(value: string): value is Locale {
@@ -306,19 +306,19 @@ const translations: Record<Locale, Record<string, string>> = {
     "Haiti 1 · Brazil 1 · Chile 3 · United States 4":
       "Ayiti 1 · Brezil 1 · Chili 3 · Etazini 4",
     "Initial participation and year-end active contribution are separate measures. Participation was voluntary and unpaid, and there was no joining fee. Insecurity, violence, displacement, and difficult operating conditions in Haiti affected participation.":
-      "Patisipasyon premye ak kontribisyon aktif fen ane se mezi diferan. Patisipasyon te volontè san frè rantre, epi kondisyon an Ayiti te afekte li.",
+      "Nou dwe separe patisipasyon nan premye gwoup la ak kontribisyon moun ki te toujou aktif nan fen ane a. Patisipasyon an te volontè, san peye, epi pa t gen frè pou antre. Ensekirite, vyolans, deplasman moun ak kondisyon travay ki difisil ann Ayiti te afekte patisipasyon an.",
     "The Academy is using written lessons, exercises, assessments, and progression based on passing assessments. It supports Haitian Creole, English, Spanish, French, and Brazilian Portuguese. A community testing announcement was published on December 24, 2026.":
       "Akademi a ap itilize leson ekri, egzèsis, evalyasyon ak pwogresyon ki baze sou reyisi evalyasyon yo. Li sipòte Kreyòl ayisyen, anglè, panyòl, franse ak Pòtigè brezilyen. Yo te pibliye yon anons pou tès kominotè le 24 desanm 2026.",
     "Technical development, course structures, community testing, linguistic review, and academic review and approval are separate stages. Community testing does not establish academic accreditation or completed academic validation.":
-      "Dvlopman teknik, estrikti kou, tès kominotè, revizyon lengwistik ak revizyon akademik se etap diferan.",
+      "Devlopman teknik, estrikti kou yo, tès ak kominote a, revizyon lang, ak evalyasyon ak apwobasyon akademik se etap separe. Tès kominotè pa vle di kou yo akredite oswa deja pase validasyon akademik.",
     "CeloHT's 2026 year-end report documents community engagement and technical testing separately from independently measured outcomes. It does not present the nursery, community guidance, or testnet checks as verified impact totals.":
-      "Rapò fen ane CeloHT a separe angajman kominotè ak tès teknik ak rezilta ki mezire endepandamman.",
+      "Nan rapò fen ane 2026 nou an, nou separe patisipasyon kominotè ak tès teknik ak rezilta ki mezire endepandamman. Nou pa prezante pepinyè a, èd nou bay nan kominote a oswa verifikasyon sou rezo tès la kòm chif enpak ki verifye.",
     "CeloHT publicly presented an existing tree nursery on June 11, 2026. A pilot project is being developed in the Fifth Communal Section of Palmiste-à-Vin, Léogâne, Haiti, with community and farmer engagement, irrigation and water-access challenges, and a need for institutional and financial partnerships. April 12, 2027 is a planned planting session, not a completed activity.":
-      "CeloHT te prezante yon pepinye ki egziste deja le 11 jen 2026. Yon pwojè pilòt ap devlope nan 5yèm Seksyon Kominal Palmiste-à-Vin, Léogâne, Ayiti. 12 avril 2027 se yon sesyon planifye, pa yon aktivite ki fèt.",
+      "Nan dat 11 jen 2026, nou te prezante pepinyè ki deja egziste nan Leyogàn, ansanm ak ti plant yo ak espas ki te prepare pou plante. N ap devlope pwojè pilòt la nan 5yèm seksyon kominal Palmiste-à-Vin, avèk patisipasyon kominote a ak moun k ap travay nan agrikilti. Aksè ak dlo ak irigasyon rete bezwen enpòtan, epi nou bezwen patenarya ak sipò finansye. Aktivite plante ki planifye pou 12 avril 2027 la poko fèt.",
     "The dApp is undergoing testing on Celo Sepolia (Chain ID 11142220). A December 19, 2026 audit reported 141 automated tests passed, 14 browser end-to-end tests passed, lint and TypeScript checks passed, a custom-domain build passed, and the public endpoint returned HTTP 200. Read-only checks confirmed the configured network and deployed contract code.":
-      "DApp a ap pase tès sou Celo Sepolia (Chain ID 11142220). Yon odit 19 desanm 2026 te rapòte 141 tès otomatik, 14 tès navigatè, lint ak TypeScript, epi HTTP 200.",
+      "DApp la ap pase tès sou Celo Sepolia (Chain ID 11142220). Nan odit 19 desanm 2026 la, 141 tès otomatik ak 14 tès bout-an-bout nan navigatè a te reyisi. Verifikasyon lint ak TypeScript yo te pase, konstriksyon pou domèn pèsonalize a te reyisi, epi pwen aksè piblik la te retounen HTTP 200. Verifikasyon ki pa t modifye done yo te konfime rezo ki te konfigire a ak kòd kontra ki te deplwaye a.",
     "Backend health returned HTTP 503 because the rate-limit store was unavailable. These checks do not verify successful real wallet-signing operations or state-changing blockchain transactions. The dApp remains in testnet development, not a fully operational mainnet product.":
-      "Sante backend la te retounen HTTP 503 paske magazen limit pousantaj la pa te disponib. Chèk sa yo pa verifye siyati reyèl oswa tranzaksyon ki chanje eta.",
+      "Sèvis backend la te retounen HTTP 503 paske sistèm ki jere limit demann yo pa t disponib. Verifikasyon sa yo pa pwouve siyati tranzaksyon reyèl ak bous, ni tranzaksyon ki chanje done sou blòkchèn nan. DApp la toujou nan etap devlopman sou rezo tès la; li poko yon pwodui ki fonksyone nèt sou rezo prensipal la.",
     "A dated report covering education, Agent Network, reforestation, technical development, and documented community engagement. The 2026 report is already published.":
       "Yon rapò ki gen dat sou edikasyon, Rezo Ajan, rebwazman, devlopman teknik ak angajman kominotè.",
     The: "La",
@@ -332,14 +332,14 @@ const translations: Record<Locale, Record<string, string>> = {
     "CeloHT Academy": "Akademi CeloHT",
     "CeloHT Academy learning platform": "Platfòm aprantisaj Akademi CeloHT",
     "Development and responsible community testing":
-      "Dvlopman ak tès kominotè responsab",
+      "Devlopman ak tès kominotè responsab",
     "2026 report and ongoing measurement": "Rapò 2026 ak mezi kontinyèl",
     "Illustrative product preview. Displayed balances, transactions, activities, and indicators demonstrate intended interface functionality. They are not records of actual user transactions or verified real-world impact.":
       "Yon apèsi ilistratif sou pwodwi a. Balans, tranzaksyon, aktivite ak endikatè yo montre fonksyonalite entèfas yo vle. Yo pa dosye sou tranzaksyon itilizatè reyèl oswa enpak reyèl verifye.",
     "Existing nursery and Léogâne pilot":
       "Pepinye ki egziste deja ak pwojè pilòt Léogâne",
-    "2027 Roadmap": "Fèy wout 2027",
-    "Build reliability before expansion": "Bati fyabite anvan ekspansyon",
+    "2027 Roadmap": "Plan 2027",
+    "Build reliability before expansion": "Ranfòse fyab anvan nou elaji",
     "CeloHT's priorities reflect completed 2026 foundations, ongoing development, and conditional objectives. Testnet progress is not presented as production readiness.":
       "Priyorite CeloHT yo reflete fondasyon 2026 ki te fèt, devlopman k ap kontinye ak objektif kondisyonèl. Pwogrè sou rezo tès pa vle di pwodui a pare pou pwodiksyon.",
     "Annual report": "Rapò anyèl",
@@ -357,7 +357,7 @@ const translations: Record<Locale, Record<string, string>> = {
     "Open menu": "Louvri meni a",
     "Close menu": "Fèmen meni a",
     "Skip to main content": "Ale dirèkteman nan kontni prensipal la",
-    Breadcrumb: "Fil Ariane",
+    Breadcrumb: "Chemen navigasyon",
     Home: "Akèy",
     "Search language": "Lang rechèch",
     "Open CeloHT wallet access": "Louvri aksè nan bous CeloHT",
@@ -385,7 +385,7 @@ const translations: Record<Locale, Record<string, string>> = {
     "This page hasn’t taken root yet": "Paj sa a poko pran rasin",
     "The page you’re looking for doesn’t exist, or it moved. Try the homepage, or search for what you need.":
       "Paj w ap chèche a pa egziste, oswa li chanje kote. Eseye paj dakèy la, oubyen chèche sa w bezwen an.",
-    "Back to home": "Retounen nan akèy",
+    "Back to home": "Retounen nan paj dakèy la",
     "Browse documentation": "Gade dokiman yo",
     "The CeloHT product layer": "Kouch pwodui CeloHT",
     "A usable platform for learning, wallets, payments, and community participation.":
@@ -404,9 +404,9 @@ const translations: Record<Locale, Record<string, string>> = {
     "CeloHT exists because access is not only about software. It is about literacy, trust, local support, and a path that makes sense in everyday life. We build the conditions for people to understand, use, and benefit from digital tools with more confidence.":
       "CeloHT egziste paske aksè pa sèlman sou lojisyèl. Li genyen ladan li alfabetizasyon, konfyans, sipò lokal ak yon chemen ki fè sans nan lavi chak jou. Nou kreye kondisyon pou moun yo ka konprann, itilize epi tire pwogrè nan zouti dijital yo ak plis konfyans.",
     "That is why our work starts with education, grows through community agents, and connects to reforestation and measurable impact. The goal is not a single feature. It is a working ecosystem people can participate in with clarity.":
-      "Se poutèt sa travay nou an kòmanse ak edikasyon, grandi gras ak ajan kominote yo, epi konekte ak rebwazman ak yon enpak ki ka mezire. Objektif la pa yon sèl fonksyon; se yon ekosistèm ki fonksyone epi moun ka patisipe ladan l avèk klate.",
+      "Se poutèt sa travay nou an kòmanse ak edikasyon, grandi gras ak ajan kominotè yo, epi konekte ak rebwazman ak enpak nou ka mezire. Objektif la pa yon sèl fonksyon; se yon ekosistèm ki fonksyone epi moun ka patisipe ladan l aklè.",
     "CeloHT is a community-driven, open-source initiative built on top of the Celo ecosystem. It exists to expand financial inclusion through three permanent pillars: education, a decentralized network of community agents, and reforestation. This website is the public place to understand the mission, programs, safeguards, and progress. CeloHT is rooted in Haiti, with Haiti as its starting point and real-world context, while its open-source infrastructure is designed for broader applicability as the ecosystem develops.":
-      "CeloHT se yon inisyativ kominote ak sous louvri ki bati sou ekosistèm Celo. Li egziste pou elaji enklizyon finansye a atravè twa poto pèmanan: edikasyon, yon rezo ajan kominote desantralize, ak rebwazman. Sit sa a se kote piblik la pou konprann misyon an, pwogram yo, pwoteksyon yo ak pwogrè yo. CeloHT rasin li an Ayiti, Ayiti se pwen depa ak kontèks lavi reyèl li, pandan enfrastrikti sous louvri li fèt pou ka sèvi pi lwen pandan ekosistèm nan ap grandi.",
+      "CeloHT se yon inisyativ sous louvri ki soti nan kominote a epi ki bati sou ekosistèm Celo. Nou travay pou elaji enklizyon finansye atravè twa poto mitan: edikasyon, yon rezo ajan kominotè desantralize, ak rebwazman. Sit sa a se espas piblik kote moun ka dekouvri misyon nou, pwogram nou yo, mezi pwoteksyon nou yo ak pwogrè nou fè. CeloHT pran rasin li ann Ayiti; peyi a se pwen depa ak reyalite inisyativ la chita sou li. Pandan ekosistèm nan ap devlope, enfrastrikti sous louvri nou an fèt pou sèvi pi lwen pase yon sèl peyi.",
     "Why CeloHT": "Poukisa CeloHT",
     "Digital tools only work when people can actually enter them.":
       "Zouti dijital yo sèlman sèvi lè moun ka reyèlman itilize yo.",
@@ -415,9 +415,9 @@ const translations: Record<Locale, Record<string, string>> = {
     "Open-source ecosystem": "Ekosistèm sous louvri",
     "Public infrastructure that can be inspected, discussed, and improved.":
       "Yon enfrastrikti piblik moun ka verifye, diskite ak amelyore.",
-    "Three pillars. One mission.": "Twa poto. Yon sèl misyon.",
+    "Three pillars. One mission.": "Twa poto mitan. Yon sèl misyon.",
     "Education, local access, and long-term resilience.":
-      "Edukasyon, aksè lokal ak rezistans alontèm.",
+      "Edikasyon, aksè lokal ak kapasite pou reziste sou tan.",
     "Start with understanding.": "Kòmanse ak konpreyansyon.",
     "Put people in the loop.": "Mete moun yo nan pwosesis la.",
     "Build for the long term.": "Bati pou tan kap vini an.",
@@ -459,10 +459,10 @@ const translations: Record<Locale, Record<string, string>> = {
     "Built from within the community it serves": "Bati nan kominote li sèvi a",
     "A community initiative, not a company":
       "Yon inisyativ kominote, pa yon konpayi",
-    "Clarity first": "Klate an premye",
+    "Clarity first": "Klète anvan tout bagay",
     "What CeloHT is not": "Sa CeloHT pa ye",
     Origin: "Orijin",
-    "From Léogâne outward": "Soti Leogàn pou gaye",
+    "From Léogâne outward": "Soti Leyogàn pou rive pi lwen",
     "Want the full picture?": "Ou vle wè tout foto a?",
     "Keep reading": "Kontinye li",
   },

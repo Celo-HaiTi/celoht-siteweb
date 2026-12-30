@@ -53,9 +53,9 @@ export const treeGuideTranslations: Record<string, Record<string, string>> = {
     "Reforestation guide": "Gid rebwazman",
     "How to Plant and Grow a Tree": "Kijan pou plante epi fè yon pyebwa grandi",
     "A practical path from preparing the ground to the first signs of establishment, shaped by the conditions of each site.":
-      "Yon gid pratik, depi prepare tè a rive nan premye siy pyebwa a pran, selon kondisyon chak kote.",
+      "Yon gid pratik, depi preparasyon tè a rive nan premye siy pyebwa a pran rasin, selon kondisyon chak kote.",
     "The ten-step journey": "Yon chemen ki gen dis etap",
-    "From planting to establishment": "Depi plante rive pyebwa a pran",
+    "From planting to establishment": "Depi plante rive pyebwa a pran rasin",
     "Choose the right tree": "Chwazi bon pyebwa a",
     "Choose a healthy young tree with well-formed roots that suits the local climate, soil, and surrounding land use.":
       "Chwazi yon jèn pyebwa ki an sante, ki gen bon rasin, epi ki adapte ak klima lokal la, tè a ak jan yo sèvi ak zòn ki ozalantou a.",

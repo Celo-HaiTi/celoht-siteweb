@@ -12,7 +12,7 @@ export const searchLanguageLabels: Record<SearchLanguage, string> = {
   fr: "Français",
   ht: "Kreyòl Ayisyen",
   es: "Español",
-  pt: "Português",
+  pt: "Português (Brasil)",
 };
 
 const searchAliases: Record<string, string[]> = {
@@ -96,7 +96,7 @@ const searchAliases: Record<string, string[]> = {
   "/roadmap": [
     "Roadmap",
     "Feuille de route",
-    "Fèy wout",
+    "Plan devlopman",
     "Hoja de ruta",
     "2028",
   ],
