@@ -1787,6 +1787,10 @@ function text(key: string, locale: Locale) {
   return translations[locale]?.[key] ?? key;
 }
 
+function evidenceCategoryLabel(category: string, locale: Locale) {
+  return text(category, locale).replace(/^\d{2}\.\s*/, "");
+}
+
 export function Report2026() {
   const locale = getLocaleFromPathname(usePathname());
   const title =
@@ -2309,7 +2313,7 @@ export function Report2026() {
                           className="border-t border-parchment-100/10 pt-4"
                         >
                           <p className="font-mono text-[0.62rem] uppercase tracking-[0.12em] text-gold-300">
-                            {text(item.category, locale)}
+                            {evidenceCategoryLabel(item.category, locale)}
                           </p>
                           <p className="mt-2 text-sm leading-6">
                             {text(item.description, locale)}

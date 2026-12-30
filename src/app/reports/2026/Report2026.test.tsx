@@ -111,7 +111,21 @@ describe("Report2026", () => {
       screen.getByText(/katalòg la make kou yo in_review ak not_reviewed/),
     ).toBeInTheDocument();
     expect(screen.getAllByText(/12 avril 2027/)).toHaveLength(3);
-    expect(screen.getAllByText(/^\d{2}\./)).toHaveLength(18);
+    const evidenceRegister = screen
+      .getByRole("heading", {
+        level: 2,
+        name: "Rejis Prèv ak Verifikasyon",
+      })
+      .closest("article");
+    if (!evidenceRegister) {
+      throw new Error("Evidence register was not rendered.");
+    }
+
+    const evidenceCategories = evidenceRegister.querySelectorAll("p.font-mono");
+    expect(evidenceCategories).toHaveLength(18);
+    for (const category of evidenceCategories) {
+      expect(category.textContent).not.toMatch(/^\d{2}\./);
+    }
     const platformAuditLinks = screen.getAllByRole("link", {
       name: "Odit platfòm 19 desanm",
     });
