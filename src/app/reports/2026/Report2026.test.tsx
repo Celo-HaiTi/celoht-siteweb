@@ -12,7 +12,7 @@ describe("Report2026", () => {
     render(<Report2026 />);
 
     const nurseryDescription = screen.getByText(
-      "Nou deja gen yon pepinyè pyebwa nan Leyogàn ki sipòte inisyativ rebwazman nou an k ap kontinye. Se yon resous ki deja egziste pou travay nou, se pa yon pwopozisyon pou lavni.",
+      "Pepinyè nou an nan Leyogàn te deja etabli epi dokimante nan mwa jen 2026. Foto yo montre plant ak zòn ki te prepare pou plante. Li se yon fondasyon ki deja egziste pou pwojè pilòt rebwazman nou an, kote kominote lokal yo ak aktè nan agrikilti patisipe.",
     );
     const gallery = screen.getByRole("group", {
       name: "Galri foto pepinyè CeloHT",
@@ -58,19 +58,16 @@ describe("Report2026", () => {
     ).toHaveAttribute("href", "https://app.celoht.com/learn/");
     expect(
       screen.getByText(
-        "Nan premye faz la, de ajan sipò te patisipe: youn te baze nan Leyogàn, Ayiti, epi lòt la te sipòte aktivite ki gen rapò ak dyaspora a nan Brezil. Nou pa t etabli yon sèvis nan tout peyi a ni yon rezo entènasyonal ki fin etabli.",
+        "Premye gwoup Rezo Ajan an te gen 38 patisipan: 23 an Ayiti ak 15 nan dyaspora. Swivi entèn nan fen ane a te idantifye 9 kontribitè aktif: 1 an Ayiti, 1 nan Brezil, 3 nan Chili ak 4 nan Etazini.",
       ),
     ).toBeInTheDocument();
     expect(
       screen.getByText(
-        /Ensekirite an Ayiti se te yon kontrent operasyonèl deyò/,
+        /Patisipasyon nan premye gwoup la ak kontribisyon aktif nan fen ane a se de mezi ki koresponn ak moman diferan/,
       ),
     ).toBeInTheDocument();
     expect(
-      screen.queryByText(/38 participants|Facebook|June 11, 2026/i),
-    ).not.toBeInTheDocument();
-    expect(
-      screen.getByText(/Tout 60 antre nan katalòg la make in_review/),
+      screen.getByText(/Tout 60 antre katalòg yo nan estati in_review/),
     ).toBeInTheDocument();
     expect(screen.getAllByText(/12 avril 2027/)).toHaveLength(2);
   });
