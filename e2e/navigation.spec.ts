@@ -63,7 +63,12 @@ test.describe("Primary navigation", () => {
       );
 
       if (route === "/reports/2026") {
-        await expect(page.getByText(/38 participants/).first()).toBeVisible();
+        await expect(
+          page.getByText(
+            /During our initial phase, we involved two support agents/,
+          ),
+        ).toBeVisible();
+        await expect(page.getByText(/38 participants/)).toHaveCount(0);
       }
     }
   });
