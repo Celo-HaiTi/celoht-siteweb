@@ -92,7 +92,7 @@ export const homeTranslations: Record<string, Record<string, string>> = {
   },
   ht: {
     "Advancing Digital Access Through Open Technology":
-      "Fè aksè dijital avanse grasa teknoloji ouvè",
+      "Fè aksè dijital avanse gras a teknoloji ouvè",
     "CeloHT is a Haiti-rooted open-source initiative. We share practical education and digital tools for payments, community support, reforestation, and everyday use.":
       "CeloHT se yon inisyativ sous louvri ki soti an Ayiti. Nou pataje edikasyon pratik ak zouti dijital pou peman, sipò kominote, rebwazman ak itilizasyon chak jou.",
     "Digital tools need to fit real life.":
