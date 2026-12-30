@@ -65,10 +65,14 @@ test.describe("Primary navigation", () => {
       if (route === "/reports/2026") {
         await expect(
           page.getByText(
-            /During our initial phase, we involved two support agents/,
+            /The initial Agent Network cohort included 38 participants: 23 in Haiti and 15 in the diaspora\./,
           ),
         ).toBeVisible();
-        await expect(page.getByText(/38 participants/)).toHaveCount(0);
+        await expect(
+          page.getByText(
+            /Year-end internal participation tracking identified 9 active contributors: 1 in Haiti, 1 in Brazil, 3 in Chile, and 4 in the United States\./,
+          ),
+        ).toBeVisible();
       }
     }
   });
