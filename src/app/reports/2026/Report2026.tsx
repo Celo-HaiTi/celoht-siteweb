@@ -2198,6 +2198,7 @@ export function Report2026() {
           locale,
         )}
         tone="gold"
+        simple
       />
       <Section>
         <div className="grid gap-8 lg:grid-cols-[13rem_minmax(0,1fr)]">
@@ -2245,7 +2246,9 @@ export function Report2026() {
                       {subsection.paragraphs.map((paragraph) => (
                         <p key={paragraph}>{text(paragraph, locale)}</p>
                       ))}
-                      {subsection.nurseryGallery && <NurseryPhotoGallery />}
+                      {subsection.nurseryGallery && (
+                        <NurseryPhotoGallery simple />
+                      )}
                     </div>
                   ))}
                   {section.academyLink && (
@@ -2259,7 +2262,7 @@ export function Report2026() {
                     </a>
                   )}
                   {section.courseCatalog && (
-                    <div className="mt-8 rounded-2xl border border-parchment-100/15 bg-navy-950/30 p-5 sm:p-7">
+                    <div className="mt-8">
                       <h3 className="font-display text-xl font-semibold text-parchment-100 sm:text-2xl">
                         {text(
                           "Course catalog: 60 entries in 12 categories",
@@ -2274,10 +2277,7 @@ export function Report2026() {
                       </p>
                       <div className="mt-6 grid gap-4 md:grid-cols-2">
                         {academyCatalog.map((group) => (
-                          <section
-                            className="rounded-xl border border-parchment-100/10 bg-navy-950/35 p-4"
-                            key={group.category}
-                          >
+                          <section className="space-y-3" key={group.category}>
                             <h4 className="font-semibold leading-6 text-gold-300">
                               {text(group.category, locale)}
                             </h4>

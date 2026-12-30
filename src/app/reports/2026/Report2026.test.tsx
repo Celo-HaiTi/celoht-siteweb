@@ -23,6 +23,13 @@ describe("Report2026", () => {
     });
 
     expect(nurseryDescription.nextElementSibling).toBe(gallery);
+    expect(gallery.className).not.toMatch(/\b(?:rounded-|border|bg-)/);
+    for (const figure of gallery.querySelectorAll("figure")) {
+      expect(figure.className).not.toMatch(/\b(?:rounded-|border)/);
+    }
+    for (const label of gallery.querySelectorAll("figcaption span")) {
+      expect(label.className).not.toMatch(/\b(?:rounded-|border|bg-)/);
+    }
     const galleryImages = Array.from(gallery.querySelectorAll("img"));
     expect(galleryImages).toHaveLength(4);
     expect(
@@ -47,6 +54,15 @@ describe("Report2026", () => {
       throw new Error("Course catalog container was not rendered.");
     }
 
+    expect(catalog.className).not.toMatch(/\b(?:rounded-|border|bg-)/);
+    for (const category of within(catalog).getAllByRole("heading", {
+      level: 4,
+    })) {
+      const categorySection = category.closest("section");
+      expect(categorySection?.className).not.toMatch(
+        /\b(?:rounded-|border|bg-)/,
+      );
+    }
     expect(within(catalog).getAllByRole("listitem")).toHaveLength(60);
     expect(within(catalog).getAllByRole("heading", { level: 4 })).toHaveLength(
       12,

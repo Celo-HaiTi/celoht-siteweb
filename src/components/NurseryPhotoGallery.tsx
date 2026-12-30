@@ -36,7 +36,11 @@ const photos = [
   },
 ];
 
-export function NurseryPhotoGallery() {
+type Props = {
+  simple?: boolean;
+};
+
+export function NurseryPhotoGallery({ simple = false }: Props) {
   const locale = getLocaleFromPathname(usePathname());
   const [featurePhoto, ...detailPhotos] = photos;
 
@@ -44,15 +48,23 @@ export function NurseryPhotoGallery() {
     <div
       role="group"
       aria-label={translateText("CeloHT nursery photo gallery", locale)}
-      className="relative mt-9 overflow-hidden rounded-[2rem] border border-forest-400/20 bg-[radial-gradient(circle_at_8%_0%,rgba(111,196,155,0.12),transparent_32%),linear-gradient(145deg,rgba(18,45,57,0.9),rgba(7,21,37,0.98))] p-3 shadow-[0_28px_80px_rgba(1,8,18,0.32)] sm:p-4"
+      className={`relative mt-9 overflow-hidden ${
+        simple
+          ? ""
+          : "rounded-[2rem] border border-forest-400/20 bg-[radial-gradient(circle_at_8%_0%,rgba(111,196,155,0.12),transparent_32%),linear-gradient(145deg,rgba(18,45,57,0.9),rgba(7,21,37,0.98))] p-3 shadow-[0_28px_80px_rgba(1,8,18,0.32)] sm:p-4"
+      }`}
     >
-      <div
-        className="pointer-events-none absolute -right-20 -top-24 h-64 w-64 rounded-full bg-forest-400/10 blur-3xl"
-        aria-hidden="true"
-      />
+      {!simple && (
+        <div
+          className="pointer-events-none absolute -right-20 -top-24 h-64 w-64 rounded-full bg-forest-400/10 blur-3xl"
+          aria-hidden="true"
+        />
+      )}
       <div className="relative grid gap-3 md:grid-cols-12">
         <figure
-          className={`group relative isolate overflow-hidden rounded-[1.5rem] border border-white/10 ${featurePhoto.className}`}
+          className={`group relative isolate overflow-hidden ${
+            simple ? "" : "rounded-[1.5rem] border border-white/10"
+          } ${featurePhoto.className}`}
         >
           <Image
             src={assetPath(featurePhoto.src)}
@@ -66,7 +78,13 @@ export function NurseryPhotoGallery() {
             aria-hidden="true"
           />
           <figcaption className="absolute inset-x-0 bottom-0 p-4 sm:p-6">
-            <span className="inline-flex rounded-full border border-forest-300/30 bg-navy-950/55 px-3 py-1 font-mono text-[0.62rem] uppercase tracking-[0.16em] text-forest-100 backdrop-blur-md">
+            <span
+              className={`font-mono text-[0.62rem] uppercase tracking-[0.16em] text-forest-100 ${
+                simple
+                  ? ""
+                  : "inline-flex rounded-full border border-forest-300/30 bg-navy-950/55 px-3 py-1 backdrop-blur-md"
+              }`}
+            >
               {translateText(featurePhoto.label, locale)}
             </span>
             <p className="mt-3 max-w-lg font-display text-lg font-semibold leading-snug text-white sm:text-xl">
@@ -79,7 +97,9 @@ export function NurseryPhotoGallery() {
           {detailPhotos.map((photo) => (
             <figure
               key={photo.src}
-              className={`group relative isolate overflow-hidden rounded-[1.35rem] border border-white/10 ${photo.className}`}
+              className={`group relative isolate overflow-hidden ${
+                simple ? "" : "rounded-[1.35rem] border border-white/10"
+              } ${photo.className}`}
             >
               <Image
                 src={assetPath(photo.src)}
@@ -93,7 +113,13 @@ export function NurseryPhotoGallery() {
                 aria-hidden="true"
               />
               <figcaption className="absolute inset-x-0 bottom-0 p-3 sm:p-4">
-                <span className="inline-flex rounded-full border border-white/15 bg-navy-950/55 px-2.5 py-1 font-mono text-[0.58rem] uppercase tracking-[0.13em] text-forest-100 backdrop-blur-md">
+                <span
+                  className={`font-mono text-[0.58rem] uppercase tracking-[0.13em] text-forest-100 ${
+                    simple
+                      ? ""
+                      : "inline-flex rounded-full border border-white/15 bg-navy-950/55 px-2.5 py-1 backdrop-blur-md"
+                  }`}
+                >
                   {translateText(photo.label, locale)}
                 </span>
                 <p className="mt-2 text-sm font-medium leading-snug text-white">
