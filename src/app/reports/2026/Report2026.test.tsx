@@ -63,6 +63,11 @@ describe("Report2026", () => {
     ).toBeInTheDocument();
     expect(
       screen.getByText(
+        "Twa poto nou yo, Edikasyon, Rezo Ajan ak Rebwazman, kontinye gide travay nou. Nou fè diferans ant rezilta ki dokimante, travay k ap kontinye ak objektif pou lavni.",
+      ),
+    ).toBeInTheDocument();
+    expect(
+      screen.getByText(
         /Patisipasyon nan premye gwoup la ak kontribisyon aktif nan fen ane a se de mezi ki koresponn ak moman diferan/,
       ),
     ).toBeInTheDocument();

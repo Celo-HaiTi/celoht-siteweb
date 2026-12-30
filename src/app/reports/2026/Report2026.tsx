@@ -324,8 +324,8 @@ const translations: Record<Locale, Record<string, string>> = {
       "Au 28 décembre 2026, nous présentons séparément les activités achevées et documentées, le travail en cours, les tests techniques et les projets futurs.",
     "In 2026, we worked across our three pillars: Education, Agent Network, and Reforestation. We developed our Academy catalog, provided community guidance, maintained our existing tree nursery in Léogâne, and continued dApp development and testing. This work does not establish fully scaled operations or independently measured impact.":
       "En 2026, nous avons travaillé autour de nos trois piliers : l’éducation, le Réseau d’agents et le reboisement. Nous avons développé le catalogue de notre Académie, accompagné la communauté, entretenu notre pépinière existante à Léogâne et poursuivi le développement et les tests de la dApp. Ces activités ne signifient ni que nos opérations ont atteint une grande échelle ni que leur impact a été mesuré indépendamment.",
-    "Our three pillars—Education, Agent Network, and Reforestation—continue to guide our work. We distinguish documented results from ongoing work and future objectives.":
-      "Nos trois piliers — l’éducation, le Réseau d’agents et le reboisement — continuent de guider notre travail. Nous distinguons les résultats documentés du travail en cours et des objectifs futurs.",
+    "Our three pillars, Education, Agent Network, and Reforestation, continue to guide our work. We distinguish documented results from ongoing work and future objectives.":
+      "Nos trois piliers, l’éducation, le Réseau d’agents et le reboisement, continuent de guider notre travail. Nous distinguons les résultats documentés du travail en cours et des objectifs futurs.",
     "Celo-HaiTi is our official organization name, and CeloHT is our project. We are an open-source, Haiti-rooted initiative in the Celo ecosystem.":
       "Celo-HaiTi est le nom officiel de notre organisation et CeloHT est notre projet. Nous sommes une initiative open source enracinée en Haïti au sein de l’écosystème Celo.",
     "Our work brings together blockchain education and digital literacy, financial inclusion and digital payment access, community support through our Agent Network, entrepreneurship, and environmental sustainability and reforestation.":
@@ -415,8 +415,8 @@ const translations: Record<Locale, Record<string, string>> = {
       "Nan dat 28 desanm 2026, n ap prezante aktivite ki fini epi dokimante yo apa ak travay k ap kontinye, tès teknik yo ak plan pou lavni.",
     "In 2026, we worked across our three pillars: Education, Agent Network, and Reforestation. We developed our Academy catalog, provided community guidance, maintained our existing tree nursery in Léogâne, and continued dApp development and testing. This work does not establish fully scaled operations or independently measured impact.":
       "An 2026, nou te travay sou twa poto nou yo: Edikasyon, Rezo Ajan ak Rebwazman. Nou te devlope katalòg Akademi nou an, bay kominote a konsèy, kenbe pepinyè ki deja egziste nou an nan Leyogàn, epi kontinye devlopman ak tès dApp la. Travay sa a pa vle di operasyon nou yo deja fèt sou gwo echèl oswa gen yon enpak ki mezire endepandamman.",
-    "Our three pillars—Education, Agent Network, and Reforestation—continue to guide our work. We distinguish documented results from ongoing work and future objectives.":
-      "Twa poto nou yo—Edikasyon, Rezo Ajan ak Rebwazman—kontinye gide travay nou. Nou fè diferans ant rezilta ki dokimante, travay k ap kontinye ak objektif pou lavni.",
+    "Our three pillars, Education, Agent Network, and Reforestation, continue to guide our work. We distinguish documented results from ongoing work and future objectives.":
+      "Twa poto nou yo, Edikasyon, Rezo Ajan ak Rebwazman, kontinye gide travay nou. Nou fè diferans ant rezilta ki dokimante, travay k ap kontinye ak objektif pou lavni.",
     "Celo-HaiTi is our official organization name, and CeloHT is our project. We are an open-source, Haiti-rooted initiative in the Celo ecosystem.":
       "Celo-HaiTi se non òganizasyon ofisyèl nou an, epi CeloHT se pwojè nou an. Nou se yon inisyativ sous louvri ki anrasinen an Ayiti, nan ekosistèm Celo a.",
     "Our work brings together blockchain education and digital literacy, financial inclusion and digital payment access, community support through our Agent Network, entrepreneurship, and environmental sustainability and reforestation.":
@@ -910,8 +910,8 @@ const translations: Record<Locale, Record<string, string>> = {
       "Al 28 de diciembre de 2026, presentamos por separado las actividades completadas y documentadas, el trabajo en curso, las pruebas técnicas y los planes futuros.",
     "In 2026, we worked across our three pillars: Education, Agent Network, and Reforestation. We developed our Academy catalog, provided community guidance, maintained our existing tree nursery in Léogâne, and continued dApp development and testing. This work does not establish fully scaled operations or independently measured impact.":
       "En 2026, trabajamos en nuestros tres pilares: Educación, Red de Agentes y Reforestación. Desarrollamos el catálogo de nuestra Academia, orientamos a la comunidad, mantuvimos nuestro vivero existente en Léogâne y continuamos el desarrollo y las pruebas de la dApp. Este trabajo no demuestra operaciones a gran escala ni un impacto medido de forma independiente.",
-    "Our three pillars—Education, Agent Network, and Reforestation—continue to guide our work. We distinguish documented results from ongoing work and future objectives.":
-      "Nuestros tres pilares —Educación, Red de Agentes y Reforestación— siguen guiando nuestro trabajo. Distinguimos los resultados documentados del trabajo en curso y de los objetivos futuros.",
+    "Our three pillars, Education, Agent Network, and Reforestation, continue to guide our work. We distinguish documented results from ongoing work and future objectives.":
+      "Nuestros tres pilares, Educación, Red de Agentes y Reforestación, siguen guiando nuestro trabajo. Distinguimos los resultados documentados del trabajo en curso y de los objetivos futuros.",
     "Celo-HaiTi is our official organization name, and CeloHT is our project. We are an open-source, Haiti-rooted initiative in the Celo ecosystem.":
       "Celo-HaiTi es el nombre oficial de nuestra organización y CeloHT es nuestro proyecto. Somos una iniciativa de código abierto arraigada en Haití y parte del ecosistema Celo.",
     "Our work brings together blockchain education and digital literacy, financial inclusion and digital payment access, community support through our Agent Network, entrepreneurship, and environmental sustainability and reforestation.":
@@ -1176,8 +1176,8 @@ const translations: Record<Locale, Record<string, string>> = {
       "Em 28 de dezembro de 2026, apresentamos separadamente as atividades concluídas e documentadas, o trabalho em andamento, os testes técnicos e os planos futuros.",
     "In 2026, we worked across our three pillars: Education, Agent Network, and Reforestation. We developed our Academy catalog, provided community guidance, maintained our existing tree nursery in Léogâne, and continued dApp development and testing. This work does not establish fully scaled operations or independently measured impact.":
       "Em 2026, trabalhamos em nossos três pilares: Educação, Rede de Agentes e Reflorestamento. Desenvolvemos o catálogo da nossa Academia, orientamos a comunidade, mantivemos nosso viveiro existente em Léogâne e continuamos o desenvolvimento e os testes da dApp. Esse trabalho não comprova operações em grande escala nem impacto medido de forma independente.",
-    "Our three pillars—Education, Agent Network, and Reforestation—continue to guide our work. We distinguish documented results from ongoing work and future objectives.":
-      "Nossos três pilares — Educação, Rede de Agentes e Reflorestamento — continuam orientando nosso trabalho. Diferenciamos resultados documentados do trabalho em andamento e dos objetivos futuros.",
+    "Our three pillars, Education, Agent Network, and Reforestation, continue to guide our work. We distinguish documented results from ongoing work and future objectives.":
+      "Nossos três pilares, Educação, Rede de Agentes e Reflorestamento, continuam orientando nosso trabalho. Diferenciamos resultados documentados do trabalho em andamento e dos objetivos futuros.",
     "Celo-HaiTi is our official organization name, and CeloHT is our project. We are an open-source, Haiti-rooted initiative in the Celo ecosystem.":
       "Celo-HaiTi é o nome oficial da nossa organização, e CeloHT é o nosso projeto. Somos uma iniciativa de código aberto, enraizada no Haiti e integrada ao ecossistema Celo.",
     "Our work brings together blockchain education and digital literacy, financial inclusion and digital payment access, community support through our Agent Network, entrepreneurship, and environmental sustainability and reforestation.":
@@ -1297,7 +1297,7 @@ export function Report2026() {
       paragraphs: [
         "As of December 28, 2026, we are reporting completed and documented activities separately from work in progress, technical testing, and future plans.",
         "In 2026, we worked across our three pillars: Education, Agent Network, and Reforestation. We developed our Academy catalog, provided community guidance, maintained our existing tree nursery in Léogâne, and continued dApp development and testing. This work does not establish fully scaled operations or independently measured impact.",
-        "Our three pillars—Education, Agent Network, and Reforestation—continue to guide our work. We distinguish documented results from ongoing work and future objectives.",
+        "Our three pillars, Education, Agent Network, and Reforestation, continue to guide our work. We distinguish documented results from ongoing work and future objectives.",
       ],
     },
     {
