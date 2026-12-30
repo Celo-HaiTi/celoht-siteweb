@@ -344,7 +344,8 @@ const translations: Record<Locale, Record<string, string>> = {
     "Palmiste-à-Vin Pilot Project": "Projet pilote de Palmiste-à-Vin",
     "Our reforestation pilot is located in the Fifth Section of Palmiste-à-Vin, Léogâne, Haiti. Through this pilot, we are working toward environmental sustainability and local community development; we do not claim that the entire area has been restored.":
       "Notre projet pilote de reboisement se situe dans la Cinquième Section de Palmiste-à-Vin, à Léogâne, en Haïti. Par ce projet, nous œuvrons en faveur de la durabilité environnementale et du développement communautaire local ; nous ne prétendons pas que toute la zone a été restaurée.",
-    "Irrigation and Support for Local Farmers": "Irrigation et soutien aux agriculteurs locaux",
+    "Irrigation and Support for Local Farmers":
+      "Irrigation et soutien aux agriculteurs locaux",
     "We are seeking financial support to develop an irrigation project connected to our reforestation initiative. We intend for it to facilitate planting, help maintain planted areas, improve water access, and support local farmers in Palmiste-à-Vin—linking reforestation, agriculture, and community development. Irrigation infrastructure is not yet installed or operational.":
       "Nous recherchons un soutien financier pour développer un projet d’irrigation lié à notre initiative de reboisement. Nous voulons qu’il facilite les plantations, contribue à l’entretien des zones plantées, améliore l’accès à l’eau et soutienne les agriculteurs locaux de Palmiste-à-Vin, en reliant reboisement, agriculture et développement communautaire. L’infrastructure d’irrigation n’est pas encore installée ni opérationnelle.",
     "2027 Planting Plans": "Plans de plantation pour 2027",
@@ -381,7 +382,8 @@ const translations: Record<Locale, Record<string, string>> = {
     "If an item is absent from this register, we are not claiming it as independently verified; that absence does not prove that the activity or capability does not exist.":
       "Si un élément ne figure pas dans ce registre, nous ne le présentons pas comme vérifié indépendamment ; cette absence ne prouve pas que l’activité ou la capacité n’existe pas.",
     "CANONICAL_TRUTH.md": "CANONICAL_TRUTH.md",
-    "Official Celo-HaiTi governance policy": "Politique officielle de gouvernance de Celo-HaiTi",
+    "Official Celo-HaiTi governance policy":
+      "Politique officielle de gouvernance de Celo-HaiTi",
     "Celo-HaiTi GitHub organization": "Organisation Celo-HaiTi sur GitHub",
     "celoht-dapp": "celoht-dapp",
     "Official dApp": "dApp officielle",
@@ -393,7 +395,8 @@ const translations: Record<Locale, Record<string, string>> = {
       "Nous prévoyons une activité de plantation le 12 avril 2027 et souhaitons poursuivre les plantations toute l’année 2027 ; ces projets ne sont pas des activités accomplies en 2026.",
     "Our source catalog contains 60 course entries across 12 categories. The audit recorded 3,640 lesson positions per language and 18,200 language-position entries across five languages; no course passed the complete content publication audit.":
       "Notre catalogue source comprend 60 cours répartis en 12 catégories. L’audit a relevé 3 640 positions de leçons par langue et 18 200 entrées langue-position pour cinq langues ; aucun cours n’a satisfait à l’audit complet de publication du contenu.",
-    "Academy course catalog source": "Source du catalogue des cours de l’Académie",
+    "Academy course catalog source":
+      "Source du catalogue des cours de l’Académie",
     "All 60 catalog entries are in_review and not_reviewed. The audit recorded no complete professional translations, professional reviews, or academically approved and published lesson pages.":
       "Les 60 entrées du catalogue sont marquées in_review et not_reviewed. L’audit n’a relevé aucune traduction professionnelle complète, aucune revue professionnelle et aucune page de leçon approuvée académiquement et publiée.",
     "FreClean is an independent business and a prospective strategic collaborator. We claim no executed partnership agreement or committed funding.":
@@ -708,7 +711,8 @@ const translations: Record<Locale, Record<string, string>> = {
     "Absence from this register does not prove that an activity or capability does not exist. It means the report does not claim it as independently verified.":
       "Absans yon bagay nan rejis sa a pa pwouve aktivite oswa kapasite a pa egziste. Sa vle di rapò a pa deklare li kòm verifye endepandamman.",
     "CANONICAL_TRUTH.md": "CANONICAL_TRUTH.md",
-    "Official Celo-HaiTi governance policy": "Politik ofisyèl gouvènans Celo-HaiTi",
+    "Official Celo-HaiTi governance policy":
+      "Politik ofisyèl gouvènans Celo-HaiTi",
     "Celo-HaiTi GitHub organization": "Òganizasyon Celo-HaiTi sou GitHub",
     "celoht-dapp": "celoht-dapp",
     "Official dApp": "dApp ofisyèl la",
@@ -926,7 +930,8 @@ const translations: Record<Locale, Record<string, string>> = {
     "Palmiste-à-Vin Pilot Project": "Proyecto piloto de Palmiste-à-Vin",
     "Our reforestation pilot is located in the Fifth Section of Palmiste-à-Vin, Léogâne, Haiti. Through this pilot, we are working toward environmental sustainability and local community development; we do not claim that the entire area has been restored.":
       "Nuestro proyecto piloto de reforestación se encuentra en la Quinta Sección de Palmiste-à-Vin, Léogâne, Haití. Con este proyecto contribuimos a la sostenibilidad ambiental y al desarrollo comunitario local; no afirmamos que se haya restaurado toda la zona.",
-    "Irrigation and Support for Local Farmers": "Riego y apoyo a agricultores locales",
+    "Irrigation and Support for Local Farmers":
+      "Riego y apoyo a agricultores locales",
     "We are seeking financial support to develop an irrigation project connected to our reforestation initiative. We intend for it to facilitate planting, help maintain planted areas, improve water access, and support local farmers in Palmiste-à-Vin—linking reforestation, agriculture, and community development. Irrigation infrastructure is not yet installed or operational.":
       "Buscamos apoyo financiero para desarrollar un proyecto de riego vinculado a nuestra iniciativa de reforestación. Esperamos que facilite la plantación, ayude a mantener las zonas plantadas, mejore el acceso al agua y apoye a los agricultores locales de Palmiste-à-Vin, conectando reforestación, agricultura y desarrollo comunitario. La infraestructura de riego aún no está instalada ni operativa.",
     "2027 Planting Plans": "Planes de plantación para 2027",
@@ -963,7 +968,8 @@ const translations: Record<Locale, Record<string, string>> = {
     "If an item is absent from this register, we are not claiming it as independently verified; that absence does not prove that the activity or capability does not exist.":
       "Si un elemento no aparece en este registro, no lo presentamos como verificado de forma independiente; su ausencia no demuestra que la actividad o capacidad no exista.",
     "CANONICAL_TRUTH.md": "CANONICAL_TRUTH.md",
-    "Official Celo-HaiTi governance policy": "Política oficial de gobernanza de Celo-HaiTi",
+    "Official Celo-HaiTi governance policy":
+      "Política oficial de gobernanza de Celo-HaiTi",
     "Celo-HaiTi GitHub organization": "Organización de Celo-HaiTi en GitHub",
     "celoht-dapp": "celoht-dapp",
     "Official dApp": "dApp oficial",
@@ -975,7 +981,8 @@ const translations: Record<Locale, Record<string, string>> = {
       "Planeamos una actividad de plantación para el 12 de abril de 2027 y aspiramos a continuar plantando durante todo 2027; estos planes no son actividades completadas en 2026.",
     "Our source catalog contains 60 course entries across 12 categories. The audit recorded 3,640 lesson positions per language and 18,200 language-position entries across five languages; no course passed the complete content publication audit.":
       "Nuestro catálogo fuente contiene 60 cursos en 12 categorías. La auditoría registró 3.640 posiciones de lección por idioma y 18.200 entradas de idioma y posición en cinco idiomas; ningún curso superó la auditoría completa de publicación de contenido.",
-    "Academy course catalog source": "Fuente del catálogo de cursos de la Academia",
+    "Academy course catalog source":
+      "Fuente del catálogo de cursos de la Academia",
     "All 60 catalog entries are in_review and not_reviewed. The audit recorded no complete professional translations, professional reviews, or academically approved and published lesson pages.":
       "Las 60 entradas del catálogo tienen los estados in_review y not_reviewed. La auditoría no registró traducciones profesionales completas, revisiones profesionales ni páginas de lecciones aprobadas académicamente y publicadas.",
     "FreClean is an independent business and a prospective strategic collaborator. We claim no executed partnership agreement or committed funding.":
@@ -1189,7 +1196,8 @@ const translations: Record<Locale, Record<string, string>> = {
     "Palmiste-à-Vin Pilot Project": "Projeto-piloto de Palmiste-à-Vin",
     "Our reforestation pilot is located in the Fifth Section of Palmiste-à-Vin, Léogâne, Haiti. Through this pilot, we are working toward environmental sustainability and local community development; we do not claim that the entire area has been restored.":
       "Nosso projeto-piloto de reflorestamento está localizado na Quinta Seção de Palmiste-à-Vin, em Léogâne, Haiti. Com ele, trabalhamos pela sustentabilidade ambiental e pelo desenvolvimento da comunidade local; não afirmamos que toda a área tenha sido restaurada.",
-    "Irrigation and Support for Local Farmers": "Irrigação e apoio aos agricultores locais",
+    "Irrigation and Support for Local Farmers":
+      "Irrigação e apoio aos agricultores locais",
     "We are seeking financial support to develop an irrigation project connected to our reforestation initiative. We intend for it to facilitate planting, help maintain planted areas, improve water access, and support local farmers in Palmiste-à-Vin—linking reforestation, agriculture, and community development. Irrigation infrastructure is not yet installed or operational.":
       "Estamos buscando apoio financeiro para desenvolver um projeto de irrigação ligado à nossa iniciativa de reflorestamento. Pretendemos que ele facilite o plantio, ajude a manter as áreas plantadas, melhore o acesso à água e apoie agricultores locais em Palmiste-à-Vin, conectando reflorestamento, agricultura e desenvolvimento comunitário. A infraestrutura de irrigação ainda não foi instalada nem está em operação.",
     "2027 Planting Plans": "Planos de plantio para 2027",
@@ -1226,7 +1234,8 @@ const translations: Record<Locale, Record<string, string>> = {
     "If an item is absent from this register, we are not claiming it as independently verified; that absence does not prove that the activity or capability does not exist.":
       "Se um item não estiver neste registro, não o apresentamos como verificado de forma independente; essa ausência não prova que a atividade ou capacidade não exista.",
     "CANONICAL_TRUTH.md": "CANONICAL_TRUTH.md",
-    "Official Celo-HaiTi governance policy": "Política oficial de governança da Celo-HaiTi",
+    "Official Celo-HaiTi governance policy":
+      "Política oficial de governança da Celo-HaiTi",
     "Celo-HaiTi GitHub organization": "Organização Celo-HaiTi no GitHub",
     "celoht-dapp": "celoht-dapp",
     "Official dApp": "dApp oficial",
