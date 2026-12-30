@@ -288,8 +288,6 @@ const translations: Record<Locale, Record<string, string>> = {
       "FreClean est classée comme collaboratrice stratégique prospective. Aucun changement du Registre public des partenariats ne confirme une évolution de ce statut ; nous ne déclarons ni accord signé ni financement engagé.",
     "FreClean is an independent Haiti-based cleaning services and household-care products business founded in Léogâne on April 16, 2025.":
       "FreClean est une entreprise indépendante haïtienne de services de nettoyage et de produits d’entretien ménager, fondée à Léogâne le 16 avril 2025.",
-    "Danmante is a separate open-source digital healthcare platform connecting patients with licensed nurses and certified pharmacies. Jurisdiction-aware service status is not represented as fully operational without evidence.":
-      "Danmante est une plateforme indépendante open source de santé numérique reliant les patients à des infirmiers agréés et des pharmacies certifiées. Son statut opérationnel adapté aux juridictions n’est pas présenté comme pleinement établi sans preuves.",
     "The 2027 roadmap remains conditional: dApp reliability, backend follow-up, Sepolia verification, Academy review, responsible Agent Network development, and Léogâne reforestation work.":
       "La feuille de route 2027 reste conditionnelle : fiabilité de la dApp, suivi du backend, vérification sur Sepolia, revue de l’Académie, développement responsable du Réseau d’agents et travaux de reboisement à Léogâne.",
     "The report body is available in English, French, Haitian Creole, Spanish, and Brazilian Portuguese. Technical terms and official names are preserved consistently across the supported languages.":
@@ -308,8 +306,6 @@ const translations: Record<Locale, Record<string, string>> = {
       "Ces priorités sont des activités prévues, pas des réalisations de 2026 déjà achevées.",
     "The relationship between CeloHT and FreClean represents an opportunity to connect open-source digital infrastructure with practical commercial activity, including digital payment access, technology integration, and entrepreneurship. FreClean maintains its own business identity, operations, and roadmap; it is not our subsidiary or department.":
       "Nous étudions une possibilité de relier des infrastructures numériques open source à une activité commerciale concrète, notamment l’accès aux paiements numériques, l’intégration technologique et l’entrepreneuriat. Cette piste reste à l’étude ; FreClean demeure une entreprise indépendante avec sa propre identité, ses activités et sa feuille de route, et n’est ni notre filiale ni notre département.",
-    "Danmante is a separate open-source digital healthcare platform that connects patients with licensed nurses and certified pharmacies, with jurisdiction-aware services. Its official website is https://danmante.com/ and its GitHub organization is https://github.com/Danmante. It is not a CeloHT department or subsidiary, and this report does not claim that every service is fully operational or that a formal partnership exists.":
-      "Danmante est une initiative indépendante de santé numérique open source qui relie des patients à des infirmiers agréés et à des pharmacies certifiées, avec des services adaptés aux juridictions. Son site officiel est https://danmante.com/ et son organisation GitHub est https://github.com/Danmante. Danmante n’est ni un département ni une filiale de CeloHT ; nous ne prétendons pas que tous ses services sont opérationnels ni qu’un partenariat formel existe.",
     "No partnership or funding is inferred from an opportunity. Existing or future collaboration is identified only where supported by documented approval and public registry evidence.":
       "Aucun partenariat ni financement n’est déduit d’une simple opportunité. Toute collaboration existante ou future est identifiée uniquement lorsqu’elle est appuyée par une approbation documentée et des preuves du registre public.",
     "In 2026, we expanded our course catalog, maintained our Léogâne reforestation foundation, supported community access to digital tools, and advanced dApp development toward Sepolia. We enter 2027 with the work ahead clearly in view.":
@@ -346,7 +342,7 @@ const translations: Record<Locale, Record<string, string>> = {
       "Notre projet pilote de reboisement se situe dans la Cinquième Section de Palmiste-à-Vin, à Léogâne, en Haïti. Par ce projet, nous œuvrons en faveur de la durabilité environnementale et du développement communautaire local ; nous ne prétendons pas que toute la zone a été restaurée.",
     "Irrigation and Support for Local Farmers":
       "Irrigation et soutien aux agriculteurs locaux",
-    "We are seeking financial support to develop an irrigation project connected to our reforestation initiative. We intend for it to facilitate planting, help maintain planted areas, improve water access, and support local farmers in Palmiste-à-Vin—linking reforestation, agriculture, and community development. Irrigation infrastructure is not yet installed or operational.":
+    "We are seeking financial support to develop an irrigation project connected to our reforestation initiative. We intend for it to facilitate planting, help maintain planted areas, improve water access, and support local farmers in Palmiste-à-Vin, linking reforestation, agriculture, and community development. Irrigation infrastructure is not yet installed or operational.":
       "Nous recherchons un soutien financier pour développer un projet d’irrigation lié à notre initiative de reboisement. Nous voulons qu’il facilite les plantations, contribue à l’entretien des zones plantées, améliore l’accès à l’eau et soutienne les agriculteurs locaux de Palmiste-à-Vin, en reliant reboisement, agriculture et développement communautaire. L’infrastructure d’irrigation n’est pas encore installée ni opérationnelle.",
     "2027 Planting Plans": "Plans de plantation pour 2027",
     "We plan a planting activity for April 12, 2027. Our objective throughout 2027 is to continue planting activities; these are plans, not completed achievements.":
@@ -403,7 +399,6 @@ const translations: Record<Locale, Record<string, string>> = {
       "FreClean est une entreprise indépendante et un collaborateur stratégique potentiel. Nous ne déclarons ni accord de partenariat signé ni financement engagé.",
     "CeloHT partnerships policy": "Politique de partenariat de CeloHT",
     "FreClean official website": "Site officiel de FreClean",
-    "Danmante official website": "Site officiel de Danmante",
     "CeloHT roadmap": "Feuille de route de CeloHT",
   },
   ht: {
@@ -443,8 +438,8 @@ const translations: Record<Locale, Record<string, string>> = {
       "Pwojè pilòt rebwazman nou an sitiye nan Senkyèm Seksyon Palmiste-à-Vin, Leyogàn, Ayiti. Atravè pwojè pilòt sa a, n ap travay pou dirabilite anviwònman ak devlopman kominotè lokal; nou pa deklare tout zòn nan deja retabli.",
     "Irrigation and Support for Local Farmers":
       "Irigasyon ak Sipò pou Kiltivatè Lokal",
-    "We are seeking financial support to develop an irrigation project connected to our reforestation initiative. We intend for it to facilitate planting, help maintain planted areas, improve water access, and support local farmers in Palmiste-à-Vin—linking reforestation, agriculture, and community development. Irrigation infrastructure is not yet installed or operational.":
-      "N ap chèche sipò finansye pou devlope yon pwojè irigasyon ki konekte ak inisyativ rebwazman nou an. Nou vle pwojè sa a fasilite plantasyon, ede kenbe zòn ki plante yo, amelyore aksè ak dlo, epi sipòte kiltivatè lokal yo nan Palmiste-à-Vin—pou konekte rebwazman, agrikilti ak devlopman kominotè. Enfrastrikti irigasyon an poko enstale ni fonksyone.",
+    "We are seeking financial support to develop an irrigation project connected to our reforestation initiative. We intend for it to facilitate planting, help maintain planted areas, improve water access, and support local farmers in Palmiste-à-Vin, linking reforestation, agriculture, and community development. Irrigation infrastructure is not yet installed or operational.":
+      "N ap chèche sipò finansye pou devlope yon pwojè irigasyon ki konekte ak inisyativ rebwazman nou an. Nou vle pwojè sa a fasilite plantasyon, ede kenbe zòn ki plante yo, amelyore aksè ak dlo, epi sipòte kiltivatè lokal yo nan Palmiste-à-Vin, pou konekte rebwazman, agrikilti ak devlopman kominotè. Enfrastrikti irigasyon an poko enstale ni fonksyone.",
     "2027 Planting Plans": "Plan Plantasyon pou 2027",
     "We plan a planting activity for April 12, 2027. Our objective throughout 2027 is to continue planting activities; these are plans, not completed achievements.":
       "Nou planifye yon aktivite plantasyon pou 12 avril 2027. Objektif nou pou tout ane 2027 la se kontinye aktivite plantasyon yo; se plan sa yo ye, se pa reyalizasyon ki deja fini.",
@@ -475,8 +470,8 @@ const translations: Record<Locale, Record<string, string>> = {
     "Technical development and academic/content readiness are separate dimensions. Draft lesson outlines and generated or fallback material are not completed academic content. Content validation, professional translation, and academic review remain ahead; we do not claim certificate issuance or an operational certificate system.":
       "Devlopman teknik ak preparasyon akademik oswa kontni se de bagay diferan. Plan leson bouyon ak kontni pwodui oswa ranplasman pa kontni akademik ki fini. Validasyon kontni, tradiksyon pwofesyonèl ak revizyon akademik toujou rete pou fèt; nou pa deklare n ap bay sètifika oswa nou gen yon sistèm sètifika ki operasyonèl.",
     "View CeloHT Academy": "Vizite Akademi CeloHT",
-    "Course catalog — 60 entries in 12 categories":
-      "Katalòg kou — 60 antre nan 12 kategori",
+    "Course catalog: 60 entries in 12 categories":
+      "Katalòg kou: 60 antre nan 12 kategori",
     "Course titles are shown in English as listed in our catalog; they are not claims of completed or approved course content.":
       "Tit kou yo parèt an angle jan yo nan katalòg nou an; sa pa vle di kontni kou yo fini oswa apwouve.",
     "Trading Academy": "Akademi Komès",
@@ -666,8 +661,6 @@ const translations: Record<Locale, Record<string, string>> = {
       "Yo idantifye FreClean kòm Kolaboratè Estratejik (Potansyèl) nan klasifikasyon patènarya ki aplike. Okenn chanjman piblik nan Rejis Patènarya a pa pwouve yon amelyorasyon nan estati a.",
     "FreClean is an independent Haiti-based cleaning services and household-care products business founded in Léogâne on April 16, 2025.":
       "FreClean se yon biznis ayisyen endepandan ki bay sèvis netwayaj ak pwodui pou antretyen kay, fondè nan Leyogàn 16 avril 2025.",
-    "Danmante is a separate open-source digital healthcare platform connecting patients with licensed nurses and certified pharmacies. Jurisdiction-aware service status is not represented as fully operational without evidence.":
-      "Danmante se yon platfòm endepandan sous-louvri pou swen sante dijital ki konekte pasyan ak enfimyè ki gen lisans ak famasi ki sètifye. Estati sèvis ki respekte jiridiksyon yo pa prezante kòm konplètman operasyonèl san prèv.",
     "The 2027 roadmap remains conditional: dApp reliability, backend follow-up, Sepolia verification, Academy review, responsible Agent Network development, and Léogâne reforestation work.":
       "Fey wout 2027 la rete kondisyonèl: fyab dApp, swivi backend, verifikasyon Sepolia, revizyon Akademi, devlopman responsab Rezo Ajan, ak travay rebwazman Leyogàn.",
     "The December 19, 2026 technical audit separately recorded 141 automated tests passed, 14 browser E2E tests passed, lint and TypeScript checks passed, a custom-domain build passed, the dApp endpoint returned HTTP 200, Celo Sepolia Chain ID verification, and deployed contract bytecode checks.":
@@ -700,8 +693,6 @@ const translations: Record<Locale, Record<string, string>> = {
       "Nou pa dedwi okenn patènarya oswa finansman soti nan yon opòtinite. Kolaborasyon ki egziste oswa ki vin nan lavni yo idantifye sèlman lè yo gen apwobasyon dokimante ak prèv rejis piblik.",
     "The relationship between CeloHT and FreClean represents an opportunity to connect open-source digital infrastructure with practical commercial activity, including digital payment access, technology integration, and entrepreneurship. FreClean maintains its own business identity, operations, and roadmap; it is not our subsidiary or department.":
       "N ap egzamine yon posibilite pou konekte enfrastrikti dijital sous louvri ak aktivite komèsyal pratik, tankou aksè peman dijital, entegrasyon teknoloji ak antreprenarya. Posiblite sa a toujou sou etid; FreClean rete yon biznis endepandan ki gen pwòp idantite, operasyon ak plan devlopman li. Li pa filyal ni depatman nou.",
-    "Danmante is a separate open-source digital healthcare platform that connects patients with licensed nurses and certified pharmacies, with jurisdiction-aware services. Its official website is https://danmante.com/ and its GitHub organization is https://github.com/Danmante. It is not a CeloHT department or subsidiary, and this report does not claim that every service is fully operational or that a formal partnership exists.":
-      "Danmante se yon inisyativ endepandan sous louvri nan swen sante dijital ki konekte pasyan ak enfimyè ki gen lisans ak famasi ki sètifye, selon règ ki aplikab nan chak jiridiksyon. Sit ofisyèl li se https://danmante.com/ epi òganizasyon GitHub li se https://github.com/Danmante. Li pa yon depatman oswa yon filyal CeloHT; nou pa deklare tout sèvis li yo operasyonèl oswa gen yon patenarya fòmèl.",
     "In 2026, we expanded our course catalog, maintained our Léogâne reforestation foundation, supported community access to digital tools, and advanced dApp development toward Sepolia. We enter 2027 with the work ahead clearly in view.":
       "An 2026, nou te elaji katalòg kou nou an, kontinye baz rebwazman nou an nan Leyogàn, sipòte aksè kominote a nan zouti dijital, epi fè pwogrè nan devlopman dApp la sou direksyon Sepolia. Nou antre nan 2027 ak travay ki rete yo byen klè devan nou.",
     "The 2027 objective is to improve the quality and verifiability of our work while strengthening local trust and institutional relationships, not to imply immediate scale or operational maturity.":
@@ -723,7 +714,6 @@ const translations: Record<Locale, Record<string, string>> = {
       "FreClean se yon biznis endepandan ak yon kolaboratè estratejik potansyèl. Nou pa deklare okenn akò patenarya ki siyen ni finansman ki angaje.",
     "CeloHT partnerships policy": "Règleman patenarya CeloHT",
     "FreClean official website": "Sit ofisyèl FreClean",
-    "Danmante official website": "Sit ofisyèl Danmante",
     "CeloHT roadmap": "Fèy wout CeloHT",
   },
   es: {
@@ -860,8 +850,6 @@ const translations: Record<Locale, Record<string, string>> = {
       "FreClean está clasificada como colaboradora estratégica prospectiva. Ningún cambio en el Registro público de alianzas confirma un cambio de categoría, y no declaramos acuerdos firmados ni financiación comprometida.",
     "FreClean is an independent Haiti-based cleaning services and household-care products business founded in Léogâne on April 16, 2025.":
       "FreClean es un negocio haitiano independiente de servicios de limpieza y productos para el cuidado del hogar, fundado en Léogâne el 16 de abril de 2025.",
-    "Danmante is a separate open-source digital healthcare platform connecting patients with licensed nurses and certified pharmacies. Jurisdiction-aware service status is not represented as fully operational without evidence.":
-      "Danmante es una plataforma independiente de salud digital de código abierto que conecta pacientes con enfermeros licenciados y farmacias certificadas. Su estado operativo adaptado a la jurisdicción no se presenta como plenamente operativo sin evidencia.",
     "The 2027 roadmap remains conditional: dApp reliability, backend follow-up, Sepolia verification, Academy review, responsible Agent Network development, and Léogâne reforestation work.":
       "La hoja de ruta 2027 sigue siendo condicionada: fiabilidad de la dApp, seguimiento del backend, verificación en Sepolia, revisión de la Academia, desarrollo responsable de la Red de agentes y trabajo de reforestación en Léogâne.",
     "The December 19, 2026 technical audit separately recorded 141 automated tests passed, 14 browser E2E tests passed, lint and TypeScript checks passed, a custom-domain build passed, the dApp endpoint returned HTTP 200, Celo Sepolia Chain ID verification, and deployed contract bytecode checks.":
@@ -894,8 +882,6 @@ const translations: Record<Locale, Record<string, string>> = {
       "Estas prioridades son actividades previstas, no logros completados de 2026.",
     "The relationship between CeloHT and FreClean represents an opportunity to connect open-source digital infrastructure with practical commercial activity, including digital payment access, technology integration, and entrepreneurship. FreClean maintains its own business identity, operations, and roadmap; it is not our subsidiary or department.":
       "Exploramos una posible conexión entre la infraestructura digital de código abierto y la actividad comercial de FreClean, incluido el acceso a pagos digitales, la integración tecnológica y el emprendimiento. La posibilidad sigue en evaluación; FreClean conserva su identidad, operaciones y hoja de ruta independientes, y no es nuestra filial ni nuestro departamento.",
-    "Danmante is a separate open-source digital healthcare platform that connects patients with licensed nurses and certified pharmacies, with jurisdiction-aware services. Its official website is https://danmante.com/ and its GitHub organization is https://github.com/Danmante. It is not a CeloHT department or subsidiary, and this report does not claim that every service is fully operational or that a formal partnership exists.":
-      "Danmante es una iniciativa independiente de salud digital de código abierto que conecta pacientes con enfermeros autorizados y farmacias certificadas, con servicios adaptados a cada jurisdicción. Su sitio oficial es https://danmante.com/ y su organización en GitHub es https://github.com/Danmante. No es un departamento ni una filial de CeloHT; no afirmamos que todos sus servicios estén operativos ni que exista una alianza formal.",
     "No partnership or funding is inferred from an opportunity. Existing or future collaboration is identified only where supported by documented approval and public registry evidence.":
       "No se infiere ninguna alianza ni financiación a partir de una oportunidad. Toda colaboración existente o futura se identifica únicamente cuando cuenta con aprobación documentada y evidencia del registro público.",
     "In 2026, we expanded our course catalog, maintained our Léogâne reforestation foundation, supported community access to digital tools, and advanced dApp development toward Sepolia. We enter 2027 with the work ahead clearly in view.":
@@ -932,7 +918,7 @@ const translations: Record<Locale, Record<string, string>> = {
       "Nuestro proyecto piloto de reforestación se encuentra en la Quinta Sección de Palmiste-à-Vin, Léogâne, Haití. Con este proyecto contribuimos a la sostenibilidad ambiental y al desarrollo comunitario local; no afirmamos que se haya restaurado toda la zona.",
     "Irrigation and Support for Local Farmers":
       "Riego y apoyo a agricultores locales",
-    "We are seeking financial support to develop an irrigation project connected to our reforestation initiative. We intend for it to facilitate planting, help maintain planted areas, improve water access, and support local farmers in Palmiste-à-Vin—linking reforestation, agriculture, and community development. Irrigation infrastructure is not yet installed or operational.":
+    "We are seeking financial support to develop an irrigation project connected to our reforestation initiative. We intend for it to facilitate planting, help maintain planted areas, improve water access, and support local farmers in Palmiste-à-Vin, linking reforestation, agriculture, and community development. Irrigation infrastructure is not yet installed or operational.":
       "Buscamos apoyo financiero para desarrollar un proyecto de riego vinculado a nuestra iniciativa de reforestación. Esperamos que facilite la plantación, ayude a mantener las zonas plantadas, mejore el acceso al agua y apoye a los agricultores locales de Palmiste-à-Vin, conectando reforestación, agricultura y desarrollo comunitario. La infraestructura de riego aún no está instalada ni operativa.",
     "2027 Planting Plans": "Planes de plantación para 2027",
     "We plan a planting activity for April 12, 2027. Our objective throughout 2027 is to continue planting activities; these are plans, not completed achievements.":
@@ -989,7 +975,6 @@ const translations: Record<Locale, Record<string, string>> = {
       "FreClean es un negocio independiente y un posible colaborador estratégico. No afirmamos que exista un acuerdo de colaboración firmado ni financiación comprometida.",
     "CeloHT partnerships policy": "Política de alianzas de CeloHT",
     "FreClean official website": "Sitio oficial de FreClean",
-    "Danmante official website": "Sitio oficial de Danmante",
     "CeloHT roadmap": "Hoja de ruta de CeloHT",
   },
   pt: {
@@ -1126,8 +1111,6 @@ const translations: Record<Locale, Record<string, string>> = {
       "A FreClean está classificada como colaboradora estratégica em potencial. Nenhuma alteração no Registro Público de Parcerias confirma uma mudança de status, e não declaramos acordo firmado nem financiamento comprometido.",
     "FreClean is an independent Haiti-based cleaning services and household-care products business founded in Léogâne on April 16, 2025.":
       "A FreClean é uma empresa haitiana independente de serviços de limpeza e produtos para cuidados domésticos, fundada em Léogâne em 16 de abril de 2025.",
-    "Danmante is a separate open-source digital healthcare platform connecting patients with licensed nurses and certified pharmacies. Jurisdiction-aware service status is not represented as fully operational without evidence.":
-      "A Danmante é uma plataforma independente de saúde digital de código aberto que conecta pacientes a enfermeiros licenciados e farmácias certificadas. Seu status operacional adaptado à jurisdição não é apresentado como plenamente operacional sem evidências.",
     "The 2027 roadmap remains conditional: dApp reliability, backend follow-up, Sepolia verification, Academy review, responsible Agent Network development, and Léogâne reforestation work.":
       "O roteiro de 2027 continua condicionado a: confiabilidade da dApp, acompanhamento do backend, verificação na Sepolia, revisão da Academia, desenvolvimento responsável da Rede de Agentes e trabalho de reflorestamento em Léogâne.",
     "The December 19, 2026 technical audit separately recorded 141 automated tests passed, 14 browser E2E tests passed, lint and TypeScript checks passed, a custom-domain build passed, the dApp endpoint returned HTTP 200, Celo Sepolia Chain ID verification, and deployed contract bytecode checks.":
@@ -1160,8 +1143,6 @@ const translations: Record<Locale, Record<string, string>> = {
       "Essas prioridades são atividades planejadas, não conquistas concluídas de 2026.",
     "The relationship between CeloHT and FreClean represents an opportunity to connect open-source digital infrastructure with practical commercial activity, including digital payment access, technology integration, and entrepreneurship. FreClean maintains its own business identity, operations, and roadmap; it is not our subsidiary or department.":
       "Estamos avaliando uma possível conexão entre infraestrutura digital de código aberto e as atividades comerciais independentes da FreClean, incluindo acesso a pagamentos digitais, integração tecnológica e empreendedorismo. A possibilidade segue em análise; a FreClean mantém sua própria identidade, operações e roteiro, e não é nossa subsidiária nem departamento.",
-    "Danmante is a separate open-source digital healthcare platform that connects patients with licensed nurses and certified pharmacies, with jurisdiction-aware services. Its official website is https://danmante.com/ and its GitHub organization is https://github.com/Danmante. It is not a CeloHT department or subsidiary, and this report does not claim that every service is fully operational or that a formal partnership exists.":
-      "A Danmante é uma iniciativa independente de saúde digital de código aberto que conecta pacientes a enfermeiros licenciados e farmácias certificadas, com serviços adaptados a cada jurisdição. Seu site oficial é https://danmante.com/ e sua organização no GitHub é https://github.com/Danmante. Não é departamento nem subsidiária da CeloHT; não afirmamos que todos os serviços estejam operacionais nem que exista parceria formal.",
     "No partnership or funding is inferred from an opportunity. Existing or future collaboration is identified only where supported by documented approval and public registry evidence.":
       "Nenhuma parceria ou financiamento é inferido de uma oportunidade. Colaborações existentes ou futuras são identificadas somente quando sustentadas por aprovação documentada e evidências do registro público.",
     "In 2026, we expanded our course catalog, maintained our Léogâne reforestation foundation, supported community access to digital tools, and advanced dApp development toward Sepolia. We enter 2027 with the work ahead clearly in view.":
@@ -1198,7 +1179,7 @@ const translations: Record<Locale, Record<string, string>> = {
       "Nosso projeto-piloto de reflorestamento está localizado na Quinta Seção de Palmiste-à-Vin, em Léogâne, Haiti. Com ele, trabalhamos pela sustentabilidade ambiental e pelo desenvolvimento da comunidade local; não afirmamos que toda a área tenha sido restaurada.",
     "Irrigation and Support for Local Farmers":
       "Irrigação e apoio aos agricultores locais",
-    "We are seeking financial support to develop an irrigation project connected to our reforestation initiative. We intend for it to facilitate planting, help maintain planted areas, improve water access, and support local farmers in Palmiste-à-Vin—linking reforestation, agriculture, and community development. Irrigation infrastructure is not yet installed or operational.":
+    "We are seeking financial support to develop an irrigation project connected to our reforestation initiative. We intend for it to facilitate planting, help maintain planted areas, improve water access, and support local farmers in Palmiste-à-Vin, linking reforestation, agriculture, and community development. Irrigation infrastructure is not yet installed or operational.":
       "Estamos buscando apoio financeiro para desenvolver um projeto de irrigação ligado à nossa iniciativa de reflorestamento. Pretendemos que ele facilite o plantio, ajude a manter as áreas plantadas, melhore o acesso à água e apoie agricultores locais em Palmiste-à-Vin, conectando reflorestamento, agricultura e desenvolvimento comunitário. A infraestrutura de irrigação ainda não foi instalada nem está em operação.",
     "2027 Planting Plans": "Planos de plantio para 2027",
     "We plan a planting activity for April 12, 2027. Our objective throughout 2027 is to continue planting activities; these are plans, not completed achievements.":
@@ -1254,7 +1235,6 @@ const translations: Record<Locale, Record<string, string>> = {
       "A FreClean é uma empresa independente e uma possível colaboradora estratégica. Não afirmamos a existência de acordo de parceria assinado ou financiamento comprometido.",
     "CeloHT partnerships policy": "Política de parcerias da CeloHT",
     "FreClean official website": "Site oficial da FreClean",
-    "Danmante official website": "Site oficial da Danmante",
     "CeloHT roadmap": "Roteiro da CeloHT",
   },
 };
@@ -1355,7 +1335,7 @@ export function Report2026() {
         {
           title: "Irrigation and Support for Local Farmers",
           paragraphs: [
-            "We are seeking financial support to develop an irrigation project connected to our reforestation initiative. We intend for it to facilitate planting, help maintain planted areas, improve water access, and support local farmers in Palmiste-à-Vin—linking reforestation, agriculture, and community development. Irrigation infrastructure is not yet installed or operational.",
+            "We are seeking financial support to develop an irrigation project connected to our reforestation initiative. We intend for it to facilitate planting, help maintain planted areas, improve water access, and support local farmers in Palmiste-à-Vin, linking reforestation, agriculture, and community development. Irrigation infrastructure is not yet installed or operational.",
           ],
         },
         {
@@ -1434,7 +1414,6 @@ export function Report2026() {
         "FreClean is an independent Haiti-based cleaning services and household-care products business founded in Léogâne on April 16, 2025.",
         "The relationship between CeloHT and FreClean represents an opportunity to connect open-source digital infrastructure with practical commercial activity, including digital payment access, technology integration, and entrepreneurship. FreClean maintains its own business identity, operations, and roadmap; it is not our subsidiary or department.",
         "FreClean is identified as Strategic Collaborator (Prospective) in the applicable partnership classification. No public Partnership Registry change is represented as evidence of an upgrade, and we report no executed agreement or committed funding.",
-        "Danmante is a separate open-source digital healthcare platform that connects patients with licensed nurses and certified pharmacies, with jurisdiction-aware services. Its official website is https://danmante.com/ and its GitHub organization is https://github.com/Danmante. It is not a CeloHT department or subsidiary, and this report does not claim that every service is fully operational or that a formal partnership exists.",
         "No partnership or funding is inferred from an opportunity. Existing or future collaboration is identified only where supported by documented approval and public registry evidence.",
       ],
     },
@@ -1580,14 +1559,6 @@ export function Report2026() {
           linkLabel: "FreClean official website",
         },
         {
-          category: "9. Partnership documentation",
-          description:
-            "Danmante is a separate open-source digital healthcare platform connecting patients with licensed nurses and certified pharmacies. Jurisdiction-aware service status is not represented as fully operational without evidence.",
-          evidenceStatus: "Verified public evidence",
-          href: "https://danmante.com/",
-          linkLabel: "Danmante official website",
-        },
-        {
           category: "10. Planned activities and future milestones",
           description:
             "The 2027 roadmap remains conditional: dApp reliability, backend follow-up, Sepolia verification, Academy review, responsible Agent Network development, and Léogâne reforestation work.",
@@ -1674,7 +1645,7 @@ export function Report2026() {
                     <div className="mt-8 rounded-2xl border border-parchment-100/15 bg-navy-950/30 p-5 sm:p-7">
                       <h3 className="font-display text-xl font-semibold text-parchment-100 sm:text-2xl">
                         {text(
-                          "Course catalog — 60 entries in 12 categories",
+                          "Course catalog: 60 entries in 12 categories",
                           locale,
                         )}
                       </h3>

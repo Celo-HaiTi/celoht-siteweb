@@ -991,9 +991,9 @@ const entries = [
   ],
   [
     "Five open-source smart contracts  -  agent registry, certificates, donations, reforestation impact, and governance voting  -  with a full test suite, are now public.",
-    "Cinq contrats intelligents open source — registre des agents, certificats, dons, impact du reboisement et vote de gouvernance — ainsi que leur suite complète de tests sont désormais publics.",
-    "Senk kontra entelijan sous ouvè — rejis ajan, sètifika, don, enpak rebwazman ak vòt gouvènans — ansanm ak tout tès yo disponib piblikman kounye a.",
-    "Ya están disponibles cinco contratos inteligentes de código abierto —registro de agentes, certificados, donaciones, impacto de reforestación y votación de gobernanza— junto con su conjunto completo de pruebas.",
+    "Cinq contrats intelligents open source (registre des agents, certificats, dons, impact du reboisement et vote de gouvernance), ainsi que leur suite complète de tests, sont désormais publics.",
+    "Senk kontra entelijan sous ouvè (rejis ajan, sètifika, don, enpak rebwazman ak vòt gouvènans), ansanm ak tout tès yo disponib piblikman kounye a.",
+    "Ya están disponibles cinco contratos inteligentes de código abierto (registro de agentes, certificados, donaciones, impacto de reforestación y votación de gobernanza), junto con su conjunto completo de pruebas.",
   ],
   [
     "Flagship repository published",
@@ -1100,9 +1100,9 @@ const entries = [
   ],
   [
     "Small, everyday transactions - the kind our agent network handles - need to stay economically viable. High gas fees would make cash-in/cash-out transactions impractical for the amounts involved.",
-    "Les petites transactions quotidiennes — celles que traite notre réseau d’agents — doivent rester économiquement viables. Des frais de gas élevés rendraient les dépôts et retraits peu pratiques pour les montants concernés.",
-    "Ti tranzaksyon chak jou yo — menm jan ak sa rezo ajan nou an ap fè yo — dwe rete ekonomikman posib. Gwo frè gas t ap rann depo ak retrè pa pratik pou kantite lajan sa yo.",
-    "Las pequeñas transacciones cotidianas —como las que gestiona nuestra red de agentes— deben seguir siendo viables económicamente. Unas comisiones de gas elevadas harían poco prácticos los depósitos y retiros para los montos en cuestión.",
+    "Les petites transactions quotidiennes, notamment celles que traite notre réseau d’agents, doivent rester économiquement viables. Des frais de gas élevés rendraient les dépôts et retraits peu pratiques pour les montants concernés.",
+    "Ti tranzaksyon chak jou yo, sitou sa rezo ajan nou an ap fè yo, dwe rete ekonomikman posib. Gwo frè gas t ap rann depo ak retrè pa pratik pou kantite lajan sa yo.",
+    "Las pequeñas transacciones cotidianas, como las que gestiona nuestra red de agentes, deben seguir siendo viables económicamente. Unas comisiones de gas elevadas harían poco prácticos los depósitos y retiros para los montos en cuestión.",
   ],
   [
     "a stablecoin built for daily use",
@@ -1143,9 +1143,9 @@ const entries = [
   ],
   [
     "It would have been easy to build CeloHT around two pillars - education and the agent network - and treat reforestation as a nice-to-have, funded when a grant happened to cover it. We deliberately didn't do that.",
-    "Il aurait été facile de construire CeloHT autour de deux piliers — l’éducation et le réseau d’agents — et de traiter le reboisement comme un supplément financé seulement lorsqu’une subvention le permettait. Nous avons délibérément choisi de ne pas le faire.",
-    "Li t ap fasil pou bati CeloHT sou de poto mitan — edikasyon ak rezo ajan an — epi trete rebwazman kòm yon bagay anplis, pou finanse sèlman lè yon sibvansyon ta pèmèt sa. Se pa chwa sa a nou te fè.",
-    "Habría sido fácil construir CeloHT sobre dos pilares —la educación y la red de agentes— y tratar la reforestación como algo opcional, financiado solo cuando una subvención lo permitiera. Decidimos deliberadamente no hacerlo.",
+    "Il aurait été facile de construire CeloHT autour de deux piliers (l’éducation et le réseau d’agents) et de traiter le reboisement comme un supplément financé seulement lorsqu’une subvention le permettait. Nous avons délibérément choisi de ne pas le faire.",
+    "Li t ap fasil pou bati CeloHT sou de poto mitan (edikasyon ak rezo ajan an) epi trete rebwazman kòm yon bagay anplis, pou finanse sèlman lè yon sibvansyon ta pèmèt sa. Se pa chwa sa a nou te fè.",
+    "Habría sido fácil construir CeloHT sobre dos pilares (la educación y la red de agentes) y tratar la reforestación como algo opcional, financiado solo cuando una subvención lo permitiera. Decidimos deliberadamente no hacerlo.",
   ],
   [
     "The connection isn't metaphorical",
@@ -1161,9 +1161,9 @@ const entries = [
   ],
   [
     "Every tree counted in our reporting is tied to a verified planting record - photo and geolocation evidence, logged by a trained verifier - not a self-reported number. Participants who commit to verified planting and tracking can receive symbolic rewards in USDm, creating a direct, auditable link between environmental action and financial inclusion.",
-    "Chaque arbre comptabilisé dans nos rapports est associé à un dossier de plantation vérifié — preuves photographiques et géolocalisation consignées par un vérificateur formé — et non à un chiffre autodéclaré. Les participants qui s’engagent à planter et à assurer le suivi vérifiés peuvent recevoir des récompenses symboliques en USDm, créant ainsi un lien direct et vérifiable entre l’action environnementale et l’inclusion financière.",
-    "Chak pyebwa nou konte nan rapò nou yo dwe gen yon dosye plante ki verifye — prèv foto ak jeolokalizasyon yon verifikatè ki resevwa fòmasyon anrejistre — se pa yon kantite moun rapòte poukont yo. Patisipan ki angaje yo nan plante verifye ak swivi ka resevwa rekonpans senbolik an USDm, sa ki kreye yon lyen dirèk epi oditab ant aksyon anviwònmantal ak enklizyon finansye.",
-    "Cada árbol contabilizado en nuestros informes está vinculado a un registro de plantación verificado —con evidencia fotográfica y de geolocalización registrada por una persona verificadora capacitada—, no a una cifra autodeclarada. Quienes se comprometen a realizar una plantación verificada y hacerle seguimiento pueden recibir recompensas simbólicas en USDm, creando un vínculo directo y auditable entre la acción ambiental y la inclusión financiera.",
+    "Chaque arbre comptabilisé dans nos rapports est associé à un dossier de plantation vérifié (preuves photographiques et géolocalisation consignées par un vérificateur formé), et non à un chiffre autodéclaré. Les participants qui s’engagent à planter et à assurer le suivi vérifiés peuvent recevoir des récompenses symboliques en USDm, créant ainsi un lien direct et vérifiable entre l’action environnementale et l’inclusion financière.",
+    "Chak pyebwa nou konte nan rapò nou yo dwe gen yon dosye plante ki verifye (prèv foto ak jeolokalizasyon yon verifikatè ki resevwa fòmasyon anrejistre), se pa yon kantite moun rapòte poukont yo. Patisipan ki angaje yo nan plante verifye ak swivi ka resevwa rekonpans senbolik an USDm, sa ki kreye yon lyen dirèk epi oditab ant aksyon anviwònmantal ak enklizyon finansye.",
+    "Cada árbol contabilizado en nuestros informes está vinculado a un registro de plantación verificado (con evidencia fotográfica y de geolocalización registrada por una persona verificadora capacitada), no a una cifra autodeclarada. Quienes se comprometen a realizar una plantación verificada y hacerle seguimiento pueden recibir recompensas simbólicas en USDm, creando un vínculo directo y auditable entre la acción ambiental y la inclusión financiera.",
   ],
   [
     "What success looks like",
@@ -1235,9 +1235,9 @@ const entries = [
   ],
   [
     "Risk awareness - volatility, common scams - is reinforced on an ongoing basis, not a one-time warning.",
-    "La sensibilisation aux risques — volatilité et escroqueries courantes — est renforcée en continu, et non par un avertissement donné une seule fois.",
-    "Yo kontinye ranfòse konsyantizasyon sou risk yo — volatilite ak magouy ki kouran — olye yo bay yon avètisman yon sèl fwa.",
-    "La conciencia sobre los riesgos —volatilidad y estafas comunes— se refuerza continuamente, no con una advertencia única.",
+    "La sensibilisation aux risques (volatilité et escroqueries courantes) est renforcée en continu, et non par un avertissement donné une seule fois.",
+    "Yo kontinye ranfòse konsyantizasyon sou risk yo (volatilite ak magouy ki kouran), olye yo bay yon avètisman yon sèl fwa.",
+    "La conciencia sobre los riesgos (volatilidad y estafas comunes) se refuerza continuamente, no con una advertencia única.",
   ],
   [
     "Why this is slower, and why that's fine",
@@ -1535,9 +1535,9 @@ const entries = [
   ["Roadmap", "Feuille de route", "Plan wout", "Hoja de ruta"],
   [
     "CeloHT's four-phase roadmap  -  Foundation, Validation, Growth, and Maturity  -  with dated milestones across all three pillars.",
-    "La feuille de route de CeloHT en quatre phases — Fondations, Validation, Croissance et Maturité — et ses jalons datés couvrant les trois piliers.",
-    "Plan wout CeloHT la gen kat faz — Fondasyon, Validasyon, Devlopman ak Matirite — ak etap ki gen dat pou twa poto mitan yo.",
-    "La hoja de ruta de CeloHT tiene cuatro fases —Fundamentos, Validación, Crecimiento y Madurez— con hitos fechados en los tres pilares.",
+    "La feuille de route de CeloHT comprend quatre phases (Fondations, Validation, Croissance et Maturité) et des jalons datés couvrant les trois piliers.",
+    "Plan wout CeloHT la gen kat faz (Fondasyon, Validasyon, Devlopman ak Matirite) ak etap ki gen dat pou twa poto mitan yo.",
+    "La hoja de ruta de CeloHT tiene cuatro fases (Fundamentos, Validación, Crecimiento y Madurez) con hitos fechados en los tres pilares.",
   ],
   ["Roadmap", "Feuille de route", "Plan wout", "Hoja de ruta"],
   ["Partners", "Partenaires", "Patnè", "Socios"],

@@ -9,7 +9,9 @@ import { Report2026 } from "./Report2026";
 
 describe("Report2026", () => {
   it("places the original nursery gallery after its description and lists all catalog entries", () => {
-    render(<Report2026 />);
+    const { container } = render(<Report2026 />);
+
+    expect(container.textContent).not.toMatch(/\u2014/);
 
     const nurseryDescription = screen.getByText(
       "Pepinyè nou an nan Leyogàn te deja etabli epi dokimante nan mwa jen 2026. Foto yo montre plant ak zòn ki te prepare pou plante. Li se yon fondasyon ki deja egziste pou pwojè pilòt rebwazman nou an, kote kominote lokal yo ak aktè nan agrikilti patisipe.",
@@ -35,7 +37,7 @@ describe("Report2026", () => {
     );
 
     const catalogTitle = screen.getByRole("heading", {
-      name: "Katalòg kou — 60 antre nan 12 kategori",
+      name: "Katalòg kou: 60 antre nan 12 kategori",
     });
     const catalog = catalogTitle.parentElement;
 
@@ -59,11 +61,6 @@ describe("Report2026", () => {
     expect(
       screen.getByText(
         "Premye gwoup Rezo Ajan an te gen 38 patisipan: 23 an Ayiti ak 15 nan dyaspora. Swivi entèn nan fen ane a te idantifye 9 kontribitè aktif: 1 an Ayiti, 1 nan Brezil, 3 nan Chili ak 4 nan Etazini.",
-      ),
-    ).toBeInTheDocument();
-    expect(
-      screen.getByText(
-        "Twa poto nou yo, Edikasyon, Rezo Ajan ak Rebwazman, kontinye gide travay nou. Nou fè diferans ant rezilta ki dokimante, travay k ap kontinye ak objektif pou lavni.",
       ),
     ).toBeInTheDocument();
     expect(

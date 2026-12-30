@@ -467,7 +467,7 @@ export const corePageTranslations: Record<Locale, Dictionary> = {
     "CeloHT is a community-driven, open-source initiative built on top of the Celo ecosystem. It exists to expand financial inclusion through three permanent pillars: education, a decentralized network of community agents, and reforestation. This website is the public place to understand the mission, programs, safeguards, and progress. CeloHT is rooted in Haiti, with Haiti as its starting point and real-world context, while its open-source infrastructure is designed for broader applicability as the ecosystem develops.":
       "CeloHT est une initiative communautaire open source construite sur l’écosystème Celo. Elle vise à élargir l’inclusion financière autour de trois piliers permanents : l’éducation, un réseau décentralisé d’agents communautaires et le reboisement. Ce site présente publiquement la mission, les programmes, les garanties et les progrès. CeloHT est enracinée en Haïti, avec Haïti comme point de départ et contexte réel, tandis que son infrastructure open source est conçue pour s’étendre à mesure que l’écosystème se développe.",
     "This website does not use tracking cookies or third-party analytics - see our":
-      "Ce site Web n’utilise ni témoins de suivi ni outils d’analyse tiers — consultez notre",
+      "Ce site Web n’utilise ni témoins de suivi ni outils d’analyse tiers, consultez notre",
     "View the roadmap": "Voir la feuille de route",
     "Documentation navigation": "Navigation de la documentation",
     "Visit CeloHT on GitHub": "Visiter CeloHT sur GitHub",
@@ -781,7 +781,7 @@ export const corePageTranslations: Record<Locale, Dictionary> = {
     "The agent network comes second because trust is a human problem, not just a design problem. An app alone doesn't build confidence in a new financial tool; a trained person from the community does.":
       "Rezo ajan an vini apre, paske konfyans se yon kesyon imen, se pa sèlman yon kesyon konsepsyon. Yon aplikasyon poukont li pa ka fè moun gen konfyans nan yon nouvo zouti finansye; yon moun nan kominote a ki resevwa fòmasyon kapab.",
     "Reforestation is third, not because it matters less, but because it's the pillar most directly tied to the long-term economic security of the same communities the first two pillars serve.":
-      "Rebwazman vini twazyèm — se pa paske li gen mwens enpòtans, men paske se poto ki pi konekte dirèkteman ak sekirite ekonomik alontèm menm kominote de premye poto yo sèvi yo.",
+      "Rebwazman vini twazyèm, se pa paske li gen mwens enpòtans, men paske se poto ki pi konekte dirèkteman ak sekirite ekonomik alontèm menm kominote de premye poto yo sèvi yo.",
     "How it works": "Kijan sa fonksyone",
     "Mission in practice": "Misyon an an pratik",
     Education: "Edikasyon",
@@ -919,7 +919,7 @@ export const corePageTranslations: Record<Locale, Dictionary> = {
     "CeloHT is a community-driven, open-source initiative built on top of the Celo ecosystem. It exists to expand financial inclusion through three permanent pillars: education, a decentralized network of community agents, and reforestation. This website is the public place to understand the mission, programs, safeguards, and progress. CeloHT is rooted in Haiti, with Haiti as its starting point and real-world context, while its open-source infrastructure is designed for broader applicability as the ecosystem develops.":
       "CeloHT se yon inisyativ kominote ak sous louvri ki bati sou ekosistèm Celo. Li egziste pou elaji enklizyon finansye a atravè twa poto pèmanan: edikasyon, yon rezo ajan kominote desantralize, ak rebwazman. Sit sa a se kote piblik la pou konprann misyon an, pwogram yo, pwoteksyon yo ak pwogrè yo. CeloHT rasin li an Ayiti, Ayiti se pwen depa ak kontèks lavi reyèl li, pandan enfrastrikti sous louvri li fèt pou ka sèvi pi lwen pandan ekosistèm nan ap grandi.",
     "This website does not use tracking cookies or third-party analytics - see our":
-      "Sit entènèt sa a pa itilize bonbon pou swiv moun ni zouti analiz twazyèm pati — gade règleman nou an",
+      "Sit entènèt sa a pa itilize bonbon pou swiv moun ni zouti analiz twazyèm pati, gade règleman nou an",
     "View the roadmap": "Gade plan travay la",
     "Documentation navigation": "Navigasyon dokimantasyon",
     "Visit CeloHT on GitHub": "Vizite CeloHT sou GitHub",
@@ -1377,7 +1377,7 @@ export const corePageTranslations: Record<Locale, Dictionary> = {
     "CeloHT is a community-driven, open-source initiative built on top of the Celo ecosystem. It exists to expand financial inclusion through three permanent pillars: education, a decentralized network of community agents, and reforestation. This website is the public place to understand the mission, programs, safeguards, and progress. CeloHT is rooted in Haiti, with Haiti as its starting point and real-world context, while its open-source infrastructure is designed for broader applicability as the ecosystem develops.":
       "CeloHT es una iniciativa comunitaria de código abierto creada sobre el ecosistema Celo. Existe para ampliar la inclusión financiera mediante tres pilares permanentes: educación, una red descentralizada de agentes comunitarios y reforestación. Este sitio es el espacio público para comprender la misión, los programas, las garantías y los avances. CeloHT nace en Haití, con Haití como punto de partida y contexto real, mientras que su infraestructura de código abierto está diseñada para aplicarse más ampliamente a medida que crece el ecosistema.",
     "This website does not use tracking cookies or third-party analytics - see our":
-      "Este sitio web no utiliza cookies de seguimiento ni analítica de terceros — consulta nuestra",
+      "Este sitio web no utiliza cookies de seguimiento ni analítica de terceros, consulta nuestra",
     "View the roadmap": "Consulta la hoja de ruta",
     "Documentation navigation": "Navegación de la documentación",
     "Visit CeloHT on GitHub": "Visita CeloHT en GitHub",

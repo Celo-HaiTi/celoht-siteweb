@@ -19,7 +19,7 @@ const fr: Record<string, string> = {
     "Une blockchain publique de couche 1 conçue pour un accès mobile, utilisant le consensus Proof-of-Stake et compatible avec l’EVM. CeloHT l’utilise comme chaîne de base pour les transactions du réseau d’agents et les récompenses de reboisement.",
   "Stable-value payments": "Paiements à valeur stable",
   "A stablecoin pegged to the US dollar, used for everyday transactions - cash-in/cash-out, transfers, and rewards - because price stability makes it practical for daily use.":
-    "Un stablecoin indexé sur le dollar américain, utilisé pour les transactions quotidiennes — dépôts et retraits d’espèces, transferts et récompenses — car la stabilité de son prix le rend pratique au quotidien.",
+    "Un stablecoin indexé sur le dollar américain, utilisé pour les transactions quotidiennes, notamment les dépôts et retraits d’espèces, les transferts et les récompenses, car la stabilité de son prix le rend pratique au quotidien.",
   "Network utility": "Utilité du réseau",
   "The network's native asset, used for transaction fees and governance within the Celo protocol itself. We teach users what it is without positioning it as our primary product.":
     "L’actif natif du réseau, utilisé pour les frais de transaction et la gouvernance du protocole Celo. Nous expliquons son rôle sans le présenter comme notre produit principal.",
@@ -288,7 +288,7 @@ const fr: Record<string, string> = {
   "Complete the full education program":
     "Suivre l’ensemble du programme éducatif",
   "Demonstrate a solid understanding of the basics  -  Valora, seed-phrase security":
-    "Démontrer une bonne maîtrise des notions de base — Valora et sécurité de la phrase de récupération",
+    "Démontrer une bonne maîtrise des notions de base : Valora et sécurité de la phrase de récupération",
   "Commit to the community's operational standards":
     "S’engager à respecter les normes opérationnelles de la communauté",
   "Get sign-off from a local network coordinator":
@@ -969,7 +969,7 @@ const ht: Record<string, string> = {
     "Yon blòkchèn piblik Layer-1 ki fèt pou aksè sou mobil, ki sèvi ak konsansis Proof-of-Stake epi ki konpatib ak EVM. CeloHT sèvi avè l kòm chèn baz pou tranzaksyon rezo ajan yo ak rekonpans rebwazman.",
   "Stable-value payments": "Peman ki gen valè estab",
   "A stablecoin pegged to the US dollar, used for everyday transactions - cash-in/cash-out, transfers, and rewards - because price stability makes it practical for daily use.":
-    "Yon stablecoin ki mare ak dola ameriken an, yo itilize l pou tranzaksyon chak jou — depo ak retrè lajan kach, transfè ak rekonpans — paske estabilite pri a fè l pratik pou itilize chak jou.",
+    "Yon stablecoin ki mare ak dola ameriken an, yo itilize l pou tranzaksyon chak jou, tankou depo ak retrè lajan kach, transfè ak rekonpans, paske estabilite pri a fè l pratik pou itilize chak jou.",
   "Network utility": "Itilite rezo a",
   "The network's native asset, used for transaction fees and governance within the Celo protocol itself. We teach users what it is without positioning it as our primary product.":
     "Aktif natif natal rezo a, yo itilize l pou frè tranzaksyon ak gouvènans nan pwotokòl Celo a. Nou esplike itilizatè yo sa li ye san nou pa prezante l kòm pwodwi prensipal nou.",
@@ -1214,7 +1214,7 @@ const ht: Record<string, string> = {
   "Four steps": "Kat etap",
   "Complete the full education program": "Fini tout pwogram edikasyon an",
   "Demonstrate a solid understanding of the basics  -  Valora, seed-phrase security":
-    "Montre ou byen konprann prensip debaz yo — Valora ak sekirite fraz rekiperasyon an",
+    "Montre ou byen konprann prensip debaz yo: Valora ak sekirite fraz rekiperasyon an",
   "Commit to the community's operational standards":
     "Angaje w pou respekte nòm operasyon kominote a",
   "Get sign-off from a local network coordinator":
@@ -1881,7 +1881,7 @@ const es: Record<string, string> = {
     "Una blockchain pública de capa 1 diseñada para el acceso móvil, que utiliza consenso Proof-of-Stake y es compatible con EVM. CeloHT la usa como cadena base para las transacciones de la red de agentes y las recompensas de reforestación.",
   "Stable-value payments": "Pagos de valor estable",
   "A stablecoin pegged to the US dollar, used for everyday transactions - cash-in/cash-out, transfers, and rewards - because price stability makes it practical for daily use.":
-    "Una stablecoin vinculada al dólar estadounidense, utilizada para transacciones cotidianas —depósitos y retiros de efectivo, transferencias y recompensas— porque la estabilidad de su precio facilita el uso diario.",
+    "Una stablecoin vinculada al dólar estadounidense, utilizada para transacciones cotidianas, como depósitos y retiros de efectivo, transferencias y recompensas, porque la estabilidad de su precio facilita el uso diario.",
   "Network utility": "Utilidad de la red",
   "The network's native asset, used for transaction fees and governance within the Celo protocol itself. We teach users what it is without positioning it as our primary product.":
     "El activo nativo de la red, utilizado para pagar transacciones y participar en la gobernanza del protocolo Celo. Enseñamos a los usuarios qué es sin presentarlo como nuestro producto principal.",
