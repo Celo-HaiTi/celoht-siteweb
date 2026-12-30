@@ -1140,8 +1140,8 @@ export const portugueseTranslations: Record<string, string> = {
   "From vision to phases": "Da visão às fases",
   "Our roadmap turns this vision into concrete, dated milestones across four phases.":
     "Nosso roteiro transforma essa visão em marcos concretos e datados em quatro fases.",
-  "Digital Access Starts with People.":
-    "O acesso digital começa com as pessoas.",
+  "Advancing Digital Access Through Open Technology":
+    "Promovendo o acesso digital por meio de tecnologia aberta",
   "CeloHT is a Haiti-rooted open-source initiative. We share practical education and digital tools for payments, community support, reforestation, and everyday use.":
     "CeloHT é uma iniciativa de código aberto com raízes no Haiti. Compartilhamos educação prática e ferramentas digitais para pagamentos, apoio comunitário, reflorestamento e uso diário.",
   "Open CeloHT dApp": "Abra o dApp CeloHT",

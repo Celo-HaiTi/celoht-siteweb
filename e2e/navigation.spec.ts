@@ -4,7 +4,9 @@ test.describe("Primary navigation", () => {
   test("home page loads with the expected title and hero", async ({ page }) => {
     await page.goto("/");
     await expect(page).toHaveTitle(/CeloHT/);
-    await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText(
+      "Advancing Digital Access Through Open Technology",
+    );
   });
 
   test("non-home page section backgrounds match the site canvas", async ({

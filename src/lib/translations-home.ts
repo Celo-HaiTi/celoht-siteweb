@@ -1,7 +1,7 @@
 export const homeTranslations: Record<string, Record<string, string>> = {
   fr: {
-    "Digital Access Starts with People.":
-      "L’accès numérique commence avec les personnes.",
+    "Advancing Digital Access Through Open Technology":
+      "Faire progresser l’accès numérique grâce aux technologies ouvertes",
     "CeloHT is a Haiti-rooted open-source initiative. We share practical education and digital tools for payments, community support, reforestation, and everyday use.":
       "CeloHT est une initiative open source née en Haïti. Nous partageons une éducation pratique et des outils numériques pour les paiements, le soutien communautaire, le reboisement et l’usage quotidien.",
     "Digital tools need to fit real life.":
@@ -91,7 +91,8 @@ export const homeTranslations: Record<string, Record<string, string>> = {
     Explore: "Explorer",
   },
   ht: {
-    "Digital Access Starts with People.": "Aksè dijital kòmanse ak moun.",
+    "Advancing Digital Access Through Open Technology":
+      "Fè aksè dijital avanse grasa teknoloji ouvè",
     "CeloHT is a Haiti-rooted open-source initiative. We share practical education and digital tools for payments, community support, reforestation, and everyday use.":
       "CeloHT se yon inisyativ sous louvri ki soti an Ayiti. Nou pataje edikasyon pratik ak zouti dijital pou peman, sipò kominote, rebwazman ak itilizasyon chak jou.",
     "Digital tools need to fit real life.":
@@ -181,8 +182,8 @@ export const homeTranslations: Record<string, Record<string, string>> = {
     Explore: "Eksplore",
   },
   es: {
-    "Digital Access Starts with People.":
-      "El acceso digital comienza con las personas.",
+    "Advancing Digital Access Through Open Technology":
+      "Impulsar el acceso digital mediante tecnología abierta",
     "CeloHT is a Haiti-rooted open-source initiative. We share practical education and digital tools for payments, community support, reforestation, and everyday use.":
       "CeloHT es una iniciativa de código abierto nacida en Haití. Compartimos educación práctica y herramientas digitales para pagos, apoyo comunitario, reforestación y uso cotidiano.",
     "Digital tools need to fit real life.":

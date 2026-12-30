@@ -431,6 +431,7 @@ describe("localized routes", () => {
       "Skip to main content",
       "Change language",
       "CeloHT preview navigation",
+      "Advancing Digital Access Through Open Technology",
       "How it works",
       "The CeloHT product layer",
       "CeloHT publishes what is known, distinguishes plans from results, and keeps evidence tied to real milestones rather than inflated claims.",
@@ -447,6 +448,24 @@ describe("localized routes", () => {
         );
       }
     }
+  });
+
+  it("translates the updated homepage hero title in every supported locale", () => {
+    const title = "Advancing Digital Access Through Open Technology";
+
+    expect(translateText(title, "en")).toBe(title);
+    expect(translateText(title, "fr")).toBe(
+      "Faire progresser l’accès numérique grâce aux technologies ouvertes",
+    );
+    expect(translateText(title, "ht")).toBe(
+      "Fè aksè dijital avanse grasa teknoloji ouvè",
+    );
+    expect(translateText(title, "es")).toBe(
+      "Impulsar el acceso digital mediante tecnología abierta",
+    );
+    expect(translateText(title, "pt")).toBe(
+      "Promovendo o acesso digital por meio de tecnologia aberta",
+    );
   });
 
   it("normalizes whitespace when looking up full-sentence translations", () => {
