@@ -124,14 +124,6 @@ button {
     inset 0 0 0 1px rgba(255, 255, 255, 0.018);
 }
 
-.celoht-grid {
-  background-image:
-    linear-gradient(rgba(199, 218, 232, 0.045) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(199, 218, 232, 0.045) 1px, transparent 1px);
-  background-size: 3rem 3rem;
-  mask-image: linear-gradient(to bottom, black, transparent 88%);
-}
-
 .celoht-pillar-card,
 .celoht-step-card,
 .celoht-metric-card,

@@ -20,10 +20,6 @@ export function CTASection({
     <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:py-24">
       <div className="relative isolate overflow-hidden rounded-[2rem] border border-gold-300/25 bg-[radial-gradient(circle_at_85%_15%,rgba(111,196,155,0.16),transparent_28%),linear-gradient(145deg,#102d46,#091a2d)] px-6 py-16 text-center text-parchment-50 shadow-[0_30px_90px_rgba(1,8,18,0.38)] sm:px-16 sm:py-20">
         <div
-          className="celoht-grid pointer-events-none absolute inset-0 opacity-40"
-          aria-hidden="true"
-        />
-        <div
           className="pointer-events-none absolute -right-16 -top-32 h-72 w-72 rounded-full bg-gold-500/10 blur-3xl"
           aria-hidden="true"
         />

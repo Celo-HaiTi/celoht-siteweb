@@ -32,10 +32,6 @@ export function PageHero({
       {!simple && (
         <>
           <div
-            className="celoht-grid pointer-events-none absolute inset-0 opacity-60"
-            aria-hidden="true"
-          />
-          <div
             className="pointer-events-none absolute -right-32 -top-40 h-[28rem] w-[28rem] rounded-full bg-gold-500/10 blur-3xl"
             aria-hidden="true"
           />
