@@ -49,10 +49,26 @@ export function Hero() {
       <LiveInfoBar />
       <section
         aria-labelledby="hero-title"
-        className="relative overflow-hidden border-b border-navy-800 bg-[radial-gradient(circle_at_top_left,rgba(255,212,59,0.08),transparent_28%),linear-gradient(180deg,#061426_0%,#091b2e_55%,#061426_100%)] text-parchment-50"
+        className="relative isolate overflow-hidden border-b border-navy-800 bg-navy-950 text-parchment-50"
       >
-        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_80%_25%,rgba(247,208,70,0.17),transparent_30%)]" />
-        <div className="relative mx-auto grid max-w-6xl items-center gap-12 px-4 py-14 sm:px-6 sm:py-20 lg:grid-cols-[1.12fr_0.88fr] lg:gap-16 lg:py-24">
+        <div
+          className="pointer-events-none absolute inset-0 z-0"
+          aria-hidden="true"
+        >
+          <Image
+            src={assetPath("/sitadel.webp")}
+            alt=""
+            fill
+            priority
+            sizes="100vw"
+            className="object-cover object-[center_38%]"
+          />
+          <div className="absolute inset-0 bg-navy-950/25" />
+          <div className="absolute inset-0 bg-gradient-to-r from-navy-950/95 via-navy-950/78 to-navy-950/40" />
+          <div className="absolute inset-0 bg-gradient-to-t from-navy-950/75 via-transparent to-navy-950/15" />
+          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_72%_38%,rgba(247,208,70,0.12),transparent_38%)]" />
+        </div>
+        <div className="relative z-10 mx-auto grid max-w-6xl items-center gap-12 px-4 py-14 sm:px-6 sm:py-20 lg:grid-cols-[1.12fr_0.88fr] lg:gap-16 lg:py-24">
           <div className="relative z-10">
             <div className="celoht-hero-reveal inline-flex items-center gap-2 rounded-full border border-gold-300/25 bg-gold-500/8 px-3 py-1.5 font-mono text-[0.62rem] uppercase tracking-[0.22em] text-gold-300">
               <span
@@ -117,7 +133,7 @@ export function Hero() {
             </div>
           </div>
 
-          <div className="celoht-hero-visual relative flex min-h-[22rem] items-center justify-center overflow-hidden rounded-[1.75rem] border border-parchment-100/15 bg-[radial-gradient(circle_at_50%_35%,rgba(245,200,66,0.22),transparent_24%),linear-gradient(160deg,#0b1120_0%,#0f172a_36%,#111827_100%)] p-4 lg:min-h-[30rem]">
+          <div className="celoht-hero-visual relative flex min-h-[22rem] items-center justify-center overflow-hidden rounded-[1.75rem] border border-parchment-100/20 bg-navy-950/35 p-4 backdrop-blur-[2px] lg:min-h-[30rem]">
             <div className="absolute left-5 right-5 top-5 flex items-center justify-between border-b border-parchment-100/10 pb-3 font-mono text-[0.55rem] uppercase tracking-[0.18em] text-parchment-100/45 sm:left-7 sm:right-7 sm:top-7">
               <span>{translateText("Product preview", locale)}</span>
               <span className="inline-flex items-center gap-2 text-forest-400">

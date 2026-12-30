@@ -124,4 +124,32 @@ test.describe("Public route audit", () => {
       ),
     ).toBe(true);
   });
+
+  test("the home hero displays the Citadelle background image", async ({
+    page,
+  }) => {
+    await page.goto("/");
+
+    const hero = page.locator('section[aria-labelledby="hero-title"]');
+    await expect(hero).toBeVisible();
+    await expect(hero.getByRole("heading", { level: 1 })).toBeVisible();
+
+    const background = hero.locator('img[src*="sitadel.webp"]');
+    await expect(background).toHaveCount(1);
+    await expect
+      .poll(() =>
+        background.evaluate(
+          (element) =>
+            (element as HTMLImageElement).complete &&
+            (element as HTMLImageElement).naturalWidth > 0,
+        ),
+      )
+      .toBe(true);
+
+    expect(
+      await page.evaluate(
+        () => document.documentElement.scrollWidth <= window.innerWidth,
+      ),
+    ).toBe(true);
+  });
 });
