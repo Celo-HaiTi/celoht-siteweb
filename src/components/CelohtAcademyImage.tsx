@@ -6,12 +6,26 @@ import { assetPath } from "@/lib/constants";
 import { getLocaleFromPathname } from "@/lib/i18n";
 import { translateTechnicalPageText } from "@/lib/translations-technical-pages";
 
-export function CelohtAcademyImage() {
+type Props = {
+  simple?: boolean;
+};
+
+export function CelohtAcademyImage({ simple = false }: Props) {
   const locale = getLocaleFromPathname(usePathname());
 
   return (
-    <figure className="group relative isolate overflow-hidden rounded-[1.75rem] border border-gold-300/25 bg-navy-950 p-2 shadow-[0_24px_70px_rgba(2,12,24,0.28)] ring-1 ring-gold-300/10">
-      <div className="relative aspect-video overflow-hidden rounded-[1.25rem]">
+    <figure
+      className={`group relative isolate overflow-hidden ${
+        simple
+          ? ""
+          : "rounded-[1.75rem] border border-gold-300/25 bg-navy-950 p-2 shadow-[0_24px_70px_rgba(2,12,24,0.28)] ring-1 ring-gold-300/10"
+      }`}
+    >
+      <div
+        className={`relative aspect-video overflow-hidden ${
+          simple ? "" : "rounded-[1.25rem]"
+        }`}
+      >
         <Image
           src={assetPath("/celoht-academy.jpg")}
           alt={translateTechnicalPageText(
@@ -32,7 +46,13 @@ export function CelohtAcademyImage() {
         <span className="font-mono text-[0.58rem] uppercase tracking-[0.16em] text-gold-300">
           {translateTechnicalPageText("CeloHT Academy", locale)}
         </span>
-        <span className="rounded-full border border-gold-300/20 bg-gold-500/10 px-2.5 py-1 font-mono text-[0.5rem] uppercase tracking-[0.14em] text-gold-300">
+        <span
+          className={`font-mono text-[0.5rem] uppercase tracking-[0.14em] text-gold-300 ${
+            simple
+              ? ""
+              : "rounded-full border border-gold-300/20 bg-gold-500/10 px-2.5 py-1"
+          }`}
+        >
           {translateTechnicalPageText("In development", locale)}
         </span>
       </figcaption>

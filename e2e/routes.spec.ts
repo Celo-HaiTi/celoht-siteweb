@@ -74,7 +74,7 @@ test.describe("Public route audit", () => {
     });
   }
 
-  test("the 2026 report gallery loads without horizontal overflow", async ({
+  test("the 2026 report images load without horizontal overflow", async ({
     page,
   }) => {
     await page.goto("/reports/2026");
@@ -104,6 +104,19 @@ test.describe("Public route audit", () => {
         ),
       )
       .toEqual([true, true, true, true]);
+
+    const academyImage = page.locator('img[src*="celoht-academy.jpg"]');
+    await expect(academyImage).toHaveCount(1);
+    await academyImage.scrollIntoViewIfNeeded();
+    await expect
+      .poll(() =>
+        academyImage.evaluate(
+          (element) =>
+            (element as HTMLImageElement).complete &&
+            (element as HTMLImageElement).naturalWidth > 0,
+        ),
+      )
+      .toBe(true);
 
     expect(
       await page.evaluate(

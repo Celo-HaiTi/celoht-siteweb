@@ -49,11 +49,23 @@ describe("Report2026", () => {
       name: "Katalòg kou: 60 antre nan 12 kategori",
     });
     const catalog = catalogTitle.parentElement;
+    const educationSection = screen
+      .getByRole("heading", { level: 2, name: "Edikasyon" })
+      .closest("article");
 
     if (!catalog) {
       throw new Error("Course catalog container was not rendered.");
     }
 
+    if (!educationSection) {
+      throw new Error("Education section was not rendered.");
+    }
+
+    const academyImage = educationSection.querySelector("img");
+    expect(academyImage).toBeInTheDocument();
+    expect(
+      decodeURIComponent(academyImage?.getAttribute("src") ?? ""),
+    ).toContain("/celoht-academy.jpg");
     expect(catalog.className).not.toMatch(/\b(?:rounded-|border|bg-)/);
     for (const category of within(catalog).getAllByRole("heading", {
       level: 4,

@@ -5,6 +5,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { PageHero } from "@/components/PageHero";
 import { Section } from "@/components/Section";
 import { CTASection } from "@/components/CTASection";
+import { CelohtAcademyImage } from "@/components/CelohtAcademyImage";
 import { NurseryPhotoGallery } from "@/components/NurseryPhotoGallery";
 import { getLocaleFromPathname, type Locale } from "@/lib/i18n";
 
@@ -1801,6 +1802,7 @@ export function Report2026() {
       nurseryGallery?: boolean;
     }>;
     academyLink?: boolean;
+    academyImage?: boolean;
     courseCatalog?: boolean;
     evidenceItems?: Array<{
       category: string;
@@ -1848,6 +1850,7 @@ export function Report2026() {
         "Education remained an entry point for our community work. We helped people build financial literacy, understand digital wallets and their security, and navigate transfers, family remittances, and digital payment tools.",
         "Our Academy catalog is a broader educational foundation, not a finished program. Its course content still needs substantive development, professional language review, and academic review.",
       ],
+      academyImage: true,
     },
     {
       id: "5",
@@ -2238,6 +2241,11 @@ export function Report2026() {
                   {section.paragraphs.map((paragraph) => (
                     <p key={paragraph}>{text(paragraph, locale)}</p>
                   ))}
+                  {section.academyImage && (
+                    <div className="mt-8 max-w-3xl">
+                      <CelohtAcademyImage simple />
+                    </div>
+                  )}
                   {section.subsections?.map((subsection) => (
                     <div className="space-y-4 pt-3" key={subsection.title}>
                       <h3 className="font-display text-xl font-semibold text-parchment-100 sm:text-2xl">
