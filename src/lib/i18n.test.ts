@@ -458,7 +458,7 @@ describe("localized routes", () => {
       "Faire progresser l’accès numérique grâce aux technologies ouvertes",
     );
     expect(translateText(title, "ht")).toBe(
-      "Fè aksè dijital avanse gras a teknoloji ouvè",
+      "Fè aksè dijital avanse gras ak teknoloji ouvè",
     );
     expect(translateText(title, "es")).toBe(
       "Impulsar el acceso digital mediante tecnología abierta",
