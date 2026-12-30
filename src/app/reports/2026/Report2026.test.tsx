@@ -1,20 +1,22 @@
 import { render, screen, within } from "@testing-library/react";
+import { usePathname } from "next/navigation";
 import { describe, expect, it, vi } from "vitest";
 
 vi.mock("next/navigation", () => ({
-  usePathname: () => "/ht/rapo/2026",
+  usePathname: vi.fn(() => "/ht/rapo/2026"),
 }));
 
 import { Report2026 } from "./Report2026";
 
 describe("Report2026", () => {
   it("places the original nursery gallery after its description and lists all catalog entries", () => {
+    vi.mocked(usePathname).mockReturnValue("/ht/rapo/2026");
     const { container } = render(<Report2026 />);
 
-    expect(container.textContent).not.toMatch(/\u2014/);
+    expect(container.textContent).not.toContain("\u2014");
 
     const nurseryDescription = screen.getByText(
-      "Pepinyè nou an nan Leyogàn te deja etabli epi dokimante nan mwa jen 2026. Foto yo montre plant ak zòn ki te prepare pou plante. Li se yon fondasyon ki deja egziste pou pwojè pilòt rebwazman nou an, kote kominote lokal yo ak aktè nan agrikilti patisipe.",
+      "Nan dat 11 jen 2026, pepinyè Leyogàn nan te deja etabli, epi nou te dokimante plant yo ak zòn ki te prepare pou plante. Kat foto sa yo montre resous ki deja egziste a, ki bay pwojè pilòt rebwazman nou an yon pwen depa konkrè, avèk patisipasyon kominote lokal yo ak aktè agrikòl yo.",
     );
     const gallery = screen.getByRole("group", {
       name: "Galri foto pepinyè CeloHT",
@@ -59,18 +61,73 @@ describe("Report2026", () => {
       screen.getByRole("link", { name: "Vizite Akademi CeloHT" }),
     ).toHaveAttribute("href", "https://app.celoht.com/learn/");
     expect(
+      screen.getByText(/CELO se byen natif rezo Celo a/),
+    ).toBeInTheDocument();
+    expect(
+      screen.getByRole("link", { name: "Politik ofisyèl san token" }),
+    ).toHaveAttribute(
+      "href",
+      "https://github.com/Celo-HaiTi/celoht-siteweb/blob/main/docs/no-token-policy.md",
+    );
+    expect(
       screen.getByText(
         "Premye gwoup Rezo Ajan an te gen 38 patisipan: 23 an Ayiti ak 15 nan dyaspora. Swivi entèn nan fen ane a te idantifye 9 kontribitè aktif: 1 an Ayiti, 1 nan Brezil, 3 nan Chili ak 4 nan Etazini.",
       ),
     ).toBeInTheDocument();
     expect(
       screen.getByText(
-        /Patisipasyon nan premye gwoup la ak kontribisyon aktif nan fen ane a se de mezi ki koresponn ak moman diferan/,
+        /Premye gwoup la ak kantite kontribitè aktif nan fen ane a reprezante de etap diferan/,
       ),
     ).toBeInTheDocument();
     expect(
-      screen.getByText(/Tout 60 antre katalòg yo nan estati in_review/),
+      screen.getByText(/katalòg la make kou yo in_review ak not_reviewed/),
     ).toBeInTheDocument();
-    expect(screen.getAllByText(/12 avril 2027/)).toHaveLength(2);
+    expect(screen.getAllByText(/12 avril 2027/)).toHaveLength(3);
+    expect(screen.getAllByText(/^\d{2}\./)).toHaveLength(18);
+    const platformAuditLinks = screen.getAllByRole("link", {
+      name: "Odit platfòm 19 desanm",
+    });
+    expect(platformAuditLinks).toHaveLength(2);
+    for (const link of platformAuditLinks) {
+      expect(link).toHaveAttribute(
+        "href",
+        "https://github.com/Celo-HaiTi/celoht-dapp/blob/main/PLATFORM_AUDIT_2026-12-19.md",
+      );
+    }
+  });
+
+  it("renders localized report headings in all five supported languages", () => {
+    const localizedHeadings = [
+      [
+        "/reports/2026",
+        "CeloHT 2026 Year-End Report: Building Digital Access, Education and Environmental Resilience from Haiti",
+      ],
+      [
+        "/fr/reports/2026",
+        "Rapport de fin d’année 2026 de CeloHT : renforcer l’accès numérique, l’éducation et la résilience environnementale depuis Haïti",
+      ],
+      [
+        "/ht/rapo/2026",
+        "Rapò Fen Ane CeloHT 2026: Bati Aksè Dijital, Edikasyon ak Rezilyans Anviwònmantal depi Ayiti",
+      ],
+      [
+        "/es/reports/2026",
+        "Informe de cierre de 2026 de CeloHT: construcción de acceso digital, educación y resiliencia ambiental desde Haití",
+      ],
+      [
+        "/pt/reports/2026",
+        "Relatório de fim de ano 2026 da CeloHT: construindo acesso digital, educação e resiliência ambiental a partir do Haiti",
+      ],
+    ];
+
+    for (const [pathname, heading] of localizedHeadings) {
+      vi.mocked(usePathname).mockReturnValue(pathname);
+      const { container, unmount } = render(<Report2026 />);
+      expect(container.textContent).not.toContain("\u2014");
+      expect(
+        within(container).getByRole("heading", { level: 1, name: heading }),
+      ).toBeInTheDocument();
+      unmount();
+    }
   });
 });

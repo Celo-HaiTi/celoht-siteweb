@@ -134,6 +134,142 @@ const academyCatalog = [
 const translations: Record<Locale, Record<string, string>> = {
   en: {},
   fr: {
+    "In 2026, we assembled a 60-entry Academy catalog, offered guidance on digital financial tools to an estimated 472 people, advanced our primary dApp toward Celo Sepolia, and built on a tree nursery documented in Léogâne on June 11. Insecurity in Haiti and unfinished content and backend work shaped what we could deliver. In 2027, we intend to strengthen the Academy, support safer community activity, and seek resources for irrigation and planting in Palmiste-à-Vin.":
+      "En 2026, nous avons constitué un catalogue de 60 cours, accompagné environ 472 personnes dans l’utilisation d’outils financiers numériques, orienté notre dApp principale vers Celo Sepolia et pris appui sur une pépinière documentée à Léogâne le 11 juin. L’insécurité en Haïti ainsi que le contenu inachevé et les limites du backend ont pesé sur ce que nous avons pu réaliser. En 2027, nous voulons renforcer l’Académie, soutenir des activités communautaires plus sûres et rechercher des ressources pour l’irrigation et les plantations à Palmiste-à-Vin.",
+    "We follow a No Token Policy and do not issue a CeloHT token. CELO is the Celo network's native asset, used for network gas and Celo governance. That role does not make CELO a CeloHT asset or change our policy.":
+      "Nous appliquons une politique sans jeton et n’émettons aucun jeton CeloHT. CELO est l’actif natif du réseau Celo, utilisé pour le gaz du réseau et la gouvernance de Celo. Ce rôle ne fait pas de CELO un actif de CeloHT et ne modifie pas notre politique.",
+    "Education remained an entry point for our community work. We helped people build financial literacy, understand digital wallets and their security, and navigate transfers, family remittances, and digital payment tools.":
+      "L’éducation est restée une porte d’entrée de notre action communautaire. Nous avons aidé des personnes à renforcer leurs connaissances financières, à comprendre les portefeuilles numériques et leur sécurité, ainsi qu’à utiliser les transferts, les envois familiaux et les outils de paiement numérique.",
+    "Our Academy catalog is a broader educational foundation, not a finished program. Its course content still needs substantive development, professional language review, and academic review.":
+      "Le catalogue de notre Académie constitue une base éducative plus large, et non un programme achevé. Le contenu des cours doit encore être développé et faire l’objet d’une révision linguistique professionnelle et d’un examen académique.",
+    "The initial cohort and year-end active count describe different stages. Insecurity, violence, and displacement made travel and field coordination difficult and disrupted sustained contact with communities. These conditions limited our ability to support agents, expand coverage, and carry out planned in-person work. The nine year-end contributors show the initiative continued, but the network remained small; we intend to develop it further when conditions and practical resources allow.":
+      "La cohorte initiale et le nombre de contributeurs actifs en fin d’année correspondent à des étapes différentes. L’insécurité, la violence et les déplacements ont compliqué les voyages et la coordination sur le terrain, et interrompu la continuité des échanges avec les communautés. Ces conditions ont limité notre capacité à soutenir les agents, à étendre la couverture et à mener les activités prévues en personne. Les neuf contributeurs recensés en fin d’année montrent que l’initiative s’est poursuivie, mais le réseau est resté de petite taille. Nous voulons le développer lorsque les conditions et les ressources pratiques le permettront.",
+    "By June 11, 2026, we had established the Léogâne tree nursery and documented seedlings and prepared planting areas. These four photographs show the existing resource that gives our reforestation pilot a practical starting point, with local communities and agricultural stakeholders involved.":
+      "Au 11 juin 2026, nous avions établi la pépinière de Léogâne et documenté ses plants ainsi que les zones préparées pour la plantation. Ces quatre photographies montrent cette ressource existante, qui donne un point de départ concret à notre projet pilote de reboisement avec la participation des communautés locales et des acteurs agricoles.",
+    "Our pilot is in the Fifth Communal Section of Palmiste-à-Vin, Léogâne, Haiti. We see this as a locally rooted effort that connects environmental sustainability with community development.":
+      "Notre projet pilote se déroule dans la cinquième section communale de Palmiste-à-Vin, à Léogâne, en Haïti. Il s’agit d’une démarche ancrée localement qui relie la durabilité environnementale au développement communautaire.",
+    "Irrigation is one of the practical needs ahead. We are seeking financial support for a project that would help us plant and care for planted areas, improve water access, and support farmers in Palmiste-à-Vin. Linking reforestation with agriculture is central to the pilot, but no irrigation infrastructure has been installed or brought into operation.":
+      "L’irrigation fait partie de nos besoins concrets. Nous recherchons un soutien financier pour un projet qui faciliterait les plantations et leur entretien, améliorerait l’accès à l’eau et soutiendrait les agriculteurs de Palmiste-à-Vin. Le lien entre reboisement et agriculture est au cœur du projet pilote, mais aucune infrastructure d’irrigation n’a été installée ni mise en service.",
+    "We are planning a planting activity for April 12, 2027, and our objective is to continue planting throughout the year. These are plans for 2027, not work completed in 2026.":
+      "Nous prévoyons une activité de plantation le 12 avril 2027 et souhaitons poursuivre les plantations tout au long de l’année. Il s’agit de projets pour 2027, et non de travaux réalisés en 2026.",
+    "Our internal community reporting estimates that about 472 people received guidance or assistance with Valora and MiniPay, digital wallet use and security, peer-to-peer transfers, family remittances, and access to digital payments. This estimate describes community assistance, not unique dApp users, verified wallets, customers, or transactions.":
+      "Nos données internes estiment qu’environ 472 personnes ont reçu des conseils ou une aide concernant Valora et MiniPay, l’utilisation et la sécurité des portefeuilles numériques, les transferts de pair à pair, les envois familiaux et l’accès aux paiements numériques. Ce chiffre décrit une aide communautaire, et non des utilisateurs uniques de la dApp, des portefeuilles vérifiés, des clients ou des transactions.",
+    "Some cash-reception arrangements depended on participating community members and local circumstances. CeloHT did not operate an official or guaranteed cash-out service.":
+      "Certaines modalités de réception d’espèces dépendaient des membres participants de la communauté et des conditions locales. CeloHT n’exploitait aucun service officiel ou garanti de retrait d’espèces.",
+    "We directed the primary dApp toward Celo Sepolia Testnet, the only network configured in the application. On December 19, read-only checks returned Chain ID 11142220 and found bytecode for five configured contracts, while the public endpoint returned HTTP 200. These results confirm network selection, endpoint availability, and contract code, not wallet signing or transaction execution.":
+      "Nous avons orienté la dApp principale vers Celo Sepolia Testnet, le seul réseau configuré dans l’application. Le 19 décembre, les vérifications en lecture seule ont retourné l’identifiant de chaîne 11142220 et détecté le bytecode de cinq contrats configurés, tandis que le point d’accès public a répondu HTTP 200. Ces résultats confirment la sélection du réseau, la disponibilité du point d’accès et la présence du code des contrats, mais pas la signature par un portefeuille ni l’exécution de transactions.",
+    "The December 19 source validation passed 141 automated tests and 14 browser E2E tests, alongside lint, TypeScript, and custom-domain build checks. The separate December 20 Academy run passed 148 automated tests and 14 E2E tests and generated 93 static routes. These are results from two distinct runs, not a combined count.":
+      "La validation du code source du 19 décembre a réussi 141 tests automatisés et 14 tests E2E dans un navigateur, ainsi que les vérifications de lint, TypeScript et de build sur le domaine personnalisé. La campagne distincte de l’Académie du 20 décembre a réussi 148 tests automatisés et 14 tests E2E, et généré 93 routes statiques. Il s’agit de deux exécutions distinctes, et non d’un total combiné.",
+    "The backend health check returned HTTP 503 on December 19 because rateLimitStore was unavailable, blocking verification of backend-dependent flows. We have no verified mainnet deployment. Wallet signing, state-changing transactions, certificate issuance, and persistent student records were not independently verified in these audits.":
+      "Le contrôle de santé du backend a retourné HTTP 503 le 19 décembre, car rateLimitStore était indisponible, ce qui a empêché de vérifier les parcours dépendant du backend. Aucun déploiement sur le réseau principal n’est vérifié. Ces audits n’ont pas vérifié indépendamment la signature par portefeuille, les transactions modifiant l’état, l’émission de certificats ni la persistance des dossiers étudiants.",
+    "Our catalog lists 60 courses across 12 categories, from financial literacy and digital payments to trading, blockchain, security, and entrepreneurship. The linked Academy provides the official course titles and descriptions.":
+      "Notre catalogue comprend 60 cours répartis en 12 catégories, de la littératie financière et des paiements numériques au trading, à la blockchain, à la sécurité et à l’entrepreneuriat. L’Académie liée présente les titres et descriptions officiels des cours.",
+    "The December 20 audit recorded 3,640 lesson positions in each of five interface languages, Haitian Creole, English, Spanish, French, and Brazilian Portuguese, or 18,200 language-specific positions. These are catalog positions, not completed lessons. No course passed the complete content publication audit; no course declared complete professional translation or professional review; and no lesson page was academically approved and published. Generated or fallback content was also present.":
+      "L’audit du 20 décembre a recensé 3 640 emplacements de leçons dans chacune des cinq langues de l’interface, le créole haïtien, l’anglais, l’espagnol, le français et le portugais brésilien, soit 18 200 emplacements liés aux langues. Il s’agit d’emplacements du catalogue, et non de leçons achevées. Aucun cours n’a satisfait l’audit complet de publication du contenu; aucun n’a déclaré une traduction professionnelle complète ou une révision professionnelle; aucune page de leçon n’a été approuvée sur le plan académique et publiée. Du contenu généré ou de remplacement était également présent.",
+    "Our educational vision is a structured pathway through beginner, intermediate, advanced, and professional levels, supported by practical lessons, exercises, and assessments. We intend certificate eligibility to follow completion of all required levels. This is not yet a live credential: the catalog marks courses in_review and not_reviewed, marks certificates ineligible, and the audit did not verify end-to-end eligibility or issuance. Human content review and professional translation remain essential work.":
+      "Notre ambition éducative est de proposer un parcours structuré à travers les niveaux débutant, intermédiaire, avancé et professionnel, avec des leçons pratiques, des exercices et des évaluations. Nous prévoyons que l’admissibilité à un certificat dépendra de l’achèvement de tous les niveaux requis. Ce dispositif n’est pas encore opérationnel : le catalogue indique que les cours sont en_review et not_reviewed, que les certificats ne sont pas admissibles, et l’audit n’a pas vérifié l’admissibilité de bout en bout ni l’émission. La révision humaine du contenu et la traduction professionnelle restent indispensables.",
+    "Insecurity, violence, and displacement in Haiti affected our ability to work consistently on the ground. We also learned that an accessible interface and passing automated checks cannot replace safe field operations, reliable backend services, or human review of educational content.":
+      "L’insécurité, la violence et les déplacements en Haïti ont affecté notre capacité à travailler régulièrement sur le terrain. Nous avons également appris qu’une interface accessible et des tests automatisés réussis ne remplacent ni des opérations de terrain sûres, ni des services backend fiables, ni une révision humaine du contenu éducatif.",
+    "We distinguish what exists, what we tested, what remains in development, and what we plan to do. Our claims draw on public sources and identified internal records.":
+      "Nous distinguons ce qui existe, ce que nous avons testé, ce qui reste en développement et ce que nous prévoyons. Nos affirmations s’appuient sur des sources publiques et des dossiers internes identifiés.",
+    "Our governance framework separates proposals from collective decisions. Johnny Dubic is recognized as Founder, a historical and institutional role that does not confer ownership or unilateral authority. We do not present a Governance Council as formally constituted without a public record confirming it.":
+      "Notre cadre de gouvernance distingue les propositions des décisions collectives. Johnny Dubic est reconnu comme Fondateur, un rôle historique et institutionnel qui ne confère ni propriété ni autorité unilatérale. Nous ne présentons pas un Conseil de gouvernance comme officiellement constitué sans document public qui le confirme.",
+    "We publish this report in English, French, Haitian Creole, Spanish, and Brazilian Portuguese. Course titles remain in English while professional translation review is pending.":
+      "Nous publions ce rapport en anglais, français, créole haïtien, espagnol et portugais brésilien. Les titres des cours restent en anglais dans l’attente d’une révision professionnelle de leur traduction.",
+    "In 2027, we intend to improve dApp reliability, verify backend status, and advance Celo Sepolia checks. For the Academy, we plan to strengthen content and complete professional language and academic review before treating lessons as ready.":
+      "En 2027, nous voulons améliorer la fiabilité de la dApp, vérifier l’état du backend et poursuivre les contrôles sur Celo Sepolia. Pour l’Académie, nous prévoyons de renforcer le contenu et d’achever les révisions linguistique professionnelle et académique avant de considérer les leçons comme prêtes.",
+    "We also plan to support safer Agent Network activity, seek irrigation funding for the Palmiste-à-Vin pilot, and continue planting activity, beginning with the planned April 12 milestone. These priorities depend on security conditions and practical resources.":
+      "Nous prévoyons également de soutenir des activités plus sûres du Réseau d’agents, de rechercher un financement pour l’irrigation du projet pilote de Palmiste-à-Vin et de poursuivre les plantations, à commencer par l’étape prévue le 12 avril. Ces priorités dépendent des conditions de sécurité et des ressources disponibles.",
+    "FreClean is the only organization identified in this report as a Strategic Collaborator (Prospective). We see potential for practical work around digital access, technology, entrepreneurship, and community initiatives, while respecting FreClean's independent identity, operations, and roadmap. It is not part of CeloHT.":
+      "FreClean est la seule organisation identifiée dans ce rapport comme collaborateur stratégique potentiel. Nous voyons des possibilités de travail concret autour de l’accès numérique, de la technologie, de l’entrepreneuriat et des initiatives communautaires, tout en respectant l’identité, les activités et la feuille de route indépendantes de FreClean. FreClean ne fait pas partie de CeloHT.",
+    "The prospective classification does not mean an agreement has been signed. We have no executed agreement or committed funding to report.":
+      "Cette classification prospective ne signifie pas qu’un accord a été signé. Nous n’avons aucun accord exécuté ni financement engagé à signaler.",
+    "In 2026, we built foundations: a 60-course catalog, a small but continuing Agent Network, a dApp directed toward testnet, and a Léogâne nursery that gives our reforestation pilot a starting point. Insecurity, unfinished Academy review, and backend constraints limited what we could put into operation.":
+      "En 2026, nous avons posé des bases : un catalogue de 60 cours, un Réseau d’agents encore modeste mais actif, une dApp orientée vers le testnet et une pépinière à Léogâne qui donne un point de départ à notre projet pilote de reboisement. L’insécurité, les révisions inachevées de l’Académie et les limites du backend ont restreint ce que nous avons pu mettre en service.",
+    "Our next steps are to improve the quality and reliability of our work, continue community activity when it is safe, and seek the resources needed for irrigation and planting. We will report progress against evidence, not anticipated outcomes.":
+      "Nos prochaines étapes consistent à améliorer la qualité et la fiabilité de notre travail, à poursuivre les activités communautaires lorsque cela est sûr et à rechercher les ressources nécessaires à l’irrigation et aux plantations. Nous rendrons compte des progrès étayés par des preuves, et non de résultats anticipés.",
+    "The entries below connect key statements to public documentation, repository records, completed workflow runs, or internal records. Each entry identifies its source, date when available, and evidence status as of December 28, 2026.":
+      "Les entrées ci-dessous relient les principales affirmations à des documents publics, aux dépôts, à des exécutions de workflows achevées ou à des dossiers internes. Chaque entrée précise sa source, sa date lorsqu’elle est disponible et son statut de preuve au 28 décembre 2026.",
+    "The nursery was documented on June 11, 2026. The four original photographs show seedlings and prepared planting areas and appear directly below the Tree Nursery subsection.":
+      "La pépinière a été documentée le 11 juin 2026. Les quatre photographies originales montrent des plants et des zones préparées pour la plantation; elles figurent juste après la sous-section consacrée à la pépinière.",
+    "Our pilot is in the Fifth Communal Section of Palmiste-à-Vin. We are seeking financial support for irrigation intended to facilitate planting, water access, and support for local farmers.":
+      "Notre projet pilote se déroule dans la cinquième section communale de Palmiste-à-Vin. Nous recherchons un soutien financier pour l’irrigation afin de faciliter les plantations, l’accès à l’eau et le soutien aux agriculteurs locaux.",
+    "01. Celo-HaiTi identity and No Token Policy":
+      "01. Identité de Celo-HaiTi et politique sans jeton",
+    "02. Governance and Founder role": "02. Gouvernance et rôle du Fondateur",
+    "03. Official Celo-HaiTi repositories":
+      "03. Dépôts officiels de Celo-HaiTi",
+    "04. dApp source and website records":
+      "04. Sources de la dApp et du site web",
+    "05. December 19 technical validation":
+      "05. Validation technique du 19 décembre",
+    "06. December 20 Academy build and test run":
+      "06. Build et tests de l’Académie du 20 décembre",
+    "07. Celo Sepolia network configuration":
+      "07. Configuration du réseau Celo Sepolia",
+    "08. December 19 read-only network checks":
+      "08. Vérifications réseau en lecture seule du 19 décembre",
+    "09. Community assistance estimate":
+      "09. Estimation de l’aide communautaire",
+    "10. Agent Network cohort and year-end activity":
+      "10. Cohorte du Réseau d’agents et activité de fin d’année",
+    "11. Léogâne nursery and original photographs":
+      "11. Pépinière de Léogâne et photographies originales",
+    "12. Palmiste-à-Vin pilot and irrigation needs":
+      "12. Projet pilote de Palmiste-à-Vin et besoins d’irrigation",
+    "13. Planned April 2027 planting activity":
+      "13. Plantation prévue en avril 2027",
+    "14. Academy catalog and lesson-position counts":
+      "14. Catalogue de l’Académie et nombre d’emplacements de leçons",
+    "15. Academy academic and translation review":
+      "15. Révision académique et traduction de l’Académie",
+    "16. FreClean prospective collaboration status":
+      "16. Statut de collaboration prospective avec FreClean",
+    "17. FreClean business profile and founding date":
+      "17. Profil et date de fondation de FreClean",
+    "18. CeloHT future priorities": "18. Priorités futures de CeloHT",
+    "December 19 automated workflow run":
+      "Exécution automatisée du 19 décembre",
+    "December 19 source commit": "Commit source du 19 décembre",
+    "December 19 platform audit": "Audit de la plateforme du 19 décembre",
+    "December 20 automated workflow run":
+      "Exécution automatisée du 20 décembre",
+    "December 20 source commit": "Commit source du 20 décembre",
+    "Academy completion report": "Rapport d’achèvement de l’Académie",
+    "dApp source repository": "Dépôt source de la dApp",
+    "Audit source commit": "Commit source de l’audit",
+    "Automated workflow run": "Exécution automatisée du workflow",
+    "Commit adding the four original photographs":
+      "Commit ajoutant les quatre photographies originales",
+    "CeloHT reforestation documentation":
+      "Documentation de reboisement de CeloHT",
+    "CeloHT 2027 roadmap": "Feuille de route 2027 de CeloHT",
+    "December 20 Academy completion report":
+      "Rapport d’achèvement de l’Académie du 20 décembre",
+    "December 20 Academy audit": "Audit de l’Académie du 20 décembre",
+    "Academy audit source commit": "Commit source de l’audit de l’Académie",
+    "Academy automated workflow run":
+      "Exécution automatisée du workflow de l’Académie",
+    "Internal community reporting through December 28, 2026":
+      "Données internes de la communauté jusqu’au 28 décembre 2026",
+    "June 11, 2026": "11 juin 2026",
+    "End of 2026": "Fin 2026",
+    "Planned for April 12, 2027": "Prévu le 12 avril 2027",
+    "The official Celo-HaiTi GitHub organization links the website and dApp repositories; the dApp repository is the source for application and wallet functionality.":
+      "L’organisation officielle Celo-HaiTi sur GitHub référence les dépôts du site web et de la dApp; le dépôt de la dApp constitue la source pour les fonctionnalités de l’application et du portefeuille.",
+    "Repository available as of December 28, 2026":
+      "Dépôt disponible au 28 décembre 2026",
+    "December 19, 2026": "19 décembre 2026",
+    "December 20, 2026": "20 décembre 2026",
+    "December 20 Academy run: 148 automated tests and 14 E2E tests passed; lint and TypeScript passed; custom-domain build passed; 93 static routes generated.":
+      "Campagne de l’Académie du 20 décembre : 148 tests automatisés et 14 tests E2E réussis; lint et TypeScript réussis; build sur domaine personnalisé réussi; 93 routes statiques générées.",
+    "Our internal project records place the pilot in Palmiste-à-Vin and identify irrigation as a need. Public pillar documentation describes the reforestation program as being in the design and pilot phase.":
+      "Nos dossiers internes situent le projet pilote à Palmiste-à-Vin et identifient l’irrigation comme un besoin. La documentation publique du pilier indique que le programme de reboisement est en phase de conception et de projet pilote.",
+    "FreClean's official website describes its cleaning and household-care business and its roots in Léogâne. The April 16, 2025 founding date comes from CeloHT's internal record.":
+      "Le site officiel de FreClean présente ses activités de nettoyage et de produits ménagers, ainsi que ses racines à Léogâne. La date de fondation du 16 avril 2025 provient d’un dossier interne de CeloHT.",
+    "April 16, 2025": "16 avril 2025",
+    "CeloHT website repository": "Dépôt du site web CeloHT",
+    "Official No Token Policy": "Politique officielle sans jeton",
     "2026 Report": "Rapport 2026",
     "CeloHT 2026 Year-End Report: Building Digital Access, Education and Environmental Resilience from Haiti":
       "Rapport de fin d’année 2026 de CeloHT : renforcer l’accès numérique, l’éducation et la résilience environnementale depuis Haïti",
@@ -347,8 +483,8 @@ const translations: Record<Locale, Record<string, string>> = {
     "2027 Planting Plans": "Plans de plantation pour 2027",
     "We plan a planting activity for April 12, 2027. Our objective throughout 2027 is to continue planting activities; these are plans, not completed achievements.":
       "Nous prévoyons une activité de plantation le 12 avril 2027. Notre objectif est de poursuivre les plantations tout au long de 2027 ; il s’agit de projets et non de réalisations déjà accomplies.",
-    "We do not publish figures for trees planted, seedlings produced, species, hectares restored, farmers supported, survival rates, or measured environmental impact without verifiable records.":
-      "Sans données vérifiables, nous ne publions aucun chiffre sur les arbres plantés, les plants produits, les espèces, les hectares restaurés, les agriculteurs soutenus, les taux de survie ou l’impact environnemental mesuré.",
+    "We will report environmental totals and outcomes when records are available to support them.":
+      "Nous communiquerons des données et des résultats environnementaux lorsque des dossiers permettront de les étayer.",
     "In our community reporting, we estimate that approximately 472 people received guidance or assistance related to Valora and MiniPay, digital wallets, peer-to-peer transfers, family remittances, digital payment access, and informal local cash-reception practices.":
       "Dans nos rapports communautaires, nous estimons qu’environ 472 personnes ont reçu des conseils ou une assistance concernant Valora et MiniPay, les portefeuilles numériques, les transferts de pair à pair, les transferts familiaux, l’accès aux paiements numériques et les pratiques locales informelles de réception d’espèces.",
     "We use this approximate figure to describe educational support and practical guidance, not CeloHT dApp users, verified wallet holders, customers, or blockchain transactions.":
@@ -443,8 +579,8 @@ const translations: Record<Locale, Record<string, string>> = {
     "2027 Planting Plans": "Plan Plantasyon pou 2027",
     "We plan a planting activity for April 12, 2027. Our objective throughout 2027 is to continue planting activities; these are plans, not completed achievements.":
       "Nou planifye yon aktivite plantasyon pou 12 avril 2027. Objektif nou pou tout ane 2027 la se kontinye aktivite plantasyon yo; se plan sa yo ye, se pa reyalizasyon ki deja fini.",
-    "We do not publish figures for trees planted, seedlings produced, species, hectares restored, farmers supported, survival rates, or measured environmental impact without verifiable records.":
-      "Nou pa pibliye chif sou pyebwa nou plante, plant nou pwodui, espès, ekta nou retabli, kiltivatè nou sipòte, pousantaj siviv, oswa enpak anviwonmantal mezire san dosye ki ka verifye.",
+    "We will report environmental totals and outcomes when records are available to support them.":
+      "N ap rapòte total ak rezilta anviwònmantal lè gen dosye ki ka sipòte yo.",
     "In our community reporting, we estimate that approximately 472 people received guidance or assistance related to Valora and MiniPay, digital wallets, peer-to-peer transfers, family remittances, digital payment access, and informal local cash-reception practices.":
       "Nan rapò kominotè nou an, nou estime anviwon 472 moun te resevwa konsèy oswa asistans sou Valora ak MiniPay, bous dijital, transfè moun-an-moun, transfè lajan pou fanmi, aksè peman dijital, ak pratik enfòmèl resepsyon lajan kach lokal.",
     "We use this approximate figure to describe educational support and practical guidance, not CeloHT dApp users, verified wallet holders, customers, or blockchain transactions.":
@@ -537,6 +673,135 @@ const translations: Record<Locale, Record<string, string>> = {
       "Katalòg sous nou an gen 60 antre kou nan 12 kategori. Odit la te anrejistre 3,640 pozisyon leson pou chak lang ak 18,200 antre lang-pozisyon nan senk lang; okenn kou pa pase odit konplè pou pibliye kontni.",
     "All 60 catalog entries are in_review and not_reviewed. The audit recorded no complete professional translations, professional reviews, or academically approved and published lesson pages.":
       "Tout 60 antre katalòg yo nan estati in_review ak not_reviewed. Odit la pa anrejistre okenn tradiksyon pwofesyonèl konplè, revizyon pwofesyonèl, oswa paj leson apwouve akademikman epi pibliye.",
+    "In 2026, we assembled a 60-entry Academy catalog, offered guidance on digital financial tools to an estimated 472 people, advanced our primary dApp toward Celo Sepolia, and built on a tree nursery documented in Léogâne on June 11. Insecurity in Haiti and unfinished content and backend work shaped what we could deliver. In 2027, we intend to strengthen the Academy, support safer community activity, and seek resources for irrigation and planting in Palmiste-à-Vin.":
+      "An 2026, nou te rasanble yon katalòg Akademi ki gen 60 kou, nou te bay anviwon 472 moun konsèy sou zouti finansye dijital, nou te fè dApp prensipal nou an avanse nan direksyon Celo Sepolia, epi nou te pran pepinyè ki te dokimante nan Leyogàn 11 jen an kòm baz. Ensekirite ann Ayiti, kontni ki poko fini ak travay backend ki rete te limite sa nou te ka reyalize. An 2027, nou vle ranfòse Akademi an, soutni aktivite kominotè ki pi an sekirite, epi chèche resous pou irigasyon ak plantasyon nan Palmiste-à-Vin.",
+    "We follow a No Token Policy and do not issue a CeloHT token. CELO is the Celo network's native asset, used for network gas and Celo governance. That role does not make CELO a CeloHT asset or change our policy.":
+      "Nou suiv yon politik ki pa bay token, epi CeloHT pa emèt token pa li. CELO se byen natif rezo Celo a, yo itilize li pou frè gaz rezo a ak gouvènans Celo. Wòl sa a pa fè CELO tounen yon byen CeloHT epi li pa chanje politik nou.",
+    "Education remained an entry point for our community work. We helped people build financial literacy, understand digital wallets and their security, and navigate transfers, family remittances, and digital payment tools.":
+      "Edikasyon te rete yon pòt antre pou travay nou nan kominote a. Nou te ede moun devlope konesans finansye, konprann bous dijital ak sekirite yo, epi sèvi ak transfè, lajan fanmi voye ak zouti peman dijital.",
+    "Our Academy catalog is a broader educational foundation, not a finished program. Its course content still needs substantive development, professional language review, and academic review.":
+      "Katalòg Akademi nou an se yon baz edikatif ki pi laj, se pa yon pwogram ki fini. Kontni kou yo bezwen plis devlopman, revizyon lengwistik pwofesyonèl ak revizyon akademik.",
+    "The initial cohort and year-end active count describe different stages. Insecurity, violence, and displacement made travel and field coordination difficult and disrupted sustained contact with communities. These conditions limited our ability to support agents, expand coverage, and carry out planned in-person work. The nine year-end contributors show the initiative continued, but the network remained small; we intend to develop it further when conditions and practical resources allow.":
+      "Premye gwoup la ak kantite kontribitè aktif nan fen ane a reprezante de etap diferan. Ensekirite, vyolans ak deplasman te rann vwayaj ak kowòdinasyon sou teren difisil, epi yo te deranje kontak regilye ak kominote yo. Sitiyasyon sa a te limite kapasite nou pou soutni ajan yo, elaji kouvèti a ak fè aktivite fas-a-fas nou te planifye yo. Nèf kontribitè ki te aktif nan fen ane a montre inisyativ la te kontinye, men rezo a te rete piti. Nou vle devlope li plis lè kondisyon yo ak resous pratik yo pèmèt.",
+    "By June 11, 2026, we had established the Léogâne tree nursery and documented seedlings and prepared planting areas. These four photographs show the existing resource that gives our reforestation pilot a practical starting point, with local communities and agricultural stakeholders involved.":
+      "Nan dat 11 jen 2026, pepinyè Leyogàn nan te deja etabli, epi nou te dokimante plant yo ak zòn ki te prepare pou plante. Kat foto sa yo montre resous ki deja egziste a, ki bay pwojè pilòt rebwazman nou an yon pwen depa konkrè, avèk patisipasyon kominote lokal yo ak aktè agrikòl yo.",
+    "Our pilot is in the Fifth Communal Section of Palmiste-à-Vin, Léogâne, Haiti. We see this as a locally rooted effort that connects environmental sustainability with community development.":
+      "Pwojè pilòt nou an nan Senkyèm Seksyon Kominal Palmiste-à-Vin, Leyogàn, Ayiti. Nou konsidere li kòm yon travay ki chita nan kominote a, ki konekte dirabilite anviwònman ak devlopman kominotè.",
+    "Irrigation is one of the practical needs ahead. We are seeking financial support for a project that would help us plant and care for planted areas, improve water access, and support farmers in Palmiste-à-Vin. Linking reforestation with agriculture is central to the pilot, but no irrigation infrastructure has been installed or brought into operation.":
+      "Irigasyon se youn nan bezwen pratik ki devan nou. N ap chèche sipò finansye pou yon pwojè ki ta ede nou plante epi pran swen zòn plante yo, amelyore aksè ak dlo epi soutni kiltivatè nan Palmiste-à-Vin. Koneksyon ant rebwazman ak agrikilti enpòtan pou pwojè pilòt la, men poko gen enfrastrikti irigasyon ki enstale oswa ki fonksyone.",
+    "We are planning a planting activity for April 12, 2027, and our objective is to continue planting throughout the year. These are plans for 2027, not work completed in 2026.":
+      "Nou prevwa fè yon aktivite plantasyon nan dat 12 avril 2027, epi objektif nou se kontinye plante pandan tout ane a. Sa yo se plan pou 2027, se pa travay nou te fini an 2026.",
+    "Our internal community reporting estimates that about 472 people received guidance or assistance with Valora and MiniPay, digital wallet use and security, peer-to-peer transfers, family remittances, and access to digital payments. This estimate describes community assistance, not unique dApp users, verified wallets, customers, or transactions.":
+      "Dapre rapò entèn nou sou kominote a, anviwon 472 moun te resevwa konsèy oswa asistans sou Valora ak MiniPay, itilizasyon ak sekirite bous dijital, transfè ant moun, lajan fanmi voye ak aksè ak peman dijital. Estimasyon sa a dekri asistans nan kominote a, li pa vle di itilizatè inik dApp, bous verifye, kliyan oswa tranzaksyon.",
+    "Some cash-reception arrangements depended on participating community members and local circumstances. CeloHT did not operate an official or guaranteed cash-out service.":
+      "Gen kèk fason moun te resevwa lajan kach ki te depann de manm kominote ki te patisipe yo ak kondisyon lokal yo. CeloHT pa t opere okenn sèvis ofisyèl oswa garanti pou pran lajan kach.",
+    "We directed the primary dApp toward Celo Sepolia Testnet, the only network configured in the application. On December 19, read-only checks returned Chain ID 11142220 and found bytecode for five configured contracts, while the public endpoint returned HTTP 200. These results confirm network selection, endpoint availability, and contract code, not wallet signing or transaction execution.":
+      "Nou te oryante dApp prensipal la sou Celo Sepolia Testnet, sèl rezo ki konfigire nan aplikasyon an. Nan dat 19 desanm, verifikasyon lekti sèlman yo te retounen Chain ID 11142220 epi jwenn bytecode pou senk kontra ki konfigire yo; pwen aksè piblik la te reponn HTTP 200. Rezilta sa yo konfime seleksyon rezo a, disponiblite pwen aksè a ak kòd kontra yo, men yo pa konfime siyati bous oswa egzekisyon tranzaksyon.",
+    "The December 19 source validation passed 141 automated tests and 14 browser E2E tests, alongside lint, TypeScript, and custom-domain build checks. The separate December 20 Academy run passed 148 automated tests and 14 E2E tests and generated 93 static routes. These are results from two distinct runs, not a combined count.":
+      "Validasyon kòd sous 19 desanm nan pase 141 tès otomatik ak 14 tès E2E nan navigatè, ansanm ak lint, TypeScript ak build pou domèn pèsonalize. Tès Akademi 20 desanm nan te pase 148 tès otomatik ak 14 tès E2E epi li te pwodui 93 wout estatik. Se rezilta de tès apa, se pa yon sèl total konbine.",
+    "The backend health check returned HTTP 503 on December 19 because rateLimitStore was unavailable, blocking verification of backend-dependent flows. We have no verified mainnet deployment. Wallet signing, state-changing transactions, certificate issuance, and persistent student records were not independently verified in these audits.":
+      "Tès sante backend lan te retounen HTTP 503 nan dat 19 desanm paske rateLimitStore pa t disponib; sa te anpeche verifikasyon fonksyon ki depann de backend lan. Nou pa gen okenn deplwaman mainnet ki verifye. Odit sa yo pa t verifye endepandamman siyati bous, tranzaksyon ki chanje eta, emisyon sètifika oswa dosye etidyan ki konsève.",
+    "Our catalog lists 60 courses across 12 categories, from financial literacy and digital payments to trading, blockchain, security, and entrepreneurship. The linked Academy provides the official course titles and descriptions.":
+      "Katalòg nou an gen 60 kou nan 12 kategori, soti nan alfabetizasyon finansye ak peman dijital rive nan trading, blockchain, sekirite ak antreprenarya. Akademi ki lye a bay tit ak deskripsyon ofisyèl kou yo.",
+    "The December 20 audit recorded 3,640 lesson positions in each of five interface languages, Haitian Creole, English, Spanish, French, and Brazilian Portuguese, or 18,200 language-specific positions. These are catalog positions, not completed lessons. No course passed the complete content publication audit; no course declared complete professional translation or professional review; and no lesson page was academically approved and published. Generated or fallback content was also present.":
+      "Odit 20 desanm nan te konte 3,640 pozisyon leson pou chak nan senk lang koòdone yo, kreyòl ayisyen, anglè, panyòl, franse ak pòtigè brezilyen, sa vle di 18,200 pozisyon ki asosye ak lang. Sa yo se pozisyon nan katalòg, se pa leson ki fini. Okenn kou pa pase odit konplè pou pibliye kontni; okenn kou pa deklare tradiksyon pwofesyonèl oswa revizyon pwofesyonèl fini; epi okenn paj leson pa t apwouve akademikman epi pibliye. Te gen kontni otomatik oswa kontni ranplasman tou.",
+    "Our educational vision is a structured pathway through beginner, intermediate, advanced, and professional levels, supported by practical lessons, exercises, and assessments. We intend certificate eligibility to follow completion of all required levels. This is not yet a live credential: the catalog marks courses in_review and not_reviewed, marks certificates ineligible, and the audit did not verify end-to-end eligibility or issuance. Human content review and professional translation remain essential work.":
+      "Vizyon edikatif nou se yon chemen estriktire atravè nivo debutan, entèmedyè, avanse ak pwofesyonèl, avèk leson pratik, egzèsis ak evalyasyon. Nou prevwa elijiblite pou sètifika apre moun fin konplete tout nivo ki obligatwa yo. Sètifika sa a poko fonksyone: katalòg la make kou yo in_review ak not_reviewed, li make sètifika yo kòm pa elijib, epi odit la pa t verifye elijiblite depi nan kòmansman rive nan fen ni emisyon sètifika. Revizyon kontni pa moun ak tradiksyon pwofesyonèl rete travay esansyèl.",
+    "Insecurity, violence, and displacement in Haiti affected our ability to work consistently on the ground. We also learned that an accessible interface and passing automated checks cannot replace safe field operations, reliable backend services, or human review of educational content.":
+      "Ensekirite, vyolans ak deplasman ann Ayiti te afekte kapasite nou pou travay regilyèman sou teren. Nou te aprann tou yon koòdone aksesib ak tès otomatik ki pase pa ka ranplase operasyon teren ki an sekirite, sèvis backend ki fyab oswa revizyon kontni edikatif pa moun.",
+    "We distinguish what exists, what we tested, what remains in development, and what we plan to do. Our claims draw on public sources and identified internal records.":
+      "Nou fè diferans ant sa ki egziste, sa nou te teste, sa ki toujou ap devlope ak sa nou prevwa fè. Afimasyon nou yo chita sou sous piblik ak dosye entèn nou idantifye.",
+    "Our governance framework separates proposals from collective decisions. Johnny Dubic is recognized as Founder, a historical and institutional role that does not confer ownership or unilateral authority. We do not present a Governance Council as formally constituted without a public record confirming it.":
+      "Kad gouvènans nou an fè diferans ant pwopozisyon ak desizyon kolektif. Nou rekonèt Johnny Dubic kòm Fondatè, yon wòl istorik ak enstitisyonèl ki pa bay dwa pwopriyetè oswa otorite pou deside poukont li. Nou pa prezante yon Konsèy Gouvènans kòm fòme ofisyèlman san yon dokiman piblik ki konfime sa.",
+    "We publish this report in English, French, Haitian Creole, Spanish, and Brazilian Portuguese. Course titles remain in English while professional translation review is pending.":
+      "Nou pibliye rapò sa a an anglè, franse, kreyòl ayisyen, panyòl ak pòtigè brezilyen. Tit kou yo rete an anglè pandan n ap tann revizyon tradiksyon pwofesyonèl.",
+    "In 2027, we intend to improve dApp reliability, verify backend status, and advance Celo Sepolia checks. For the Academy, we plan to strengthen content and complete professional language and academic review before treating lessons as ready.":
+      "An 2027, nou vle amelyore fyabilite dApp la, verifye eta backend lan epi kontinye verifikasyon Celo Sepolia. Pou Akademi an, nou planifye ranfòse kontni an epi fini revizyon lengwistik pwofesyonèl ak revizyon akademik anvan nou konsidere leson yo pare.",
+    "We also plan to support safer Agent Network activity, seek irrigation funding for the Palmiste-à-Vin pilot, and continue planting activity, beginning with the planned April 12 milestone. These priorities depend on security conditions and practical resources.":
+      "Nou planifye tou soutni aktivite Rezo Ajan ki pi an sekirite, chèche finansman pou irigasyon nan pwojè pilòt Palmiste-à-Vin nan, epi kontinye plante, kòmanse ak etap ki planifye pou 12 avril la. Priyorite sa yo depann de kondisyon sekirite ak resous pratik.",
+    "FreClean is the only organization identified in this report as a Strategic Collaborator (Prospective). We see potential for practical work around digital access, technology, entrepreneurship, and community initiatives, while respecting FreClean's independent identity, operations, and roadmap. It is not part of CeloHT.":
+      "FreClean se sèl òganizasyon rapò sa a idantifye kòm Kolaboratè Estratejik (Potansyèl). Nou wè posiblite pou travay pratik sou aksè dijital, teknoloji, antreprenarya ak inisyativ kominotè, pandan n ap respekte idantite, operasyon ak plan endepandan FreClean. Li pa fè pati CeloHT.",
+    "The prospective classification does not mean an agreement has been signed. We have no executed agreement or committed funding to report.":
+      "Estati potansyèl la pa vle di gen yon akò ki siyen. Nou pa gen akò ki egzekite oswa finansman ki angaje pou rapòte.",
+    "In 2026, we built foundations: a 60-course catalog, a small but continuing Agent Network, a dApp directed toward testnet, and a Léogâne nursery that gives our reforestation pilot a starting point. Insecurity, unfinished Academy review, and backend constraints limited what we could put into operation.":
+      "An 2026, nou te poze fondasyon: yon katalòg 60 kou, yon Rezo Ajan ki piti men ki kontinye, yon dApp ki vize testnet, ak yon pepinyè nan Leyogàn ki bay pwojè pilòt rebwazman nou an yon pwen depa. Ensekirite, revizyon Akademi ki poko fini ak limit backend te anpeche nou mete plis bagay an operasyon.",
+    "Our next steps are to improve the quality and reliability of our work, continue community activity when it is safe, and seek the resources needed for irrigation and planting. We will report progress against evidence, not anticipated outcomes.":
+      "Pwochen etap nou yo se amelyore kalite ak fyabilite travay nou, kontinye aktivite kominotè lè li an sekirite, epi chèche resous ki nesesè pou irigasyon ak plantasyon. N ap rapòte pwogrè ki gen prèv, se pa rezilta nou espere sèlman.",
+    "The entries below connect key statements to public documentation, repository records, completed workflow runs, or internal records. Each entry identifies its source, date when available, and evidence status as of December 28, 2026.":
+      "Antre ki anba yo konekte afimasyon enpòtan ak dokiman piblik, dosye depo, tès workflow ki fini oswa dosye entèn. Chak antre idantifye sous li, dat li lè sa disponib, ak estati prèv li nan dat 28 desanm 2026.",
+    "The nursery was documented on June 11, 2026. The four original photographs show seedlings and prepared planting areas and appear directly below the Tree Nursery subsection.":
+      "Yo te dokimante pepinyè a nan dat 11 jen 2026. Kat foto orijinal yo montre plant ak zòn ki te prepare pou plante, epi yo parèt tousuit anba sou-seksyon pepinyè a.",
+    "Our pilot is in the Fifth Communal Section of Palmiste-à-Vin. We are seeking financial support for irrigation intended to facilitate planting, water access, and support for local farmers.":
+      "Pwojè pilòt nou an nan Senkyèm Seksyon Kominal Palmiste-à-Vin. N ap chèche sipò finansye pou irigasyon ki gen pou objektif fasilite plantasyon, aksè ak dlo ak sipò pou kiltivatè lokal yo.",
+    "01. Celo-HaiTi identity and No Token Policy":
+      "01. Idantite Celo-HaiTi ak politik san token",
+    "02. Governance and Founder role": "02. Gouvènans ak wòl Fondatè a",
+    "03. Official Celo-HaiTi repositories": "03. Depo ofisyèl Celo-HaiTi yo",
+    "04. dApp source and website records": "04. Sous dApp ak dosye sit entènèt",
+    "05. December 19 technical validation": "05. Validasyon teknik 19 desanm",
+    "06. December 20 Academy build and test run":
+      "06. Build ak tès Akademi 20 desanm",
+    "07. Celo Sepolia network configuration":
+      "07. Konfigirasyon rezo Celo Sepolia",
+    "08. December 19 read-only network checks":
+      "08. Verifikasyon rezo lekti sèlman 19 desanm",
+    "09. Community assistance estimate": "09. Estimasyon asistans kominote",
+    "10. Agent Network cohort and year-end activity":
+      "10. Premye gwoup Rezo Ajan ak aktivite fen ane",
+    "11. Léogâne nursery and original photographs":
+      "11. Pepinyè Leyogàn ak foto orijinal yo",
+    "12. Palmiste-à-Vin pilot and irrigation needs":
+      "12. Pwojè pilòt Palmiste-à-Vin ak bezwen irigasyon",
+    "13. Planned April 2027 planting activity":
+      "13. Aktivite plantasyon ki planifye pou avril 2027",
+    "14. Academy catalog and lesson-position counts":
+      "14. Katalòg Akademi ak kantite pozisyon leson",
+    "15. Academy academic and translation review":
+      "15. Revizyon akademik ak tradiksyon Akademi",
+    "16. FreClean prospective collaboration status":
+      "16. Estati kolaborasyon potansyèl FreClean",
+    "17. FreClean business profile and founding date":
+      "17. Pwofil biznis FreClean ak dat fondasyon li",
+    "18. CeloHT future priorities": "18. Priyorite CeloHT pou lavni",
+    "December 19 automated workflow run": "Tès workflow otomatik 19 desanm",
+    "December 19 source commit": "Commit kòd sous 19 desanm",
+    "December 19 platform audit": "Odit platfòm 19 desanm",
+    "December 20 automated workflow run": "Tès workflow otomatik 20 desanm",
+    "December 20 source commit": "Commit kòd sous 20 desanm",
+    "Academy completion report": "Rapò sou fini travay Akademi",
+    "dApp source repository": "Depo kòd sous dApp",
+    "Audit source commit": "Commit kòd sous odit la",
+    "Automated workflow run": "Tès workflow otomatik",
+    "Commit adding the four original photographs":
+      "Commit ki ajoute kat foto orijinal yo",
+    "CeloHT reforestation documentation": "Dokimantasyon rebwazman CeloHT",
+    "CeloHT 2027 roadmap": "Plan CeloHT pou 2027",
+    "December 20 Academy completion report": "Rapò Akademi 20 desanm",
+    "December 20 Academy audit": "Odit Akademi 20 desanm",
+    "Academy audit source commit": "Commit kòd sous odit Akademi an",
+    "Academy automated workflow run": "Tès workflow otomatik Akademi an",
+    "Internal community reporting through December 28, 2026":
+      "Rapò entèn sou kominote jiska 28 desanm 2026",
+    "Year-end 2026 internal participation record":
+      "Dosye entèn patisipasyon fen ane 2026",
+    "June 11, 2026": "11 jen 2026",
+    "Planned for April 12, 2027": "Planifye pou 12 avril 2027",
+    "End of 2026": "Fen ane 2026",
+    "The official Celo-HaiTi GitHub organization links the website and dApp repositories; the dApp repository is the source for application and wallet functionality.":
+      "Òganizasyon ofisyèl Celo-HaiTi sou GitHub montre depo sit entènèt la ak dApp la; depo dApp la se sous pou fonksyon aplikasyon ak bous yo.",
+    "Repository available as of December 28, 2026":
+      "Depo a te disponib nan dat 28 desanm 2026",
+    "December 19, 2026": "19 desanm 2026",
+    "December 20, 2026": "20 desanm 2026",
+    "December 20 Academy run: 148 automated tests and 14 E2E tests passed; lint and TypeScript passed; custom-domain build passed; 93 static routes generated.":
+      "Tès Akademi 20 desanm nan: 148 tès otomatik ak 14 tès E2E pase; lint ak TypeScript pase; build domèn pèsonalize pase; 93 wout estatik pwodui.",
+    "Our internal project records place the pilot in Palmiste-à-Vin and identify irrigation as a need. Public pillar documentation describes the reforestation program as being in the design and pilot phase.":
+      "Dosye entèn pwojè nou an mete pwojè pilòt la nan Palmiste-à-Vin epi idantifye irigasyon kòm yon bezwen. Dokimantasyon piblik la dekri pwogram rebwazman an kòm yon pwogram ki nan faz konsepsyon ak faz pilòt.",
+    "FreClean's official website describes its cleaning and household-care business and its roots in Léogâne. The April 16, 2025 founding date comes from CeloHT's internal record.":
+      "Sit ofisyèl FreClean an prezante sèvis netwayaj li ak pwodui pou kay, epi li montre rasin biznis la nan Leyogàn. Dat fondasyon 16 avril 2025 la soti nan dosye entèn CeloHT.",
+    "April 16, 2025": "16 avril 2025",
+    "CeloHT website repository": "Depo sit entènèt CeloHT",
+    "Official No Token Policy": "Politik ofisyèl san token",
     "2026 Report": "Rapò 2026",
     "A dated account of documented community activity, technical testing, Academy development, and the work remaining before CeloHT can describe itself as operational at larger scale.":
       "Yon kont ki gen dat sou angajman kominotè, tès teknik, devlopman Academy ak travay ki rete.",
@@ -717,6 +982,145 @@ const translations: Record<Locale, Record<string, string>> = {
     "CeloHT roadmap": "Fèy wout CeloHT",
   },
   es: {
+    "In 2026, we assembled a 60-entry Academy catalog, offered guidance on digital financial tools to an estimated 472 people, advanced our primary dApp toward Celo Sepolia, and built on a tree nursery documented in Léogâne on June 11. Insecurity in Haiti and unfinished content and backend work shaped what we could deliver. In 2027, we intend to strengthen the Academy, support safer community activity, and seek resources for irrigation and planting in Palmiste-à-Vin.":
+      "En 2026 reunimos un catálogo de 60 cursos, orientamos a unas 472 personas sobre herramientas financieras digitales, avanzamos nuestra dApp principal hacia Celo Sepolia y nos apoyamos en un vivero documentado en Léogâne el 11 de junio. La inseguridad en Haití y el trabajo pendiente de contenido y backend condicionaron lo que pudimos realizar. En 2027 queremos fortalecer la Academia, apoyar actividades comunitarias más seguras y buscar recursos para riego y plantación en Palmiste-à-Vin.",
+    "We follow a No Token Policy and do not issue a CeloHT token. CELO is the Celo network's native asset, used for network gas and Celo governance. That role does not make CELO a CeloHT asset or change our policy.":
+      "Seguimos una política de no emitir tokens y CeloHT no emite un token propio. CELO es el activo nativo de la red Celo, utilizado para el gas de la red y la gobernanza de Celo. Esa función no convierte a CELO en un activo de CeloHT ni cambia nuestra política.",
+    "Education remained an entry point for our community work. We helped people build financial literacy, understand digital wallets and their security, and navigate transfers, family remittances, and digital payment tools.":
+      "La educación siguió siendo una puerta de entrada a nuestro trabajo comunitario. Ayudamos a las personas a fortalecer sus conocimientos financieros, comprender las billeteras digitales y su seguridad, y utilizar transferencias, remesas familiares y herramientas de pago digital.",
+    "Our Academy catalog is a broader educational foundation, not a finished program. Its course content still needs substantive development, professional language review, and academic review.":
+      "El catálogo de nuestra Academia es una base educativa más amplia, no un programa terminado. El contenido de los cursos aún requiere desarrollo sustancial, revisión lingüística profesional y revisión académica.",
+    "The initial cohort and year-end active count describe different stages. Insecurity, violence, and displacement made travel and field coordination difficult and disrupted sustained contact with communities. These conditions limited our ability to support agents, expand coverage, and carry out planned in-person work. The nine year-end contributors show the initiative continued, but the network remained small; we intend to develop it further when conditions and practical resources allow.":
+      "La cohorte inicial y el número de colaboradores activos al cierre del año corresponden a etapas distintas. La inseguridad, la violencia y los desplazamientos dificultaron los viajes y la coordinación en el terreno, e interrumpieron el contacto sostenido con las comunidades. Estas condiciones limitaron nuestra capacidad para apoyar a los agentes, ampliar la cobertura y realizar actividades presenciales previstas. Los nueve colaboradores activos al cierre muestran que la iniciativa continuó, aunque la red siguió siendo pequeña. Queremos desarrollarla cuando las condiciones y los recursos prácticos lo permitan.",
+    "By June 11, 2026, we had established the Léogâne tree nursery and documented seedlings and prepared planting areas. These four photographs show the existing resource that gives our reforestation pilot a practical starting point, with local communities and agricultural stakeholders involved.":
+      "Para el 11 de junio de 2026, ya habíamos establecido el vivero de Léogâne y documentado las plántulas y las áreas preparadas para la plantación. Estas cuatro fotografías muestran el recurso existente que ofrece un punto de partida práctico para nuestro proyecto piloto de reforestación, con la participación de comunidades locales y actores agrícolas.",
+    "Our pilot is in the Fifth Communal Section of Palmiste-à-Vin, Léogâne, Haiti. We see this as a locally rooted effort that connects environmental sustainability with community development.":
+      "Nuestro proyecto piloto se encuentra en la Quinta Sección Comunal de Palmiste-à-Vin, Léogâne, Haití. Es una iniciativa arraigada localmente que vincula la sostenibilidad ambiental con el desarrollo comunitario.",
+    "Irrigation is one of the practical needs ahead. We are seeking financial support for a project that would help us plant and care for planted areas, improve water access, and support farmers in Palmiste-à-Vin. Linking reforestation with agriculture is central to the pilot, but no irrigation infrastructure has been installed or brought into operation.":
+      "El riego es una de nuestras necesidades prácticas. Buscamos apoyo financiero para un proyecto que facilitaría la plantación y el cuidado de las áreas plantadas, mejoraría el acceso al agua y apoyaría a agricultores de Palmiste-à-Vin. Vincular la reforestación con la agricultura es central para el proyecto piloto, pero aún no se ha instalado ni puesto en funcionamiento infraestructura de riego.",
+    "We are planning a planting activity for April 12, 2027, and our objective is to continue planting throughout the year. These are plans for 2027, not work completed in 2026.":
+      "Estamos planificando una actividad de plantación para el 12 de abril de 2027 y nuestro objetivo es continuar plantando durante el año. Son planes para 2027, no trabajo realizado en 2026.",
+    "Our internal community reporting estimates that about 472 people received guidance or assistance with Valora and MiniPay, digital wallet use and security, peer-to-peer transfers, family remittances, and access to digital payments. This estimate describes community assistance, not unique dApp users, verified wallets, customers, or transactions.":
+      "Nuestros registros comunitarios internos estiman que unas 472 personas recibieron orientación o asistencia sobre Valora y MiniPay, el uso y la seguridad de billeteras digitales, transferencias entre pares, remesas familiares y acceso a pagos digitales. Esta estimación describe asistencia comunitaria, no usuarios únicos de la dApp, billeteras verificadas, clientes ni transacciones.",
+    "Some cash-reception arrangements depended on participating community members and local circumstances. CeloHT did not operate an official or guaranteed cash-out service.":
+      "Algunos acuerdos para recibir efectivo dependían de miembros participantes de la comunidad y de las circunstancias locales. CeloHT no operaba un servicio oficial ni garantizado de retiro de efectivo.",
+    "We directed the primary dApp toward Celo Sepolia Testnet, the only network configured in the application. On December 19, read-only checks returned Chain ID 11142220 and found bytecode for five configured contracts, while the public endpoint returned HTTP 200. These results confirm network selection, endpoint availability, and contract code, not wallet signing or transaction execution.":
+      "Orientamos la dApp principal hacia Celo Sepolia Testnet, la única red configurada en la aplicación. El 19 de diciembre, las verificaciones de solo lectura devolvieron el Chain ID 11142220 y encontraron bytecode de cinco contratos configurados, mientras que el endpoint público respondió HTTP 200. Estos resultados confirman la selección de la red, la disponibilidad del endpoint y el código de los contratos, no la firma de billeteras ni la ejecución de transacciones.",
+    "The December 19 source validation passed 141 automated tests and 14 browser E2E tests, alongside lint, TypeScript, and custom-domain build checks. The separate December 20 Academy run passed 148 automated tests and 14 E2E tests and generated 93 static routes. These are results from two distinct runs, not a combined count.":
+      "La validación del código fuente del 19 de diciembre superó 141 pruebas automatizadas y 14 pruebas E2E en navegador, además de las comprobaciones de lint, TypeScript y compilación para el dominio personalizado. La ejecución independiente de la Academia del 20 de diciembre superó 148 pruebas automatizadas y 14 pruebas E2E, y generó 93 rutas estáticas. Son resultados de dos ejecuciones distintas, no una cifra combinada.",
+    "The backend health check returned HTTP 503 on December 19 because rateLimitStore was unavailable, blocking verification of backend-dependent flows. We have no verified mainnet deployment. Wallet signing, state-changing transactions, certificate issuance, and persistent student records were not independently verified in these audits.":
+      "La comprobación de salud del backend devolvió HTTP 503 el 19 de diciembre porque rateLimitStore no estaba disponible, lo que impidió verificar los flujos que dependen del backend. No tenemos un despliegue de mainnet verificado. Estas auditorías no verificaron de forma independiente la firma de billeteras, transacciones que cambian el estado, la emisión de certificados ni la persistencia de registros estudiantiles.",
+    "Our catalog lists 60 courses across 12 categories, from financial literacy and digital payments to trading, blockchain, security, and entrepreneurship. The linked Academy provides the official course titles and descriptions.":
+      "Nuestro catálogo incluye 60 cursos en 12 categorías, desde educación financiera y pagos digitales hasta trading, blockchain, seguridad y emprendimiento. La Academia enlazada presenta los títulos y descripciones oficiales de los cursos.",
+    "The December 20 audit recorded 3,640 lesson positions in each of five interface languages, Haitian Creole, English, Spanish, French, and Brazilian Portuguese, or 18,200 language-specific positions. These are catalog positions, not completed lessons. No course passed the complete content publication audit; no course declared complete professional translation or professional review; and no lesson page was academically approved and published. Generated or fallback content was also present.":
+      "La auditoría del 20 de diciembre registró 3.640 posiciones de lecciones en cada uno de los cinco idiomas de la interfaz, criollo haitiano, inglés, español, francés y portugués brasileño, es decir, 18.200 posiciones específicas por idioma. Son posiciones del catálogo, no lecciones terminadas. Ningún curso superó la auditoría completa de publicación de contenido; ningún curso declaró tener traducción profesional completa o revisión profesional; y ninguna página de lección fue aprobada académicamente y publicada. También había contenido generado o de respaldo.",
+    "Our educational vision is a structured pathway through beginner, intermediate, advanced, and professional levels, supported by practical lessons, exercises, and assessments. We intend certificate eligibility to follow completion of all required levels. This is not yet a live credential: the catalog marks courses in_review and not_reviewed, marks certificates ineligible, and the audit did not verify end-to-end eligibility or issuance. Human content review and professional translation remain essential work.":
+      "Nuestra visión educativa es ofrecer una ruta estructurada por los niveles principiante, intermedio, avanzado y profesional, con lecciones prácticas, ejercicios y evaluaciones. Prevemos que la elegibilidad para un certificado dependa de completar todos los niveles requeridos. Aún no es una credencial activa: el catálogo marca los cursos como in_review y not_reviewed, señala que los certificados no son elegibles y la auditoría no verificó la elegibilidad integral ni su emisión. La revisión humana del contenido y la traducción profesional siguen siendo tareas esenciales.",
+    "Insecurity, violence, and displacement in Haiti affected our ability to work consistently on the ground. We also learned that an accessible interface and passing automated checks cannot replace safe field operations, reliable backend services, or human review of educational content.":
+      "La inseguridad, la violencia y los desplazamientos en Haití afectaron nuestra capacidad para trabajar de manera constante sobre el terreno. También aprendimos que una interfaz accesible y las pruebas automatizadas aprobadas no sustituyen operaciones seguras en el terreno, servicios backend fiables ni la revisión humana del contenido educativo.",
+    "We distinguish what exists, what we tested, what remains in development, and what we plan to do. Our claims draw on public sources and identified internal records.":
+      "Distinguimos lo que existe, lo que probamos, lo que sigue en desarrollo y lo que planeamos hacer. Nuestras afirmaciones se basan en fuentes públicas y registros internos identificados.",
+    "Our governance framework separates proposals from collective decisions. Johnny Dubic is recognized as Founder, a historical and institutional role that does not confer ownership or unilateral authority. We do not present a Governance Council as formally constituted without a public record confirming it.":
+      "Nuestro marco de gobernanza distingue las propuestas de las decisiones colectivas. Johnny Dubic es reconocido como Fundador, una función histórica e institucional que no otorga propiedad ni autoridad unilateral. No presentamos un Consejo de Gobernanza como formalmente constituido sin un registro público que lo confirme.",
+    "We publish this report in English, French, Haitian Creole, Spanish, and Brazilian Portuguese. Course titles remain in English while professional translation review is pending.":
+      "Publicamos este informe en inglés, francés, criollo haitiano, español y portugués brasileño. Los títulos de los cursos permanecen en inglés mientras esperan una revisión profesional de la traducción.",
+    "In 2027, we intend to improve dApp reliability, verify backend status, and advance Celo Sepolia checks. For the Academy, we plan to strengthen content and complete professional language and academic review before treating lessons as ready.":
+      "En 2027 queremos mejorar la fiabilidad de la dApp, verificar el estado del backend y avanzar las comprobaciones de Celo Sepolia. Para la Academia, planeamos fortalecer el contenido y completar la revisión lingüística profesional y académica antes de considerar que las lecciones están listas.",
+    "We also plan to support safer Agent Network activity, seek irrigation funding for the Palmiste-à-Vin pilot, and continue planting activity, beginning with the planned April 12 milestone. These priorities depend on security conditions and practical resources.":
+      "También planeamos apoyar actividades más seguras de la Red de Agentes, buscar financiación para el riego del proyecto piloto de Palmiste-à-Vin y continuar las plantaciones, comenzando con el hito previsto para el 12 de abril. Estas prioridades dependen de las condiciones de seguridad y de los recursos prácticos.",
+    "FreClean is the only organization identified in this report as a Strategic Collaborator (Prospective). We see potential for practical work around digital access, technology, entrepreneurship, and community initiatives, while respecting FreClean's independent identity, operations, and roadmap. It is not part of CeloHT.":
+      "FreClean es la única organización identificada en este informe como colaborador estratégico potencial. Vemos oportunidades de trabajo práctico en acceso digital, tecnología, emprendimiento e iniciativas comunitarias, respetando la identidad, las operaciones y la hoja de ruta independientes de FreClean. No forma parte de CeloHT.",
+    "The prospective classification does not mean an agreement has been signed. We have no executed agreement or committed funding to report.":
+      "La clasificación prospectiva no significa que se haya firmado un acuerdo. No tenemos un acuerdo ejecutado ni financiación comprometida que informar.",
+    "In 2026, we built foundations: a 60-course catalog, a small but continuing Agent Network, a dApp directed toward testnet, and a Léogâne nursery that gives our reforestation pilot a starting point. Insecurity, unfinished Academy review, and backend constraints limited what we could put into operation.":
+      "En 2026 construimos bases: un catálogo de 60 cursos, una Red de Agentes pequeña pero activa, una dApp orientada a testnet y un vivero en Léogâne que ofrece un punto de partida para nuestro proyecto piloto de reforestación. La inseguridad, la revisión pendiente de la Academia y las limitaciones del backend restringieron lo que pudimos poner en funcionamiento.",
+    "Our next steps are to improve the quality and reliability of our work, continue community activity when it is safe, and seek the resources needed for irrigation and planting. We will report progress against evidence, not anticipated outcomes.":
+      "Nuestros próximos pasos son mejorar la calidad y fiabilidad de nuestro trabajo, continuar las actividades comunitarias cuando sea seguro y buscar los recursos necesarios para el riego y la plantación. Informaremos sobre avances respaldados por pruebas, no sobre resultados previstos.",
+    "The entries below connect key statements to public documentation, repository records, completed workflow runs, or internal records. Each entry identifies its source, date when available, and evidence status as of December 28, 2026.":
+      "Las entradas siguientes vinculan afirmaciones importantes con documentación pública, registros de repositorios, ejecuciones de flujos de trabajo completadas o registros internos. Cada entrada identifica su fuente, la fecha cuando está disponible y el estado de la evidencia al 28 de diciembre de 2026.",
+    "The nursery was documented on June 11, 2026. The four original photographs show seedlings and prepared planting areas and appear directly below the Tree Nursery subsection.":
+      "El vivero se documentó el 11 de junio de 2026. Las cuatro fotografías originales muestran plántulas y áreas preparadas para la plantación y aparecen justo debajo de la subsección Vivero de árboles.",
+    "Our pilot is in the Fifth Communal Section of Palmiste-à-Vin. We are seeking financial support for irrigation intended to facilitate planting, water access, and support for local farmers.":
+      "Nuestro proyecto piloto se encuentra en la Quinta Sección Comunal de Palmiste-à-Vin. Buscamos apoyo financiero para el riego con el fin de facilitar la plantación, el acceso al agua y el apoyo a los agricultores locales.",
+    "01. Celo-HaiTi identity and No Token Policy":
+      "01. Identidad de Celo-HaiTi y política sin token",
+    "02. Governance and Founder role": "02. Gobernanza y función del Fundador",
+    "03. Official Celo-HaiTi repositories":
+      "03. Repositorios oficiales de Celo-HaiTi",
+    "04. dApp source and website records":
+      "04. Fuentes de la dApp y registros del sitio web",
+    "05. December 19 technical validation":
+      "05. Validación técnica del 19 de diciembre",
+    "06. December 20 Academy build and test run":
+      "06. Compilación y pruebas de la Academia del 20 de diciembre",
+    "07. Celo Sepolia network configuration":
+      "07. Configuración de la red Celo Sepolia",
+    "08. December 19 read-only network checks":
+      "08. Comprobaciones de red de solo lectura del 19 de diciembre",
+    "09. Community assistance estimate":
+      "09. Estimación de asistencia comunitaria",
+    "10. Agent Network cohort and year-end activity":
+      "10. Cohorte de la Red de Agentes y actividad de fin de año",
+    "11. Léogâne nursery and original photographs":
+      "11. Vivero de Léogâne y fotografías originales",
+    "12. Palmiste-à-Vin pilot and irrigation needs":
+      "12. Proyecto piloto de Palmiste-à-Vin y necesidades de riego",
+    "13. Planned April 2027 planting activity":
+      "13. Actividad de plantación prevista para abril de 2027",
+    "14. Academy catalog and lesson-position counts":
+      "14. Catálogo de la Academia y posiciones de lecciones",
+    "15. Academy academic and translation review":
+      "15. Revisión académica y traducción de la Academia",
+    "16. FreClean prospective collaboration status":
+      "16. Estado de colaboración potencial con FreClean",
+    "17. FreClean business profile and founding date":
+      "17. Perfil empresarial y fecha de fundación de FreClean",
+    "18. CeloHT future priorities": "18. Prioridades futuras de CeloHT",
+    "December 19 automated workflow run":
+      "Ejecución automatizada del 19 de diciembre",
+    "December 19 source commit": "Commit de código fuente del 19 de diciembre",
+    "December 19 platform audit": "Auditoría de plataforma del 19 de diciembre",
+    "December 20 automated workflow run":
+      "Ejecución automatizada del 20 de diciembre",
+    "December 20 source commit": "Commit de código fuente del 20 de diciembre",
+    "Academy completion report": "Informe de finalización de la Academia",
+    "dApp source repository": "Repositorio de código fuente de la dApp",
+    "Audit source commit": "Commit del código fuente de auditoría",
+    "Automated workflow run": "Ejecución automatizada del flujo de trabajo",
+    "Commit adding the four original photographs":
+      "Commit que añadió las cuatro fotografías originales",
+    "CeloHT reforestation documentation":
+      "Documentación de reforestación de CeloHT",
+    "CeloHT 2027 roadmap": "Hoja de ruta 2027 de CeloHT",
+    "December 20 Academy completion report":
+      "Informe de finalización de la Academia del 20 de diciembre",
+    "December 20 Academy audit": "Auditoría de la Academia del 20 de diciembre",
+    "Academy audit source commit":
+      "Commit del código fuente de auditoría de la Academia",
+    "Academy automated workflow run":
+      "Ejecución automatizada del flujo de trabajo de la Academia",
+    "Internal community reporting through December 28, 2026":
+      "Registros internos de la comunidad hasta el 28 de diciembre de 2026",
+    "Year-end 2026 internal participation record":
+      "Registro interno de participación de fin de año 2026",
+    "June 11, 2026": "11 de junio de 2026",
+    "Planned for April 12, 2027": "Previsto para el 12 de abril de 2027",
+    "End of 2026": "Fin de 2026",
+    "The official Celo-HaiTi GitHub organization links the website and dApp repositories; the dApp repository is the source for application and wallet functionality.":
+      "La organización oficial Celo-HaiTi en GitHub enlaza los repositorios del sitio web y de la dApp; el repositorio de la dApp es la fuente de las funciones de la aplicación y la billetera.",
+    "Repository available as of December 28, 2026":
+      "Repositorio disponible al 28 de diciembre de 2026",
+    "December 19, 2026": "19 de diciembre de 2026",
+    "December 20, 2026": "20 de diciembre de 2026",
+    "December 20 Academy run: 148 automated tests and 14 E2E tests passed; lint and TypeScript passed; custom-domain build passed; 93 static routes generated.":
+      "Ejecución de la Academia del 20 de diciembre: se aprobaron 148 pruebas automatizadas y 14 E2E; se aprobaron lint y TypeScript; se aprobó la compilación para el dominio personalizado; se generaron 93 rutas estáticas.",
+    "Our internal project records place the pilot in Palmiste-à-Vin and identify irrigation as a need. Public pillar documentation describes the reforestation program as being in the design and pilot phase.":
+      "Nuestros registros internos sitúan el proyecto piloto en Palmiste-à-Vin e identifican el riego como una necesidad. La documentación pública del pilar describe el programa de reforestación en fase de diseño y piloto.",
+    "FreClean's official website describes its cleaning and household-care business and its roots in Léogâne. The April 16, 2025 founding date comes from CeloHT's internal record.":
+      "El sitio oficial de FreClean describe su negocio de limpieza y productos para el hogar, y sus raíces en Léogâne. La fecha de fundación del 16 de abril de 2025 procede de un registro interno de CeloHT.",
+    "April 16, 2025": "16 de abril de 2025",
+    "CeloHT website repository": "Repositorio del sitio web de CeloHT",
+    "Official No Token Policy": "Política oficial sin token",
     "2026 Report": "Informe 2026",
     "CeloHT 2026 Year-End Report: Building Digital Access, Education and Environmental Resilience from Haiti":
       "Informe de cierre de 2026 de CeloHT: construcción de acceso digital, educación y resiliencia ambiental desde Haití",
@@ -923,8 +1327,8 @@ const translations: Record<Locale, Record<string, string>> = {
     "2027 Planting Plans": "Planes de plantación para 2027",
     "We plan a planting activity for April 12, 2027. Our objective throughout 2027 is to continue planting activities; these are plans, not completed achievements.":
       "Tenemos prevista una actividad de plantación para el 12 de abril de 2027. Nuestro objetivo es continuar plantando durante todo 2027; son planes, no logros ya completados.",
-    "We do not publish figures for trees planted, seedlings produced, species, hectares restored, farmers supported, survival rates, or measured environmental impact without verifiable records.":
-      "Sin registros verificables, no publicamos cifras de árboles plantados, plántulas producidas, especies, hectáreas restauradas, agricultores apoyados, tasas de supervivencia ni impacto ambiental medido.",
+    "We will report environmental totals and outcomes when records are available to support them.":
+      "Informaremos sobre totales y resultados ambientales cuando existan registros que los respalden.",
     "In our community reporting, we estimate that approximately 472 people received guidance or assistance related to Valora and MiniPay, digital wallets, peer-to-peer transfers, family remittances, digital payment access, and informal local cash-reception practices.":
       "En nuestros informes comunitarios estimamos que aproximadamente 472 personas recibieron orientación o asistencia relacionada con Valora y MiniPay, monederos digitales, transferencias entre pares, remesas familiares, acceso a pagos digitales y prácticas locales informales de recepción de efectivo.",
     "We use this approximate figure to describe educational support and practical guidance, not CeloHT dApp users, verified wallet holders, customers, or blockchain transactions.":
@@ -978,6 +1382,145 @@ const translations: Record<Locale, Record<string, string>> = {
     "CeloHT roadmap": "Hoja de ruta de CeloHT",
   },
   pt: {
+    "In 2026, we assembled a 60-entry Academy catalog, offered guidance on digital financial tools to an estimated 472 people, advanced our primary dApp toward Celo Sepolia, and built on a tree nursery documented in Léogâne on June 11. Insecurity in Haiti and unfinished content and backend work shaped what we could deliver. In 2027, we intend to strengthen the Academy, support safer community activity, and seek resources for irrigation and planting in Palmiste-à-Vin.":
+      "Em 2026, organizamos um catálogo da Academia com 60 cursos, orientamos cerca de 472 pessoas sobre ferramentas financeiras digitais, avançamos nossa dApp principal em direção à Celo Sepolia e nos apoiamos em um viveiro documentado em Léogâne em 11 de junho. A insegurança no Haiti e o trabalho pendente de conteúdo e backend influenciaram o que conseguimos realizar. Em 2027, queremos fortalecer a Academia, apoiar atividades comunitárias mais seguras e buscar recursos para irrigação e plantio em Palmiste-à-Vin.",
+    "We follow a No Token Policy and do not issue a CeloHT token. CELO is the Celo network's native asset, used for network gas and Celo governance. That role does not make CELO a CeloHT asset or change our policy.":
+      "Seguimos uma política de não emissão de tokens e não emitimos um token CeloHT. CELO é o ativo nativo da rede Celo, usado para o gas da rede e a governança da Celo. Essa função não torna CELO um ativo da CeloHT nem altera nossa política.",
+    "Education remained an entry point for our community work. We helped people build financial literacy, understand digital wallets and their security, and navigate transfers, family remittances, and digital payment tools.":
+      "A educação continuou sendo uma porta de entrada para nosso trabalho comunitário. Ajudamos pessoas a ampliar seus conhecimentos financeiros, compreender carteiras digitais e sua segurança, e utilizar transferências, remessas familiares e ferramentas de pagamento digital.",
+    "Our Academy catalog is a broader educational foundation, not a finished program. Its course content still needs substantive development, professional language review, and academic review.":
+      "O catálogo da nossa Academia é uma base educacional mais ampla, não um programa concluído. O conteúdo dos cursos ainda precisa de desenvolvimento substancial, revisão linguística profissional e avaliação acadêmica.",
+    "The initial cohort and year-end active count describe different stages. Insecurity, violence, and displacement made travel and field coordination difficult and disrupted sustained contact with communities. These conditions limited our ability to support agents, expand coverage, and carry out planned in-person work. The nine year-end contributors show the initiative continued, but the network remained small; we intend to develop it further when conditions and practical resources allow.":
+      "A turma inicial e o número de colaboradores ativos no fim do ano representam etapas diferentes. A insegurança, a violência e os deslocamentos dificultaram as viagens e a coordenação em campo, além de interromperem o contato contínuo com as comunidades. Essas condições limitaram nossa capacidade de apoiar agentes, ampliar a cobertura e realizar atividades presenciais planejadas. Os nove colaboradores ativos no fim do ano mostram que a iniciativa continuou, mas a rede permaneceu pequena. Queremos desenvolvê-la quando as condições e os recursos práticos permitirem.",
+    "By June 11, 2026, we had established the Léogâne tree nursery and documented seedlings and prepared planting areas. These four photographs show the existing resource that gives our reforestation pilot a practical starting point, with local communities and agricultural stakeholders involved.":
+      "Em 11 de junho de 2026, o viveiro de Léogâne já estava estabelecido, e documentamos as mudas e as áreas preparadas para o plantio. Estas quatro fotografias mostram o recurso existente que oferece um ponto de partida prático para nosso projeto-piloto de reflorestamento, com a participação de comunidades locais e atores agrícolas.",
+    "Our pilot is in the Fifth Communal Section of Palmiste-à-Vin, Léogâne, Haiti. We see this as a locally rooted effort that connects environmental sustainability with community development.":
+      "Nosso projeto-piloto está na Quinta Seção Comunal de Palmiste-à-Vin, Léogâne, Haiti. É um esforço enraizado localmente que conecta sustentabilidade ambiental e desenvolvimento comunitário.",
+    "Irrigation is one of the practical needs ahead. We are seeking financial support for a project that would help us plant and care for planted areas, improve water access, and support farmers in Palmiste-à-Vin. Linking reforestation with agriculture is central to the pilot, but no irrigation infrastructure has been installed or brought into operation.":
+      "A irrigação é uma das necessidades práticas que temos pela frente. Buscamos apoio financeiro para um projeto que ajudaria no plantio e no cuidado das áreas plantadas, melhoraria o acesso à água e apoiaria agricultores em Palmiste-à-Vin. A conexão entre reflorestamento e agricultura é central para o projeto-piloto, mas nenhuma infraestrutura de irrigação foi instalada ou entrou em operação.",
+    "We are planning a planting activity for April 12, 2027, and our objective is to continue planting throughout the year. These are plans for 2027, not work completed in 2026.":
+      "Estamos planejando uma atividade de plantio para 12 de abril de 2027 e nosso objetivo é continuar plantando ao longo do ano. São planos para 2027, não trabalhos concluídos em 2026.",
+    "Our internal community reporting estimates that about 472 people received guidance or assistance with Valora and MiniPay, digital wallet use and security, peer-to-peer transfers, family remittances, and access to digital payments. This estimate describes community assistance, not unique dApp users, verified wallets, customers, or transactions.":
+      "Nossos registros comunitários internos estimam que cerca de 472 pessoas receberam orientação ou assistência sobre Valora e MiniPay, uso e segurança de carteiras digitais, transferências entre pessoas, remessas familiares e acesso a pagamentos digitais. Essa estimativa descreve assistência comunitária, não usuários únicos da dApp, carteiras verificadas, clientes ou transações.",
+    "Some cash-reception arrangements depended on participating community members and local circumstances. CeloHT did not operate an official or guaranteed cash-out service.":
+      "Alguns arranjos para recebimento de dinheiro em espécie dependiam dos membros participantes da comunidade e das condições locais. A CeloHT não operava um serviço oficial ou garantido de saque em dinheiro.",
+    "We directed the primary dApp toward Celo Sepolia Testnet, the only network configured in the application. On December 19, read-only checks returned Chain ID 11142220 and found bytecode for five configured contracts, while the public endpoint returned HTTP 200. These results confirm network selection, endpoint availability, and contract code, not wallet signing or transaction execution.":
+      "Direcionamos a dApp principal para a Celo Sepolia Testnet, a única rede configurada no aplicativo. Em 19 de dezembro, verificações somente de leitura retornaram o Chain ID 11142220 e encontraram bytecode de cinco contratos configurados, enquanto o endpoint público retornou HTTP 200. Esses resultados confirmam a seleção da rede, a disponibilidade do endpoint e o código dos contratos, não a assinatura de carteiras nem a execução de transações.",
+    "The December 19 source validation passed 141 automated tests and 14 browser E2E tests, alongside lint, TypeScript, and custom-domain build checks. The separate December 20 Academy run passed 148 automated tests and 14 E2E tests and generated 93 static routes. These are results from two distinct runs, not a combined count.":
+      "A validação do código-fonte de 19 de dezembro passou em 141 testes automatizados e 14 testes E2E no navegador, além das verificações de lint, TypeScript e build para o domínio personalizado. A execução separada da Academia em 20 de dezembro passou em 148 testes automatizados e 14 testes E2E e gerou 93 rotas estáticas. São resultados de duas execuções distintas, não um total combinado.",
+    "The backend health check returned HTTP 503 on December 19 because rateLimitStore was unavailable, blocking verification of backend-dependent flows. We have no verified mainnet deployment. Wallet signing, state-changing transactions, certificate issuance, and persistent student records were not independently verified in these audits.":
+      "A verificação de saúde do backend retornou HTTP 503 em 19 de dezembro porque rateLimitStore estava indisponível, impedindo a verificação de fluxos dependentes do backend. Não temos um deploy na mainnet verificado. Essas auditorias não verificaram de forma independente a assinatura de carteiras, transações que alteram o estado, emissão de certificados nem registros persistentes de estudantes.",
+    "Our catalog lists 60 courses across 12 categories, from financial literacy and digital payments to trading, blockchain, security, and entrepreneurship. The linked Academy provides the official course titles and descriptions.":
+      "Nosso catálogo lista 60 cursos em 12 categorias, de educação financeira e pagamentos digitais a trading, blockchain, segurança e empreendedorismo. A Academia vinculada apresenta os títulos e as descrições oficiais dos cursos.",
+    "The December 20 audit recorded 3,640 lesson positions in each of five interface languages, Haitian Creole, English, Spanish, French, and Brazilian Portuguese, or 18,200 language-specific positions. These are catalog positions, not completed lessons. No course passed the complete content publication audit; no course declared complete professional translation or professional review; and no lesson page was academically approved and published. Generated or fallback content was also present.":
+      "A auditoria de 20 de dezembro registrou 3.640 posições de aulas em cada um dos cinco idiomas da interface, crioulo haitiano, inglês, espanhol, francês e português brasileiro, totalizando 18.200 posições específicas por idioma. São posições do catálogo, não aulas concluídas. Nenhum curso passou pela auditoria completa de publicação de conteúdo; nenhum declarou tradução profissional completa ou revisão profissional; e nenhuma página de aula foi aprovada academicamente e publicada. Também havia conteúdo gerado ou de fallback.",
+    "Our educational vision is a structured pathway through beginner, intermediate, advanced, and professional levels, supported by practical lessons, exercises, and assessments. We intend certificate eligibility to follow completion of all required levels. This is not yet a live credential: the catalog marks courses in_review and not_reviewed, marks certificates ineligible, and the audit did not verify end-to-end eligibility or issuance. Human content review and professional translation remain essential work.":
+      "Nossa visão educacional é oferecer um percurso estruturado pelos níveis iniciante, intermediário, avançado e profissional, com aulas práticas, exercícios e avaliações. Prevemos que a elegibilidade para certificados dependa da conclusão de todos os níveis obrigatórios. Isso ainda não é uma credencial ativa: o catálogo marca os cursos como in_review e not_reviewed, indica que os certificados não são elegíveis e a auditoria não verificou a elegibilidade de ponta a ponta nem a emissão. A revisão humana do conteúdo e a tradução profissional continuam sendo trabalhos essenciais.",
+    "Insecurity, violence, and displacement in Haiti affected our ability to work consistently on the ground. We also learned that an accessible interface and passing automated checks cannot replace safe field operations, reliable backend services, or human review of educational content.":
+      "A insegurança, a violência e os deslocamentos no Haiti afetaram nossa capacidade de trabalhar continuamente em campo. Também aprendemos que uma interface acessível e testes automatizados aprovados não substituem operações de campo seguras, serviços de backend confiáveis ou revisão humana do conteúdo educacional.",
+    "We distinguish what exists, what we tested, what remains in development, and what we plan to do. Our claims draw on public sources and identified internal records.":
+      "Distinguimos o que existe, o que testamos, o que continua em desenvolvimento e o que planejamos fazer. Nossas afirmações se baseiam em fontes públicas e registros internos identificados.",
+    "Our governance framework separates proposals from collective decisions. Johnny Dubic is recognized as Founder, a historical and institutional role that does not confer ownership or unilateral authority. We do not present a Governance Council as formally constituted without a public record confirming it.":
+      "Nossa estrutura de governança distingue propostas de decisões coletivas. Johnny Dubic é reconhecido como Fundador, uma função histórica e institucional que não concede propriedade nem autoridade unilateral. Não apresentamos um Conselho de Governança como formalmente constituído sem um registro público que confirme isso.",
+    "We publish this report in English, French, Haitian Creole, Spanish, and Brazilian Portuguese. Course titles remain in English while professional translation review is pending.":
+      "Publicamos este relatório em inglês, francês, crioulo haitiano, espanhol e português brasileiro. Os títulos dos cursos permanecem em inglês enquanto aguardam revisão profissional da tradução.",
+    "In 2027, we intend to improve dApp reliability, verify backend status, and advance Celo Sepolia checks. For the Academy, we plan to strengthen content and complete professional language and academic review before treating lessons as ready.":
+      "Em 2027, queremos melhorar a confiabilidade da dApp, verificar o estado do backend e avançar nas verificações da Celo Sepolia. Para a Academia, planejamos fortalecer o conteúdo e concluir a revisão linguística profissional e acadêmica antes de considerar as aulas prontas.",
+    "We also plan to support safer Agent Network activity, seek irrigation funding for the Palmiste-à-Vin pilot, and continue planting activity, beginning with the planned April 12 milestone. These priorities depend on security conditions and practical resources.":
+      "Também planejamos apoiar atividades mais seguras da Rede de Agentes, buscar financiamento para irrigação do projeto-piloto de Palmiste-à-Vin e continuar o plantio, começando pelo marco planejado para 12 de abril. Essas prioridades dependem das condições de segurança e de recursos práticos.",
+    "FreClean is the only organization identified in this report as a Strategic Collaborator (Prospective). We see potential for practical work around digital access, technology, entrepreneurship, and community initiatives, while respecting FreClean's independent identity, operations, and roadmap. It is not part of CeloHT.":
+      "A FreClean é a única organização identificada neste relatório como colaboradora estratégica em potencial. Vemos oportunidades de trabalho prático em acesso digital, tecnologia, empreendedorismo e iniciativas comunitárias, respeitando a identidade, as operações e o roteiro independentes da FreClean. Ela não faz parte da CeloHT.",
+    "The prospective classification does not mean an agreement has been signed. We have no executed agreement or committed funding to report.":
+      "A classificação como potencial não significa que um acordo foi assinado. Não temos acordo executado ou financiamento comprometido a relatar.",
+    "In 2026, we built foundations: a 60-course catalog, a small but continuing Agent Network, a dApp directed toward testnet, and a Léogâne nursery that gives our reforestation pilot a starting point. Insecurity, unfinished Academy review, and backend constraints limited what we could put into operation.":
+      "Em 2026, construímos bases: um catálogo de 60 cursos, uma Rede de Agentes pequena mas atuante, uma dApp direcionada à testnet e um viveiro em Léogâne que oferece um ponto de partida para nosso projeto-piloto de reflorestamento. A insegurança, a revisão pendente da Academia e as limitações do backend restringiram o que conseguimos colocar em operação.",
+    "Our next steps are to improve the quality and reliability of our work, continue community activity when it is safe, and seek the resources needed for irrigation and planting. We will report progress against evidence, not anticipated outcomes.":
+      "Nossos próximos passos são melhorar a qualidade e a confiabilidade do nosso trabalho, continuar as atividades comunitárias quando for seguro e buscar os recursos necessários para irrigação e plantio. Relataremos avanços respaldados por evidências, não resultados previstos.",
+    "The entries below connect key statements to public documentation, repository records, completed workflow runs, or internal records. Each entry identifies its source, date when available, and evidence status as of December 28, 2026.":
+      "As entradas abaixo conectam afirmações importantes a documentação pública, registros de repositórios, execuções concluídas de workflows ou registros internos. Cada entrada identifica sua fonte, a data quando disponível e o status da evidência em 28 de dezembro de 2026.",
+    "The nursery was documented on June 11, 2026. The four original photographs show seedlings and prepared planting areas and appear directly below the Tree Nursery subsection.":
+      "O viveiro foi documentado em 11 de junho de 2026. As quatro fotografias originais mostram mudas e áreas preparadas para o plantio e aparecem logo abaixo da subseção Viveiro de árvores.",
+    "Our pilot is in the Fifth Communal Section of Palmiste-à-Vin. We are seeking financial support for irrigation intended to facilitate planting, water access, and support for local farmers.":
+      "Nosso projeto-piloto fica na Quinta Seção Comunal de Palmiste-à-Vin. Buscamos apoio financeiro para irrigação destinada a facilitar o plantio, o acesso à água e o apoio aos agricultores locais.",
+    "01. Celo-HaiTi identity and No Token Policy":
+      "01. Identidade da Celo-HaiTi e política sem token",
+    "02. Governance and Founder role": "02. Governança e função do Fundador",
+    "03. Official Celo-HaiTi repositories":
+      "03. Repositórios oficiais da Celo-HaiTi",
+    "04. dApp source and website records":
+      "04. Fontes da dApp e registros do site",
+    "05. December 19 technical validation":
+      "05. Validação técnica de 19 de dezembro",
+    "06. December 20 Academy build and test run":
+      "06. Build e testes da Academia de 20 de dezembro",
+    "07. Celo Sepolia network configuration":
+      "07. Configuração da rede Celo Sepolia",
+    "08. December 19 read-only network checks":
+      "08. Verificações de rede somente leitura de 19 de dezembro",
+    "09. Community assistance estimate":
+      "09. Estimativa de assistência comunitária",
+    "10. Agent Network cohort and year-end activity":
+      "10. Turma da Rede de Agentes e atividade de fim de ano",
+    "11. Léogâne nursery and original photographs":
+      "11. Viveiro de Léogâne e fotografias originais",
+    "12. Palmiste-à-Vin pilot and irrigation needs":
+      "12. Projeto-piloto de Palmiste-à-Vin e necessidades de irrigação",
+    "13. Planned April 2027 planting activity":
+      "13. Atividade de plantio planejada para abril de 2027",
+    "14. Academy catalog and lesson-position counts":
+      "14. Catálogo da Academia e posições de aulas",
+    "15. Academy academic and translation review":
+      "15. Revisão acadêmica e tradução da Academia",
+    "16. FreClean prospective collaboration status":
+      "16. Status de colaboração potencial com a FreClean",
+    "17. FreClean business profile and founding date":
+      "17. Perfil e data de fundação da FreClean",
+    "18. CeloHT future priorities": "18. Prioridades futuras da CeloHT",
+    "December 19 automated workflow run":
+      "Execução automatizada de 19 de dezembro",
+    "December 19 source commit": "Commit de código-fonte de 19 de dezembro",
+    "December 19 platform audit": "Auditoria da plataforma de 19 de dezembro",
+    "December 20 automated workflow run":
+      "Execução automatizada de 20 de dezembro",
+    "December 20 source commit": "Commit de código-fonte de 20 de dezembro",
+    "Academy completion report": "Relatório de conclusão da Academia",
+    "dApp source repository": "Repositório do código-fonte da dApp",
+    "Audit source commit": "Commit do código-fonte da auditoria",
+    "Automated workflow run": "Execução automatizada do workflow",
+    "Commit adding the four original photographs":
+      "Commit que adicionou as quatro fotografias originais",
+    "CeloHT reforestation documentation":
+      "Documentação de reflorestamento da CeloHT",
+    "CeloHT 2027 roadmap": "Roteiro da CeloHT para 2027",
+    "December 20 Academy completion report":
+      "Relatório de conclusão da Academia de 20 de dezembro",
+    "December 20 Academy audit": "Auditoria da Academia de 20 de dezembro",
+    "Academy audit source commit":
+      "Commit do código-fonte da auditoria da Academia",
+    "Academy automated workflow run":
+      "Execução automatizada do workflow da Academia",
+    "Internal community reporting through December 28, 2026":
+      "Registros internos da comunidade até 28 de dezembro de 2026",
+    "Year-end 2026 internal participation record":
+      "Registro interno de participação do fim de 2026",
+    "June 11, 2026": "11 de junho de 2026",
+    "Planned for April 12, 2027": "Planejado para 12 de abril de 2027",
+    "End of 2026": "Fim de 2026",
+    "The official Celo-HaiTi GitHub organization links the website and dApp repositories; the dApp repository is the source for application and wallet functionality.":
+      "A organização oficial Celo-HaiTi no GitHub vincula os repositórios do site e da dApp; o repositório da dApp é a fonte das funcionalidades do aplicativo e da carteira.",
+    "Repository available as of December 28, 2026":
+      "Repositório disponível em 28 de dezembro de 2026",
+    "December 19, 2026": "19 de dezembro de 2026",
+    "December 20, 2026": "20 de dezembro de 2026",
+    "December 20 Academy run: 148 automated tests and 14 E2E tests passed; lint and TypeScript passed; custom-domain build passed; 93 static routes generated.":
+      "Execução da Academia de 20 de dezembro: 148 testes automatizados e 14 testes E2E aprovados; lint e TypeScript aprovados; build do domínio personalizado aprovado; 93 rotas estáticas geradas.",
+    "Our internal project records place the pilot in Palmiste-à-Vin and identify irrigation as a need. Public pillar documentation describes the reforestation program as being in the design and pilot phase.":
+      "Nossos registros internos situam o projeto-piloto em Palmiste-à-Vin e identificam a irrigação como uma necessidade. A documentação pública do pilar descreve o programa de reflorestamento na fase de concepção e piloto.",
+    "FreClean's official website describes its cleaning and household-care business and its roots in Léogâne. The April 16, 2025 founding date comes from CeloHT's internal record.":
+      "O site oficial da FreClean descreve seus serviços de limpeza e produtos para cuidados domésticos, além de suas raízes em Léogâne. A data de fundação, 16 de abril de 2025, vem de um registro interno da CeloHT.",
+    "April 16, 2025": "16 de abril de 2025",
+    "CeloHT website repository": "Repositório do site da CeloHT",
+    "Official No Token Policy": "Política oficial sem token",
     "2026 Report": "Relatório 2026",
     "CeloHT 2026 Year-End Report: Building Digital Access, Education and Environmental Resilience from Haiti":
       "Relatório de fim de ano 2026 da CeloHT: construindo acesso digital, educação e resiliência ambiental a partir do Haiti",
@@ -1184,8 +1727,8 @@ const translations: Record<Locale, Record<string, string>> = {
     "2027 Planting Plans": "Planos de plantio para 2027",
     "We plan a planting activity for April 12, 2027. Our objective throughout 2027 is to continue planting activities; these are plans, not completed achievements.":
       "Planejamos uma atividade de plantio para 12 de abril de 2027. Nosso objetivo é continuar as atividades de plantio ao longo de 2027; são planos, não realizações concluídas.",
-    "We do not publish figures for trees planted, seedlings produced, species, hectares restored, farmers supported, survival rates, or measured environmental impact without verifiable records.":
-      "Sem registros verificáveis, não publicamos números de árvores plantadas, mudas produzidas, espécies, hectares restaurados, agricultores apoiados, taxas de sobrevivência ou impacto ambiental mensurado.",
+    "We will report environmental totals and outcomes when records are available to support them.":
+      "Divulgaremos totais e resultados ambientais quando houver registros que os comprovem.",
     "In our community reporting, we estimate that approximately 472 people received guidance or assistance related to Valora and MiniPay, digital wallets, peer-to-peer transfers, family remittances, digital payment access, and informal local cash-reception practices.":
       "Em nossos registros comunitários, estimamos que aproximadamente 472 pessoas receberam orientação ou assistência relacionada à Valora e ao MiniPay, carteiras digitais, transferências entre pessoas, remessas familiares, acesso a pagamentos digitais e práticas locais informais de recebimento de dinheiro.",
     "We use this approximate figure to describe educational support and practical guidance, not CeloHT dApp users, verified wallet holders, customers, or blockchain transactions.":
@@ -1269,6 +1812,7 @@ export function Report2026() {
         | "Self-reported / internal record";
       href?: string;
       linkLabel?: string;
+      relatedLinks?: Array<{ href: string; linkLabel: string }>;
     }>;
   }> = [
     {
@@ -1276,8 +1820,7 @@ export function Report2026() {
       title: "Executive Summary",
       paragraphs: [
         "As of December 28, 2026, we are reporting completed and documented activities separately from work in progress, technical testing, and future plans.",
-        "In 2026, we worked across our three pillars: Education, Agent Network, and Reforestation. We developed our Academy catalog, provided community guidance, maintained our existing tree nursery in Léogâne, and continued dApp development and testing. This work does not establish fully scaled operations or independently measured impact.",
-        "Our three pillars, Education, Agent Network, and Reforestation, continue to guide our work. We distinguish documented results from ongoing work and future objectives.",
+        "In 2026, we assembled a 60-entry Academy catalog, offered guidance on digital financial tools to an estimated 472 people, advanced our primary dApp toward Celo Sepolia, and built on a tree nursery documented in Léogâne on June 11. Insecurity in Haiti and unfinished content and backend work shaped what we could deliver. In 2027, we intend to strengthen the Academy, support safer community activity, and seek resources for irrigation and planting in Palmiste-à-Vin.",
       ],
     },
     {
@@ -1286,6 +1829,7 @@ export function Report2026() {
       paragraphs: [
         "Celo-HaiTi is our official organization name, and CeloHT is our project. We are an open-source, Haiti-rooted initiative in the Celo ecosystem.",
         "Our work brings together blockchain education and digital literacy, financial inclusion and digital payment access, community support through our Agent Network, entrepreneurship, and environmental sustainability and reforestation.",
+        "We follow a No Token Policy and do not issue a CeloHT token. CELO is the Celo network's native asset, used for network gas and Celo governance. That role does not make CELO a CeloHT asset or change our policy.",
         "Official links: Website https://celoht.com/; dApp https://app.celoht.com/; GitHub https://github.com/Celo-HaiTi; Medium article https://medium.com/@celoht3/celoht-2026-year-end-report-7dd1a3c8a4e3; Contact hello@celoht.com.",
       ],
     },
@@ -1301,8 +1845,8 @@ export function Report2026() {
       id: "4",
       title: "Education",
       paragraphs: [
-        "We used education as an entry point for community support. Our guidance covered financial literacy, digital wallets and their security, peer-to-peer transfers, family remittances, and responsible use of digital payment tools.",
-        "Our community education is not academic accreditation. We have developed the Academy catalog, while course content, professional translation, and academic review still require substantial work.",
+        "Education remained an entry point for our community work. We helped people build financial literacy, understand digital wallets and their security, and navigate transfers, family remittances, and digital payment tools.",
+        "Our Academy catalog is a broader educational foundation, not a finished program. Its course content still needs substantive development, professional language review, and academic review.",
       ],
     },
     {
@@ -1310,8 +1854,7 @@ export function Report2026() {
       title: "Agent Network",
       paragraphs: [
         "The initial Agent Network cohort included 38 participants: 23 in Haiti and 15 in the diaspora. Year-end internal participation tracking identified 9 active contributors: 1 in Haiti, 1 in Brazil, 3 in Chile, and 4 in the United States.",
-        "Initial participation and year-end active contribution are separate measures. The initial cohort is not the year-end active group. Insecurity, violence, and displacement in Haiti significantly constrained our planned activities and consistent community engagement. Risks associated with movement limited safe travel, field coordination, agent coverage, and our ability to recruit and support contributors. These external conditions slowed progress but did not mean we abandoned the initiative.",
-        "This community engagement should not be mistaken for nationwide coverage or an operationally scaled Agent Network. We intend to keep developing the network when safer conditions and practical resources allow.",
+        "The initial cohort and year-end active count describe different stages. Insecurity, violence, and displacement made travel and field coordination difficult and disrupted sustained contact with communities. These conditions limited our ability to support agents, expand coverage, and carry out planned in-person work. The nine year-end contributors show the initiative continued, but the network remained small; we intend to develop it further when conditions and practical resources allow.",
       ],
     },
     {
@@ -1322,27 +1865,27 @@ export function Report2026() {
         {
           title: "Tree Nursery",
           paragraphs: [
-            "Our nursery in Léogâne was already established and documented in June 2026. The photographs show seedlings and prepared planting areas. It provides an existing foundation for our reforestation pilot, which involves local communities and agricultural stakeholders.",
+            "By June 11, 2026, we had established the Léogâne tree nursery and documented seedlings and prepared planting areas. These four photographs show the existing resource that gives our reforestation pilot a practical starting point, with local communities and agricultural stakeholders involved.",
           ],
           nurseryGallery: true,
         },
         {
           title: "Palmiste-à-Vin Pilot Project",
           paragraphs: [
-            "Our reforestation pilot is located in the Fifth Section of Palmiste-à-Vin, Léogâne, Haiti. Through this pilot, we are working toward environmental sustainability and local community development; we do not claim that the entire area has been restored.",
+            "Our pilot is in the Fifth Communal Section of Palmiste-à-Vin, Léogâne, Haiti. We see this as a locally rooted effort that connects environmental sustainability with community development.",
           ],
         },
         {
           title: "Irrigation and Support for Local Farmers",
           paragraphs: [
-            "We are seeking financial support to develop an irrigation project connected to our reforestation initiative. We intend for it to facilitate planting, help maintain planted areas, improve water access, and support local farmers in Palmiste-à-Vin, linking reforestation, agriculture, and community development. Irrigation infrastructure is not yet installed or operational.",
+            "Irrigation is one of the practical needs ahead. We are seeking financial support for a project that would help us plant and care for planted areas, improve water access, and support farmers in Palmiste-à-Vin. Linking reforestation with agriculture is central to the pilot, but no irrigation infrastructure has been installed or brought into operation.",
           ],
         },
         {
           title: "2027 Planting Plans",
           paragraphs: [
-            "We plan a planting activity for April 12, 2027. Our objective throughout 2027 is to continue planting activities; these are plans, not completed achievements.",
-            "We do not publish figures for trees planted, seedlings produced, species, hectares restored, farmers supported, survival rates, or measured environmental impact without verifiable records.",
+            "We are planning a planting activity for April 12, 2027, and our objective is to continue planting throughout the year. These are plans for 2027, not work completed in 2026.",
+            "We will report environmental totals and outcomes when records are available to support them.",
           ],
         },
       ],
@@ -1351,31 +1894,26 @@ export function Report2026() {
       id: "7",
       title: "Community Engagement and Digital Financial Access",
       paragraphs: [
-        "In our community reporting, we estimate that approximately 472 people received guidance or assistance related to Valora and MiniPay, digital wallets, peer-to-peer transfers, family remittances, digital payment access, and informal local cash-reception practices.",
-        "We use this approximate figure to describe educational support and practical guidance, not CeloHT dApp users, verified wallet holders, customers, or blockchain transactions.",
-        "Informal cash reception involved participating community members and local conditions. We did not operate it as an official cash-out service, and we do not describe it as guaranteed or independently verified.",
+        "Our internal community reporting estimates that about 472 people received guidance or assistance with Valora and MiniPay, digital wallet use and security, peer-to-peer transfers, family remittances, and access to digital payments. This estimate describes community assistance, not unique dApp users, verified wallets, customers, or transactions.",
+        "Some cash-reception arrangements depended on participating community members and local circumstances. CeloHT did not operate an official or guaranteed cash-out service.",
       ],
     },
     {
       id: "8",
       title: "dApp Development and Technical Progress",
       paragraphs: [
-        "We moved our primary dApp development directly toward Celo Sepolia Testnet, the only network currently configured in the application. Our public dApp is https://app.celoht.com/; the configured network is Celo Sepolia Testnet, Chain ID 11142220. A reachable interface and network selection do not establish that every user workflow is operational.",
-        "The December 19, 2026 technical audit separately recorded 141 automated tests passed, 14 browser E2E tests passed, lint and TypeScript checks passed, a custom-domain build passed, the dApp endpoint returned HTTP 200, Celo Sepolia Chain ID verification, and deployed contract bytecode checks.",
-        "The December 20, 2026 Academy completion record separately recorded 148 automated tests passed, lint and TypeScript checks passed, a custom-domain build passed, and 93 static routes generated. The 141 and 148-test records are not one combined suite.",
-        "These checks establish interface availability and selected build, test, network-read, or bytecode results only. They do not independently prove wallet signing, state-changing transactions, live database persistence, complete RLS verification, backend reliability, certificate issuance, or mainnet readiness. CeloHT has no verified Mainnet deployment; any future deployment depends on verified deployment metadata, security review, and required operational approvals.",
-        "Backend/API HTTP 503 was reported on December 19 due to an unavailable rateLimitStore. This report does not claim that the issue remains unresolved or was fixed on December 28 without current live-service or repository evidence.",
+        "We directed the primary dApp toward Celo Sepolia Testnet, the only network configured in the application. On December 19, read-only checks returned Chain ID 11142220 and found bytecode for five configured contracts, while the public endpoint returned HTTP 200. These results confirm network selection, endpoint availability, and contract code, not wallet signing or transaction execution.",
+        "The December 19 source validation passed 141 automated tests and 14 browser E2E tests, alongside lint, TypeScript, and custom-domain build checks. The separate December 20 Academy run passed 148 automated tests and 14 E2E tests and generated 93 static routes. These are results from two distinct runs, not a combined count.",
+        "The backend health check returned HTTP 503 on December 19 because rateLimitStore was unavailable, blocking verification of backend-dependent flows. We have no verified mainnet deployment. Wallet signing, state-changing transactions, certificate issuance, and persistent student records were not independently verified in these audits.",
       ],
     },
     {
       id: "9",
       title: "CeloHT Academy",
       paragraphs: [
-        "CeloHT Academy supports five language options: Haitian Creole, English, Spanish, French, and Brazilian Portuguese. Language-selector availability does not establish professional translation or academic approval.",
-        "The December 20 audit recorded 60 courses, 12 categories, 3,640 lesson positions per language, and 18,200 language-position entries across five languages. These are course and lesson positions, not 18,200 completed, reviewed, or published lessons.",
-        "The audit found 0 of 60 courses passing the complete content publication audit, 0 courses declaring complete professional translation, 0 courses declaring professional review, and 0 academically approved and published lesson pages. Generated or fallback content was present; all course records remain in_review and not_reviewed.",
-        "Technical development and academic/content readiness are separate dimensions. Draft lesson outlines and generated or fallback material are not completed academic content. Content validation, professional translation, and academic review remain ahead; we do not claim certificate issuance or an operational certificate system.",
-        "Technical records show 148 automated tests passed and 93 static routes generated on December 20. This is separate from the December 19 dApp verification record.",
+        "Our catalog lists 60 courses across 12 categories, from financial literacy and digital payments to trading, blockchain, security, and entrepreneurship. The linked Academy provides the official course titles and descriptions.",
+        "The December 20 audit recorded 3,640 lesson positions in each of five interface languages, Haitian Creole, English, Spanish, French, and Brazilian Portuguese, or 18,200 language-specific positions. These are catalog positions, not completed lessons. No course passed the complete content publication audit; no course declared complete professional translation or professional review; and no lesson page was academically approved and published. Generated or fallback content was also present.",
+        "Our educational vision is a structured pathway through beginner, intermediate, advanced, and professional levels, supported by practical lessons, exercises, and assessments. We intend certificate eligibility to follow completion of all required levels. This is not yet a live credential: the catalog marks courses in_review and not_reviewed, marks certificates ineligible, and the audit did not verify end-to-end eligibility or issuance. Human content review and professional translation remain essential work.",
       ],
       academyLink: true,
       courseCatalog: true,
@@ -1384,27 +1922,24 @@ export function Report2026() {
       id: "10",
       title: "Challenges and Lessons Learned",
       paragraphs: [
-        "We faced difficult operating conditions and insecurity in Haiti, which constrained safe in-person support and participation. We also identified backend reliability and a reported unavailable rateLimitStore as items requiring evidence-based follow-up before broader testing.",
-        "We learned to distinguish informal community support from formal financial or infrastructure operations, and not to treat testnet interface checks or automated tests as proof of database persistence, signing, transactions, or mainnet readiness.",
+        "Insecurity, violence, and displacement in Haiti affected our ability to work consistently on the ground. We also learned that an accessible interface and passing automated checks cannot replace safe field operations, reliable backend services, or human review of educational content.",
       ],
     },
     {
       id: "11",
       title: "Transparency and Accountability",
       paragraphs: [
-        "We report completed activities, existing resources, community engagement, technical testing, ongoing development, and future objectives separately. We identify the evidence and status behind our public claims.",
-        "We follow our published governance framework, which distinguishes proposals, public review, collective decisions, documented outcomes, and implementation. Johnny Dubic is recognized as our Founder; this recognition does not create ownership, voting rights, a Governance Council seat, veto power, or unilateral authority.",
-        "We do not treat this report alone as proof that a Governance Council has been formally constituted. Any governance authority must follow the published collective process.",
-        "We provide this report in English, French, Haitian Creole, Spanish, and Brazilian Portuguese. The course titles in our catalog remain in English pending professional translation review.",
+        "We distinguish what exists, what we tested, what remains in development, and what we plan to do. Our claims draw on public sources and identified internal records.",
+        "Our governance framework separates proposals from collective decisions. Johnny Dubic is recognized as Founder, a historical and institutional role that does not confer ownership or unilateral authority. We do not present a Governance Council as formally constituted without a public record confirming it.",
+        "We publish this report in English, French, Haitian Creole, Spanish, and Brazilian Portuguese. Course titles remain in English while professional translation review is pending.",
       ],
     },
     {
       id: "12",
       title: "2027 Strategic Priorities",
       paragraphs: [
-        "We plan to improve dApp reliability, verify current backend status, advance Sepolia checks, improve Academy content quality, complete professional linguistic and academic review, and expand responsible community testing.",
-        "We plan to continue developing the Agent Network when security conditions and practical resources allow, support the Palmiste-à-Vin reforestation pilot, seek financial support for irrigation and local farmers, and improve transparency and impact measurement.",
-        "These are our planned activities, not achievements completed in 2026.",
+        "In 2027, we intend to improve dApp reliability, verify backend status, and advance Celo Sepolia checks. For the Academy, we plan to strengthen content and complete professional language and academic review before treating lessons as ready.",
+        "We also plan to support safer Agent Network activity, seek irrigation funding for the Palmiste-à-Vin pilot, and continue planting activity, beginning with the planned April 12 milestone. These priorities depend on security conditions and practical resources.",
       ],
     },
     {
@@ -1412,37 +1947,41 @@ export function Report2026() {
       title: "Partnerships and Opportunities",
       paragraphs: [
         "FreClean is an independent Haiti-based cleaning services and household-care products business founded in Léogâne on April 16, 2025.",
-        "The relationship between CeloHT and FreClean represents an opportunity to connect open-source digital infrastructure with practical commercial activity, including digital payment access, technology integration, and entrepreneurship. FreClean maintains its own business identity, operations, and roadmap; it is not our subsidiary or department.",
-        "FreClean is identified as Strategic Collaborator (Prospective) in the applicable partnership classification. No public Partnership Registry change is represented as evidence of an upgrade, and we report no executed agreement or committed funding.",
-        "No partnership or funding is inferred from an opportunity. Existing or future collaboration is identified only where supported by documented approval and public registry evidence.",
+        "FreClean is the only organization identified in this report as a Strategic Collaborator (Prospective). We see potential for practical work around digital access, technology, entrepreneurship, and community initiatives, while respecting FreClean's independent identity, operations, and roadmap. It is not part of CeloHT.",
+        "The prospective classification does not mean an agreement has been signed. We have no executed agreement or committed funding to report.",
       ],
     },
     {
       id: "14",
       title: "Conclusion",
       paragraphs: [
-        "In 2026, we expanded our course catalog, maintained our Léogâne reforestation foundation, supported community access to digital tools, and advanced dApp development toward Sepolia. We enter 2027 with the work ahead clearly in view.",
-        "The 2027 objective is to improve the quality and verifiability of our work while strengthening local trust and institutional relationships, not to imply immediate scale or operational maturity.",
+        "In 2026, we built foundations: a 60-course catalog, a small but continuing Agent Network, a dApp directed toward testnet, and a Léogâne nursery that gives our reforestation pilot a starting point. Insecurity, unfinished Academy review, and backend constraints limited what we could put into operation.",
+        "Our next steps are to improve the quality and reliability of our work, continue community activity when it is safe, and seek the resources needed for irrigation and planting. We will report progress against evidence, not anticipated outcomes.",
       ],
     },
     {
       id: "15",
       title: "Evidence and Verification Register",
       paragraphs: [
-        "We use this register to identify public and repository evidence available as of December 28, 2026. We distinguish verifiable public sources, evidence in this repository or cited sources, and internal records that have not been independently published.",
-        "If an item is absent from this register, we are not claiming it as independently verified; that absence does not prove that the activity or capability does not exist.",
+        "The entries below connect key statements to public documentation, repository records, completed workflow runs, or internal records. Each entry identifies its source, date when available, and evidence status as of December 28, 2026.",
       ],
       evidenceItems: [
         {
-          category: "1. Official organizational documentation",
+          category: "01. Celo-HaiTi identity and No Token Policy",
           description:
             "Canonical identity, mission, pillars, No Token Policy, founder role, governance hierarchy, and the distinction between planned and operational status.",
           evidenceStatus: "Verified repository evidence",
           href: "https://github.com/Celo-HaiTi/celoht-siteweb/blob/main/CANONICAL_TRUTH.md",
           linkLabel: "CANONICAL_TRUTH.md",
+          relatedLinks: [
+            {
+              href: "https://github.com/Celo-HaiTi/celoht-siteweb/blob/main/docs/no-token-policy.md",
+              linkLabel: "Official No Token Policy",
+            },
+          ],
         },
         {
-          category: "1. Official organizational documentation",
+          category: "02. Governance and Founder role",
           description:
             "Published governance model: collective decision-making, proposal and decision distinction, and Founder status without unilateral authority.",
           evidenceStatus: "Verified repository evidence",
@@ -1450,7 +1989,7 @@ export function Report2026() {
           linkLabel: "Official Celo-HaiTi governance policy",
         },
         {
-          category: "2. GitHub repositories and source-code records",
+          category: "03. Official Celo-HaiTi repositories",
           description:
             "Official Celo-HaiTi organization, flagship repository, website repository, dApp repository, and smart-contract repository references.",
           evidenceStatus: "Verified public evidence",
@@ -1458,91 +1997,169 @@ export function Report2026() {
           linkLabel: "Celo-HaiTi GitHub organization",
         },
         {
-          category: "2. GitHub repositories and source-code records",
+          category: "04. dApp source and website records",
           description:
-            "The website source proves static-export implementation and public documentation, while the external dApp repository is the evidence source for dApp and wallet functionality.",
+            "The official Celo-HaiTi GitHub organization links the website and dApp repositories; the dApp repository is the source for application and wallet functionality.",
           date: "Repository available as of December 28, 2026",
           evidenceStatus: "Verified public evidence",
           href: "https://github.com/Celo-HaiTi/celoht-dapp",
           linkLabel: "celoht-dapp",
+          relatedLinks: [
+            {
+              href: "https://github.com/Celo-HaiTi/celoht-siteweb",
+              linkLabel: "CeloHT website repository",
+            },
+          ],
         },
         {
-          category: "3. Technical test and build results",
+          category: "05. December 19 technical validation",
           description:
             "December 19 record: 141 automated tests and 14 browser E2E tests passed; lint and TypeScript passed; custom-domain build passed.",
           date: "December 19, 2026",
-          evidenceStatus: "Self-reported / internal record",
+          evidenceStatus: "Verified public evidence",
+          href: "https://github.com/Celo-HaiTi/celoht-dapp/actions/runs/50549249576",
+          linkLabel: "December 19 automated workflow run",
+          relatedLinks: [
+            {
+              href: "https://github.com/Celo-HaiTi/celoht-dapp/commit/108707ce2dc4e99a4a16e926d674c213094009ca",
+              linkLabel: "December 19 source commit",
+            },
+            {
+              href: "https://github.com/Celo-HaiTi/celoht-dapp/blob/main/PLATFORM_AUDIT_2026-12-19.md",
+              linkLabel: "December 19 platform audit",
+            },
+          ],
         },
         {
-          category: "3. Technical test and build results",
+          category: "06. December 20 Academy build and test run",
           description:
-            "December 20 Academy completion record: 148 automated tests passed; lint and TypeScript passed; custom-domain build passed; 93 static routes generated.",
+            "December 20 Academy run: 148 automated tests and 14 E2E tests passed; lint and TypeScript passed; custom-domain build passed; 93 static routes generated.",
           date: "December 20, 2026",
-          evidenceStatus: "Self-reported / internal record",
+          evidenceStatus: "Verified public evidence",
+          href: "https://github.com/Celo-HaiTi/celoht-dapp/actions/runs/50560744902",
+          linkLabel: "December 20 automated workflow run",
+          relatedLinks: [
+            {
+              href: "https://github.com/Celo-HaiTi/celoht-dapp/commit/7592bcdf888c9d91c0963ccbcc6d270703062d61",
+              linkLabel: "December 20 source commit",
+            },
+            {
+              href: "https://github.com/Celo-HaiTi/celoht-dapp/blob/main/ACADEMY_COMPLETION_REPORT_2026-12-20.md",
+              linkLabel: "Academy completion report",
+            },
+          ],
         },
         {
-          category: "4. dApp and blockchain verification",
+          category: "07. Celo Sepolia network configuration",
           description:
             "Public dApp interface endpoint and Celo Sepolia Testnet configuration; Chain ID 11142220.",
           evidenceStatus: "Verified public evidence",
           href: "https://app.celoht.com/",
           linkLabel: "Official dApp",
+          relatedLinks: [
+            {
+              href: "https://github.com/Celo-HaiTi/celoht-dapp",
+              linkLabel: "dApp source repository",
+            },
+          ],
         },
         {
-          category: "4. dApp and blockchain verification",
+          category: "08. December 19 read-only network checks",
           description:
             "December 19 read-only network and contract bytecode checks. These do not establish wallet signing or state-changing transactions.",
           date: "December 19, 2026",
-          evidenceStatus: "Self-reported / internal record",
+          evidenceStatus: "Verified public evidence",
+          href: "https://github.com/Celo-HaiTi/celoht-dapp/blob/main/PLATFORM_AUDIT_2026-12-19.md",
+          linkLabel: "December 19 platform audit",
+          relatedLinks: [
+            {
+              href: "https://github.com/Celo-HaiTi/celoht-dapp/commit/108707ce2dc4e99a4a16e926d674c213094009ca",
+              linkLabel: "Audit source commit",
+            },
+            {
+              href: "https://github.com/Celo-HaiTi/celoht-dapp/actions/runs/50549249576",
+              linkLabel: "Automated workflow run",
+            },
+          ],
         },
         {
-          category: "5. Community engagement documentation",
+          category: "09. Community assistance estimate",
           description:
             "The 472 guidance/accompaniment figure is a community reporting estimate. It excludes dApp users, verified wallet holders, customers, and transactions.",
+          date: "Internal community reporting through December 28, 2026",
           evidenceStatus: "Self-reported / internal record",
         },
         {
-          category: "6. Agent Network records",
+          category: "10. Agent Network cohort and year-end activity",
           description:
             "Initial cohort: 38 participants (23 Haiti, 15 diaspora). Year-end active contributors: 9 (1 Haiti, 1 Brazil, 3 Chile, 4 United States). Participation was voluntary and unpaid.",
+          date: "End of 2026",
           evidenceStatus: "Self-reported / internal record",
         },
         {
-          category: "7. Reforestation documentation",
+          category: "11. Léogâne nursery and original photographs",
           description:
-            "Our nursery was established and documented in June 2026. The original photographs show seedlings and prepared planting areas and are presented directly below the Tree Nursery subsection.",
-          evidenceStatus: "Verified repository evidence",
-        },
-        {
-          category: "7. Reforestation documentation",
-          description:
-            "Our pilot is in the Fifth Section of Palmiste-à-Vin. We are seeking financial support for irrigation intended to facilitate planting, water access, and support for local farmers.",
+            "The nursery was documented on June 11, 2026. The four original photographs show seedlings and prepared planting areas and appear directly below the Tree Nursery subsection.",
+          date: "June 11, 2026",
           evidenceStatus: "Self-reported / internal record",
+          href: "https://github.com/Celo-HaiTi/celoht-siteweb/commit/17bf207bd5cf7e5546581f6b67831c3d4540e547",
+          linkLabel: "Commit adding the four original photographs",
         },
         {
-          category: "7. Reforestation documentation",
+          category: "12. Palmiste-à-Vin pilot and irrigation needs",
+          description:
+            "Our internal project records place the pilot in Palmiste-à-Vin and identify irrigation as a need. Public pillar documentation describes the reforestation program as being in the design and pilot phase.",
+          evidenceStatus: "Self-reported / internal record",
+          href: "https://github.com/Celo-HaiTi/CeloHT/blob/main/reforestation.md",
+          linkLabel: "CeloHT reforestation documentation",
+        },
+        {
+          category: "13. Planned April 2027 planting activity",
           description:
             "We plan a planting activity on April 12, 2027 and aim to continue planting throughout 2027; these plans are not completed 2026 activities.",
           date: "Planned for April 12, 2027",
           evidenceStatus: "Self-reported / internal record",
         },
         {
-          category: "8. Academy content and academic-review status",
+          category: "14. Academy catalog and lesson-position counts",
           description:
             "Our source catalog contains 60 course entries across 12 categories. The audit recorded 3,640 lesson positions per language and 18,200 language-position entries across five languages; no course passed the complete content publication audit.",
           date: "December 20, 2026",
           evidenceStatus: "Self-reported / internal record",
           href: "https://github.com/Celo-HaiTi/celoht-dapp/blob/main/courses.ts",
           linkLabel: "Academy course catalog source",
+          relatedLinks: [
+            {
+              href: "https://github.com/Celo-HaiTi/celoht-dapp/blob/main/ACADEMY_COMPLETION_REPORT_2026-12-20.md",
+              linkLabel: "December 20 Academy completion report",
+            },
+            {
+              href: "https://github.com/Celo-HaiTi/celoht-dapp/actions/runs/50560744902",
+              linkLabel: "December 20 automated workflow run",
+            },
+          ],
         },
         {
-          category: "8. Academy content and academic-review status",
+          category: "15. Academy academic and translation review",
           description:
             "All 60 catalog entries are in_review and not_reviewed. The audit recorded no complete professional translations, professional reviews, or academically approved and published lesson pages.",
-          evidenceStatus: "Self-reported / internal record",
+          date: "December 20, 2026",
+          evidenceStatus: "Verified public evidence",
+          href: "https://github.com/Celo-HaiTi/celoht-dapp/blob/main/reports/ACADEMY_AUDIT_2026-12-20.md",
+          linkLabel: "December 20 Academy audit",
+          relatedLinks: [
+            {
+              href: "https://github.com/Celo-HaiTi/celoht-dapp/commit/7592bcdf888c9d91c0963ccbcc6d270703062d61",
+              linkLabel: "Academy audit source commit",
+            },
+            {
+              href: "https://github.com/Celo-HaiTi/celoht-dapp/actions/runs/50560744902",
+              linkLabel: "Academy automated workflow run",
+            },
+          ],
         },
         {
-          category: "9. Partnership documentation",
+          category: "16. FreClean prospective collaboration status",
           description:
             "FreClean is an independent business and a prospective strategic collaborator. We claim no executed partnership agreement or committed funding.",
           evidenceStatus: "Self-reported / internal record",
@@ -1550,16 +2167,16 @@ export function Report2026() {
           linkLabel: "CeloHT partnerships policy",
         },
         {
-          category: "9. Partnership documentation",
+          category: "17. FreClean business profile and founding date",
           description:
-            "FreClean is an independent Haiti-based cleaning services and household-care products business founded in Léogâne on April 16, 2025.",
-          date: "Founded April 16, 2025",
-          evidenceStatus: "Verified public evidence",
+            "FreClean's official website describes its cleaning and household-care business and its roots in Léogâne. The April 16, 2025 founding date comes from CeloHT's internal record.",
+          date: "April 16, 2025",
+          evidenceStatus: "Self-reported / internal record",
           href: "https://freclean.com/",
           linkLabel: "FreClean official website",
         },
         {
-          category: "10. Planned activities and future milestones",
+          category: "18. CeloHT future priorities",
           description:
             "The 2027 roadmap remains conditional: dApp reliability, backend follow-up, Sepolia verification, Academy review, responsible Agent Network development, and Léogâne reforestation work.",
           evidenceStatus: "Verified repository evidence",
@@ -1702,24 +2319,36 @@ export function Report2026() {
                               </strong>{" "}
                               {text(item.evidenceStatus, locale)}
                             </span>
-                            {item.href && (
+                            {[
+                              ...(item.href
+                                ? [
+                                    {
+                                      href: item.href,
+                                      linkLabel:
+                                        item.linkLabel ?? "View source",
+                                    },
+                                  ]
+                                : []),
+                              ...(item.relatedLinks ?? []),
+                            ].map((link) => (
                               <a
                                 className="font-semibold text-gold-300 underline decoration-gold-300/30 underline-offset-4 hover:text-gold-100"
-                                href={item.href}
+                                href={link.href}
+                                key={`${link.href}-${link.linkLabel}`}
                                 target={
-                                  item.href.startsWith("http")
+                                  link.href.startsWith("http")
                                     ? "_blank"
                                     : undefined
                                 }
                                 rel={
-                                  item.href.startsWith("http")
+                                  link.href.startsWith("http")
                                     ? "noopener noreferrer"
                                     : undefined
                                 }
                               >
-                                {text(item.linkLabel ?? "View source", locale)}
+                                {text(link.linkLabel, locale)}
                               </a>
-                            )}
+                            ))}
                           </div>
                         </div>
                       ))}

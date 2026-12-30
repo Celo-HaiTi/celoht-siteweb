@@ -40,6 +40,11 @@ const publicRoutes = [
   "/en/reforestation/plant-a-tree",
   "/research",
   "/roadmap",
+  "/reports/2026",
+  "/fr/rapports/2026",
+  "/ht/rapo/2026",
+  "/es/informes/2026",
+  "/pt/relatorios/2026",
   "/security",
   "/security/risks",
   "/support",
@@ -68,4 +73,42 @@ test.describe("Public route audit", () => {
       );
     });
   }
+
+  test("the 2026 report gallery loads without horizontal overflow", async ({
+    page,
+  }) => {
+    await page.goto("/reports/2026");
+    await expect(
+      page.getByRole("heading", {
+        level: 1,
+        name: "CeloHT 2026 Year-End Report: Building Digital Access, Education and Environmental Resilience from Haiti",
+      }),
+    ).toBeVisible();
+
+    const gallery = page.getByRole("group", {
+      name: "CeloHT nursery photo gallery",
+    });
+    await expect(gallery).toBeVisible();
+    await gallery.scrollIntoViewIfNeeded();
+
+    const images = gallery.locator('img[src*="nursery-"]');
+    await expect(images).toHaveCount(4);
+    await expect
+      .poll(() =>
+        images.evaluateAll((elements) =>
+          elements.map(
+            (element) =>
+              (element as HTMLImageElement).complete &&
+              (element as HTMLImageElement).naturalWidth > 0,
+          ),
+        ),
+      )
+      .toEqual([true, true, true, true]);
+
+    expect(
+      await page.evaluate(
+        () => document.documentElement.scrollWidth <= window.innerWidth,
+      ),
+    ).toBe(true);
+  });
 });
