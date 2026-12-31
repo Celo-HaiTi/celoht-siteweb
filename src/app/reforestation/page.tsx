@@ -1,3 +1,4 @@
+import { withPageSocialMetadata } from "@/lib/seo";
 import { LocalizedLink } from "@/components/LocalizedLink";
 import type { Metadata } from "next";
 
@@ -8,12 +9,12 @@ import { CTASection } from "@/components/CTASection";
 import { LocalizedText } from "@/components/LocalizedText";
 import { NurseryPhotoGallery } from "@/components/NurseryPhotoGallery";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withPageSocialMetadata({
   title: "Reforestation",
   description:
     "Community-led environmental restoration, tree planting support, evidence collection, verification, and transparent public reporting for long-term resilience.",
   alternates: { canonical: "/reforestation" },
-};
+});
 
 export default function ReforestationPage() {
   return (

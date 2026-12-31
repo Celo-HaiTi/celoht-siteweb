@@ -1,3 +1,4 @@
+import { withPageSocialMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import Image from "next/image";
 import { LocalizedLink } from "@/components/LocalizedLink";
@@ -8,12 +9,12 @@ import { Section } from "@/components/Section";
 import { LocalizedText } from "@/components/LocalizedText";
 import { assetPath } from "@/lib/constants";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withPageSocialMetadata({
   title: "Brand Identity",
   description:
     "CeloHT's public brand identity, logo usage, colors, and accurate project description.",
   alternates: { canonical: "/brand-identity" },
-};
+});
 
 export default function BrandIdentityPage() {
   return (

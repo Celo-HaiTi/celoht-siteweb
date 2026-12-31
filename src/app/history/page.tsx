@@ -1,14 +1,15 @@
+import { withPageSocialMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import { DocumentationArticle } from "@/components/DocumentationArticle";
 import { LocalizedText } from "@/components/LocalizedText";
 import { CorePageLocalizationBoundary } from "@/lib/translations-core-pages";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withPageSocialMetadata({
   title: "History",
   description:
     "The documented origin and development of the CeloHT initiative in Haiti.",
   alternates: { canonical: "/history" },
-};
+});
 
 export default function HistoryPage() {
   return (

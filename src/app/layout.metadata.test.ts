@@ -4,7 +4,7 @@ import path from "node:path";
 import { metadata } from "@/app/layout";
 
 describe("application metadata branding", () => {
-  const iconVersion = "20261229";
+  const iconVersion = "20261231";
 
   it("uses the official CeloHT logo and production URLs for browser and PWA assets", () => {
     const titleValue = metadata.title;
@@ -17,7 +17,9 @@ describe("application metadata branding", () => {
           ? String(titleValue.default)
           : "";
 
-    expect(resolvedTitle).toBe("CeloHT");
+    expect(resolvedTitle).toBe(
+      "CeloHT — Building the Future of Digital Access",
+    );
     expect(metadata.applicationName).toBe("CeloHT");
 
     const icons = metadata.icons as
@@ -41,6 +43,7 @@ describe("application metadata branding", () => {
         }),
         expect.objectContaining({
           url: `https://celoht.com/favicon.ico?v=${iconVersion}`,
+          sizes: "16x16 32x32 48x48 256x256",
         }),
       ]),
     );
@@ -67,6 +70,29 @@ describe("application metadata branding", () => {
     expect(manifest.icons.every((icon) => icon.src.includes(iconVersion))).toBe(
       true,
     );
-    expect(serviceWorker).toContain('const CACHE_NAME = "celoht-static-v9"');
+    expect(manifest.icons).toContainEqual(
+      expect.objectContaining({
+        src: `https://celoht.com/celoht-logo.png?v=${iconVersion}`,
+        sizes: "512x512",
+      }),
+    );
+    expect(serviceWorker).toContain('const CACHE_NAME = "celoht-static-v10"');
+  });
+
+  it("ships square CeloHT icon assets at Google-supported resolutions", () => {
+    const ico = readFileSync(path.resolve(process.cwd(), "public/favicon.ico"));
+    const icoCount = ico.readUInt16LE(4);
+    const icoSizes = Array.from({ length: icoCount }, (_, index) => {
+      const size = ico.readUInt8(6 + index * 16);
+      return size || 256;
+    });
+    const logo = readFileSync(
+      path.resolve(process.cwd(), "public/celoht-logo.png"),
+    );
+
+    expect(icoSizes).toContain(48);
+    expect(icoSizes).toContain(256);
+    expect(logo.readUInt32BE(16)).toBe(512);
+    expect(logo.readUInt32BE(20)).toBe(512);
   });
 });

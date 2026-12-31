@@ -1,3 +1,4 @@
+import { withPageSocialMetadata } from "@/lib/seo";
 import { LocalizedLink } from "@/components/LocalizedLink";
 import type { Metadata } from "next";
 import Image from "next/image";
@@ -9,12 +10,12 @@ import { CTASection } from "@/components/CTASection";
 import { assetPath } from "@/lib/constants";
 import { LocalizedText } from "@/components/LocalizedText";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withPageSocialMetadata({
   title: "Partners",
   description:
     "Who CeloHT works with: the Celo ecosystem, local Haitian organizations, educational institutions, and environmental partners.",
   alternates: { canonical: "/partners" },
-};
+});
 
 const categories = [
   {

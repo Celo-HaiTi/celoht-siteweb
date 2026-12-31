@@ -1,3 +1,4 @@
+import { withPageSocialMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import { Fragment } from "react";
 import { TechnicalBreadcrumbs as Breadcrumbs } from "@/lib/translations-technical-pages";
@@ -6,12 +7,12 @@ import { TechnicalCTASection as CTASection } from "@/lib/translations-technical-
 import { TechnicalPageHero as PageHero } from "@/lib/translations-technical-pages";
 import { TechnicalPageSection as Section } from "@/lib/translations-technical-pages";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withPageSocialMetadata({
   title: "Technology Architecture",
   description:
     "A plain-language explanation of how CeloHT connects education, wallets, community agents, and reforestation within the Celo ecosystem.",
   alternates: { canonical: "/technology/architecture" },
-};
+});
 
 const flow = [
   "Users",

@@ -1,3 +1,4 @@
+import { withPageSocialMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import { TechnicalBreadcrumbs as Breadcrumbs } from "@/lib/translations-technical-pages";
 import { TechnicalPageText } from "@/lib/translations-technical-pages";
@@ -5,12 +6,12 @@ import { TechnicalPageHero as PageHero } from "@/lib/translations-technical-page
 import { TechnicalPageSection as Section } from "@/lib/translations-technical-pages";
 import { TechnicalCTASection as CTASection } from "@/lib/translations-technical-pages";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withPageSocialMetadata({
   title: "Agent Network",
   description:
     "A planned, designed, and in-development community support network for local onboarding, education, digital payment assistance, and trusted service flows.",
   alternates: { canonical: "/agent-network" },
-};
+});
 
 const steps = [
   "Complete the full education program",

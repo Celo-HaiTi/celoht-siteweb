@@ -1,3 +1,4 @@
+import { withPageSocialMetadata } from "@/lib/seo";
 import { LocalizedLink } from "@/components/LocalizedLink";
 import type { Metadata } from "next";
 
@@ -7,11 +8,11 @@ import { Section } from "@/components/Section";
 import { LocalizedText } from "@/components/LocalizedText";
 import { CorePageLocalizationBoundary } from "@/lib/translations-core-pages";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withPageSocialMetadata({
   title: "Cookies",
   description: "CeloHT's cookie policy. We use no tracking cookies.",
   alternates: { canonical: "/cookies" },
-};
+});
 
 export default function CookiesPage() {
   return (

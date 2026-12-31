@@ -1,3 +1,4 @@
+import { withPageSocialMetadata } from "@/lib/seo";
 import { LocalizedLink } from "@/components/LocalizedLink";
 import type { Metadata } from "next";
 
@@ -8,12 +9,12 @@ import { CTASection } from "@/components/CTASection";
 import { LocalizedText } from "@/components/LocalizedText";
 import { CorePageLocalizationBoundary } from "@/lib/translations-core-pages";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withPageSocialMetadata({
   title: "About",
   description:
     "CeloHT is a community-driven, open-source initiative built on the Celo ecosystem. Here's who we are and, just as importantly, who we're not.",
   alternates: { canonical: "/about" },
-};
+});
 
 export default function AboutPage() {
   return (

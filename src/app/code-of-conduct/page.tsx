@@ -1,3 +1,4 @@
+import { withPageSocialMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { PageHero } from "@/components/PageHero";
@@ -5,11 +6,11 @@ import { Section } from "@/components/Section";
 import { LocalizedText } from "@/components/LocalizedText";
 import { CorePageLocalizationBoundary } from "@/lib/translations-core-pages";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withPageSocialMetadata({
   title: "Code of Conduct",
   description: "The community standards that apply across every CeloHT space.",
   alternates: { canonical: "/code-of-conduct" },
-};
+});
 
 export default function CodeOfConductPage() {
   return (

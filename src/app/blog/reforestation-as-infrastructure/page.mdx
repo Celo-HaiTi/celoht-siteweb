@@ -1,10 +1,15 @@
 import { LocalizedText } from "@/components/LocalizedText";
+import { BlogArticleStructuredData } from "@/components/BlogArticleStructuredData";
+import { withPageSocialMetadata } from "@/lib/seo";
 
-export const metadata = {
+export const metadata = withPageSocialMetadata({
   title: "Reforestation as Infrastructure, Not an Afterthought",
   description:
     "We treat land the same way we treat financial access: as infrastructure a community needs.",
-};
+  alternates: { canonical: "/blog/reforestation-as-infrastructure" },
+});
+
+<BlogArticleStructuredData slug="reforestation-as-infrastructure" />
 
 # <LocalizedText>Reforestation as Infrastructure, Not an Afterthought</LocalizedText>
 

@@ -1,15 +1,16 @@
+import { withPageSocialMetadata } from "@/lib/seo";
 import { LocalizedLink } from "@/components/LocalizedLink";
 import type { Metadata } from "next";
 
 import { TechnicalDocumentationArticle as DocumentationArticle } from "@/lib/translations-technical-pages";
 import { TechnicalPageText } from "@/lib/translations-technical-pages";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withPageSocialMetadata({
   title: "Funding Model",
   description:
     "CeloHT's published funding model, allocation principles, and long-term sustainability approach.",
   alternates: { canonical: "/funding" },
-};
+});
 
 export default function FundingPage() {
   return (

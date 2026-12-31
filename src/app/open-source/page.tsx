@@ -1,3 +1,4 @@
+import { absoluteSiteUrl, withPageSocialMetadata } from "@/lib/seo";
 import { LocalizedLink } from "@/components/LocalizedLink";
 import type { Metadata } from "next";
 import type { LucideIcon } from "lucide-react";
@@ -18,7 +19,6 @@ import { TechnicalPageText } from "@/lib/translations-technical-pages";
 import { TechnicalCTASection as CTASection } from "@/lib/translations-technical-pages";
 import { TechnicalPageHero as PageHero } from "@/lib/translations-technical-pages";
 import { TechnicalPageSection as Section } from "@/lib/translations-technical-pages";
-import { SITE_URL } from "@/lib/constants";
 import {
   openSourcePrinciples,
   whatWePublic,
@@ -34,7 +34,7 @@ import {
   getStatusLabel,
 } from "@/lib/open-source-professional";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withPageSocialMetadata({
   title:
     "CeloHT Open Source | Official Public Documentation & Transparency Center",
   description:
@@ -44,18 +44,22 @@ export const metadata: Metadata = {
     title: "CeloHT Open Source",
     description:
       "CeloHT's public code, documentation, governance, research, and infrastructure ecosystem.",
-    url: `${SITE_URL}/open-source/`,
+    url: absoluteSiteUrl("/open-source"),
     type: "website",
   },
-};
+});
 
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebPage",
   name: "CeloHT Open Source",
   description: metadata.description,
-  url: `${SITE_URL}/open-source/`,
-  isPartOf: { "@type": "WebSite", name: "CeloHT", url: `${SITE_URL}/` },
+  url: absoluteSiteUrl("/open-source"),
+  isPartOf: {
+    "@type": "WebSite",
+    name: "CeloHT",
+    url: absoluteSiteUrl("/"),
+  },
 };
 
 export default function OpenSourcePage() {

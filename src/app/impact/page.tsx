@@ -1,3 +1,4 @@
+import { withPageSocialMetadata } from "@/lib/seo";
 import { LocalizedLink } from "@/components/LocalizedLink";
 import type { Metadata } from "next";
 
@@ -8,12 +9,12 @@ import { TechnicalPageSection as Section } from "@/lib/translations-technical-pa
 import { StatGrid } from "@/components/StatGrid";
 import { TechnicalCTASection as CTASection } from "@/lib/translations-technical-pages";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withPageSocialMetadata({
   title: "Impact",
   description:
     "How CeloHT measures success across education, the agent network, and reforestation in concrete, verifiable terms.",
   alternates: { canonical: "/impact" },
-};
+});
 
 export default function ImpactPage() {
   return (

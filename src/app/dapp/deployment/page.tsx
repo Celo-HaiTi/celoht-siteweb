@@ -1,15 +1,16 @@
+import { withPageSocialMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import { TechnicalDocumentationArticle as DocumentationArticle } from "@/lib/translations-technical-pages";
 import { TechnicalPageText } from "@/lib/translations-technical-pages";
 import { LaunchDappButton } from "@/components/LaunchDappButton";
 import { GITHUB_CONTRACTS_URL } from "@/lib/constants";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withPageSocialMetadata({
   title: "DApp Deployment and Availability",
   description:
     "What CeloHT publishes about DApp availability, network context, and deployment status.",
   alternates: { canonical: "/dapp/deployment" },
-};
+});
 
 export default function DAppDeploymentPage() {
   return (

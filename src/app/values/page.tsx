@@ -1,14 +1,15 @@
+import { withPageSocialMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import { DocumentationArticle } from "@/components/DocumentationArticle";
 import { LocalizedText } from "@/components/LocalizedText";
 import { CorePageLocalizationBoundary } from "@/lib/translations-core-pages";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withPageSocialMetadata({
   title: "Values",
   description:
     "The principles that guide CeloHT's education, technology, governance, and community work.",
   alternates: { canonical: "/values" },
-};
+});
 
 export default function ValuesPage() {
   return (

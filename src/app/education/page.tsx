@@ -1,3 +1,4 @@
+import { withPageSocialMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import { TechnicalBreadcrumbs as Breadcrumbs } from "@/lib/translations-technical-pages";
 import { TechnicalPageText } from "@/lib/translations-technical-pages";
@@ -6,12 +7,12 @@ import { TechnicalPageSection as Section } from "@/lib/translations-technical-pa
 import { TechnicalCTASection as CTASection } from "@/lib/translations-technical-pages";
 import { CelohtAcademyImage } from "@/components/CelohtAcademyImage";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withPageSocialMetadata({
   title: "Education",
   description:
     "Financial literacy, Web3 education, wallet safety, and practical Celo learning for communities building digital confidence and responsible financial access.",
   alternates: { canonical: "/education" },
-};
+});
 
 const modules = [
   {

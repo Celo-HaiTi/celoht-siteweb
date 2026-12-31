@@ -1,3 +1,4 @@
+import { withPageSocialMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { PageHero } from "@/components/PageHero";
@@ -6,11 +7,11 @@ import { CTASection } from "@/components/CTASection";
 import { DISCORD_URL } from "@/lib/constants";
 import { LocalizedText } from "@/components/LocalizedText";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withPageSocialMetadata({
   title: "News",
   description: "Announcements and updates from CeloHT.",
   alternates: { canonical: "/news" },
-};
+});
 
 type NewsPost = {
   date: string;

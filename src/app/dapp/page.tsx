@@ -1,3 +1,4 @@
+import { withPageSocialMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import { TechnicalBreadcrumbs as Breadcrumbs } from "@/lib/translations-technical-pages";
 import { TechnicalPageText } from "@/lib/translations-technical-pages";
@@ -7,12 +8,12 @@ import { TechnicalPageHero as PageHero } from "@/lib/translations-technical-page
 import { TechnicalPageSection as Section } from "@/lib/translations-technical-pages";
 import { DAPP_URL } from "@/lib/constants";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withPageSocialMetadata({
   title: "CeloHT DApp",
   description:
     "The CeloHT DApp is the product layer for digital payments, learning, agent support, donations, and community participation on Celo.",
   alternates: { canonical: "/dapp" },
-};
+});
 
 const features = [
   {

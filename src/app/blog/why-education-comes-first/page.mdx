@@ -1,10 +1,15 @@
 import { LocalizedText } from "@/components/LocalizedText";
+import { BlogArticleStructuredData } from "@/components/BlogArticleStructuredData";
+import { withPageSocialMetadata } from "@/lib/seo";
 
-export const metadata = {
+export const metadata = withPageSocialMetadata({
   title: "Why Education Comes First",
   description:
     "Handing someone a financial tool without the education to go with it isn't opportunity. It's a risk.",
-};
+  alternates: { canonical: "/blog/why-education-comes-first" },
+});
+
+<BlogArticleStructuredData slug="why-education-comes-first" />
 
 # <LocalizedText>Why Education Comes First</LocalizedText>
 

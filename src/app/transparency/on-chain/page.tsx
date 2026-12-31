@@ -1,3 +1,4 @@
+import { withPageSocialMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import { TechnicalBreadcrumbs as Breadcrumbs } from "@/lib/translations-technical-pages";
 import { TechnicalPageText } from "@/lib/translations-technical-pages";
@@ -5,12 +6,12 @@ import { TechnicalCTASection as CTASection } from "@/lib/translations-technical-
 import { TechnicalPageHero as PageHero } from "@/lib/translations-technical-pages";
 import { TechnicalPageSection as Section } from "@/lib/translations-technical-pages";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withPageSocialMetadata({
   title: "On-chain Transparency",
   description:
     "What CeloHT can verify on-chain and how public blockchain records support auditability and trust.",
   alternates: { canonical: "/transparency/on-chain" },
-};
+});
 
 const topics = [
   "Smart contract deployment and verification where confirmed",

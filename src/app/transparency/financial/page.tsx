@@ -1,3 +1,4 @@
+import { withPageSocialMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import { TechnicalBreadcrumbs as Breadcrumbs } from "@/lib/translations-technical-pages";
 import { TechnicalPageText } from "@/lib/translations-technical-pages";
@@ -5,12 +6,12 @@ import { TechnicalCTASection as CTASection } from "@/lib/translations-technical-
 import { TechnicalPageHero as PageHero } from "@/lib/translations-technical-pages";
 import { TechnicalPageSection as Section } from "@/lib/translations-technical-pages";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withPageSocialMetadata({
   title: "Financial Transparency",
   description:
     "How CeloHT explains its funding model, donation flows, allocation, and public accountability without exposing sensitive private information.",
   alternates: { canonical: "/transparency/financial" },
-};
+});
 
 const topics = [
   "Funding model and grant or partnership support",

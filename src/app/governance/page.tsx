@@ -1,3 +1,4 @@
+import { withPageSocialMetadata } from "@/lib/seo";
 import { LocalizedLink } from "@/components/LocalizedLink";
 import type { Metadata } from "next";
 
@@ -9,12 +10,12 @@ import { GITHUB_GOVERNANCE_URL } from "@/lib/constants";
 import { LocalizedText } from "@/components/LocalizedText";
 import { CorePageLocalizationBoundary } from "@/lib/translations-core-pages";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withPageSocialMetadata({
   title: "Governance",
   description:
     "How CeloHT is governed today, and how that model is designed to evolve toward more decentralized community governance.",
   alternates: { canonical: "/governance" },
-};
+});
 
 export default function GovernancePage() {
   return (

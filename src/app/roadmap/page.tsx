@@ -1,3 +1,4 @@
+import { withPageSocialMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { PageHero } from "@/components/PageHero";
@@ -6,12 +7,12 @@ import { CTASection } from "@/components/CTASection";
 import { LocalizedLink } from "@/components/LocalizedLink";
 import { LocalizedText } from "@/components/LocalizedText";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withPageSocialMetadata({
   title: "2027 Roadmap",
   description:
     "CeloHT's 2027 priorities for testnet reliability, Academy development, community testing, the Agent Network, and the Léogâne reforestation pilot.",
   alternates: { canonical: "/roadmap" },
-};
+});
 
 const priorities = [
   {

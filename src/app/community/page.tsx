@@ -1,3 +1,4 @@
+import { withPageSocialMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { PageHero } from "@/components/PageHero";
@@ -7,12 +8,12 @@ import { DISCORD_URL } from "@/lib/constants";
 import { LocalizedText } from "@/components/LocalizedText";
 import { CorePageLocalizationBoundary } from "@/lib/translations-core-pages";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withPageSocialMetadata({
   title: "Community",
   description:
     "Ways to get involved with CeloHT as a learner, a community agent, or simply someone following along.",
   alternates: { canonical: "/community" },
-};
+});
 
 const paths = [
   {

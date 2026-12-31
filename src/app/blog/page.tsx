@@ -1,3 +1,4 @@
+import { withPageSocialMetadata } from "@/lib/seo";
 import { LocalizedLink } from "@/components/LocalizedLink";
 import type { Metadata } from "next";
 
@@ -7,12 +8,12 @@ import { Section } from "@/components/Section";
 import { blogPosts } from "@/lib/blog";
 import { LocalizedText } from "@/components/LocalizedText";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withPageSocialMetadata({
   title: "Blog",
   description:
     "Longer-form posts from the CeloHT team on our mission, technology, and programs.",
   alternates: { canonical: "/blog" },
-};
+});
 
 export default function BlogIndexPage() {
   return (

@@ -1,3 +1,4 @@
+import { withPageSocialMetadata } from "@/lib/seo";
 import { LocalizedLink } from "@/components/LocalizedLink";
 import type { Metadata } from "next";
 
@@ -7,12 +8,12 @@ import { Section } from "@/components/Section";
 import { LocalizedText } from "@/components/LocalizedText";
 import { CorePageLocalizationBoundary } from "@/lib/translations-core-pages";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withPageSocialMetadata({
   title: "Support",
   description:
     "How to get help with CeloHT, including general questions, bug reports, and security issues.",
   alternates: { canonical: "/support" },
-};
+});
 
 const channels = [
   { purpose: "General questions", contact: "hello@celoht.com" },

@@ -1,3 +1,4 @@
+import { withPageSocialMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { PageHero } from "@/components/PageHero";
@@ -6,12 +7,12 @@ import { CTASection } from "@/components/CTASection";
 import { LocalizedText } from "@/components/LocalizedText";
 import { CorePageLocalizationBoundary } from "@/lib/translations-core-pages";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withPageSocialMetadata({
   title: "Vision",
   description:
     "A Haiti, and eventually a wider Caribbean, where distance from a bank branch no longer decides financial access and growth doesn't come at the environment's expense.",
   alternates: { canonical: "/vision" },
-};
+});
 
 export default function VisionPage() {
   return (

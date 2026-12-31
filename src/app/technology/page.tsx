@@ -1,3 +1,4 @@
+import { withPageSocialMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import Image from "next/image";
 import {
@@ -15,12 +16,12 @@ import { TechnicalCTASection as CTASection } from "@/lib/translations-technical-
 import { WalletConnectivitySection } from "@/components/WalletConnectivitySection";
 import { assetPath } from "@/lib/constants";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withPageSocialMetadata({
   title: "Technology",
   description:
     "How CeloHT uses Celo, CELO, USDm, Valora, MiniPay, and WalletConnect as wallet and payment infrastructure we build on, not products we own.",
   alternates: { canonical: "/technology" },
-};
+});
 
 type TechnologyCard = {
   title: string;

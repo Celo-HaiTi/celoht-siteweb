@@ -1,15 +1,16 @@
+import { withPageSocialMetadata } from "@/lib/seo";
 import { LocalizedLink } from "@/components/LocalizedLink";
 import type { Metadata } from "next";
 
 import { TechnicalDocumentationArticle as DocumentationArticle } from "@/lib/translations-technical-pages";
 import { TechnicalPageText } from "@/lib/translations-technical-pages";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withPageSocialMetadata({
   title: "Risks and Protections",
   description:
     "The main user, wallet, smart-contract, and adoption risks CeloHT documents and the protections around them.",
   alternates: { canonical: "/security/risks" },
-};
+});
 
 export default function RisksAndProtectionsPage() {
   return (

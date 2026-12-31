@@ -1,3 +1,4 @@
+import { withPageSocialMetadata } from "@/lib/seo";
 import { LocalizedLink } from "@/components/LocalizedLink";
 import type { Metadata } from "next";
 
@@ -7,12 +8,12 @@ import { PageHero } from "@/components/PageHero";
 import { Section } from "@/components/Section";
 import { LocalizedText } from "@/components/LocalizedText";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withPageSocialMetadata({
   title: "Documentation",
   description:
     "Official CeloHT documentation for everyone and community members, written for comprehension before technical exploration.",
   alternates: { canonical: "/docs" },
-};
+});
 
 const audiences = [
   {

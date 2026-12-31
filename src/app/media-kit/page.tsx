@@ -1,3 +1,4 @@
+import { withPageSocialMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import Image from "next/image";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
@@ -6,12 +7,12 @@ import { Section } from "@/components/Section";
 import { LocalizedText } from "@/components/LocalizedText";
 import { assetPath } from "@/lib/constants";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withPageSocialMetadata({
   title: "Media Kit",
   description:
     "Downloadable CeloHT logo in PNG and WebP formats, brand colors, and standard descriptions for press and content creators.",
   alternates: { canonical: "/media-kit" },
-};
+});
 
 export default function MediaKitPage() {
   return (

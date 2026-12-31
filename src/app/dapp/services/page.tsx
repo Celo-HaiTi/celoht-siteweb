@@ -1,13 +1,14 @@
+import { withPageSocialMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import { TechnicalDocumentationArticle as DocumentationArticle } from "@/lib/translations-technical-pages";
 import { TechnicalPageText } from "@/lib/translations-technical-pages";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withPageSocialMetadata({
   title: "DApp Services",
   description:
     "The documented CeloHT DApp services for learning, wallet access, payments, agents, donations, and impact.",
   alternates: { canonical: "/dapp/services" },
-};
+});
 
 export default function DAppServicesPage() {
   return (

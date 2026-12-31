@@ -1,3 +1,4 @@
+import { withPageSocialMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { CTASection } from "@/components/CTASection";
@@ -5,12 +6,12 @@ import { PageHero } from "@/components/PageHero";
 import { Section } from "@/components/Section";
 import { LocalizedText } from "@/components/LocalizedText";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withPageSocialMetadata({
   title: "Research",
   description:
     "CeloHT research, reports, RFCs, and technical studies on financial inclusion, education, reforestation, and community infrastructure.",
   alternates: { canonical: "/research" },
-};
+});
 
 const studies = [
   {

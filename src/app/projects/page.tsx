@@ -1,3 +1,4 @@
+import { withPageSocialMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import { ArrowUpRight } from "lucide-react";
 import { TechnicalBreadcrumbs as Breadcrumbs } from "@/lib/translations-technical-pages";
@@ -8,12 +9,12 @@ import { TechnicalPageSection as Section } from "@/lib/translations-technical-pa
 import { getStatusLabel, publicProjects } from "@/lib/open-source-professional";
 import { GITHUB_ORG_URL } from "@/lib/constants";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withPageSocialMetadata({
   title: "Projects & Public Infrastructure",
   description:
     "Explore the public repositories and infrastructure that make up the CeloHT open-source ecosystem.",
   alternates: { canonical: "/projects" },
-};
+});
 
 const categories = [
   "Core & Public Layer",

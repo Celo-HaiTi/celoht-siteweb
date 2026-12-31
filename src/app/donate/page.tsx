@@ -1,3 +1,4 @@
+import { withPageSocialMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { PageHero } from "@/components/PageHero";
@@ -6,12 +7,12 @@ import { CTASection } from "@/components/CTASection";
 import { DAPP_URL } from "@/lib/constants";
 import { LocalizedText } from "@/components/LocalizedText";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withPageSocialMetadata({
   title: "Donate",
   description:
     "Support CeloHT's work directly through the dApp's donation flow without intermediary custody of funds.",
   alternates: { canonical: "/donate" },
-};
+});
 
 export default function DonatePage() {
   return (

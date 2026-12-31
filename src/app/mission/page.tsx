@@ -1,3 +1,4 @@
+import { withPageSocialMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { PageHero } from "@/components/PageHero";
@@ -8,12 +9,12 @@ import { BookOpen, Handshake, Leaf } from "lucide-react";
 import { CorePageLocalizationBoundary } from "@/lib/translations-core-pages";
 import { LocalizedText } from "@/components/LocalizedText";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withPageSocialMetadata({
   title: "Mission",
   description:
     "Expand financial inclusion through education, a decentralized network of community agents, and environmental reforestation, all built on the Celo ecosystem.",
   alternates: { canonical: "/mission" },
-};
+});
 
 export default function MissionPage() {
   return (

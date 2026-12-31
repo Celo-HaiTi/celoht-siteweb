@@ -6,9 +6,8 @@ import {
   isLocale,
   locales,
   routeSlugs,
-  translateText,
 } from "@/lib/i18n";
-import { searchIndex } from "@/lib/nav";
+import { localizedPageMetadata } from "@/lib/localized-seo";
 
 import HomePage from "@/app/page";
 import AboutPage from "@/app/about/page";
@@ -131,14 +130,6 @@ export function generateStaticParams() {
   );
 }
 
-const localizedDescriptions = {
-  en: "CeloHT is an open-source Web3 initiative rooted in Haiti, focused on financial inclusion, education, and practical digital access.",
-  fr: "CeloHT est une initiative Web3 open source ancrée en Haïti, axée sur l’inclusion financière, l’éducation et l’accès numérique concret.",
-  ht: "CeloHT se yon inisyativ Web3 sous louvri ki soti an Ayiti, ki konsantre sou enklizyon finansye, edikasyon ak aksè dijital pratik.",
-  es: "CeloHT es una iniciativa Web3 de código abierto arraigada en Haití, centrada en la inclusión financiera, la educación y el acceso digital práctico.",
-  pt: "CeloHT é uma iniciativa Web3 de código aberto baseada no Haiti, voltada à inclusão financeira, à educação e ao acesso digital prático.",
-} as const;
-
 export async function generateMetadata({
   params,
 }: {
@@ -146,30 +137,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale, slug } = await params;
   if (!isLocale(locale)) return {};
-
-  const routeKey = getLocalizedRouteKey(slug?.join("/") ?? "", locale);
-  const englishSlug =
-    routeKey === undefined ? undefined : routeSlugs[routeKey].en;
-  const routePath = englishSlug ? `/${englishSlug}` : "/";
-  const searchResult =
-    routeKey === undefined
-      ? undefined
-      : searchIndex.find((item) => {
-          const itemPath =
-            item.href.replace(/^\/en(?=\/)/, "").replace(/\/$/, "") || "/";
-          return itemPath === routePath;
-        });
-  const sourceTitle =
-    searchResult?.label ?? (routeKey?.startsWith("blog/") ? "Blog" : "CeloHT");
-  const title = translateText(sourceTitle, locale);
-  const description = localizedDescriptions[locale];
-
-  return {
-    title,
-    description,
-    openGraph: { title, description },
-    twitter: { title, description },
-  };
+  return localizedPageMetadata(locale, slug);
 }
 
 export default async function LocalizedPage({

@@ -1,3 +1,4 @@
+import { withPageSocialMetadata } from "@/lib/seo";
 import { LocalizedLink } from "@/components/LocalizedLink";
 import type { LucideIcon } from "lucide-react";
 import type { ReactNode } from "react";
@@ -27,12 +28,12 @@ import { TechnicalPageHero as PageHero } from "@/lib/translations-technical-page
 import { TechnicalPageSection as Section } from "@/lib/translations-technical-pages";
 import { GITHUB_CONTRACTS_URL } from "@/lib/constants";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withPageSocialMetadata({
   title: "CeloHT Smart Contracts | Programmable Blockchain Infrastructure",
   description:
     "Explore the CeloHT smart-contract architecture for programmable payments, agents, education, donations, reforestation, governance, and measurable impact on the Celo ecosystem.",
   alternates: { canonical: "/technology/smart-contracts" },
-};
+});
 
 type ArchitectureItem = {
   title: string;

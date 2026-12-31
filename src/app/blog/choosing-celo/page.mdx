@@ -1,10 +1,15 @@
 import { LocalizedText } from "@/components/LocalizedText";
+import { BlogArticleStructuredData } from "@/components/BlogArticleStructuredData";
+import { withPageSocialMetadata } from "@/lib/seo";
 
-export const metadata = {
+export const metadata = withPageSocialMetadata({
   title: "Why We Chose Celo",
   description:
     "Mobile-first design, low transaction fees, and a stablecoin built for everyday use.",
-};
+  alternates: { canonical: "/blog/choosing-celo" },
+});
+
+<BlogArticleStructuredData slug="choosing-celo" />
 
 # <LocalizedText>Why We Chose Celo</LocalizedText>
 

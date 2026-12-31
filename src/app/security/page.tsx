@@ -1,3 +1,4 @@
+import { withPageSocialMetadata } from "@/lib/seo";
 import { LocalizedLink } from "@/components/LocalizedLink";
 import type { Metadata } from "next";
 
@@ -6,12 +7,12 @@ import { TechnicalPageText } from "@/lib/translations-technical-pages";
 import { TechnicalPageHero as PageHero } from "@/lib/translations-technical-pages";
 import { TechnicalPageSection as Section } from "@/lib/translations-technical-pages";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withPageSocialMetadata({
   title: "Security",
   description:
     "How to report a vulnerability, and the security practices behind CeloHT's repositories.",
   alternates: { canonical: "/security" },
-};
+});
 
 export default function SecurityPage() {
   return (

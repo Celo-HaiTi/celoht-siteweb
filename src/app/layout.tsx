@@ -6,8 +6,9 @@ import { SkipLink } from "@/components/SkipLink";
 import { ServiceWorkerRegistration } from "@/components/ServiceWorkerRegistration";
 import { LocaleDocument } from "@/components/LocaleDocument";
 import { SITE_URL } from "@/lib/constants";
+import { absoluteSiteUrl } from "@/lib/seo";
 
-const iconVersion = "20261229";
+const iconVersion = "20261231";
 const absoluteIcon = (path: string, size?: string) => {
   const url = new URL(path, SITE_URL);
   if (size) return `${url.toString()}?v=${iconVersion}&s=${size}`;
@@ -18,11 +19,11 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   applicationName: "CeloHT",
   title: {
-    default: "CeloHT",
+    default: "CeloHT — Building the Future of Digital Access",
     template: "%s | CeloHT",
   },
   description:
-    "CeloHT is an open-source Web3 initiative rooted in Haiti, focused on financial inclusion, blockchain education, digital payments, and practical real-world access within the Celo ecosystem.",
+    "Celo-HaiTi (CeloHT) advances digital access through open technology, building practical tools for education, financial access, and community participation.",
   keywords: [
     "CeloHT",
     "Celo",
@@ -38,27 +39,26 @@ export const metadata: Metadata = {
   manifest: absoluteIcon("/manifest.json"),
   openGraph: {
     type: "website",
-    url: SITE_URL,
+    url: absoluteSiteUrl("/"),
     siteName: "CeloHT",
-    title: "CeloHT",
+    title: "CeloHT — Building the Future of Digital Access",
     description:
-      "An open-source Web3 initiative rooted in Haiti, focused on financial inclusion, blockchain education, digital payments, and practical real-world access within the Celo ecosystem.",
+      "Celo-HaiTi advances digital access through open technology, building practical tools for education, financial access, and community participation.",
     images: [
       {
-        url: absoluteIcon("/og-image.svg"),
-        width: 1200,
-        height: 630,
-        alt: "CeloHT",
+        url: absoluteIcon("/celoht-logo.png", "512x512"),
+        width: 512,
+        height: 512,
+        alt: "Official CeloHT logo",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    site: "@celoht",
-    title: "CeloHT",
+    title: "CeloHT — Building the Future of Digital Access",
     description:
-      "CeloHT is an open-source Web3 initiative rooted in Haiti, focused on access, education, and practical digital infrastructure.",
-    images: [absoluteIcon("/og-image.svg")],
+      "Celo-HaiTi advances digital access through open technology, building practical tools for education, financial access, and community participation.",
+    images: [absoluteIcon("/celoht-logo.png", "512x512")],
   },
   icons: {
     icon: [
@@ -75,12 +75,13 @@ export const metadata: Metadata = {
       {
         url: absoluteIcon("/favicon.ico"),
         type: "image/x-icon",
+        sizes: "16x16 32x32 48x48 256x256",
       },
     ],
     apple: absoluteIcon("/apple-touch-icon.png", "180x180"),
     shortcut: absoluteIcon("/favicon-32x32.png", "32x32"),
   },
-  alternates: { canonical: SITE_URL },
+  alternates: { canonical: absoluteSiteUrl("/") },
 };
 
 export const viewport: Viewport = {

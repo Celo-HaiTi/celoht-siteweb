@@ -3,7 +3,7 @@
 // stale-while-revalidate for HTML pages, so repeat visits render immediately
 // without leaving content stale silently. This is intentionally conservative: it does not
 // pre-cache every route, and it never intercepts POST/API-style requests.
-const CACHE_NAME = "celoht-static-v9";
+const CACHE_NAME = "celoht-static-v10";
 const BASE_PATH = new URL("./", self.registration.scope).pathname;
 const OFFLINE_PAGE = `${BASE_PATH}404.html`;
 const BRAND_ASSETS = [

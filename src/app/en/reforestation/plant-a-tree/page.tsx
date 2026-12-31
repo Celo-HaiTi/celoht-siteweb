@@ -1,28 +1,41 @@
 import type { Metadata } from "next";
 import { TreePlantingGuide } from "@/components/TreePlantingGuide";
-import { SITE_URL, assetPath } from "@/lib/constants";
+import {
+  absoluteSiteUrl,
+  localizedLanguageAlternates,
+  withPageSocialMetadata,
+} from "@/lib/seo";
 
-export const metadata: Metadata = {
+const route = "/en/reforestation/plant-a-tree";
+
+export const metadata: Metadata = withPageSocialMetadata({
   title: "How to Plant and Grow a Tree",
   description:
     "A practical guide to choosing, planting, protecting, and monitoring a young tree through establishment.",
   alternates: {
-    canonical: "/en/reforestation/plant-a-tree",
-    languages: {
-      en: `${SITE_URL}/en/reforestation/plant-a-tree/`,
-      "x-default": `${SITE_URL}/en/reforestation/plant-a-tree/`,
-    },
+    canonical: absoluteSiteUrl(route),
+    languages: localizedLanguageAlternates(route),
   },
   openGraph: {
     title: "How to Plant and Grow a Tree",
     description:
       "A practical guide to planting, protecting, and monitoring a young tree.",
-    url: `${SITE_URL}/en/reforestation/plant-a-tree/`,
+    url: absoluteSiteUrl(route),
     images: [
-      { url: assetPath("/og-image.svg"), alt: "CeloHT reforestation guide" },
+      {
+        url: absoluteSiteUrl("/celoht-logo.png", false),
+        alt: "Official CeloHT logo",
+      },
     ],
   },
-};
+  twitter: {
+    card: "summary_large_image",
+    title: "How to Plant and Grow a Tree",
+    description:
+      "A practical guide to planting, protecting, and monitoring a young tree.",
+    images: [absoluteSiteUrl("/celoht-logo.png", false)],
+  },
+});
 
 export default function PlantATreePage() {
   return <TreePlantingGuide />;

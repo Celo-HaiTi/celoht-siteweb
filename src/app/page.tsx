@@ -18,36 +18,72 @@ import {
 import { Hero } from "@/components/Hero";
 import { Section } from "@/components/Section";
 import { StatGrid } from "@/components/StatGrid";
-import {
-  assetPath,
-  GITHUB_ORG_URL,
-  INSTAGRAM_URL,
-  MEDIUM_URL,
-  SITE_URL,
-  TIKTOK_URL,
-  DAPP_URL,
-} from "@/lib/constants";
+import { assetPath, GITHUB_ORG_URL, DAPP_URL } from "@/lib/constants";
+import { absoluteSiteUrl } from "@/lib/seo";
 import { publicProjects } from "@/lib/open-source-professional";
 import { LocalizedText } from "@/components/LocalizedText";
 import { LocalizedLink } from "@/components/LocalizedLink";
 import { LocalizedNav } from "@/components/LocalizedNav";
 
 export const metadata: Metadata = {
-  title: "CeloHT | Open-source, Haiti-rooted digital work",
+  title: "Building the Future of Digital Access",
   description:
-    "CeloHT is an open-source initiative rooted in Haiti. We work on education, financial access, community participation, and practical use of digital tools.",
+    "Celo-HaiTi advances digital access through open technology, building practical tools for education, financial access, and community participation.",
   alternates: { canonical: "/" },
+  openGraph: {
+    title: "Building the Future of Digital Access | CeloHT",
+    description:
+      "Celo-HaiTi advances digital access through open technology, building practical tools for education, financial access, and community participation.",
+    url: absoluteSiteUrl("/"),
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Building the Future of Digital Access | CeloHT",
+    description:
+      "Celo-HaiTi advances digital access through open technology, building practical tools for education, financial access, and community participation.",
+  },
 };
 
+const siteUrl = absoluteSiteUrl("/");
+const organizationId = `${siteUrl}#organization`;
+const websiteId = `${siteUrl}#website`;
 const jsonLd = {
   "@context": "https://schema.org",
-  "@type": "Organization",
-  name: "CeloHT",
-  url: SITE_URL,
-  logo: `${SITE_URL}${assetPath("/celoht-logo.png")}`,
-  description:
-    "An open-source initiative rooted in Haiti. CeloHT works on education, financial access, community participation, and practical use of digital tools.",
-  sameAs: [SITE_URL, GITHUB_ORG_URL, INSTAGRAM_URL, TIKTOK_URL, MEDIUM_URL],
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": organizationId,
+      name: "Celo-HaiTi",
+      alternateName: "CeloHT",
+      url: siteUrl,
+      slogan: "Advancing Digital Access Through Open Technology.",
+      description:
+        "Celo-HaiTi advances digital access through open technology, building practical tools for education, financial access, and community participation.",
+      logo: {
+        "@type": "ImageObject",
+        url: absoluteSiteUrl("/celoht-logo.png", false),
+      },
+      sameAs: [GITHUB_ORG_URL],
+    },
+    {
+      "@type": "WebSite",
+      "@id": websiteId,
+      url: siteUrl,
+      name: "CeloHT",
+      publisher: { "@id": organizationId },
+      inLanguage: ["en", "fr", "ht", "es", "pt-BR"],
+    },
+    {
+      "@type": "WebPage",
+      "@id": `${siteUrl}#webpage`,
+      url: siteUrl,
+      name: "Building the Future of Digital Access | CeloHT",
+      description: metadata.description,
+      isPartOf: { "@id": websiteId },
+      about: { "@id": organizationId },
+      inLanguage: "en",
+    },
+  ],
 };
 
 const ecosystemPaths = [

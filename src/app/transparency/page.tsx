@@ -1,3 +1,4 @@
+import { withPageSocialMetadata } from "@/lib/seo";
 import { LocalizedLink } from "@/components/LocalizedLink";
 import type { Metadata } from "next";
 
@@ -8,12 +9,12 @@ import { TechnicalPageSection as Section } from "@/lib/translations-technical-pa
 import { TechnicalCTASection as CTASection } from "@/lib/translations-technical-pages";
 import { GITHUB_ORG_URL } from "@/lib/constants";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withPageSocialMetadata({
   title: "Transparency",
   description:
     "How CeloHT documents decisions, reports progress, and keeps its governance and finances auditable.",
   alternates: { canonical: "/transparency" },
-};
+});
 
 export default function TransparencyPage() {
   return (

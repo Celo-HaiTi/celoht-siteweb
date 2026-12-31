@@ -5,6 +5,13 @@ const root = process.cwd();
 const outputRoot = resolve(root, "out");
 const sourceRoot = resolve(root, "src/app");
 const locales = ["en", "fr", "ht", "es", "pt"];
+const localeHtml = {
+  en: "en",
+  fr: "fr",
+  ht: "ht",
+  es: "es",
+  pt: "pt-BR",
+};
 const localizedRoutes = JSON.parse(
   readFileSync(resolve(root, "src/lib/localized-routes.json"), "utf8"),
 );
@@ -20,6 +27,17 @@ function pageFiles(directory) {
       return entry.name === "[locale]" ? [] : pageFiles(path);
     }
     return /\/page\.(tsx|mdx)$/.test(path) ? [path] : [];
+  });
+}
+
+function htmlFiles(directory) {
+  return readdirSync(directory, { withFileTypes: true }).flatMap((entry) => {
+    const path = join(directory, entry.name);
+    return entry.isDirectory()
+      ? htmlFiles(path)
+      : entry.name.endsWith(".html")
+        ? [path]
+        : [];
   });
 }
 
@@ -45,6 +63,13 @@ for (const locale of locales) {
     statSync(directory, { throwIfNoEntry: false })?.isDirectory(),
     `missing output for ${locale}`,
   );
+  for (const htmlFile of htmlFiles(directory)) {
+    const html = readFileSync(htmlFile, "utf8");
+    assert(
+      html.includes(`<html lang="${localeHtml[locale]}"`),
+      `${relative(outputRoot, htmlFile)} has an incorrect document language`,
+    );
+  }
   const routes = routePaths(directory).sort();
   const translatedRoutes = Object.entries(localizedRoutes).map(
     ([source, translations]) => {
