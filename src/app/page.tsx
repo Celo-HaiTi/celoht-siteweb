@@ -26,19 +26,19 @@ import { LocalizedLink } from "@/components/LocalizedLink";
 import { LocalizedNav } from "@/components/LocalizedNav";
 
 export const metadata: Metadata = {
-  title: "Building the Future of Digital Access | CeloHT",
+  title: "Advancing Digital Access Through Open Technology | CeloHT",
   description:
     "Celo-HaiTi advances digital access through open technology, building practical tools for education, financial access, and community participation.",
   alternates: { canonical: "/" },
   openGraph: {
-    title: "Building the Future of Digital Access | CeloHT",
+    title: "Advancing Digital Access Through Open Technology | CeloHT",
     description:
       "Celo-HaiTi advances digital access through open technology, building practical tools for education, financial access, and community participation.",
     url: absoluteSiteUrl("/"),
   },
   twitter: {
     card: "summary_large_image",
-    title: "Building the Future of Digital Access | CeloHT",
+    title: "Advancing Digital Access Through Open Technology | CeloHT",
     description:
       "Celo-HaiTi advances digital access through open technology, building practical tools for education, financial access, and community participation.",
   },
@@ -77,7 +77,7 @@ const jsonLd = {
       "@type": "WebPage",
       "@id": `${siteUrl}#webpage`,
       url: siteUrl,
-      name: "Building the Future of Digital Access | CeloHT",
+      name: "Advancing Digital Access Through Open Technology | CeloHT",
       description: metadata.description,
       isPartOf: { "@id": websiteId },
       about: { "@id": organizationId },
