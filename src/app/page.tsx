@@ -26,7 +26,7 @@ import { LocalizedLink } from "@/components/LocalizedLink";
 import { LocalizedNav } from "@/components/LocalizedNav";
 
 export const metadata: Metadata = {
-  title: "Building the Future of Digital Access",
+  title: "Building the Future of Digital Access | CeloHT",
   description:
     "Celo-HaiTi advances digital access through open technology, building practical tools for education, financial access, and community participation.",
   alternates: { canonical: "/" },
