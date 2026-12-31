@@ -3,9 +3,11 @@ import { test, expect } from "@playwright/test";
 test.describe("Primary navigation", () => {
   test("home page loads with the expected title and hero", async ({ page }) => {
     await page.goto("/");
-    await expect(page).toHaveTitle(/CeloHT/);
+    await expect(page).toHaveTitle(
+      "CeloHT | Advancing Digital Access Through Open Technology",
+    );
     await expect(page.getByRole("heading", { level: 1 })).toHaveText(
-      "Advancing Digital Access Through Open Technology",
+      "Building the Future of Digital Access.",
     );
   });
 
