@@ -2,6 +2,20 @@ import type { Metadata } from "next";
 import { SITE_URL } from "@/lib/constants";
 import { localeHtml, locales, localizedHref, type Locale } from "@/lib/i18n";
 
+export function serializeJsonLd(value: unknown): string {
+  const serialized = JSON.stringify(value);
+  if (typeof serialized !== "string") {
+    throw new TypeError("JSON-LD data must be serializable.");
+  }
+
+  return serialized
+    .replace(/</g, "\\u003c")
+    .replace(/>/g, "\\u003e")
+    .replace(/&/g, "\\u0026")
+    .replace(/\u2028/g, "\\u2028")
+    .replace(/\u2029/g, "\\u2029");
+}
+
 export function absoluteSiteUrl(path: string, trailingSlash = true): string {
   const siteUrl = new URL(SITE_URL);
   const basePath = siteUrl.pathname.replace(/\/+$/, "");
@@ -41,6 +55,12 @@ export function withPageSocialMetadata(metadata: Metadata): Metadata {
           ? canonical
           : absoluteSiteUrl(canonical)
         : absoluteSiteUrl("/");
+  const canonicalPath = new URL(url, SITE_URL).pathname;
+  const siteBasePath = new URL(SITE_URL).pathname.replace(/\/+$/, "");
+  const routePath =
+    siteBasePath && canonicalPath.startsWith(`${siteBasePath}/`)
+      ? canonicalPath.slice(siteBasePath.length)
+      : canonicalPath;
   const image = absoluteSiteUrl("/celoht-logo.png", false);
   const twitterCard =
     metadata.twitter && "card" in metadata.twitter
@@ -49,6 +69,12 @@ export function withPageSocialMetadata(metadata: Metadata): Metadata {
 
   return {
     ...metadata,
+    alternates: {
+      ...metadata.alternates,
+      languages:
+        metadata.alternates?.languages ??
+        localizedLanguageAlternates(routePath),
+    },
     openGraph: {
       ...metadata.openGraph,
       title: metadata.openGraph?.title ?? title,

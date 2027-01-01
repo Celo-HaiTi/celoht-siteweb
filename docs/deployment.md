@@ -1,86 +1,97 @@
 # Deployment
 
-## Production Target
+## Current production architecture
 
-`celoht.com`, deployable to GitHub Pages, Netlify, Cloudflare Pages, or any
-static-hosting-capable platform, since this is a fully static Next.js site
-with no server-side runtime requirements.
+The site is a Next.js static export (`output: "export"`) published to GitHub
+Pages by `.github/workflows/deploy-pages.yml`. The workflow deploys only after
+the `CI` workflow completes successfully for a trusted `main` push or a
+successful `main` workflow dispatch. The artifact is built for the root domain
+`https://celoht.com/`, not the `/celoht-siteweb/` project path. The repository
+root `CNAME` contains the configured custom domain.
 
-## Local
+Set **Settings > Pages > Build and deployment > GitHub Actions**. Protect the
+`main` branch and the `github-pages` environment in repository settings so
+production deployment is limited to reviewed `main` changes. Those protections
+are GitHub-hosted settings and cannot be established by this workflow file.
 
-```bash
-npm ci
-npm run dev
-```
+## Static-host limitations
 
-Open `http://localhost:3000`. To preview the production export locally:
+GitHub Pages serves static files only. It does not apply the `public/_headers`
+file, and Next.js static export cannot add response headers or run dynamic
+server routes. A passive check on 2027-01-01 found that production HTTPS
+responses lacked the intended CSP and other security headers. Do not treat
+`public/_headers` as active production protection.
 
-```bash
-npm run build
-npx serve out
-```
+The source includes a dynamic `POST /api/newsletter` route, but it is not
+included in the static `out/` export. A read-only production GET check returned
+404; no newsletter POST or user data was sent. The form therefore needs an
+approved server-side API endpoint before it can work in the current deployment.
+Do not put newsletter credentials in `NEXT_PUBLIC_*` variables.
 
-## GitHub Pages
+## Security-header and hosting migration
 
-Because this site uses Next.js static export, `headers()` in `next.config.ts`
-is not applied by GitHub Pages. Production security headers such as CSP,
-`X-Frame-Options`, and HSTS must therefore be configured at the custom domain
-CDN or reverse proxy. Do not treat the headers declared in `next.config.ts` as
-active protection for the static GitHub Pages deployment.
+The checked-in `public/_headers` policy is intended for static hosts that honor
+that convention. The current GitHub Pages production host does not. A
+header-capable CDN/host is required to enforce CSP, frame protection, HSTS,
+nosniff, Referrer-Policy, and Permissions-Policy. The existing policy includes
+inline-script allowances and must be reviewed against generated pages before it
+is treated as a strict CSP.
 
-The workflow in `.github/workflows/deploy-pages.yml` builds and publishes
-`out/` on every push to `main` with the `/celoht-siteweb` project base path.
-GitHub Pages mounts this artifact at the repository URL, so all internal links
-and assets resolve correctly there.
+See [the production hosting migration plan](production-hosting-migration-plan.md)
+for the technical justification, staging gates, Namecheap DNS cutover
+requirements, and rollback. No host or DNS changes are authorized by this
+documentation.
 
-Enable **Settings > Pages > GitHub Actions** once in the repository settings.
-
-### Custom domain
-
-The custom domain is a separate root deployment of this same repository. Use a
-static host such as Netlify, Cloudflare Pages, or another root deployment
-platform for `celoht.com` and build it without `GITHUB_PAGES`:
-
-```yaml
-NEXT_PUBLIC_SITE_URL: https://celoht.com
-```
-
-The GitHub Pages workflow uses `GITHUB_PAGES: true` and publishes the project
-variant. Do not configure `celoht.com` as the GitHub Pages custom domain: one
-GitHub Pages artifact cannot expose two different base paths at once, and that
-setting redirects or breaks the project URL. Point `celoht.com` to the root
-deployment host instead. `NEXT_PUBLIC_USE_PROJECT_BASE_PATH` remains supported
-as a backwards-compatible alias.
-
-## Build
+## Build and local preview
 
 ```bash
 npm ci
 npm run build
+npx --yes serve@14.2.6 out -l 3000
 ```
 
-## Environment Variables
+The build validates official brand assets, localized routes, the generated
+sitemap/robots files, canonical and hreflang output, and local exported links.
+Open `http://localhost:3000/` to preview the static export.
 
-`NEXT_PUBLIC_DAPP_URL` has a working default. `NEXT_PUBLIC_SITE_URL` and
-`GITHUB_PAGES` control custom-domain versus project-path builds as described
-above. `NEXT_PUBLIC_USE_PROJECT_BASE_PATH` remains a backwards-compatible
-alias for `GITHUB_PAGES`.
+## Environment variables
 
-## Security Headers & CSP
+- `NEXT_PUBLIC_SITE_URL` is public and controls canonical URL generation.
+- `NEXT_PUBLIC_USE_PROJECT_BASE_PATH` is a compatibility option for project
+  path builds; production uses the root-domain build.
+- `NEXT_PUBLIC_DAPP_URL` is public and defaults to `https://app.celoht.com`.
+- `NEWSLETTER_API_URL` and `NEWSLETTER_API_KEY` are server-only variables for a
+  compatible dynamic host. The current GitHub Pages deployment cannot consume
+  them because it does not run the newsletter route.
 
-For static hosting, configure security headers at the hosting provider or
-reverse proxy. If you add a third-party script or font provider, update the
-CSP there rather than loosening it broadly.
+Never place private credentials in `NEXT_PUBLIC_*` variables or commit them.
 
-## CI/CD
+## CI and deployment checks
 
-Every push and Pull Request to `main` runs:
+- `ci.yml` runs dependency auditing, lint, TypeScript, formatting, unit tests,
+  build/export validation, Lighthouse/accessibility checks, and Playwright
+  browser tests.
+- `codeql.yml` runs CodeQL on `main` and on a schedule.
+- `secret-scanning.yml` runs Gitleaks on pushes, pull requests, and weekly.
+- `dependency-review.yml` blocks pull requests introducing high/critical
+  dependency advisories.
+- Dependabot updates npm and GitHub Actions dependencies weekly.
+- `deploy-pages.yml` accepts only a successful CI run from this repository's
+  `main`; deployment permissions are limited to its deploy job.
 
-- **`ci.yml`** - typecheck, lint, format check, build, unit tests
-- **`codeql.yml`** - static security analysis
-- **`secret-scanning.yml`** - Gitleaks scan
-- **`dependency-review.yml`** - blocks high-severity vulnerable dependencies
-- **`e2e.yml`** - Playwright end-to-end tests (requires a runner with
-  internet access to install browser binaries - GitHub-hosted runners
-  have this by default)
-- **`lighthouse.yml`** - Lighthouse CI budget check
+Repository rulesets, environment reviewers, native GitHub secret scanning and
+push protection, and production DNS/host configuration still require
+administrator verification.
+
+## Rollback
+
+1. Stop further merges to `main` and identify the last known-good commit.
+2. Revert the faulty change in a reviewed pull request; do not force-push or
+   rewrite the deployment history.
+3. Wait for all CI checks to pass. The Pages workflow deploys only the
+   successful `main` CI artifact.
+4. Verify representative routes, sitemap/robots, and response headers after
+   deployment.
+5. If a future host/DNS cutover is approved, restore the exact DNS records
+   recorded before cutover and wait for the documented TTL. Do not guess or
+   hard-code provider addresses.

@@ -1,172 +1,296 @@
-# CeloHT Website Security Audit Report
+# CeloHT Website Security Audit and Remediation Report
 
 - **Assessment date:** 2027-01-01
 - **Repository:** `Celo-HaiTi/celoht-siteweb`
 - **Production target:** `https://celoht.com/`
-- **Assessment status:** Limited targeted assessment; not a full ASVS
-  certification
+- **Standard:** OWASP ASVS 5.0.0, applicable requirements considered; this is
+  not a formal ASVS certification.
+- **Status:** Repository remediations verified locally; production security
+  acceptance remains blocked by hosting-layer response headers and the
+  unavailable static-host newsletter endpoint.
 
 ## 1. Executive Assessment
 
-The initial source review found one low-severity deployment security
-misconfiguration: the production site is served by GitHub Pages, which does
-not apply the repository's `public/_headers` file. A passive check of the
-production site confirmed that expected browser security response headers are
-absent on the homepage and a representative page. HTTPS requests succeed, and
-plain HTTP redirects to HTTPS.
+The site is a public Next.js static export published through GitHub Pages. No
+authentication, private user records, database, wallet signing, or
+administrative operation is implemented in this repository. The highest-risk
+repository issue found was an insufficiently constrained privileged Pages
+deployment workflow; the workflow now accepts only successful CI runs from
+this repository's `main` branch and scopes deployment permissions to its
+deploy job. The newsletter handler was also hardened against malformed and
+oversized input, provider error disclosure, unbounded in-memory rate-limit
+state, cleartext provider URLs, redirects, and slow upstream requests.
+JSON-LD serialization now escapes script-breaking characters before writing
+structured data into script elements.
 
-This issue cannot be fully remediated in the repository alone. It requires
-configuration at a header-capable production CDN/reverse proxy or a hosting
-change. No production infrastructure was changed. The report therefore does
-not mark the finding fixed.
+No critical or high dependency advisories remain in the current lockfile.
+Gitleaks found no exposed secrets in the scanned Git history or current source
+and configuration paths; Semgrep's security audit rules returned no findings.
+These results do not cover GitHub account settings, secrets configured in
+provider dashboards, external applications, or unscanned build/deployment
+systems.
 
-This was not a comprehensive application penetration test or an ASVS
-certification. The source review was followed up only for the reported
-deployment-header finding. No authentication, backend, database, wallet, or
-privileged operation was assessed as an implemented feature. Remaining checks
-are explicitly listed below.
+The live site still does not return the requested browser security headers.
+GitHub Pages does not process `public/_headers`, and static export cannot
+enforce response headers. A header-capable CDN or host, staging validation,
+and an authorized DNS/hosting decision are required. No hosting, DNS, secret,
+or production deployment changes were made.
 
 ## 2. Architecture and Attack Surface
 
-Based on the repository documentation and deployment configuration:
+- **Application:** Next.js App Router, TypeScript/React, static export.
+- **Production hosting:** GitHub Pages with the `celoht.com` custom domain.
+- **Public surface:** localized static HTML routes, assets, search/navigation,
+  service worker, `robots.txt`, and `sitemap.xml`.
+- **Browser integrations:** public market-data requests to CoinGecko and links
+  to the separately operated CeloHT application.
+- **Newsletter:** a dynamic Next.js `POST /api/newsletter` handler exists in
+  source, but static export does not publish or execute it. The live endpoint
+  returned 404 on a read-only GET check. No newsletter POST or user data was
+  sent.
+- **Trust boundaries:** GitHub Pages/CDN, browser-executed site code, public
+  market-data provider, the server-side newsletter provider if one is
+  configured, and the external application.
 
-- The site is a Next.js App Router static export, deployed using GitHub Pages.
-- Public HTML and assets are generated into `out/`; no application server or
-  database is described in this repository.
-- Browser-side features include navigation/search, theme behavior, a service
-  worker, and public market-data requests to CoinGecko.
-- The site links to the separately operated CeloHT dApp. That dApp, its
-  authentication, wallets, contracts, backend, and infrastructure are outside
-  this repository's verified scope.
-- `public/_headers` contains intended security headers, but GitHub Pages does
-  not apply that file. Next.js static export does not provide response headers
-  for the hosting layer.
+The repository has no application authentication/session flow, database,
+upload handler, blockchain signing logic, or privileged user operation to
+assess for IDOR or privilege escalation. Those controls in the external
+application and infrastructure were not assessed.
 
-Trust boundaries include the static hosting/CDN, browser-executed application
-code, third-party market-data service, and the external dApp. This review did
-not independently assess those external services.
+## 3. Findings
 
-## 3. Confirmed Finding
+### F-001 — Privileged deployment accepted insufficiently trusted workflow runs
 
-### F-001 — Production security response headers are not enforced
+- **Severity:** High
+- **Status:** Fixed in repository workflow; GitHub-hosted execution remains
+  unverified.
+- **Evidence:** The initial workflow could run with deployment authority based
+  on workflow-run/manual-dispatch inputs without adequately requiring a
+  successful trusted `main` CI run.
+- **Remediation:** `.github/workflows/deploy-pages.yml` now checks the CI
+  conclusion, allowed triggering event, repository identity, and `main` head
+  branch; `pages:write` and `id-token:write` are scoped to the deploy job.
+  Referenced Actions are pinned to commit SHAs.
+- **Retest:** `actionlint` completed without workflow errors. The workflow
+  source was inspected after the change. A GitHub Actions run and repository
+  environment/ruleset inspection were not available locally and remain
+  required before relying on production enforcement.
+
+### F-002 — Newsletter handler accepted unbounded/weakly validated input and
+
+could disclose upstream error details
+
+- **Severity:** Medium
+- **Status:** Fixed in source; production endpoint is not active on GitHub
+  Pages.
+- **Evidence:** The prior handler parsed unbounded JSON, coerced consent,
+  forwarded an unrestricted source value, exposed upstream error/message text
+  and caught exception messages to clients, and accumulated rate-limit entries
+  without a size cap.
+- **Remediation:** The handler now accepts JSON only, bounds the request body
+  to 2 KiB, validates email length/format, requires `consent: true`, accepts
+  only the supported `footer` source, uses a bounded per-process rate-limit
+  map keyed by a hash of the email, requires an HTTPS provider URL, rejects
+  redirects, times out upstream requests, returns generic provider errors,
+  and marks responses `Cache-Control: no-store`.
+- **Retest:** Five focused route tests pass, including malformed/oversized
+  payloads, validation, provider URL restrictions, upstream error
+  non-disclosure, no-store behavior, and repeated-subscription throttling.
+  The complete Vitest suite passes. The live API cannot be penetration-tested
+  on the current static host.
+- **Residual limitation:** The in-memory throttle is per-process and is not a
+  substitute for provider/edge rate limiting in a distributed deployment.
+
+### F-003 — Production security response headers are not enforced
 
 - **Severity:** Low
-- **Confidence:** 9/10
-- **Status:** Not fixed; external hosting/CDN action required
-- **Affected endpoints:** `https://celoht.com/` and
-  `https://celoht.com/security/`
-- **Affected files:** `.github/workflows/deploy-pages.yml`,
-  `public/_headers`, `docs/deployment.md`, `SECURITY.md`, and
-  `ARCHITECTURE.md`
+- **Status:** Not fixed; requires an authorized hosting/CDN change.
+- **Affected endpoints:** `https://celoht.com/` and other GitHub Pages routes.
+- **Evidence:** Read-only production checks returned HTTP 301 from HTTP to
+  HTTPS and HTTP 200 from HTTPS, but the homepage response lacked
+  `Content-Security-Policy`, `Strict-Transport-Security`,
+  `X-Content-Type-Options`, `Referrer-Policy`, `Permissions-Policy`, and
+  framing protection. GitHub Pages does not apply `public/_headers`.
+- **Impact:** The production browser receives no configured CSP, framing
+  protection, or listed response-header defenses. This is a defense-in-depth
+  gap for a public static site, not evidence of a demonstrated exploit.
+- **Remediation status:** The limitation is documented; a staged migration
+  plan exists at `docs/production-hosting-migration-plan.md`. No provider,
+  DNS, or production change was made.
+- **Retest:** Production headers were checked again with read-only HEAD
+  requests and remain absent. The local ZAP baseline independently reported
+  missing anti-clickjacking, CSP, nosniff, and Permissions Policy headers.
 
-**Evidence:** The workflow publishes the static `out/` artifact through
-`actions/deploy-pages`. The checked-in `_headers` file is not interpreted by
-GitHub Pages. A non-invasive HEAD request to both production endpoints on
-2027-01-01 returned `Server: GitHub.com` and did not include
-`Content-Security-Policy`, `X-Frame-Options`, `X-Content-Type-Options`,
-`Referrer-Policy`, `Permissions-Policy`, or `Strict-Transport-Security`.
-The HTTP homepage returned a permanent redirect to HTTPS; HTTPS returned
-status 200.
+### F-004 — Newsletter handler is not part of the current static deployment
 
-**Impact:** The browser does not receive the intended CSP and framing
-protections from the production response. This increases exposure to
-clickjacking and removes a defense-in-depth layer against some content
-injection cases. Impact is limited by the website's public, static scope and
-the absence of a reviewed authenticated/private-data flow; this is not a claim
-that such attacks are impossible.
+- **Severity:** Low (latent functionality; not an exploitable security
+  vulnerability identified)
+- **Status:** Unresolved external deployment limitation.
+- **Evidence:** The build lists `/api/newsletter` as dynamic and does not export
+  it; a read-only production GET returned 404. Static GitHub Pages cannot run
+  the `POST` handler, and the `NewsletterForm` component is not currently
+  referenced by rendered pages.
+- **Action:** Select and approve a compatible server-side endpoint/host before
+  presenting newsletter subscription as an available production function.
+  Keep all provider credentials server-side and configure edge rate limiting.
 
-**Remediation performed:** Corrected `SECURITY.md` and `ARCHITECTURE.md` so
-they no longer imply that the current GitHub Pages deployment enforces headers.
-The existing `public/_headers` policy remains available for compatible
-providers.
+### F-005 — JSON-LD used raw JSON serialization in script elements
 
-**Retest result:** The production endpoints still lacked these response
-headers at the time of the check. The vulnerability is therefore not fixed.
-No production configuration was changed.
+- **Severity:** Low
+- **Status:** Fixed in source and regression-tested.
+- **Evidence:** Structured data was inserted into raw `<script>` elements with
+  `dangerouslySetInnerHTML` and plain `JSON.stringify`, which does not escape
+  a `</script>` sequence in string values. The current JSON-LD values are
+  repository-controlled, so no externally controllable production payload
+  was demonstrated; the sink could become exploitable if untrusted content
+  were added to those values.
+- **Remediation:** `serializeJsonLd` escapes `<`, `>`, `&`, U+2028, and U+2029
+  and is used by every JSON-LD script element.
+- **Retest:** A focused test confirms a script-breaking string serializes
+  without raw angle brackets and round-trips to its original data. The full
+  build and test suite passed after this change: 20 test files and 60 tests.
 
-## 4. Assessment References
+## 4. Dependency, Source, and Secret Scanning
 
-The finding maps to security configuration and HTTP response-header controls
-in OWASP ASVS 5.0.0 and the OWASP Top 10 security-misconfiguration category.
-This mapping is a triage reference, not a complete requirement-by-requirement
-ASVS assessment.
+| Check                                  | Result                                                                                             |
+| -------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| `npm audit`                            | 0 vulnerabilities reported                                                                         |
+| Gitleaks Git history                   | No leaks found; 263 commits scanned, output redacted                                               |
+| Gitleaks current files                 | No leaks found in application source, workflows, docs, scripts, or `.env.example`; output redacted |
+| `.env.example`                         | Contains only public URL placeholders; no secret values                                            |
+| Semgrep `p/security-audit`             | 0 findings; 126 source targets scanned                                                             |
+| `actionlint`                           | Completed without workflow errors                                                                  |
+| CodeQL                                 | Workflow configured; no local CodeQL execution result is claimed                                   |
+| GitHub secret scanning/push protection | Provider settings not inspected; administrator verification required                               |
 
-## 5. Dependency and Secret Scanning
+Dependency fixes updated Next.js and compatible test/tool packages, and
+`npm audit` now reports zero known advisories. This is time-bound scanner
+evidence, not a guarantee against undisclosed or future advisories.
 
-- **Dependency audit (`npm audit`):** Not run in this assessment. No result is
-  claimed.
-- **Static application security analysis:** No new scan was run as part of this
-  targeted follow-up. No result is claimed.
-- **Repository/Git-history secret scan:** Not run. No claim is made that all
-  source files, history, branches, build output, or GitHub secrets are clean.
-- **Production secret rotation/configuration:** Not assessed; this requires
-  authorized access to provider settings.
-- Existing CI/security tooling claims in repository documentation were not
-  independently verified.
+## 5. Security Headers and Production Observations
 
-## 6. Security Headers and Infrastructure
+| Control                  | Production observation                                 | Status                               |
+| ------------------------ | ------------------------------------------------------ | ------------------------------------ |
+| HTTPS                    | HTTPS homepage returned 200                            | Observed                             |
+| HTTP-to-HTTPS            | HTTP homepage returned 301 to HTTPS                    | Observed                             |
+| HSTS                     | Not present in HTTPS response                          | Unresolved                           |
+| CSP                      | Not present in HTTPS response                          | Unresolved                           |
+| Frame protection         | No `X-Frame-Options` or CSP `frame-ancestors` response | Unresolved                           |
+| `X-Content-Type-Options` | Not present in HTTPS response                          | Unresolved                           |
+| `Referrer-Policy`        | Not present in HTTPS response                          | Unresolved                           |
+| `Permissions-Policy`     | Not present in HTTPS response                          | Unresolved                           |
+| Static caching           | Public responses include `Cache-Control: max-age=600`  | Observed; static public content only |
 
-| Control                  | Production observation                                        | Status                                      |
-| ------------------------ | ------------------------------------------------------------- | ------------------------------------------- |
-| HTTPS                    | HTTPS homepage returned 200                                   | Observed                                    |
-| HTTP redirect            | HTTP homepage redirected to HTTPS                             | Observed                                    |
-| HSTS                     | Header absent from checked HTTPS responses                    | Not enforced by observed response           |
-| CSP                      | Header absent from checked HTTPS responses                    | Not enforced by observed response           |
-| Frame protection         | `X-Frame-Options` absent; CSP `frame-ancestors` header absent | Not enforced by observed response           |
-| `X-Content-Type-Options` | Header absent                                                 | Not enforced by observed response           |
-| `Referrer-Policy`        | Header absent                                                 | Not enforced by observed response           |
-| `Permissions-Policy`     | Header absent                                                 | Not enforced by observed response           |
-| Caching                  | Responses included `Cache-Control: max-age=600`               | Observed; cache-safety review not performed |
+The checked-in static-host header policy includes inline script/style
+allowances; it has not been demonstrated to be strict or compatible with a
+production header layer. It must be tested against real pages and integrations
+before enforcement.
 
-The requests were read-only HEAD requests and did not exercise application
-functionality or attempt exploitation.
+GitHub Pages also emitted `Access-Control-Allow-Origin: *` on public static
+responses. No credentialed API or private cross-origin resource was identified
+in this repository; do not use this origin for an authenticated API without a
+separately reviewed explicit CORS policy.
 
-## 7. Remaining Risks and Unresolved Issues
+## 6. Local Security Testing
 
-- F-001 remains unresolved until the production hosting layer emits and
-  verifies the intended headers.
-- No broad source review, dynamic penetration test, E2E test, or abuse/rate
-  testing was performed for this follow-up.
-- Authentication, authorization, IDOR, CSRF, session handling, uploads,
-  backend/API, database, and wallet controls were not tested; the repository
-  documentation indicates those functions belong outside this static-site
-  repository.
-- External dApp, RPC, market-data provider, DNS, GitHub account settings,
-  deployment credentials, backup/recovery, and operational monitoring were
-  not assessed.
-- Dependency vulnerabilities and secrets in current files, full Git history,
-  branches, artifacts, and provider configuration remain unverified.
+### OWASP ZAP baseline
 
-## 8. Required Manual Actions
+- **Target:** Local generated export at `http://127.0.0.1:3000/` only.
+- **Coverage:** 141 URLs; passive baseline (no destructive or active attack).
+- **Result:** 61 checks passed, 7 warnings, 0 new fail alerts; process exit
+  status 2 because warnings were present.
+- **Warnings:** Missing anti-clickjacking, nosniff, CSP, Permissions Policy,
+  and Cross-Origin-Embedder-Policy headers; cacheable public static/404
+  responses; and one suspicious SVG comment.
+- **Triage:** Header warnings match the known static-server/production
+  limitation. Public static pages and sitemap/robots data are intentionally
+  cacheable and contain no authenticated/private user content. The SVG
+  comment is an attribution notice, not executable content. COEP is an
+  additional isolation header, not an acceptance control for this site.
+- **Limitations:** ZAP baseline does not prove absence of vulnerabilities and
+  could not exercise the dynamic newsletter route or external application.
 
-1. Configure a header-capable CDN/reverse proxy for `celoht.com`, or migrate
-   production hosting to a provider that applies the existing `public/_headers`
-   policy. Do not rely on GitHub Pages to consume that file.
-2. Confirm that the policy matches legitimate site integrations, then deploy
-   it through the authorized production process.
-3. Verify the resulting HTTPS responses for `/`, representative routes, and
-   static assets. Confirm CSP, `frame-ancestors 'none'`, HSTS, nosniff,
-   Referrer-Policy, and Permissions-Policy are present and correct.
-4. Enable/verify GitHub secret scanning and push protection, Dependabot
-   alerts, and security scanning in the repository's authorized GitHub
-   settings. This report did not inspect those settings.
+### Other tests
 
-## 9. Ongoing Security Practices
+- Production checks were read-only. No production POST, account, private data,
+  wallet, transaction, DNS, or infrastructure operation was attempted.
+- No authenticated testing was applicable to this public static site.
+- No denial-of-service or destructive testing was performed.
 
-- Recheck production response headers after deployment and hosting changes.
-- Run dependency, code, and secret scanning in CI and review results rather
-  than treating workflow presence as proof of a clean scan.
-- Keep third-party script/origin changes explicit in the CSP.
-- Reassess this report when server-side, authentication, wallet, database, or
-  other privileged features are introduced; this static-site assessment does
-  not cover those trust boundaries.
+## 7. SEO, Accessibility, and Regression Verification
 
-## 10. Verification Summary
+- `npm run build` passed and generated 505 route variants.
+- Build validators passed for 52 localized routes, official logo assets, 260
+  official-domain sitemap URLs, canonical/hreflang metadata, `robots.txt`, and
+  41,698 internal exported-page/asset references.
+- Production `robots.txt` and `sitemap.xml` returned HTTP 200; the live sitemap
+  contained 260 `<loc>` entries and used the official HTTPS sitemap URL.
+- `npm run test`: 20 files, 60 tests passed.
+- Playwright: 216 tests passed against the generated static export in
+  Chromium, WebKit, and mobile Chromium.
+- Lighthouse local export scores:
 
-| Check                                             | Result                                                     |
-| ------------------------------------------------- | ---------------------------------------------------------- |
-| Production HTTP-to-HTTPS redirect                 | Verified by read-only HEAD request                         |
-| Production security response headers              | Missing on homepage and `/security/`; finding remains open |
-| Local build, lint, typecheck, unit, and E2E tests | Not run for this documentation-only follow-up              |
-| `npm audit` / SAST / secret scanning              | Not run                                                    |
-| Active penetration testing                        | Not performed                                              |
+| Route        | Performance | Accessibility | Best practices | SEO |
+| ------------ | ----------: | ------------: | -------------: | --: |
+| `/`          |          74 |            97 |             96 | 100 |
+| `/about/`    |          99 |           100 |            100 | 100 |
+| `/security/` |          79 |           100 |            100 | 100 |
+
+The configured performance threshold is a warning, not a failure; the
+homepage and `/security/` are below 90 and merit optimization. Accessibility
+assertions meet the configured 95-point minimum on all three routes.
+Lighthouse was rerun against the final export in the Playwright browser
+container. Scores are from a single local run and can vary by runner; these are
+not production Lighthouse results.
+
+## 8. CI, Deployment, and Infrastructure
+
+Repository workflows now include CI gates for dependency auditing, lint,
+typecheck, formatting, unit tests, static build/SEO validation, Lighthouse,
+and Playwright; CodeQL, secret scanning, and dependency review workflows are
+also present. Dependabot is configured for npm and GitHub Actions. Workflow
+Actions are pinned to commit SHAs and permissions are minimized in the deploy
+workflow.
+
+The workflows have been linted locally but have not run on GitHub as part of
+this assessment. Branch protection, required checks, environment approvals,
+repository secrets, GitHub secret-scanning enablement, production deployment
+credentials, backups, monitoring, and rollback access were not inspected.
+No production deployment, DNS change, host migration, or secret rotation was
+performed.
+
+## 9. Remaining Risks and Required Manual Actions
+
+1. Approve a header-capable production CDN/host, then complete the staging
+   gates and Namecheap cutover/rollback steps in
+   `docs/production-hosting-migration-plan.md`. Verify actual HTTPS response
+   headers before considering F-003 closed.
+2. Decide whether the newsletter feature is required. If so, approve and
+   deploy a server-capable API, use server-only credentials, and configure
+   provider/edge rate limiting before enabling it.
+3. In GitHub settings, verify `main` branch protection, required CI/security
+   checks, protected `github-pages` environment, reviewer requirements,
+   secret scanning, and push protection.
+4. Review and act on the Lighthouse performance warnings without weakening
+   accessibility or security checks.
+5. Re-run CodeQL and all GitHub-hosted checks after the changes are pushed;
+   review future dependency and secret-scan findings.
+6. Reassess external application, RPC, wallet, database, DNS, and hosting
+   controls in their authoritative repositories and provider accounts; they
+   are outside this report's verified scope.
+
+## 10. Deployment and Rollback
+
+Changes in this report have not been deployed. Before production deployment,
+require the configured CI checks to pass and use a reviewed deployment
+process. If a future authorized host/DNS cutover fails, restore the exact
+pre-cutover Namecheap records and hosting configuration and verify the
+original HTTPS deployment. Detailed gates and rollback steps are in
+`docs/production-hosting-migration-plan.md` and `docs/deployment.md`.
+
+## 11. Assessment Limitations
+
+This is a repository-focused assessment with local static testing and
+read-only production observations. It is not a complete penetration test, a
+formal OWASP ASVS certification, a review of the external dApp or provider
+accounts, or proof that the system is free of vulnerabilities.

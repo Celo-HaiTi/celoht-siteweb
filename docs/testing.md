@@ -6,18 +6,15 @@
 npm run test
 ```
 
-Covers pure logic and small component rendering: `src/lib/utils.ts`,
-`src/lib/nav.ts`'s data integrity (no duplicate routes, every nav item
-resolves to a real page), `src/lib/i18n.ts`'s localized route behavior,
-`src/lib/constants.ts`'s URL validity, and rendering of `PillarCard` /
-`StatGrid`. **These run in CI on every Pull
-Request and are fully verified as part of this repository's quality
-gates** - see `.github/workflows/ci.yml`.
+Covers pure logic and small component rendering, including route navigation,
+SEO metadata/JSON-LD serialization, and newsletter request validation/error
+handling. The CI workflow is configured to run these tests on pull requests;
+see `.github/workflows/ci.yml`.
 
 ## End-to-End Tests (Playwright)
 
 ```bash
-npx playwright install   # once, downloads browser binaries
+npx playwright install --with-deps chromium webkit
 npm run test:e2e
 ```
 
@@ -25,34 +22,58 @@ Specs live in `e2e/`:
 
 - `navigation.spec.ts` - homepage loads, Launch dApp button is present
   and points to an absolute URL, primary nav works, 404 renders correctly
+- `routes.spec.ts` - public route availability, report imagery, and homepage
+  hero asset behavior
 - `search.spec.ts` - search dialog opens and navigates to a result
 
-**Important caveat**: these specs are written and structurally complete,
-and are configured to run in CI (`.github/workflows/e2e.yml`), which has
-normal internet access to download Playwright's browser binaries.
-Depending on your local environment, `npx playwright install` may not be
-able to reach Playwright's CDN (for example, in a network-restricted
-sandbox) - in that case, the specs can be read and reviewed, but not
-executed, until run somewhere with normal internet access.
+The CI job builds and serves the static export before running the browser
+checks. A local browser run validates the export only; it does not verify the
+production hosting layer or dynamic API routes.
 
 ## Lighthouse
 
-A `lighthouse.yml` workflow runs Lighthouse CI against key pages on every
-Pull Request, with warn/error thresholds defined in `lighthouserc.json`.
-Actual Lighthouse scores depend on the deployed environment (CDN,
-caching, real network conditions) and can't be meaningfully claimed as a
-fixed number in this documentation - the workflow is how we track it
-continuously instead.
+Run Lighthouse and the configured accessibility/SEO assertions with:
+
+```bash
+npm run build
+npm run lighthouse
+```
+
+`lighthouserc.json` serves the generated static export locally, checks the
+homepage and representative routes, and writes results to
+`lighthouse-reports/`. CI uploads that directory as a private workflow
+artifact. Scores vary by runner and are not a substitute for production
+response-header checks.
+
+## Static export and link validation
+
+`npm run build` runs the repository validators against `out/`. They verify the
+generated robots and sitemap files, official HTTPS URLs, page canonicals,
+hreflang alternates, and local references to exported pages and assets.
+
+## OWASP ZAP baseline
+
+Use ZAP only against a local build or a dedicated staging target that Celo-HaiTi
+owns and has approved. Do not run active or destructive scans against
+production. With the local preview running on port 3000 and Docker available:
+
+```bash
+docker run --rm -t --network host \
+  -v "$PWD:/zap/wrk/:rw" \
+  ghcr.io/zaproxy/zaproxy:stable \
+  zap-baseline.py -t http://127.0.0.1:3000 -r zap-baseline.html
+```
+
+Review the report manually; a baseline scan is not proof that the site is
+vulnerability-free. The current GitHub Pages host does not apply the
+repository's header file, so a local static-server scan is expected to flag
+missing response headers until an authorized header-capable host is configured.
 
 ## What "fully verified" means in this repository, honestly
 
-| Check                                                                 | Verified how                                                                                                                |
-| --------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------- |
-| `npm install` succeeds                                                | Run directly, including a clean-room reinstall from the packaged release                                                    |
-| `npm run typecheck` - zero errors                                     | Run directly                                                                                                                |
-| `npm run lint` - zero errors                                          | Run directly                                                                                                                |
-| `npm run build` - succeeds, all routes generated                      | Run directly                                                                                                                |
-| Localized routes and legacy aliases across `en`, `fr`, `ht`, and `es` | Checked during `npm run build` by `validate:localized-routes`; translated slugs are checked for coverage and duplicates     |
-| `npm run test` - unit tests pass                                      | Run directly                                                                                                                |
-| `npm run test:e2e`                                                    | Config and specs are correct; execution requires a browser environment with internet access to download Playwright binaries |
-| Lighthouse scores                                                     | Workflow configured; actual scores depend on the deployed environment                                                       |
+| Check                                                                                 | Verification boundary                                                                                                |
+| ------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- |
+| Dependency audit, lint, typecheck, formatting, unit tests, build, E2E, and Lighthouse | Run locally and by the configured CI workflow; a local pass does not substitute for a successful GitHub Actions run. |
+| Static export SEO and internal references                                             | Validated from generated `out/` output during the build.                                                             |
+| Production response headers                                                           | Must be checked against actual production HTTPS responses after an authorized header-capable host/CDN is configured. |
+| OWASP ZAP baseline                                                                    | Run only against a local build or approved staging target; review warnings manually.                                 |

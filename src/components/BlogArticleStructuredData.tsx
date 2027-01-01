@@ -1,5 +1,5 @@
 import { blogPosts } from "@/lib/blog";
-import { absoluteSiteUrl } from "@/lib/seo";
+import { absoluteSiteUrl, serializeJsonLd } from "@/lib/seo";
 
 export function BlogArticleStructuredData({ slug }: { slug: string }) {
   const post = blogPosts.find((item) => item.slug === slug);
@@ -29,7 +29,7 @@ export function BlogArticleStructuredData({ slug }: { slug: string }) {
   return (
     <script
       type="application/ld+json"
-      dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
+      dangerouslySetInnerHTML={{ __html: serializeJsonLd(structuredData) }}
     />
   );
 }

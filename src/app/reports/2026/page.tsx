@@ -1,4 +1,8 @@
-import { absoluteSiteUrl, withPageSocialMetadata } from "@/lib/seo";
+import {
+  absoluteSiteUrl,
+  serializeJsonLd,
+  withPageSocialMetadata,
+} from "@/lib/seo";
 import type { Metadata } from "next";
 import { Report2026 } from "./Report2026";
 
@@ -36,7 +40,7 @@ export default function YearEndReport2026() {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(reportJsonLd) }}
+        dangerouslySetInnerHTML={{ __html: serializeJsonLd(reportJsonLd) }}
       />
       <Report2026 />
     </>

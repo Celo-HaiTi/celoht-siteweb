@@ -1,6 +1,8 @@
 node_modules
 .next
 playwright-report
+lighthouse-reports
+.lighthouseci
 out
 *.log
 .DS_Store

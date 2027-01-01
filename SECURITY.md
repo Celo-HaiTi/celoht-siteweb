@@ -17,28 +17,32 @@ Please **don't** open a public GitHub issue for a security vulnerability.
 
 ## Scope
 
-This repository is a static-first Next.js website with no backend, no
-database, and no user authentication. Relevant scope includes:
+This repository deploys a static-first Next.js website with no database or
+user authentication. Source also contains a dynamic newsletter route, which
+GitHub Pages does not execute; it requires an approved server host and
+newsletter service. Relevant scope includes:
 
 - Cross-site scripting (XSS) or content-injection vectors
-- Dependency vulnerabilities (tracked via Dependabot and `npm audit` in CI)
+- Dependency vulnerabilities (tracked by Dependabot, dependency review, and
+  `npm audit` in CI)
 - Misconfigured security headers or Content Security Policy (see
-  `next.config.ts`)
+  `public/_headers` and the hosting provider)
 - Service worker cache-poisoning or scope issues (`public/sw.js`)
 - Supply-chain issues in the GitHub Actions workflows
 
 ## Security Practices
 
-- `public/_headers` defines a Content Security Policy and standard security
-  headers for static hosts that honor this file format. Next.js static export
-  does not apply response headers, and GitHub Pages does not process
-  `public/_headers`. A passive check of `https://celoht.com/` on 2027-01-01
-  confirmed that the current production responses do not include these
-  security headers. Configure them at the production CDN or reverse proxy
-  before treating them as active protection.
-- No secrets are committed - environment variables only, and none are
-  currently required for this repository to build or run.
-- CodeQL static analysis and Gitleaks secret scanning run on every change.
+- `public/_headers` declares headers for compatible static hosts. GitHub Pages
+  does not apply it; a read-only production check on 2027-01-01 found the
+  intended response headers absent. Treat them as unconfigured until verified
+  at the production host or CDN.
+- CodeQL, Gitleaks, dependency review, Dependabot, and `npm audit` are
+  configured in repository workflows. Native GitHub secret scanning,
+  push-protection, branch rules, and environment approvals require separate
+  repository-settings verification.
+- Newsletter credentials, if configured on a compatible dynamic host, must be
+  server-only `NEWSLETTER_API_URL` and `NEWSLETTER_API_KEY` values. Never use a
+  `NEXT_PUBLIC_*` variable for a private credential.
 - The service worker only caches a small, explicit allowlist of static
   assets and never intercepts non-GET requests.
 

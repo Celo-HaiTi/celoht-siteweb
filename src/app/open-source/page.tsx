@@ -1,4 +1,8 @@
-import { absoluteSiteUrl, withPageSocialMetadata } from "@/lib/seo";
+import {
+  absoluteSiteUrl,
+  serializeJsonLd,
+  withPageSocialMetadata,
+} from "@/lib/seo";
 import { LocalizedLink } from "@/components/LocalizedLink";
 import type { Metadata } from "next";
 import type { LucideIcon } from "lucide-react";
@@ -67,7 +71,7 @@ export default function OpenSourcePage() {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{ __html: serializeJsonLd(jsonLd) }}
       />
       <Breadcrumbs items={[{ label: "Open Source" }]} />
 

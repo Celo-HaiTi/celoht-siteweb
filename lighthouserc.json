@@ -1,8 +1,13 @@
 {
   "ci": {
     "collect": {
-      "startServerCommand": "npm run start",
-      "startServerReadyPattern": "Ready in",
+      "startServerCommand": "npx --yes serve@14.2.6 out -l 3000",
+      "startServerReadyPattern": "Accepting connections",
+      "url": [
+        "http://localhost:3000/",
+        "http://localhost:3000/about/",
+        "http://localhost:3000/security/"
+      ],
       "numberOfRuns": 1
     },
     "assert": {
@@ -13,6 +18,9 @@
         "categories:seo": ["warn", { "minScore": 0.9 }]
       }
     },
-    "upload": { "target": "temporary-public-storage" }
+    "upload": {
+      "target": "filesystem",
+      "outputDir": "lighthouse-reports"
+    }
   }
 }

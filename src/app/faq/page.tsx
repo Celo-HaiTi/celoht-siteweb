@@ -1,4 +1,4 @@
-import { withPageSocialMetadata } from "@/lib/seo";
+import { serializeJsonLd, withPageSocialMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { PageHero } from "@/components/PageHero";
@@ -65,7 +65,7 @@ export default function FAQPage() {
       <>
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+          dangerouslySetInnerHTML={{ __html: serializeJsonLd(jsonLd) }}
         />
         <Breadcrumbs items={[{ label: "FAQ" }]} />
         <PageHero

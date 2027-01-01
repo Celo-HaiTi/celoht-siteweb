@@ -65,12 +65,14 @@ describe("Footer", () => {
     for (const brand of brands) {
       const icon = footer
         .getByRole("link", { name: brand.label })
-        .querySelector("span");
+        .querySelector("span") as HTMLSpanElement | null;
 
       expect(icon?.getAttribute("style")).toContain(
         `/social/${brand.icon}.svg`,
       );
-      expect(icon).toHaveStyle({ background: brand.color });
+      const expectedStyle = document.createElement("span");
+      expectedStyle.style.background = brand.color;
+      expect(icon?.style.background).toBe(expectedStyle.style.background);
     }
   });
 

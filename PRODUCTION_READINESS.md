@@ -1,83 +1,82 @@
-# CeloHT Production Readiness
+# CeloHT Website Production Readiness
 
-## Executive Status
+- **Assessment date:** 2027-01-01
+- **Repository:** `Celo-HaiTi/celoht-siteweb`
+- **Status:** Ready for reviewed staging; production security acceptance
+  remains conditional on external hosting and GitHub settings.
 
-- Repository: celoht-siteweb
-- Date: 2026-09-15
-- Final status: READY WITH CONDITIONS
+## Verification matrix
 
-## Verification Matrix
+| Area                             | Status                            | Evidence                                                                                                                       |
+| -------------------------------- | --------------------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| Production build                 | Pass                              | `npm run build`; 505 generated route variants.                                                                                 |
+| TypeScript                       | Pass                              | `npm run typecheck`.                                                                                                           |
+| Lint and formatting              | Pass                              | `npm run lint`; `npm run format:check`.                                                                                        |
+| Unit/component tests             | Pass                              | 20 files, 60 tests.                                                                                                            |
+| Browser regression               | Pass                              | 216 Playwright tests in Chromium, WebKit, and mobile Chromium against the static export.                                       |
+| Dependency audit                 | Pass                              | `npm audit` reports 0 vulnerabilities.                                                                                         |
+| Source/secret scans              | Pass with scope limits            | Semgrep security rules: 0 findings; Gitleaks: no leaks in 263 commits and scanned current source/config paths.                 |
+| CI workflow syntax               | Pass                              | `actionlint` completed without errors. GitHub-hosted execution not yet verified.                                               |
+| SEO/static export                | Pass                              | 52 localized routes, 260 official-domain sitemap URLs, canonicals/hreflang, robots, and 41,698 internal references validated.  |
+| Lighthouse accessibility and SEO | Pass                              | All three local routes meet configured accessibility/SEO assertions.                                                           |
+| Lighthouse performance           | Follow-up recommended             | Scores: home 74, about 99, security 79. Home/security are below the configured 90 warning target.                              |
+| OWASP ZAP                        | Warnings remain                   | Passive local baseline: 141 URLs, 61 checks passed, 7 warnings, 0 new fail alerts; missing headers expected on static preview. |
+| Production security headers      | Blocked                           | Live HTTPS responses lack CSP, HSTS, framing, nosniff, Referrer-Policy, and Permissions-Policy headers.                        |
+| Newsletter API                   | Not available on current host     | Dynamic handler is not included in GitHub Pages static export; production GET returned 404.                                    |
+| Authentication/database/wallet   | Not applicable in this repository | No authenticated/private data, database, wallet signing, or privileged user operations are implemented here.                   |
 
-| Area                  | Status                | Evidence                                                                                                                                        |
-| --------------------- | --------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
-| Build                 | READY                 | `npm run build` completed successfully and generated static routes.                                                                             |
-| Typecheck             | READY                 | `npm run typecheck` completed without TypeScript errors.                                                                                        |
-| Tests                 | READY                 | `npm test` passed with 8 test files and 15 tests.                                                                                               |
-| Security              | READY                 | No committed secrets or privileged credentials were found; `npm audit --audit-level=moderate` reported 0 vulnerabilities.                       |
-| Dependencies          | READY                 | Dependency audit completed successfully; no moderate-or-above vulnerabilities were reported.                                                    |
-| Auth                  | READY                 | This repository has no auth/session implementation or privileged user flow.                                                                     |
-| Authorization         | READY                 | No server-side authorization boundary exists in this repository; no privileged operations are implemented here.                                 |
-| Database              | DEPRECATED            | No database, Supabase, Postgres, RLS, or service-role usage exists in this repository.                                                          |
-| Blockchain            | DEPRECATED            | No chain interaction, contract artifact, wallet signing, or treasury logic exists in this repository.                                           |
-| External integrations | READY WITH CONDITIONS | Static site integrates with public market data and the external dApp URL; live external services were not independently verified here.          |
-| CI/CD                 | READY                 | GitHub Actions workflows for CI and Pages deployment are present and pass in local validation.                                                  |
-| Documentation         | READY                 | Public documentation is consistent with the repository’s actual website scope and explicitly describes its non-wallet/non-backend role.         |
-| Production deployment | READY WITH CONDITIONS | Verified static GitHub Pages deployment configuration exists, but the full CeloHT ecosystem production deployment is outside this repo’s scope. |
+## Security remediation completed
 
-## Findings
+- Restricted Pages deployment to successful CI from the trusted repository's
+  `main` branch; scoped deployment permissions to the deploy job and pinned
+  Actions to SHAs. Workflow syntax passes locally, but provider-side branch
+  and environment rules still need verification.
+- Hardened the newsletter source route with bounded JSON input, strict
+  validation, HTTPS-only configured upstream, redirect rejection, timeout,
+  generic error responses, no-store headers, and a bounded process-local
+  rate limiter. Five dedicated tests pass. This route is not deployed by the
+  current static host.
+- Escaped script-breaking characters in JSON-LD data before inserting it into
+  structured-data script elements; a regression test covers the serialization.
+- Upgraded vulnerable dependencies; current `npm audit` reports 0
+  vulnerabilities.
+- Added CodeQL, Gitleaks, dependency-review, Dependabot, Lighthouse, and
+  Playwright workflow coverage. Workflow presence does not prove GitHub runs
+  or provider settings are enabled.
+- Added and validated localized SEO output and an explicit, placeholder-only
+  `.env.example`.
 
-### F-001
+## Production blockers and manual actions
 
-- Severity: P2
-- File/path: `.github/workflows/ci.yml`, `playwright.config.ts`
-- Problem: The browser runtime for Playwright was not installed in the execution environment, which made the E2E suite fail with browser executable errors even though the repo itself was otherwise sound.
-- Security/business impact: This was an environment setup issue, not an application defect. It caused false-negative verification and blocked browser-level validation until the local runtime was installed.
-- Repair performed: Installed the missing Playwright browser dependencies and reran the actual E2E suite.
-- Verification performed: `npx playwright install --with-deps` followed by `npm run test:e2e -- --reporter=line`, which completed with 177 passed tests.
-- Remaining dependency: None for this repository’s local test environment; the requirement is simply to run the browser install step before E2E validation in a fresh environment.
+1. **Response headers:** GitHub Pages does not process `public/_headers`, and
+   static export cannot set HTTP headers. Approve a header-capable CDN/host,
+   complete staging checks, and verify actual HTTPS responses before cutover.
+   See `docs/production-hosting-migration-plan.md`.
+2. **Newsletter:** Decide whether the feature is required. If so, choose an
+   approved server-side host/API and configure server-only credentials and
+   edge/provider rate limiting. Do not place secrets in `NEXT_PUBLIC_*`.
+3. **GitHub protections:** An administrator must verify `main` branch
+   protection, required checks, the `github-pages` environment, approval
+   requirements, native secret scanning, and push protection.
+4. **External systems:** Authentication, wallets, contracts, backend,
+   provider settings, DNS, backups, and operational monitoring outside this
+   repository remain unverified.
+5. **Performance:** Investigate the Lighthouse performance warnings without
+   weakening accessibility or security gates.
 
-### F-002
+## Deployment and rollback
 
-- Severity: P2
-- File/path: `src/lib/live-data.ts`, `src/components/LiveInfoBar.tsx`
-- Problem: The site relies on a third-party market API for CELO/USDm values. That dependency is best-effort public data, not authoritative production market or treasury data.
-- Security/business impact: A third-party outage, rate limit, or degraded response would affect user-facing market cards but would not affect wallet funds, treasury, or secret data in this repository.
-- Repair performed: Confirmed the implementation uses graceful fallback and explicit non-authoritative public-data behavior instead of fabricated values.
-- Verification performed: Build and runtime checks succeeded, and `npm audit --audit-level=moderate` reported 0 vulnerabilities.
-- Remaining dependency: External CoinGecko availability and rate limits remain outside this repo’s control; the UI should continue to display unavailable states if the public API fails.
+No changes from this assessment have been deployed, and no Namecheap records
+or production provider settings were changed. Require successful CI before
+deployment. For an approved hosting cutover, record existing DNS/hosting
+configuration first; if validation fails, restore the exact recorded
+pre-cutover records and hosting configuration and verify the prior HTTPS site.
+Detailed staging and rollback steps are in
+`docs/production-hosting-migration-plan.md` and `docs/deployment.md`.
 
-### F-003
+## Scope limitations
 
-- Severity: P3
-- File/path: `.env.example`
-- Problem: Public environment configuration was not fully documented in the repository at the time of the initial audit; the site’s public production variables needed explicit documentation.
-- Security/business impact: Low risk, but ambiguous configuration can lead to incorrect deployment assumptions.
-- Repair performed: Documented the supported public variables and explicitly marked the repository as not requiring secrets.
-- Verification performed: Confirmed the file contains only public host configuration and no secret values.
-- Remaining dependency: None; the file is intentionally limited to public, non-sensitive configuration.
-
-## External Blockers
-
-### B-001
-
-- Exact requirement: Independent verification of the authoritative CeloHT dApp, wallet, treasury, governance, smart-contract, backend, database, and live ecosystem repositories before any claim of full ecosystem production readiness beyond the public website.
-- Exact environment variable or external service required: `NEXT_PUBLIC_DAPP_URL` and the live network endpoints provided by the authoritative dApp, wallet, contract, and treasury infrastructure; no secret credentials are required to identify these dependencies.
-- Why it cannot be verified locally: This repository is intentionally limited to the public website. It does not include the app backend, wallet authorization, chain data, treasury logic, or contract deployment state.
-- Exact command/test to run once available: `curl -fsSL https://app.celoht.com` and the authoritative health/readiness checks for the dApp or backend once those systems are available. Any live chain, RPC, or treasury validation must be performed against the canonical production deployment, not this repository.
-
-### B-002
-
-- Exact requirement: Authoritative production verification for any wallet, treasury, contract, or on-chain claim made outside the public website context.
-- Exact environment variable or external service required: Celo RPC URL(s), deployment manifest, contract addresses, and treasury wallet addresses from the canonical ecosystem repositories.
-- Why it cannot be verified locally: No blockchain or treasury implementation exists in this repo; without the authoritative chain state and deployment records, chain-level readiness cannot be proven here.
-- Exact command/test to run once available: `curl -fsSL <canonical-rpc-endpoint>` and chain-inspection commands against the canonical deployment manifest or verified on-chain state for the exact contract addresses in use.
-
-## Residual Risks
-
-- The public market data shown in the site is not authoritative financial data; it is public market context only.
-- External app, wallet, treasury, and contract claims remain outside the repository’s verified production scope.
-- If the site is promoted as a full CeloHT product stack rather than the public website, the ecosystem-wide claim will require independent verification from the authoritative repositories.
-
-## Final Certification
-
-NOT READY — remaining blockers: external dApp, wallet, treasury, contract, governance, and backend repositories are outside this repo and remain unverified locally; the public website itself is verified ready within scope, but the full CeloHT ecosystem cannot be certified from this repository alone.
+This report concerns the public website repository and its local static
+export. It is not a formal ASVS certification, full penetration test, or
+ecosystem-wide readiness statement. Production headers and provider settings
+cannot be validated or changed without an approved external configuration.

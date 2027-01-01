@@ -4,10 +4,12 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build && npm run normalize:localized-html && npm run validate:brand-assets && npm run validate:localized-routes",
+    "build": "next build && npm run normalize:localized-html && npm run validate:brand-assets && npm run validate:localized-routes && npm run validate:seo-output",
     "validate:brand-assets": "node scripts/validate-brand-assets.mjs",
     "validate:localized-routes": "node scripts/validate-localized-routes.mjs",
+    "validate:seo-output": "node scripts/validate-seo-output.mjs",
     "normalize:localized-html": "node scripts/normalize-localized-html.mjs",
+    "lighthouse": "lhci autorun",
     "start": "next start",
     "lint": "eslint",
     "typecheck": "tsc --noEmit",
@@ -30,6 +32,7 @@
     "react-dom": "19.2.4"
   },
   "devDependencies": {
+    "@lhci/cli": "^0.18.0",
     "@playwright/test": "^1.49.1",
     "@tailwindcss/postcss": "^4",
     "@testing-library/jest-dom": "^6.6.3",
@@ -42,7 +45,7 @@
     "eslint-config-next": "16.2.11",
     "eslint-config-prettier": "^10.1.8",
     "husky": "^9.1.7",
-    "jsdom": "^25.0.1",
+    "jsdom": "^31.3.0",
     "lint-staged": "^17.1.1",
     "prettier": "^3.9.6",
     "tailwindcss": "^4",
@@ -56,7 +59,7 @@
     "url": "https://github.com/Celo-HaiTi/celoht-siteweb.git"
   },
   "engines": {
-    "node": ">=20"
+    "node": ">=22.22.2"
   },
   "lint-staged": {
     "*.{ts,tsx}": [

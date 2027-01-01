@@ -19,7 +19,11 @@ import { Hero } from "@/components/Hero";
 import { Section } from "@/components/Section";
 import { StatGrid } from "@/components/StatGrid";
 import { assetPath, GITHUB_ORG_URL, DAPP_URL } from "@/lib/constants";
-import { absoluteSiteUrl } from "@/lib/seo";
+import {
+  absoluteSiteUrl,
+  localizedLanguageAlternates,
+  serializeJsonLd,
+} from "@/lib/seo";
 import { publicProjects } from "@/lib/open-source-professional";
 import { LocalizedText } from "@/components/LocalizedText";
 import { LocalizedLink } from "@/components/LocalizedLink";
@@ -29,7 +33,10 @@ export const metadata: Metadata = {
   title: "CeloHT | Advancing Digital Access Through Open Technology",
   description:
     "Celo-HaiTi advances digital access through open technology, building practical tools for education, financial access, and community participation.",
-  alternates: { canonical: "/" },
+  alternates: {
+    canonical: "/",
+    languages: localizedLanguageAlternates("/"),
+  },
   openGraph: {
     title: "CeloHT | Advancing Digital Access Through Open Technology",
     description:
@@ -118,7 +125,7 @@ export default function HomePage() {
     <div className="celoht-home-page">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{ __html: serializeJsonLd(jsonLd) }}
       />
 
       <Hero />

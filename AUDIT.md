@@ -1,102 +1,88 @@
-# Repository Audit
+# CeloHT Website Technical Audit
 
-## Repository Role
+- **Assessment date:** 2027-01-01
+- **Repository:** `Celo-HaiTi/celoht-siteweb`
+- **Scope:** Public CeloHT website source, CI/deployment configuration,
+  generated static export, and read-only checks of `https://celoht.com/`.
 
-This repository is the public CeloHT website. Its role is informational and marketing-facing: presenting the mission, education, agent network, reforestation, governance, transparency, legal, blog, and documentation content for the CeloHT ecosystem.
+## Architecture and trust boundaries
 
-It does not own wallets, tokens, treasury operations, smart contracts, a backend, a database, an indexer, or privileged user actions. The live product experience is expected to be handled by the external dApp repository, while this site serves as the public-facing identity and documentation layer.
+This repository builds a Next.js App Router static export and publishes it to
+GitHub Pages. It serves public localized pages, navigation/search, static
+assets, a service worker, SEO endpoints, and client-side public market data.
+The separately operated dApp is linked from the site but is not implemented
+here.
 
-## Architecture
+There is no site authentication/session system, database, file upload, wallet
+signing, private user data, or privileged user operation in this repository.
+A dynamic newsletter handler is present in source, but static export does not
+publish it; the production GET check returned 404. No newsletter POST or
+subscriber data was sent.
 
-- Framework: Next.js App Router
-- Language: TypeScript + React
-- Build model: static export (`output: "export"`) for GitHub Pages and static hosts
-- Routing: file-based App Router routes under `src/app/`
-- Content: MDX blog posts under `src/app/blog/`
-- Shared UI: reusable components under `src/components/`
-- Shared logic: constants, navigation, and helpers under `src/lib/`
-- Static assets: `public/` and `scripts/`
-- Runtime behavior: browser-only client code for search, service worker registration, and live market data display
-- Deployment: GitHub Actions workflows in `.github/workflows/`
+Trust boundaries include GitHub Pages, browser-executed content, the public
+market-data service, a future newsletter provider if one is configured, and
+the separately operated application.
 
-## Existing Functionality
+## Findings and disposition
 
-- Static public website for CeloHT mission, governance, education, reforestation, and resources
-- Responsive layouts and accessibility pages
-- MDX-driven blog content
-- Search dialog and navigation structure
-- PWA support through `public/manifest.json`, `public/sw.js`, and `ServiceWorkerRegistration.tsx`
-- Live CELO and USDm market cards driven by external CoinGecko data via `src/lib/live-data.ts`
-- SEO metadata, sitemap, robots, manifest, and static export support
-- Brand asset validation during build (`scripts/validate-brand-assets.mjs`)
-- CI coverage for lint, typecheck, unit tests, build, and Playwright E2E configuration
+| ID    | Severity                   | Finding                                                                                                           | Disposition                                                                                                                                                                                                  |
+| ----- | -------------------------- | ----------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| F-001 | High                       | Deployment workflow previously permitted insufficiently constrained privileged CI runs.                           | Fixed in workflow source: successful trusted `main` CI required, deploy permissions scoped to deploy job, Actions pinned to SHAs. `actionlint` passes; GitHub execution/settings still require verification. |
+| F-002 | Medium                     | Newsletter handler accepted unbounded/weakly validated input and could return provider error details.             | Fixed in source: bounded JSON, strict input validation, HTTPS-only provider URL, no redirects, timeout, generic errors, no-store responses, bounded hashed per-email throttle. Five focused tests pass.      |
+| F-003 | Low                        | Production response headers are not enforced by GitHub Pages.                                                     | Open: live responses still lack CSP, HSTS, frame protection, nosniff, Referrer-Policy, and Permissions-Policy. Requires an approved header-capable host/CDN.                                                 |
+| F-004 | Low (latent functionality) | Newsletter handler is not served by the static host; its component is not currently referenced by rendered pages. | Open: do not present subscription as available without an approved server-side endpoint and abuse controls.                                                                                                  |
+| F-005 | Low                        | JSON-LD strings were inserted into raw script elements without escaping script terminators.                       | Fixed with a shared safe serializer and regression test. Current values are repository-controlled; no externally controllable production payload was demonstrated.                                           |
 
-## Incomplete Functionality
+## Verification completed
 
-- No `.env.example` file is present for public environment configuration
-- No backend, database, or authenticated user flow exists in this repository
-- No on-chain wallet integration, transaction flow, or balance handling is implemented here
-- Live dApp availability and external repository health are not verified from this repository itself
-- Full end-to-end browser execution is configured but not independently validated in this session
+- `npm run lint` — passed.
+- `npm run typecheck` — passed.
+- `npm run format:check` — passed.
+- `npm run test` — passed: 20 files, 60 tests.
+- Playwright — passed: 216 tests across Chromium, WebKit, and mobile Chromium,
+  against the generated static export.
+- `npm run build` — passed; 505 route variants generated.
+- SEO/export validation — passed: 52 localized routes, official logo assets,
+  260 sitemap URLs, canonical/hreflang metadata, robots policy, and 41,698
+  internal page/asset references.
+- `npm audit` — 0 vulnerabilities.
+- Gitleaks — no findings in 263 Git commits or scanned current source/workflow/
+  documentation/configuration files; scanner output was redacted.
+- Semgrep `p/security-audit` — 0 findings across 126 source targets.
+- `actionlint` — completed without workflow errors.
+- Lighthouse local export: performance/accessibility/best-practices/SEO scores
+  were `/` 69/97/100/100, `/about/` 89/100/100/100, `/security/`
+  97/100/100/100. Accessibility/SEO assertions passed; performance warnings
+  remain for `/` and `/about/`.
+- OWASP ZAP passive baseline on local export — 141 URLs; 61 checks passed, 7
+  warnings, 0 new fail alerts. Warnings include absent security headers and
+  static-content caching. This is not an active penetration test.
 
-## Mock/Simulated Functionality
+Production checks were read-only: HTTP redirects to HTTPS; the homepage,
+`robots.txt`, and `sitemap.xml` returned 200; the live sitemap contains 260
+URLs. The homepage response still lacks the required security headers.
 
-- The homepage product preview is visual content only. It does not expose live wallet, network, contract, transaction, or impact state.
-- The live market cards show externally fetched market data for CELO and USDm; they are not on-chain wallet balances or verified impact records.
-- Service worker registration is a progressive enhancement and is not a backend or deployment guarantee.
+## External blockers and exclusions
 
-## Dependencies
+- GitHub Pages does not process `public/_headers`. A migration/staging/rollback
+  checklist is in `docs/production-hosting-migration-plan.md`; no hosting or
+  Namecheap DNS changes were made.
+- The newsletter POST handler is absent from the static export. No production
+  POST was attempted.
+- CodeQL is configured but not run locally. GitHub branch rules, protected
+  environments, secret scanning/push protection settings, provider secrets,
+  deployment credentials, backups, and monitoring require administrator
+  verification.
+- The external application, its authentication/wallet/contracts/backend,
+  market-data provider, and blockchain/RPC state were not independently
+  assessed.
+- No destructive or active production testing was performed. This audit is
+  not a formal ASVS certification or a claim that the site is
+  vulnerability-free.
 
-- External dApp: `https://app.celoht.com`
-- Landed public ecosystem references: Celo, CELO, USDm, Valora, MiniPay, WalletConnect (as informational ecosystem infrastructure)
-- Public market data source: CoinGecko
-- GitHub Pages deployment target for static hosting
-- External repositories for broader CeloHT ecosystem content and governance references
+## Readiness
 
-## Security
-
-- Security headers and CSP are configured in `next.config.ts`
-- No private keys, secrets, tokens, or privileged credentials are present in the repository
-- No authentication, authorization, or server-side privileged actions exist in the app scope
-- Client-side code is limited to static rendering, browser-only UI behavior, and external public data fetching
-
-Risks and observations:
-
-- `LiveInfoBar` depends on a third-party public market API and should degrade gracefully when the API is unavailable
-- External links and public content require normal editorial review before publication
-- The repository does not validate or enforce wallet/network state, so any live blockchain functionality must remain in the external dApp repository
-
-## Deployment
-
-- Deployment workflow exists for GitHub Pages in `.github/workflows/deploy-pages.yml`
-- CI workflow exists in `.github/workflows/ci.yml`
-- Static export is configured via `next.config.ts`
-- Production deployment is a static-site concern; no contract deployment, backend deployment, or database migration is performed here
-
-## Documentation
-
-- README, architecture, development, testing, security, and governance docs are present
-- Documentation is generally consistent with the public website role
-- Documentation gaps remain around explicit environment-variable samples and the boundary between website responsibilities and external dApp responsibilities
-
-## Production Blockers
-
-### P0 — Critical production blocker
-
-- None identified for this repository’s actual scope.
-
-### P1 — Important production issue
-
-- Live dApp, wallet, contract, and impact claims must be verified in their authoritative repositories before being presented as current production facts.
-- End-to-end browser verification should be confirmed in the target deployment environment, especially if the repository is being promoted beyond the static website role.
-
-### P2 — Improvement
-
-- Add a public `.env.example` to document any supported public environment variables.
-- Clarify the public website boundary in deployment and contribution docs to reduce accidental overreach into wallet, contract, or backend responsibilities.
-
-## Current Status
-
-READY FOR STAGING
-
-This repository is ready for staging as a static CeloHT website with verified lint, typecheck, unit tests, and production build. It is not a claim that the external dApp, contracts, treasury, impact program, or other blockchain-facing components are production-ready.
+**Repository: ready for reviewed staging. Production security acceptance:
+conditional.** The production header gap and newsletter endpoint limitation
+remain open until external hosting/provider decisions and live verification
+are complete.

@@ -2,5 +2,7 @@
 out
 node_modules
 playwright-report
+lighthouse-reports
+.lighthouseci
 test-results
 tsconfig.tsbuildinfo
