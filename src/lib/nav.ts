@@ -47,6 +47,7 @@ const searchAliases: Record<string, string[]> = {
   "/reforestation": [
     "Reforestation",
     "Reboisement",
+    "Rebwazman",
     "Rebwa",
     "Reforestación",
     "Trees",
@@ -168,7 +169,7 @@ const searchAliases: Record<string, string[]> = {
   "/contact": ["Contact", "Kontak", "Contacto", "Reach", "Email"],
   "/privacy": ["Privacy", "Confidentialité", "Konfidansyalite", "Privacidad"],
   "/terms": ["Terms", "Conditions", "Tèm", "Términos"],
-  "/cookies": ["Cookies", "Kuki", "Cookies"],
+  "/cookies": ["Cookies", "Kouki", "Cookies"],
   "/security": [
     "Security",
     "Sécurité",

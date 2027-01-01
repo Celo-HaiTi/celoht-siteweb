@@ -46,7 +46,7 @@ export const searchTranslations: Record<string, Record<string, string>> = {
     Support: "Sipò",
     Donate: "Fè don",
     Terms: "Tèm itilizasyon",
-    Cookies: "Kuki",
+    Cookies: "Kouki",
     Security: "Sekirite",
     Values: "Valè",
     History: "Istwa",
