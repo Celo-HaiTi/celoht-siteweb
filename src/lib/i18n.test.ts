@@ -30,7 +30,7 @@ const languageNeutralLabels = new Set([
   "FreClean",
   "0xAC4F2AE7…9c94Bb66",
   "⌘K",
-  "© 2026 CeloHT.",
+  "© 2027 CeloHT.",
   "public/_headers",
 ]);
 

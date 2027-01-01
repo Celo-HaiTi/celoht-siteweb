@@ -313,7 +313,7 @@ export function Footer() {
 
         <div className="mt-10 border-t border-parchment-100/10 pt-6 text-sm text-parchment-100/60">
           <p className="text-center sm:text-left">
-            © 2026 CeloHT.{" "}
+            © 2027 CeloHT.{" "}
             {locale === "fr"
               ? "Tous droits réservés."
               : locale === "ht"
