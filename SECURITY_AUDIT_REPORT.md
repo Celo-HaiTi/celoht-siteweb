@@ -152,16 +152,16 @@ could disclose upstream error details
 
 ## 4. Dependency, Source, and Secret Scanning
 
-| Check                                  | Result                                                                                             |
-| -------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| `npm audit`                            | 0 vulnerabilities reported                                                                         |
-| Gitleaks Git history                   | No leaks found; 263 commits scanned, output redacted                                               |
-| Gitleaks current files                 | No leaks found in application source, workflows, docs, scripts, or `.env.example`; output redacted |
-| `.env.example`                         | Contains only public URL placeholders; no secret values                                            |
-| Semgrep `p/security-audit`             | 0 findings; 126 source targets scanned                                                             |
-| `actionlint`                           | Completed without workflow errors                                                                  |
-| CodeQL                                 | Workflow configured; no local CodeQL execution result is claimed                                   |
-| GitHub secret scanning/push protection | Provider settings not inspected; administrator verification required                               |
+| Check                                  | Result                                                                                              |
+| -------------------------------------- | --------------------------------------------------------------------------------------------------- |
+| `npm audit`                            | 0 vulnerabilities reported                                                                          |
+| Gitleaks Git history                   | No leaks found; 264 commits scanned locally with pinned CLI, output redacted                        |
+| Gitleaks current files                 | No leaks found in application source, workflows, docs, scripts, or `.env.example`; output redacted  |
+| `.env.example`                         | Contains only public URL placeholders; no secret values                                             |
+| Semgrep `p/security-audit`             | 0 findings; 126 source targets scanned                                                              |
+| `actionlint`                           | Completed without workflow errors                                                                   |
+| CodeQL                                 | GitHub run on `c78f6d2` succeeded; CodeQL v4 is configured for the gated CI job and scheduled scans |
+| GitHub secret scanning/push protection | Provider settings not inspected; administrator verification required                                |
 
 Dependency fixes updated Next.js and compatible test/tool packages, and
 `npm audit` now reports zero known advisories. This is time-bound scanner
@@ -245,19 +245,26 @@ not production Lighthouse results.
 
 ## 8. CI, Deployment, and Infrastructure
 
-Repository workflows now include CI gates for dependency auditing, lint,
-typecheck, formatting, unit tests, static build/SEO validation, Lighthouse,
-and Playwright; CodeQL, secret scanning, and dependency review workflows are
-also present. Dependabot is configured for npm and GitHub Actions. Workflow
-Actions are pinned to commit SHAs and permissions are minimized in the deploy
-workflow.
+The first GitHub run for `c78f6d2` passed the CI workflow (build, unit tests,
+Playwright, Lighthouse, lint, typecheck, formatting, and dependency audit; run
+`53078865953`) and CodeQL (`53078865987`). The separate Gitleaks Action run
+failed because that action requires an organization license secret; it did
+not report a leak. A local Gitleaks CLI scan independently found no leaks in
+264 commits. The action wrapper was replaced with the pinned open-source
+Gitleaks container, and both Gitleaks and CodeQL were added to the CI workflow
+so a future Pages deployment waits for those checks too. The revised workflow
+has passed `actionlint`; GitHub execution of that revision is pending.
 
-The workflows have been linted locally but have not run on GitHub as part of
-this assessment. Branch protection, required checks, environment approvals,
-repository secrets, GitHub secret-scanning enablement, production deployment
-credentials, backups, monitoring, and rollback access were not inspected.
-No production deployment, DNS change, host migration, or secret rotation was
-performed.
+The existing Pages workflow automatically deployed `c78f6d2` after the
+successful CI run (`53079144157`). The session lacked permission to cancel
+that queued run. This was not a manual deployment; read-only production
+checks after it completed confirmed HTTP 200 for the homepage and continued
+absence of security response headers. No DNS change, host migration, secret
+rotation, or direct production configuration change was made.
+
+Branch protection, required-check settings, environment approvals, repository
+secrets, GitHub secret-scanning enablement, production deployment credentials,
+backups, monitoring, and rollback access were not inspected.
 
 ## 9. Remaining Risks and Required Manual Actions
 
@@ -281,11 +288,14 @@ performed.
 
 ## 10. Deployment and Rollback
 
-Changes in this report have not been deployed. Before production deployment,
-require the configured CI checks to pass and use a reviewed deployment
-process. If a future authorized host/DNS cutover fails, restore the exact
-pre-cutover Namecheap records and hosting configuration and verify the
-original HTTPS deployment. Detailed gates and rollback steps are in
+Commit `c78f6d2` was deployed automatically by the existing GitHub Pages
+workflow after its CI checks passed; subsequent live checks confirmed the
+homepage remained available and the hosting-layer header gap remains open.
+The corrected CI now includes Gitleaks and CodeQL before the Pages workflow
+can run; GitHub verification of that updated gate is pending. If an approved
+future host/DNS cutover fails, restore the exact pre-cutover Namecheap records
+and hosting configuration and verify the original HTTPS deployment. Detailed
+gates and rollback steps are in
 `docs/production-hosting-migration-plan.md` and `docs/deployment.md`.
 
 ## 11. Assessment Limitations
