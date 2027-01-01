@@ -33,7 +33,7 @@
   },
   "devDependencies": {
     "@lhci/cli": "^0.18.0",
-    "@playwright/test": "^1.49.1",
+    "@playwright/test": "^1.66.1",
     "@tailwindcss/postcss": "^4",
     "@testing-library/jest-dom": "^6.6.3",
     "@testing-library/react": "^16.1.0",
