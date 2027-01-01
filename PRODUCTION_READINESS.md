@@ -15,8 +15,8 @@
 | Unit/component tests             | Pass                              | 20 files, 60 tests.                                                                                                            |
 | Browser regression               | Pass                              | 216 Playwright tests in Chromium, WebKit, and mobile Chromium against the static export.                                       |
 | Dependency audit                 | Pass                              | `npm audit` reports 0 vulnerabilities.                                                                                         |
-| Source/secret scans              | Pass with scope limits            | Semgrep: 0 findings; pinned Gitleaks CLI: no leaks in 264 commits; CI and standalone scans passed on `0d3e26e`.                |
-| CI workflow syntax               | Pass                              | `actionlint` passes. All GitHub CI jobs passed on `0d3e26e`; Node 24 action upgrades in `82ff8ff` await GitHub verification.   |
+| Source/secret scans              | Pass with scope limits            | Semgrep: 0 findings; pinned Gitleaks CLI: no leaks in 264 commits; CI and full-history scans passed on `76614e2`.              |
+| CI workflow syntax               | Pass                              | `actionlint` passes. Full GitHub CI, Gitleaks, and Pages deployment passed on `76614e2` using Node 24-compatible actions.      |
 | SEO/static export                | Pass                              | 52 localized routes, 260 official-domain sitemap URLs, canonicals/hreflang, robots, and 41,698 internal references validated.  |
 | Lighthouse accessibility and SEO | Pass                              | All three local routes meet configured accessibility/SEO assertions.                                                           |
 | Lighthouse performance           | Follow-up recommended             | Scores: home 74, about 99, security 79. Home/security are below the configured 90 warning target.                              |
@@ -70,17 +70,16 @@
 Commit `c78f6d2` was deployed automatically after its original CI workflow
 passed. After integrating the license-free Gitleaks and CodeQL jobs and
 fixing explicit Testing Library cleanup, commit `0d3e26e` passed all GitHub
-CI jobs and deployed through the gated Pages workflow. Live checks returned
-200 for the homepage, robots, and sitemap (260 URLs), but production security
-headers are still absent. GitHub listed no workflow run for Node 24-compatible
-action updates in `82ff8ff`; a manual CI dispatch was rejected with HTTP 403
-by the available integration permissions, so those changes await GitHub
-verification. No Namecheap records or provider settings were manually
-changed. For an approved hosting cutover, record current DNS/hosting
-configuration first; if validation fails, restore the exact pre-cutover
-records and configuration and verify the prior HTTPS site. Detailed staging
-and rollback steps are in `docs/production-hosting-migration-plan.md` and
-`docs/deployment.md`.
+CI jobs and deployed through the gated Pages workflow. The Node 24 Pages
+action update in `76614e2` passed full CI and Gitleaks and deployed
+successfully. Live checks returned HTTP 301 for HTTP-to-HTTPS and HTTP 200
+for the HTTPS homepage, robots, and sitemap (260 URLs), but production
+security headers are still absent. No Namecheap records or provider settings
+were manually changed. For an approved hosting cutover, record current
+DNS/hosting configuration first; if validation fails, restore the exact
+pre-cutover records and configuration and verify the prior HTTPS site.
+Detailed staging and rollback steps are in
+`docs/production-hosting-migration-plan.md` and `docs/deployment.md`.
 
 ## Scope limitations
 

@@ -73,8 +73,8 @@ application and infrastructure were not assessed.
   branch; `pages:write` and `id-token:write` are scoped to the deploy job.
   Referenced Actions are pinned to commit SHAs.
 - **Retest:** `actionlint` completed without workflow errors. The gated
-  deployment succeeded in GitHub Actions run `53081098537` after the trusted
-  CI run `53080725614`. Repository environment/ruleset inspection remains
+  deployment succeeded in GitHub Actions run `53083908460` after the trusted
+  CI run `53083601207`. Repository environment/ruleset inspection remains
   necessary before relying on provider-side protections.
 
 ### F-002 — Newsletter handler accepted unbounded/weakly validated input and
@@ -162,7 +162,7 @@ could disclose upstream error details
 | `.env.example`                         | Contains only public URL placeholders; no secret values                                              |
 | Semgrep `p/security-audit`             | 0 findings; 126 source targets scanned                                                               |
 | `actionlint`                           | Completed without workflow errors                                                                    |
-| CodeQL                                 | CodeQL v4 passed in GitHub CI run `53080725614`; scheduled and pull-request workflows are configured |
+| CodeQL                                 | CodeQL v4 passed in GitHub CI run `53083601207`; scheduled and pull-request workflows are configured |
 | GitHub secret scanning/push protection | Repository Gitleaks workflows passed; native GitHub settings remain administrator verification       |
 
 Dependency fixes updated Next.js and compatible test/tool packages, and
@@ -267,22 +267,23 @@ The final code revision `0d3e26e` passed every GitHub CI job, including all 60
 Vitest tests, 216 Playwright tests, Gitleaks full-history scan, CodeQL v4,
 Lighthouse, build, lint, typecheck, formatting, and dependency audit
 (`53080725614`). The standalone Gitleaks scan passed (`53080725635`), then
-GitHub Pages deployment succeeded (`53081098537`). Deployment logs warned
-that configure-pages v5 and artifact actions v4 use Node 20; these were
-upgraded to Node 24-compatible pinned releases in the current follow-up.
-Local `actionlint` passes, while GitHub verification of those action updates
-is pending. GitHub listed no workflow run for follow-up commit `82ff8ff`;
-manual CI dispatch was rejected with HTTP 403 by the available integration
-permissions. Thus the action-version changes are pushed but not yet verified
-on GitHub.
+GitHub Pages deployment succeeded (`53081098537`).
+
+The Pages artifact and deployment actions were upgraded to pinned Node
+24-compatible v5 releases after the preceding deploy warned that the older
+artifact action depended on Node 20. `actionlint` passed, and commit
+`76614e2` passed full GitHub CI (`53083601207`), full-history Gitleaks
+(`53083601246`), and the gated Pages deployment (`53083908460`). The
+deployment succeeded without the prior Node 20 deprecation annotation.
 
 The existing Pages workflow automatically deployed `c78f6d2` after its CI
 run (`53079144157`). Cancellation was denied by the available GitHub
-permissions; this was not a manual deployment. Read-only checks afterward
-confirmed HTTP 200 for the homepage and continued absence of security
-response headers. The updated deployment gate now waits on CI-integrated
-Gitleaks and CodeQL jobs. No DNS change, host migration, secret rotation, or
-direct production configuration change was made.
+permissions; this was not a manual deployment. After the latest deployment of
+`76614e2`, read-only checks returned HTTP 301 for HTTP-to-HTTPS and HTTP 200
+for the HTTPS homepage, `robots.txt`, and `sitemap.xml`; the required response
+security headers are still absent. The updated deployment gate waits on
+CI-integrated Gitleaks and CodeQL jobs. No DNS change, host migration, secret
+rotation, or direct production configuration change was made.
 
 Branch protection, required-check settings, environment approvals, repository
 secrets, GitHub secret-scanning enablement, production deployment credentials,
@@ -302,8 +303,8 @@ backups, monitoring, and rollback access were not inspected.
    secret scanning, and push protection.
 4. Review and act on the Lighthouse performance warnings without weakening
    accessibility or security checks.
-5. Verify the current Node 24-compatible action-version update on GitHub and
-   review future dependency and secret-scan findings.
+5. Review future dependency, action, and secret-scan findings. A passing run
+   verifies this revision, not the outcome of future changes.
 6. Reassess external application, RPC, wallet, database, DNS, and hosting
    controls in their authoritative repositories and provider accounts; they
    are outside this report's verified scope.
@@ -311,14 +312,15 @@ backups, monitoring, and rollback access were not inspected.
 ## 10. Deployment and Rollback
 
 Commit `c78f6d2` was automatically deployed after its original CI workflow
-passed. The final `0d3e26e` revision passed the Gitleaks/CodeQL-gated CI and
-deployed successfully. Live checks returned 200 for the homepage, robots,
-and sitemap (260 sitemap URLs); production security headers remain absent.
-Node 24-compatible action updates are in the current follow-up and await
-their GitHub run. If an approved future host/DNS cutover fails, restore the
-exact pre-cutover Namecheap records and hosting configuration and verify the
-original HTTPS deployment. Detailed gates and rollback steps are in
-`docs/production-hosting-migration-plan.md` and `docs/deployment.md`.
+passed. The final code revision `0d3e26e` passed the Gitleaks/CodeQL-gated CI
+and deployed successfully. The Node 24 Pages action update in `76614e2` also
+passed full CI, Gitleaks, and gated deployment. Live checks returned HTTP 301
+for HTTP-to-HTTPS and HTTP 200 for the HTTPS homepage, robots, and sitemap
+(260 URLs); production security headers remain absent. If an approved future
+host/DNS cutover fails, restore the exact pre-cutover Namecheap records and
+hosting configuration and verify the original HTTPS deployment. Detailed
+gates and rollback steps are in `docs/production-hosting-migration-plan.md`
+and `docs/deployment.md`.
 
 ## 11. Assessment Limitations
 
