@@ -7,23 +7,23 @@
 
 ## Verification matrix
 
-| Area                             | Status                            | Evidence                                                                                                                                         |
-| -------------------------------- | --------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Production build                 | Pass                              | `npm run build`; 505 generated route variants.                                                                                                   |
-| TypeScript                       | Pass                              | `npm run typecheck`.                                                                                                                             |
-| Lint and formatting              | Pass                              | `npm run lint`; `npm run format:check`.                                                                                                          |
-| Unit/component tests             | Pass                              | 20 files, 60 tests.                                                                                                                              |
-| Browser regression               | Pass                              | 216 Playwright tests in Chromium, WebKit, and mobile Chromium against the static export.                                                         |
-| Dependency audit                 | Pass                              | `npm audit` reports 0 vulnerabilities.                                                                                                           |
-| Source/secret scans              | Pass with scope limits            | Semgrep: 0 findings; pinned Gitleaks CLI: no leaks in 264 commits. Gitleaks was added as a CI deployment gate after the licensed wrapper failed. |
-| CI workflow syntax               | Pass                              | `actionlint` passes. Initial GitHub CI and CodeQL runs passed; revised Gitleaks/CodeQL CI gate awaits GitHub rerun.                              |
-| SEO/static export                | Pass                              | 52 localized routes, 260 official-domain sitemap URLs, canonicals/hreflang, robots, and 41,698 internal references validated.                    |
-| Lighthouse accessibility and SEO | Pass                              | All three local routes meet configured accessibility/SEO assertions.                                                                             |
-| Lighthouse performance           | Follow-up recommended             | Scores: home 74, about 99, security 79. Home/security are below the configured 90 warning target.                                                |
-| OWASP ZAP                        | Warnings remain                   | Passive local baseline: 141 URLs, 61 checks passed, 7 warnings, 0 new fail alerts; missing headers expected on static preview.                   |
-| Production security headers      | Blocked                           | Live HTTPS responses lack CSP, HSTS, framing, nosniff, Referrer-Policy, and Permissions-Policy headers.                                          |
-| Newsletter API                   | Not available on current host     | Dynamic handler is not included in GitHub Pages static export; production GET returned 404.                                                      |
-| Authentication/database/wallet   | Not applicable in this repository | No authenticated/private data, database, wallet signing, or privileged user operations are implemented here.                                     |
+| Area                             | Status                            | Evidence                                                                                                                             |
+| -------------------------------- | --------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| Production build                 | Pass                              | `npm run build`; 505 generated route variants.                                                                                       |
+| TypeScript                       | Pass                              | `npm run typecheck`.                                                                                                                 |
+| Lint and formatting              | Pass                              | `npm run lint`; `npm run format:check`.                                                                                              |
+| Unit/component tests             | Pass                              | 20 files, 60 tests.                                                                                                                  |
+| Browser regression               | Pass                              | 216 Playwright tests in Chromium, WebKit, and mobile Chromium against the static export.                                             |
+| Dependency audit                 | Pass                              | `npm audit` reports 0 vulnerabilities.                                                                                               |
+| Source/secret scans              | Pass with scope limits            | Semgrep: 0 findings; pinned Gitleaks CLI: no leaks in 264 commits, including GitHub CI run `53080045859`.                            |
+| CI workflow syntax               | Pass                              | `actionlint` passes. Gitleaks and CodeQL passed on `9564e2f`; Vitest caught teardown errors, now fixed locally pending GitHub rerun. |
+| SEO/static export                | Pass                              | 52 localized routes, 260 official-domain sitemap URLs, canonicals/hreflang, robots, and 41,698 internal references validated.        |
+| Lighthouse accessibility and SEO | Pass                              | All three local routes meet configured accessibility/SEO assertions.                                                                 |
+| Lighthouse performance           | Follow-up recommended             | Scores: home 74, about 99, security 79. Home/security are below the configured 90 warning target.                                    |
+| OWASP ZAP                        | Warnings remain                   | Passive local baseline: 141 URLs, 61 checks passed, 7 warnings, 0 new fail alerts; missing headers expected on static preview.       |
+| Production security headers      | Blocked                           | Live HTTPS responses lack CSP, HSTS, framing, nosniff, Referrer-Policy, and Permissions-Policy headers.                              |
+| Newsletter API                   | Not available on current host     | Dynamic handler is not included in GitHub Pages static export; production GET returned 404.                                          |
+| Authentication/database/wallet   | Not applicable in this repository | No authenticated/private data, database, wallet signing, or privileged user operations are implemented here.                         |
 
 ## Security remediation completed
 
@@ -66,15 +66,16 @@
 
 ## Deployment and rollback
 
-Commit `c78f6d2` was deployed automatically after its CI workflow passed; a
-separate Gitleaks Action failed because an organization license secret was
-unavailable. The workflow was replaced with the pinned Gitleaks CLI and both
-Gitleaks and CodeQL were added to CI so future Pages deployments wait for
-them. The revised GitHub gate is pending verification. No Namecheap records
-or provider settings were manually changed. For an approved hosting cutover,
-record the current DNS/hosting configuration first; if validation fails,
-restore the exact pre-cutover records and configuration and verify the prior
-HTTPS site. Detailed staging and rollback steps are in
+Commit `c78f6d2` was deployed automatically after its CI workflow passed.
+Gitleaks and CodeQL passed in the next revision's CI, but Vitest then exposed
+three asynchronous teardown errors despite all 60 assertions passing. Explicit
+Testing Library cleanup fixed the root cause locally; the full suite now
+passes and the updated GitHub rerun is pending. Future Pages deployments are
+gated on CI, including both security jobs. No Namecheap records or provider
+settings were manually changed. For an approved hosting cutover, record the
+current DNS/hosting configuration first; if validation fails, restore the
+exact pre-cutover records and configuration and verify the prior HTTPS site.
+Detailed staging and rollback steps are in
 `docs/production-hosting-migration-plan.md` and `docs/deployment.md`.
 
 ## Scope limitations
