@@ -16,7 +16,7 @@
 | Browser regression               | Pass                              | 216 Playwright tests in Chromium, WebKit, and mobile Chromium against the static export.                                       |
 | Dependency audit                 | Pass                              | `npm audit` reports 0 vulnerabilities.                                                                                         |
 | Source/secret scans              | Pass with scope limits            | Semgrep: 0 findings; pinned Gitleaks CLI: no leaks in 264 commits; CI and standalone scans passed on `0d3e26e`.                |
-| CI workflow syntax               | Pass                              | `actionlint` passes. All GitHub CI jobs passed on `0d3e26e`; Node 24 action upgrades await their GitHub run.                   |
+| CI workflow syntax               | Pass                              | `actionlint` passes. All GitHub CI jobs passed on `0d3e26e`; Node 24 action upgrades in `82ff8ff` await GitHub verification.   |
 | SEO/static export                | Pass                              | 52 localized routes, 260 official-domain sitemap URLs, canonicals/hreflang, robots, and 41,698 internal references validated.  |
 | Lighthouse accessibility and SEO | Pass                              | All three local routes meet configured accessibility/SEO assertions.                                                           |
 | Lighthouse performance           | Follow-up recommended             | Scores: home 74, about 99, security 79. Home/security are below the configured 90 warning target.                              |
@@ -71,8 +71,10 @@ passed. After integrating the license-free Gitleaks and CodeQL jobs and
 fixing explicit Testing Library cleanup, commit `0d3e26e` passed all GitHub
 CI jobs and deployed through the gated Pages workflow. Live checks returned
 200 for the homepage, robots, and sitemap (260 URLs), but production security
-headers are still absent. Node 24-compatible action upgrades are pending
-GitHub verification. No Namecheap records or provider settings were manually
+headers are still absent. GitHub listed no workflow run for Node 24-compatible
+action updates in `82ff8ff`; a manual CI dispatch was rejected with HTTP 403
+by the available integration permissions, so those changes await GitHub
+verification. No Namecheap records or provider settings were manually
 changed. For an approved hosting cutover, record current DNS/hosting
 configuration first; if validation fails, restore the exact pre-cutover
 records and configuration and verify the prior HTTPS site. Detailed staging

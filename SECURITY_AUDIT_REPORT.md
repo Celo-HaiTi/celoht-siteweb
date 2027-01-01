@@ -62,7 +62,8 @@ application and infrastructure were not assessed.
 ### F-001 — Privileged deployment accepted insufficiently trusted workflow runs
 
 - **Severity:** High
-- **Status:** Fixed in repository workflow; GitHub-hosted execution remains
+- **Status:** Fixed in the repository workflow and exercised in a successful
+  GitHub Pages deployment; repository environment/ruleset enforcement remains
   unverified.
 - **Evidence:** The initial workflow could run with deployment authority based
   on workflow-run/manual-dispatch inputs without adequately requiring a
@@ -71,10 +72,10 @@ application and infrastructure were not assessed.
   conclusion, allowed triggering event, repository identity, and `main` head
   branch; `pages:write` and `id-token:write` are scoped to the deploy job.
   Referenced Actions are pinned to commit SHAs.
-- **Retest:** `actionlint` completed without workflow errors. The workflow
-  source was inspected after the change. A GitHub Actions run and repository
-  environment/ruleset inspection were not available locally and remain
-  required before relying on production enforcement.
+- **Retest:** `actionlint` completed without workflow errors. The gated
+  deployment succeeded in GitHub Actions run `53081098537` after the trusted
+  CI run `53080725614`. Repository environment/ruleset inspection remains
+  necessary before relying on provider-side protections.
 
 ### F-002 — Newsletter handler accepted unbounded/weakly validated input and
 
@@ -269,7 +270,10 @@ GitHub Pages deployment succeeded (`53081098537`). Deployment logs warned
 that configure-pages v5 and artifact actions v4 use Node 20; these were
 upgraded to Node 24-compatible pinned releases in the current follow-up.
 Local `actionlint` passes, while GitHub verification of those action updates
-is pending.
+is pending. GitHub listed no workflow run for follow-up commit `82ff8ff`;
+manual CI dispatch was rejected with HTTP 403 by the available integration
+permissions. Thus the action-version changes are pushed but not yet verified
+on GitHub.
 
 The existing Pages workflow automatically deployed `c78f6d2` after its CI
 run (`53079144157`). Cancellation was denied by the available GitHub
