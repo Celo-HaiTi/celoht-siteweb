@@ -7,7 +7,7 @@ test.describe("Primary navigation", () => {
       "CeloHT | Advancing Digital Access Through Open Technology",
     );
     await expect(page.getByRole("heading", { level: 1 })).toHaveText(
-      "Building the Future of Digital Access.",
+      "Building the Future of Digital Access",
     );
   });
 

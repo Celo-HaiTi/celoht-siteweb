@@ -83,7 +83,7 @@ export function Hero() {
               className="celoht-hero-reveal celoht-hero-reveal-2 mt-5 max-w-3xl font-display text-5xl font-bold leading-[0.96] tracking-[-0.05em] text-parchment-50 sm:text-6xl lg:text-7xl"
             >
               <LocalizedText>
-                Building the Future of Digital Access.
+                Building the Future of Digital Access
               </LocalizedText>
             </h1>
 

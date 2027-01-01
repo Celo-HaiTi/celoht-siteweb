@@ -118,8 +118,8 @@ export function switchLocalePath(pathname: string, locale: Locale): string {
 const translations: Record<Locale, Record<string, string>> = {
   en: {},
   pt: {
-    "Building the Future of Digital Access.":
-      "Construindo o Futuro do Acesso Digital.",
+    "Building the Future of Digital Access":
+      "Construindo o Futuro do Acesso Digital",
     "CeloHT is an open-source initiative developing accessible digital infrastructure across education, financial access, community networks, and environmental sustainability.":
       "CeloHT é uma iniciativa de código aberto que desenvolve infraestrutura digital acessível nas áreas de educação, acesso financeiro, redes comunitárias e sustentabilidade ambiental.",
   },
@@ -252,8 +252,8 @@ const translations: Record<Locale, Record<string, string>> = {
     "Build for the long term.": "Construisez pour durer.",
     "Web3 infrastructure built in Haiti, designed for real-world access everywhere.":
       "Infrastructure Web3 construite en Haïti, conçue pour un accès réel partout.",
-    "Building the Future of Digital Access.":
-      "Construire l’avenir de l’accès numérique.",
+    "Building the Future of Digital Access":
+      "Construire l’avenir de l’accès numérique",
     "CeloHT is an open-source Web3 initiative rooted in Haiti. It connects education, wallet access, community agents, digital payments, and reforestation through practical infrastructure that can evolve beyond a single geography.":
       "CeloHT est une initiative Web3 open source née en Haïti. Elle relie l’éducation, l’accès aux portefeuilles, les agents communautaires, les paiements numériques et le reboisement grâce à une infrastructure pratique qui peut dépasser une seule région.",
     "CeloHT is an open-source initiative developing accessible digital infrastructure across education, financial access, community networks, and environmental sustainability.":
@@ -423,7 +423,7 @@ const translations: Record<Locale, Record<string, string>> = {
     "Build for the long term.": "Bati pou tan kap vini an.",
     "Web3 infrastructure built in Haiti, designed for real-world access everywhere.":
       "Enfrastrikti Web3 bati an Ayiti, fèt pou moun ka jwenn aksè reyèl nenpòt kote.",
-    "Building the Future of Digital Access.": "Bati avni aksè dijital la.",
+    "Building the Future of Digital Access": "Bati avni aksè dijital la",
     "CeloHT is an open-source Web3 initiative rooted in Haiti. It connects education, wallet access, community agents, digital payments, and reforestation through practical infrastructure that can evolve beyond a single geography.":
       "CeloHT se yon inisyativ Web3 sous louvri ki soti an Ayiti. Li konekte edikasyon, aksè nan bous, ajan kominote yo, peman dijital ak rebwa atravè yon enfrastrikti pratik ki ka elaji pi lwen pase yon sèl rejyon.",
     "CeloHT is an open-source initiative developing accessible digital infrastructure across education, financial access, community networks, and environmental sustainability.":
@@ -596,8 +596,8 @@ const translations: Record<Locale, Record<string, string>> = {
     "Build for the long term.": "Construya para el largo plazo.",
     "Web3 infrastructure built in Haiti, designed for real-world access everywhere.":
       "Infraestructura Web3 creada en Haití, diseñada para brindar acceso real en cualquier lugar.",
-    "Building the Future of Digital Access.":
-      "Construyendo el futuro del acceso digital.",
+    "Building the Future of Digital Access":
+      "Construyendo el futuro del acceso digital",
     "CeloHT is an open-source Web3 initiative rooted in Haiti. It connects education, wallet access, community agents, digital payments, and reforestation through practical infrastructure that can evolve beyond a single geography.":
       "CeloHT es una iniciativa Web3 de código abierto nacida en Haití. Conecta educación, acceso a billeteras, agentes comunitarios, pagos digitales y reforestación mediante una infraestructura práctica que puede crecer más allá de una sola región.",
     "CeloHT is an open-source initiative developing accessible digital infrastructure across education, financial access, community networks, and environmental sustainability.":
