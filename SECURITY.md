@@ -29,10 +29,13 @@ database, and no user authentication. Relevant scope includes:
 
 ## Security Practices
 
-- A strict Content Security Policy and standard security headers
-  (`X-Frame-Options`, `X-Content-Type-Options`, `Referrer-Policy`,
-  `Permissions-Policy`, `Strict-Transport-Security`) are set in
-  `next.config.ts`.
+- `public/_headers` defines a Content Security Policy and standard security
+  headers for static hosts that honor this file format. Next.js static export
+  does not apply response headers, and GitHub Pages does not process
+  `public/_headers`. A passive check of `https://celoht.com/` on 2027-01-01
+  confirmed that the current production responses do not include these
+  security headers. Configure them at the production CDN or reverse proxy
+  before treating them as active protection.
 - No secrets are committed - environment variables only, and none are
   currently required for this repository to build or run.
 - CodeQL static analysis and Gitleaks secret scanning run on every change.

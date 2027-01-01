@@ -72,5 +72,8 @@ without needing a separate route-group layout.
 
 ## Security
 
-See `next.config.ts` for the Content Security Policy and standard
-security headers, and [`SECURITY.md`](SECURITY.md) for the reasoning.
+`public/_headers` declares the Content Security Policy and standard security
+headers for static hosts that support this file format. The Next.js static
+export and GitHub Pages do not apply these headers; the production CDN or
+reverse proxy must enforce them. See [`SECURITY.md`](SECURITY.md) and
+[`docs/deployment.md`](docs/deployment.md).
