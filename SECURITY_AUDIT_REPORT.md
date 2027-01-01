@@ -160,7 +160,7 @@ could disclose upstream error details
 | `.env.example`                         | Contains only public URL placeholders; no secret values                                              |
 | Semgrep `p/security-audit`             | 0 findings; 126 source targets scanned                                                               |
 | `actionlint`                           | Completed without workflow errors                                                                    |
-| CodeQL                                 | CodeQL v4 passed in GitHub CI run `53080045859`; scheduled and pull-request workflows are configured |
+| CodeQL                                 | CodeQL v4 passed in GitHub CI run `53080725614`; scheduled and pull-request workflows are configured |
 | GitHub secret scanning/push protection | Repository Gitleaks workflows passed; native GitHub settings remain administrator verification       |
 
 Dependency fixes updated Next.js and compatible test/tool packages, and
@@ -254,15 +254,22 @@ failure could be used as a gate.
 The wrapper was replaced by the pinned open-source Gitleaks CLI; a local scan
 found no leaks in 264 commits. Both Gitleaks and CodeQL were added to the CI
 workflow, and the standalone history scan now uses the same license-free
-container. On `9564e2f`, GitHub confirmed Gitleaks, CodeQL v4, build, E2E,
-Lighthouse, lint, typecheck, format, and dependency-audit jobs passed
-(`53080045859`; standalone Gitleaks `53080045858`). Vitest reported all 60
-tests passing but also three unhandled React `window is not defined` teardown
-errors in `Footer.test.tsx`, so the workflow correctly failed. Vitest had
-globals disabled and Testing Library cleanup was not registered; explicit
-`afterEach(cleanup)` was added to `vitest.setup.ts`. The full local test suite,
-typecheck, lint, and formatting now pass; GitHub rerun of that correction is
-pending.
+container. On `9564e2f`, Gitleaks, CodeQL v4, build, E2E, Lighthouse, lint,
+typecheck, format, and dependency-audit jobs passed (`53080045859`; standalone
+Gitleaks `53080045858`). Vitest reported all 60 tests passing but also three
+unhandled React `window is not defined` teardown errors in `Footer.test.tsx`.
+Vitest had globals disabled and Testing Library cleanup was not registered;
+explicit `afterEach(cleanup)` was added to `vitest.setup.ts`.
+
+The final code revision `0d3e26e` passed every GitHub CI job, including all 60
+Vitest tests, 216 Playwright tests, Gitleaks full-history scan, CodeQL v4,
+Lighthouse, build, lint, typecheck, formatting, and dependency audit
+(`53080725614`). The standalone Gitleaks scan passed (`53080725635`), then
+GitHub Pages deployment succeeded (`53081098537`). Deployment logs warned
+that configure-pages v5 and artifact actions v4 use Node 20; these were
+upgraded to Node 24-compatible pinned releases in the current follow-up.
+Local `actionlint` passes, while GitHub verification of those action updates
+is pending.
 
 The existing Pages workflow automatically deployed `c78f6d2` after its CI
 run (`53079144157`). Cancellation was denied by the available GitHub
@@ -290,7 +297,7 @@ backups, monitoring, and rollback access were not inspected.
    secret scanning, and push protection.
 4. Review and act on the Lighthouse performance warnings without weakening
    accessibility or security checks.
-5. Re-run CodeQL and all GitHub-hosted checks after the changes are pushed;
+5. Verify the current Node 24-compatible action-version update on GitHub and
    review future dependency and secret-scan findings.
 6. Reassess external application, RPC, wallet, database, DNS, and hosting
    controls in their authoritative repositories and provider accounts; they
@@ -298,14 +305,14 @@ backups, monitoring, and rollback access were not inspected.
 
 ## 10. Deployment and Rollback
 
-Commit `c78f6d2` was automatically deployed after the CI run succeeded; the
-later `9564e2f` revision was not deployed because its Vitest job detected
-unhandled teardown errors. The setup now performs explicit Testing Library
-cleanup and all 60 local unit tests pass; a GitHub rerun is pending. The
-updated CI requires Gitleaks and CodeQL before future Pages deployments. If
-an approved future host/DNS cutover fails, restore the exact pre-cutover
-Namecheap records and hosting configuration and verify the original HTTPS
-deployment. Detailed gates and rollback steps are in
+Commit `c78f6d2` was automatically deployed after its original CI workflow
+passed. The final `0d3e26e` revision passed the Gitleaks/CodeQL-gated CI and
+deployed successfully. Live checks returned 200 for the homepage, robots,
+and sitemap (260 sitemap URLs); production security headers remain absent.
+Node 24-compatible action updates are in the current follow-up and await
+their GitHub run. If an approved future host/DNS cutover fails, restore the
+exact pre-cutover Namecheap records and hosting configuration and verify the
+original HTTPS deployment. Detailed gates and rollback steps are in
 `docs/production-hosting-migration-plan.md` and `docs/deployment.md`.
 
 ## 11. Assessment Limitations
