@@ -39,14 +39,14 @@ describe("LiveInfoBar", () => {
             ok: true,
             json: async () => ({
               celo: {
-                usd: 0.065,
-                usd_24h_change: 2.8,
-                last_updated_at: 1710000000,
+                usd: 0.0502,
+                usd_24h_change: -2.15,
+                last_updated_at: Math.floor(Date.now() / 1000),
               },
               "celo-dollar": {
-                usd: 0.999,
-                usd_24h_change: 0.2,
-                last_updated_at: 1710000001,
+                usd: 1,
+                usd_24h_change: 0.46,
+                last_updated_at: Math.floor(Date.now() / 1000),
               },
             }),
           } as unknown as Response;
@@ -70,8 +70,12 @@ describe("LiveInfoBar", () => {
     await waitFor(() =>
       expect(screen.getAllByText("CELO").length).toBeGreaterThan(0),
     );
-    expect(screen.getByText("$0.065")).toBeInTheDocument();
+    expect(screen.getByText("-2.15%")).toBeInTheDocument();
+    expect(screen.getByText("$0.0502")).toBeInTheDocument();
     expect(screen.getAllByText("USDm").length).toBeGreaterThan(0);
+    expect(screen.getByText("+0.46%")).toBeInTheDocument();
+    expect(screen.getByText("$1.00")).toBeInTheDocument();
+    expect(screen.getAllByText("Updated now")).toHaveLength(2);
     const marketLogos = Array.from(
       document.querySelectorAll<HTMLImageElement>(".celoht-market-card img"),
     );
@@ -88,7 +92,34 @@ describe("LiveInfoBar", () => {
     expect(usdmLogo?.classList.contains("h-full")).toBe(true);
     expect(usdmLogo?.classList.contains("w-full")).toBe(true);
     expect(screen.getByText(/live market/i)).toBeInTheDocument();
+    expect(screen.queryByText(/Market data source/i)).not.toBeInTheDocument();
+    expect(screen.queryByText(/CoinGecko/i)).not.toBeInTheDocument();
+    expect(
+      screen.queryByText(/Showing cached market data/i),
+    ).not.toBeInTheDocument();
+    expect(
+      screen.queryByText(/Celo ecosystem market data/i),
+    ).not.toBeInTheDocument();
     expect(screen.queryByText(/Celo Network/i)).not.toBeInTheDocument();
+  });
+
+  it("does not label cached prices when showing cached market data", async () => {
+    const updatedAt = Math.floor(Date.now() / 1000);
+    window.sessionStorage.setItem(
+      "celoht-live-data-v1",
+      JSON.stringify({
+        celo: { usd: 0.0502, change: -2.15, updatedAt },
+        usdm: { usd: 1, change: 0.46, updatedAt },
+      }),
+    );
+
+    render(<LiveInfoBar />);
+
+    expect(await screen.findByText("$0.0502")).toBeInTheDocument();
+    expect(
+      screen.queryByText(/Showing cached market data/i),
+    ).not.toBeInTheDocument();
+    expect(screen.queryByText(/CoinGecko/i)).not.toBeInTheDocument();
   });
 
   it("surfaces a concise market error state without exposing technical network details", async () => {
@@ -151,7 +182,9 @@ describe("LiveInfoBar", () => {
         "Market data is temporarily unavailable. Please try again later.",
       ),
     ).toBeNull();
-    expect(screen.getByText("Celo ecosystem market data")).toBeInTheDocument();
+    expect(
+      screen.queryByText("Celo ecosystem market data"),
+    ).not.toBeInTheDocument();
   });
 
   it("exits loading and shows the fallback when the request times out", async () => {

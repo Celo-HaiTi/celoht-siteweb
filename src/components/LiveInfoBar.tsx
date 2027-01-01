@@ -16,7 +16,6 @@ import {
 type LiveState = LiveData & {
   loading: boolean;
   marketError: boolean;
-  showingCachedData: boolean;
 };
 
 function formatPrice(value: number | null, locale: keyof typeof localeHtml) {
@@ -169,7 +168,6 @@ export function LiveInfoBar() {
   const [state, setState] = useState<LiveState>({
     loading: true,
     marketError: false,
-    showingCachedData: false,
     celo: null,
     usdm: null,
   });
@@ -186,12 +184,9 @@ export function LiveInfoBar() {
       const result = await refreshLiveData();
       isRefreshing = false;
       if (isMounted) {
-        const hasCachedData =
-          result.data.celo !== null && result.data.usdm !== null;
         setState({
           loading: false,
           marketError: result.marketError,
-          showingCachedData: result.marketError && hasCachedData,
           ...result.data,
         });
       }
@@ -215,7 +210,6 @@ export function LiveInfoBar() {
             ? {
                 loading: false,
                 marketError: false,
-                showingCachedData: true,
                 ...initialData,
               }
             : current,
@@ -297,9 +291,6 @@ export function LiveInfoBar() {
             <Activity size={10} aria-hidden="true" className="text-gold-300" />
             {translateText("Live market", locale)}
           </div>
-          <p className="font-mono text-[0.58rem] uppercase tracking-[0.14em] text-parchment-100/45">
-            {translateText("Celo ecosystem market data", locale)}
-          </p>
         </div>
 
         {state.loading && !state.celo && !state.usdm ? (
@@ -376,12 +367,6 @@ export function LiveInfoBar() {
 
         {hasMarketData ? (
           <>
-            {state.showingCachedData ? (
-              <p className="mb-3 text-xs text-parchment-100/60">
-                {translateText("Showing cached market data", locale)}
-              </p>
-            ) : null}
-
             <div className="grid grid-cols-2 gap-2 sm:gap-3">
               {marketData.map((tile) => (
                 <AssetTile
@@ -395,11 +380,6 @@ export function LiveInfoBar() {
                   logo={tile.logo}
                 />
               ))}
-            </div>
-
-            <div className="mt-3 flex items-center justify-between gap-2 border-t border-parchment-100/10 pt-3 text-[0.65rem] uppercase tracking-[0.14em] text-parchment-100/45">
-              <span>{translateText("Market data source", locale)}</span>
-              <span>CoinGecko</span>
             </div>
           </>
         ) : null}
