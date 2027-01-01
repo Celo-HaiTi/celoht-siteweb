@@ -3,27 +3,26 @@ import { expect, test } from "@playwright/test";
 test("live market recovers from an API error on desktop and mobile", async ({
   page,
 }) => {
-  let requestCount = 0;
-  await page.route(
-    "https://api.coingecko.com/api/v3/simple/price**",
-    async (route) => {
-      requestCount += 1;
-      if (requestCount === 1) {
-        await route.fulfill({
-          status: 503,
-          headers: { "access-control-allow-origin": "*" },
-          body: "unavailable",
-        });
-        return;
+  await page.addInitScript(() => {
+    const requestCountKey = "__marketRequestCount";
+    window.sessionStorage.setItem(requestCountKey, "0");
+    const nativeFetch = window.fetch.bind(window);
+
+    window.fetch = async (input, init) => {
+      if (!String(input).startsWith("https://api.coingecko.com/")) {
+        return nativeFetch(input, init);
       }
 
-      await route.fulfill({
-        status: 200,
-        headers: {
-          "access-control-allow-origin": "*",
-          "content-type": "application/json",
-        },
-        body: JSON.stringify({
+      const requestCount =
+        Number(window.sessionStorage.getItem(requestCountKey)) + 1;
+      window.sessionStorage.setItem(requestCountKey, String(requestCount));
+
+      if (requestCount === 1) {
+        return new Response("unavailable", { status: 503 });
+      }
+
+      return new Response(
+        JSON.stringify({
           celo: {
             usd: 0.065,
             usd_24h_change: 2.8,
@@ -35,9 +34,10 @@ test("live market recovers from an API error on desktop and mobile", async ({
             last_updated_at: 1710000001,
           },
         }),
-      });
-    },
-  );
+        { status: 200, headers: { "content-type": "application/json" } },
+      );
+    };
+  });
 
   await page.goto("/");
 
@@ -56,7 +56,11 @@ test("live market recovers from an API error on desktop and mobile", async ({
       "Market data is temporarily unavailable. Please try again later.",
     ),
   ).toHaveCount(0);
-  expect(requestCount).toBe(2);
+  expect(
+    await page.evaluate(() =>
+      Number(window.sessionStorage.getItem("__marketRequestCount")),
+    ),
+  ).toBe(2);
   expect(
     await page.evaluate(
       () => document.documentElement.scrollWidth <= window.innerWidth,
