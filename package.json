@@ -41,7 +41,7 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "@vitejs/plugin-react": "^4.3.4",
-    "eslint": "^9",
+    "eslint": "^10",
     "eslint-config-next": "16.2.11",
     "eslint-config-prettier": "^10.1.8",
     "husky": "^9.1.7",
