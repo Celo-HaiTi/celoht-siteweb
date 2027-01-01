@@ -131,9 +131,10 @@ could disclose upstream error details
   it; a read-only production GET returned 404. Static GitHub Pages cannot run
   the `POST` handler, and the `NewsletterForm` component is not currently
   referenced by rendered pages.
-- **Action:** Select and approve a compatible server-side endpoint/host before
-  presenting newsletter subscription as an available production function.
-  Keep all provider credentials server-side and configure edge rate limiting.
+- **Action:** Per the site owner's decision, keep newsletter unavailable; do
+  not enable or present it as a production function. If that decision changes,
+  approve a server-capable endpoint, keep credentials server-side, and
+  configure edge/provider rate limiting and staging tests.
 
 ### F-005 — JSON-LD used raw JSON serialization in script elements
 
@@ -293,9 +294,9 @@ backups, monitoring, and rollback access were not inspected.
    gates and Namecheap cutover/rollback steps in
    `docs/production-hosting-migration-plan.md`. Verify actual HTTPS response
    headers before considering F-003 closed.
-2. Decide whether the newsletter feature is required. If so, approve and
-   deploy a server-capable API, use server-only credentials, and configure
-   provider/edge rate limiting before enabling it.
+2. Keep the newsletter unavailable, per the site owner's decision. Revisit
+   only if an approved server-capable API and its operational owner are
+   provided.
 3. In GitHub settings, verify `main` branch protection, required CI/security
    checks, protected `github-pages` environment, reviewer requirements,
    secret scanning, and push protection.

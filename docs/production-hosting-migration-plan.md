@@ -39,6 +39,44 @@ Evaluate these options with the site owner before implementation:
 Do not select a provider or change Namecheap records until the site owner
 approves the target, operating model, cost, and rollback owner.
 
+## Recommendation for retaining GitHub Pages and Namecheap DNS
+
+The repository can continue building the static export with GitHub Actions
+and publishing it to GitHub Pages. A CDN/reverse proxy must sit in front of
+the Pages origin to add visitor-facing response headers; adding a
+`public/_headers` file does not configure GitHub Pages.
+
+Cloudflare is a technically compatible candidate: its proxy can serve HTTP
+traffic and its [Response Header Transform Rules][cf-headers] can set or
+remove response headers. To keep Namecheap as the authoritative DNS provider,
+Cloudflare's [CNAME (partial) setup][cf-partial] supports proxying individual
+hostnames while retaining the existing DNS provider, but Cloudflare currently
+limits this setup to Business or Enterprise plans. The apex hostname also
+requires CNAME flattening at the authoritative DNS provider or a separately
+approved apex-to-`www` redirect design. Namecheap support for the required
+flattening on this domain and plan has not been verified; do not assume it.
+
+If partial setup is unavailable or unsuitable, Cloudflare's [full
+setup][cf-full] is another candidate: the registrar can remain Namecheap, but
+authoritative DNS management moves to Cloudflare and requires an approved
+nameserver cutover. Neither option is authorized or configured by this
+recommendation. Do not add proxy records, change nameservers, or apply
+production header rules before the owner approves a provider account, plan,
+apex-DNS design, staging hostname, cost, and rollback owner.
+
+For an approved staging deployment, retain the current Pages build/deploy
+workflow and origin first, enable proxying only for web hostnames, and use
+Cloudflare's **Full (strict)** TLS mode after verifying the Pages origin
+certificate and hostname. Add response headers at the edge. Validate a
+Content-Security-Policy in report-only mode before enforcement; exercise
+wallet links, market-data requests, inline scripts/styles, PWA behavior, and
+localized routes. Enable HSTS only on HTTPS, and do not add
+`includeSubDomains` or preload until every affected subdomain is verified.
+Test both the public custom domain and the direct GitHub Pages hostname for
+redirects or other paths that could bypass the edge. Verify all headers from
+actual staging and production HTTP responses; source files or dashboard
+configuration alone are not proof of enforcement.
+
 ## Staging gates
 
 Before any production cutover:
@@ -99,3 +137,7 @@ force-push or rewrite the source deployment history.
 This document is a proposal and safety checklist, not authorization to migrate
 hosting, change DNS, deploy to production, configure provider secrets, or
 activate a newsletter backend.
+
+[cf-headers]: https://developers.cloudflare.com/rules/transform/response-header-modification/
+[cf-partial]: https://developers.cloudflare.com/dns/zone-setups/partial-setup/
+[cf-full]: https://developers.cloudflare.com/dns/zone-setups/full-setup/

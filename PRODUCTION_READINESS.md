@@ -52,9 +52,10 @@
    static export cannot set HTTP headers. Approve a header-capable CDN/host,
    complete staging checks, and verify actual HTTPS responses before cutover.
    See `docs/production-hosting-migration-plan.md`.
-2. **Newsletter:** Decide whether the feature is required. If so, choose an
-   approved server-side host/API and configure server-only credentials and
-   edge/provider rate limiting. Do not place secrets in `NEXT_PUBLIC_*`.
+2. **Newsletter:** Per the site owner's decision, keep the newsletter
+   unavailable. Do not enable a form or API until an approved server-side
+   host/API, server-only credentials, and edge/provider rate limiting are
+   available. Do not place secrets in `NEXT_PUBLIC_*`.
 3. **GitHub protections:** An administrator must verify `main` branch
    protection, required checks, the `github-pages` environment, approval
    requirements, native secret scanning, and push protection.
