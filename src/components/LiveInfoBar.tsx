@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { Activity, AlertTriangle, ArrowUpRight } from "lucide-react";
+import { Activity, AlertTriangle, ArrowUpRight, RefreshCw } from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
 import { usePathname } from "next/navigation";
 import { assetPath } from "@/lib/constants";
@@ -16,10 +16,11 @@ import {
 type LiveState = LiveData & {
   loading: boolean;
   marketError: boolean;
+  showingCachedData: boolean;
 };
 
 function formatPrice(value: number | null, locale: keyof typeof localeHtml) {
-  if (value === null || Number.isNaN(value))
+  if (value === null || !Number.isFinite(value) || value < 0)
     return translateText("Price data unavailable", locale);
   return new Intl.NumberFormat(localeHtml[locale], {
     style: "currency",
@@ -30,17 +31,23 @@ function formatPrice(value: number | null, locale: keyof typeof localeHtml) {
 }
 
 function formatChange(value: number | null, locale: keyof typeof localeHtml) {
-  if (value === null || Number.isNaN(value))
-    return translateText("Price data available", locale);
-  const sign = value >= 0 ? "+" : "";
-  return `${sign}${value.toFixed(2)}%`;
+  if (value === null || !Number.isFinite(value))
+    return translateText("Change data unavailable", locale);
+  return new Intl.NumberFormat(localeHtml[locale], {
+    style: "percent",
+    signDisplay: "always",
+    minimumFractionDigits: 2,
+    maximumFractionDigits: 2,
+  }).format(value / 100);
 }
 
 export function formatRelativeTime(
   timestamp: number | null,
   locale: keyof typeof localeHtml,
 ) {
-  if (!timestamp) return translateText("Updated recently", locale);
+  if (timestamp === null || !Number.isFinite(timestamp) || timestamp <= 0) {
+    return translateText("Timestamp unavailable", locale);
+  }
 
   const diff = Math.max(0, Date.now() / 1000 - timestamp);
   if (locale === "ht") {
@@ -84,7 +91,7 @@ function AssetTile({
   value: string;
   change: string;
   updatedAt: string;
-  state: "up" | "down" | "neutral" | "error";
+  state: "up" | "down" | "neutral";
   logo: "celo" | "usdm";
 }) {
   const accentClass =
@@ -92,9 +99,7 @@ function AssetTile({
       ? "bg-forest-500/10 text-gold-300 ring-forest-500/20"
       : state === "down"
         ? "bg-gold-500/10 text-gold-300 ring-gold-500/20"
-        : state === "error"
-          ? "bg-gold-500/10 text-gold-300 ring-gold-500/20"
-          : "bg-parchment-100/10 text-parchment-100/80 ring-parchment-100/20";
+        : "bg-parchment-100/10 text-parchment-100/80 ring-parchment-100/20";
 
   return (
     <article className="celoht-market-card rounded-2xl border border-parchment-100/15 p-3.5 shadow-[0_18px_40px_rgba(2,8,20,0.2)] sm:p-5">
@@ -154,35 +159,46 @@ type MarketTile = {
   value: string;
   change: string;
   updatedAt: string;
-  state: "up" | "down" | "neutral" | "error";
+  state: "up" | "down" | "neutral";
   logo: "celo" | "usdm";
 };
 
 export function LiveInfoBar() {
   const locale = getLocaleFromPathname(usePathname());
+  const [retryCount, setRetryCount] = useState(0);
   const [state, setState] = useState<LiveState>({
     loading: true,
     marketError: false,
+    showingCachedData: false,
     celo: null,
     usdm: null,
   });
 
   useEffect(() => {
     let isMounted = true;
+    let cacheTimer: number | undefined;
     let refreshTimer: number | undefined;
+    let isRefreshing = false;
 
     const load = async () => {
+      if (isRefreshing) return;
+      isRefreshing = true;
       const result = await refreshLiveData();
-      if (!isMounted) return;
-
-      setState({
-        loading: false,
-        marketError: result.marketError,
-        ...result.data,
-      });
+      isRefreshing = false;
+      if (isMounted) {
+        const hasCachedData =
+          result.data.celo !== null && result.data.usdm !== null;
+        setState({
+          loading: false,
+          marketError: result.marketError,
+          showingCachedData: result.marketError && hasCachedData,
+          ...result.data,
+        });
+      }
     };
 
     const scheduleRefresh = () => {
+      if (!isMounted) return;
       window.clearTimeout(refreshTimer);
       if (document.visibilityState === "hidden") return;
       refreshTimer = window.setTimeout(() => {
@@ -190,18 +206,28 @@ export function LiveInfoBar() {
       }, 60000);
     };
 
-    const start = window.setTimeout(() => {
-      const initialData = getCachedLiveData();
-      if (initialData) {
-        setState((current) => ({ ...current, loading: false, ...initialData }));
-      }
+    const initialData = retryCount === 0 ? getCachedLiveData() : null;
+    if (retryCount === 0 && initialData) {
+      cacheTimer = window.setTimeout(() => {
+        if (!isMounted) return;
+        setState((current) =>
+          current.loading
+            ? {
+                loading: false,
+                marketError: false,
+                showingCachedData: true,
+                ...initialData,
+              }
+            : current,
+        );
+      }, 0);
+    }
 
-      if (isLiveDataStale(initialData)) {
-        void load().finally(scheduleRefresh);
-      } else {
-        scheduleRefresh();
-      }
-    }, 0);
+    if (retryCount > 0 || isLiveDataStale(initialData)) {
+      void load().finally(scheduleRefresh);
+    } else {
+      scheduleRefresh();
+    }
 
     const handleVisibilityChange = () => {
       if (
@@ -217,17 +243,15 @@ export function LiveInfoBar() {
 
     return () => {
       isMounted = false;
-      window.clearTimeout(start);
+      window.clearTimeout(cacheTimer);
       window.clearTimeout(refreshTimer);
       document.removeEventListener("visibilitychange", handleVisibilityChange);
     };
-  }, []);
+  }, [retryCount]);
 
   const marketData = useMemo<MarketTile[]>(() => {
-    const tileState = (
-      value: number | null,
-    ): "up" | "down" | "neutral" | "error" => {
-      if (value === null) return "error";
+    const tileState = (value: number | null): "up" | "down" | "neutral" => {
+      if (value === null) return "neutral";
       return value >= 0 ? "up" : "down";
     };
 
@@ -253,7 +277,13 @@ export function LiveInfoBar() {
     ];
   }, [state, locale]);
 
-  const isShowingError = state.marketError || !state.celo || !state.usdm;
+  const hasMarketData = state.celo !== null && state.usdm !== null;
+  const showError = state.marketError || !hasMarketData;
+
+  const handleRetry = () => {
+    setState((current) => ({ ...current, loading: true }));
+    setRetryCount((current) => current + 1);
+  };
 
   return (
     <section
@@ -268,7 +298,7 @@ export function LiveInfoBar() {
             {translateText("Live market", locale)}
           </div>
           <p className="font-mono text-[0.58rem] uppercase tracking-[0.14em] text-parchment-100/45">
-            {translateText("Real-time Celo ecosystem market data", locale)}
+            {translateText("Celo ecosystem market data", locale)}
           </p>
         </div>
 
@@ -293,24 +323,63 @@ export function LiveInfoBar() {
               </div>
             ))}
           </div>
-        ) : (
-          <>
-            {isShowingError ? (
-              <div
-                className="mb-3 flex items-center gap-2 rounded-xl border border-gold-500/20 bg-gold-500/10 px-3 py-2 text-sm text-parchment-100/80"
-                role="status"
-                aria-live="polite"
-              >
-                <AlertTriangle
-                  size={16}
-                  aria-hidden="true"
-                  className="text-gold-300"
-                />
-                {translateText(
-                  "Market data is temporarily unavailable.",
-                  locale,
-                )}
+        ) : null}
+
+        {state.loading && hasMarketData ? (
+          <p
+            role="status"
+            aria-live="polite"
+            className="mb-3 flex items-center gap-2 text-xs text-parchment-100/60"
+          >
+            <RefreshCw size={12} aria-hidden="true" className="animate-spin" />
+            {translateText("Loading live market data", locale)}
+          </p>
+        ) : null}
+
+        {!state.loading && showError ? (
+          <div
+            className="mb-3 flex flex-col items-start justify-between gap-3 rounded-xl border border-gold-500/20 bg-gold-500/10 px-3 py-2 text-sm text-parchment-100/80 sm:flex-row sm:items-center"
+            role="status"
+            aria-live="polite"
+          >
+            <div className="flex items-start gap-2">
+              <AlertTriangle
+                size={16}
+                aria-hidden="true"
+                className="mt-0.5 shrink-0 text-gold-300"
+              />
+              <div>
+                <p>
+                  {translateText(
+                    "Market data is temporarily unavailable. Please try again later.",
+                    locale,
+                  )}
+                </p>
               </div>
+            </div>
+            <button
+              type="button"
+              onClick={handleRetry}
+              disabled={state.loading}
+              aria-busy={state.loading}
+              className="inline-flex shrink-0 items-center gap-1.5 rounded-md px-2 py-1 text-xs font-semibold text-gold-300 transition-colors hover:bg-gold-300/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-300 disabled:cursor-wait disabled:opacity-70"
+            >
+              <RefreshCw
+                size={12}
+                aria-hidden="true"
+                className={state.loading ? "animate-spin" : ""}
+              />
+              {translateText("Retry", locale)}
+            </button>
+          </div>
+        ) : null}
+
+        {hasMarketData ? (
+          <>
+            {state.showingCachedData ? (
+              <p className="mb-3 text-xs text-parchment-100/60">
+                {translateText("Showing cached market data", locale)}
+              </p>
             ) : null}
 
             <div className="grid grid-cols-2 gap-2 sm:gap-3">
@@ -333,7 +402,7 @@ export function LiveInfoBar() {
               <span>CoinGecko</span>
             </div>
           </>
-        )}
+        ) : null}
       </div>
     </section>
   );

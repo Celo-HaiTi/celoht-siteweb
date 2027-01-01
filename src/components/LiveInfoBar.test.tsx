@@ -1,4 +1,10 @@
-import { render, screen, waitFor } from "@testing-library/react";
+import {
+  act,
+  fireEvent,
+  render,
+  screen,
+  waitFor,
+} from "@testing-library/react";
 import { describe, expect, it, vi, afterEach } from "vitest";
 import { LiveInfoBar, formatRelativeTime } from "@/components/LiveInfoBar";
 import { resetLiveDataCache } from "@/lib/live-data";
@@ -13,6 +19,12 @@ describe("LiveInfoBar", () => {
   afterEach(() => {
     vi.restoreAllMocks();
     resetLiveDataCache();
+    vi.unstubAllGlobals();
+    vi.useRealTimers();
+  });
+
+  it("shows a localized placeholder when the provider omits an update timestamp", () => {
+    expect(formatRelativeTime(null, "ht")).toBe("Lè mizajou a pa disponib");
   });
 
   it("renders live CELO and USDm market cards without the technical network status", async () => {
@@ -95,12 +107,77 @@ describe("LiveInfoBar", () => {
 
     render(<LiveInfoBar />);
 
-    await waitFor(() =>
-      expect(
-        screen.getByText(/Market data is temporarily unavailable/i),
-      ).toBeInTheDocument(),
-    );
+    expect(
+      await screen.findByText(
+        "Market data is temporarily unavailable. Please try again later.",
+      ),
+    ).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: "Retry" })).toBeInTheDocument();
     expect(screen.queryByText(/Celo Network/i)).not.toBeInTheDocument();
     expect(screen.queryByText(/Latest block/i)).not.toBeInTheDocument();
+  });
+
+  it("recovers after retrying a failed request", async () => {
+    const fetchMock = vi
+      .fn()
+      .mockRejectedValueOnce(new Error("provider unavailable"))
+      .mockResolvedValueOnce(
+        new Response(
+          JSON.stringify({
+            celo: {
+              usd: 0.065,
+              usd_24h_change: 2.8,
+              last_updated_at: Math.floor(Date.now() / 1000),
+            },
+            "celo-dollar": {
+              usd: 0.999,
+              usd_24h_change: 0.2,
+              last_updated_at: Math.floor(Date.now() / 1000),
+            },
+          }),
+          { status: 200 },
+        ),
+      );
+    vi.stubGlobal("fetch", fetchMock);
+
+    render(<LiveInfoBar />);
+    fireEvent.click(await screen.findByRole("button", { name: "Retry" }));
+
+    await waitFor(() => expect(screen.getByText("$0.065")).toBeInTheDocument());
+    expect(fetchMock).toHaveBeenCalledTimes(2);
+    expect(screen.queryByRole("button", { name: "Retry" })).toBeNull();
+    expect(
+      screen.queryByText(
+        "Market data is temporarily unavailable. Please try again later.",
+      ),
+    ).toBeNull();
+    expect(screen.getByText("Celo ecosystem market data")).toBeInTheDocument();
+  });
+
+  it("exits loading and shows the fallback when the request times out", async () => {
+    vi.useFakeTimers();
+    vi.stubGlobal(
+      "fetch",
+      vi.fn(() => new Promise<Response>(() => {})),
+    );
+
+    render(<LiveInfoBar />);
+    expect(
+      screen.getByRole("status", { name: "Loading live market data" }),
+    ).toBeInTheDocument();
+
+    await act(async () => {
+      await vi.advanceTimersByTimeAsync(8000);
+    });
+
+    expect(
+      screen.getByText(
+        "Market data is temporarily unavailable. Please try again later.",
+      ),
+    ).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: "Retry" })).toBeInTheDocument();
+    expect(
+      screen.queryByRole("status", { name: "Loading live market data" }),
+    ).toBeNull();
   });
 });

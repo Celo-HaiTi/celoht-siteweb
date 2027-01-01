@@ -15,11 +15,15 @@ export const sharedTranslations: Record<string, Record<string, string>> = {
       "Sol préparé et délimité pour la plantation.",
     "Live CeloHT market data": "Données du marché CeloHT en direct",
     "Live market": "Marché en direct",
-    "Real-time Celo ecosystem market data":
-      "Données du marché de l’écosystème Celo en temps réel",
+    "Celo ecosystem market data": "Données du marché de l’écosystème Celo",
     "Loading live market data": "Chargement des données du marché en direct",
-    "Market data is temporarily unavailable.":
-      "Les données du marché sont temporairement indisponibles.",
+    "Market data is temporarily unavailable. Please try again later.":
+      "Les données du marché sont temporairement indisponibles. Veuillez réessayer plus tard.",
+    "Showing cached market data":
+      "Affichage des données de marché enregistrées en cache.",
+    Retry: "Réessayer",
+    "Change data unavailable": "Données de variation indisponibles",
+    "Timestamp unavailable": "Horodatage indisponible",
     "Market data source": "Source des données du marché",
     "Price data unavailable": "Données de prix indisponibles",
     "Price data available": "Données de prix disponibles",
@@ -103,11 +107,15 @@ export const sharedTranslations: Record<string, Record<string, string>> = {
       "Tè yo prepare epi make pou plante.",
     "Live CeloHT market data": "Done sou mache CeloHT an dirèk",
     "Live market": "Mache an dirèk",
-    "Real-time Celo ecosystem market data":
-      "Done sou mache ekosistèm Celo a an tan reyèl",
+    "Celo ecosystem market data": "Done sou mache ekosistèm Celo a",
     "Loading live market data": "Done sou mache a ap chaje",
-    "Market data is temporarily unavailable.":
-      "Done sou mache a pa disponib pou kounye a.",
+    "Market data is temporarily unavailable. Please try again later.":
+      "Done sou mache a pa disponib pou kounye a. Tanpri eseye ankò pita.",
+    "Showing cached market data":
+      "N ap montre done mache ki te anrejistre deja.",
+    Retry: "Eseye ankò",
+    "Change data unavailable": "Done sou chanjman an pa disponib",
+    "Timestamp unavailable": "Lè mizajou a pa disponib",
     "Market data source": "Sous done sou mache a",
     "Price data unavailable": "Done sou pri a pa disponib",
     "Price data available": "Done sou pri a disponib",
@@ -190,11 +198,15 @@ export const sharedTranslations: Record<string, Record<string, string>> = {
       "Suelo preparado y marcado para la siembra.",
     "Live CeloHT market data": "Datos del mercado de CeloHT en vivo",
     "Live market": "Mercado en vivo",
-    "Real-time Celo ecosystem market data":
-      "Datos del mercado del ecosistema Celo en tiempo real",
+    "Celo ecosystem market data": "Datos del mercado del ecosistema Celo",
     "Loading live market data": "Cargando datos del mercado en vivo",
-    "Market data is temporarily unavailable.":
-      "Los datos del mercado no están disponibles temporalmente.",
+    "Market data is temporarily unavailable. Please try again later.":
+      "Los datos del mercado no están disponibles temporalmente. Inténtalo de nuevo más tarde.",
+    "Showing cached market data":
+      "Mostrando datos de mercado guardados en caché.",
+    Retry: "Reintentar",
+    "Change data unavailable": "Datos de variación no disponibles",
+    "Timestamp unavailable": "Marca de tiempo no disponible",
     "Market data source": "Fuente de datos del mercado",
     "Price data unavailable": "Datos de precios no disponibles",
     "Price data available": "Datos de precios disponibles",

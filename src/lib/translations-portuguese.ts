@@ -8,8 +8,21 @@ export const portugueseTranslations: Record<string, string> = {
   "The CeloHT product layer": "A camada de produtos da CeloHT",
   "CeloHT publishes what is known, distinguishes plans from results, and keeps evidence tied to real milestones rather than inflated claims.":
     "A CeloHT publica o que é conhecido, distingue planos de resultados e vincula as evidências a marcos reais, em vez de afirmações exageradas.",
-  "Market data is temporarily unavailable.":
-    "Os dados de mercado estão temporariamente indisponíveis.",
+  "Live CeloHT market data": "Dados do mercado da CeloHT",
+  "Live market": "Mercado ao vivo",
+  "Celo ecosystem market data": "Dados do mercado do ecossistema Celo",
+  "Loading live market data": "Carregando dados do mercado",
+  "Market data is temporarily unavailable. Please try again later.":
+    "Os dados de mercado estão temporariamente indisponíveis. Tente novamente mais tarde.",
+  "Showing cached market data":
+    "Exibindo dados de mercado armazenados em cache.",
+  "Market data source": "Fonte dos dados de mercado",
+  "Price data unavailable": "Dados de preço indisponíveis",
+  Retry: "Tentar novamente",
+  "Change data unavailable": "Dados de variação indisponíveis",
+  "Timestamp unavailable": "Horário da atualização indisponível",
+  "Updated recently": "Atualizado recentemente",
+  "Updated {time}": "Atualizado {time}",
   "Newsletter subscriptions are not configured for this deployment. Please contact hello@celoht.com.":
     "As inscrições na newsletter não estão configuradas neste ambiente. Entre em contato pelo hello@celoht.com.",
   "Connecting CeloHT to the next generation of mobile and Web3 wallets.":
